@@ -1,0 +1,15 @@
+object_id	issue	metadata	original_or_observation	action
+202001419349100700	Return form	990PR	990PF	Use the XML element and preserve the index code.
+202021959349102012	Return form	990PR	990PF	Use the XML element and preserve the index code.
+202203149349303075	IRS page listing	not linked	2022_TEOS_XML_02A.zip	Direct HEAD matched local size. This is an exclusion check.
+202203249349100250	IRS page listing	not linked	2022_TEOS_XML_02A.zip	Direct HEAD matched local size. This is an exclusion check.
+202213089349101246	IRS page listing	not linked	2022_TEOS_XML_02A.zip	Direct HEAD matched local size. This is an exclusion check.
+202213119349303661	IRS page listing	not linked	2022_TEOS_XML_02A.zip	Direct HEAD matched local size. This is an exclusion check.
+202521349349310887	Index batch	2025_TEOS_XML_05A	2025_TEOS_XML_05B	Use the exact ZIP central-directory member.
+202521359349303212	Index batch	2025_TEOS_XML_05A	2025_TEOS_XML_05B	Use the exact ZIP central-directory member.
+202541209349303454	Index batch	2025_TEOS_XML_05A	2025_TEOS_XML_05B	Use the exact ZIP central-directory member.
+202601289349302480	Index coverage	absent	2026_TEOS_XML_05A	Use the XML and manifest. A current annual CSV row was not checked.
+202601389349301700	Index coverage	absent	2026_TEOS_XML_05A	Use the XML and manifest. A current annual CSV row was not checked.
+202611199349300601	Index coverage	absent	2026_TEOS_XML_05A	Use the XML and manifest. A current annual CSV row was not checked.
+202621329349306657	Index coverage	absent	2026_TEOS_XML_05B	Use the XML and manifest. A current annual CSV row was not checked.
+202641359349102829	Index coverage	absent	2026_TEOS_XML_05B	Use the XML and manifest. A current annual CSV row was not checked.

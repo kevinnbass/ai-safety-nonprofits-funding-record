@@ -1,0 +1,529 @@
+{
+  "width": 3000,
+  "height": 3694,
+  "marks": [
+    {
+      "style": "kicker",
+      "text": "HORIZON INSTITUTE FOR PUBLIC SERVICE",
+      "size": 80,
+      "evidence": "all",
+      "bounds": [
+        135,
+        96,
+        2178,
+        156
+      ]
+    },
+    {
+      "style": "rule",
+      "bounds": [
+        135,
+        221,
+        2865,
+        225
+      ]
+    },
+    {
+      "style": "headline",
+      "text": "Horizon places fully funded",
+      "size": 184,
+      "evidence": "website",
+      "bounds": [
+        135,
+        289,
+        2405,
+        469
+      ]
+    },
+    {
+      "style": "headline",
+      "text": "fellows in congressional offices.",
+      "size": 184,
+      "evidence": "website",
+      "bounds": [
+        135,
+        489,
+        2676,
+        669
+      ]
+    },
+    {
+      "style": "subhead",
+      "text": "Seven sponsors of donor-advised funds reported",
+      "size": 109,
+      "evidence": "sponsors",
+      "bounds": [
+        135,
+        718,
+        2632,
+        822
+      ]
+    },
+    {
+      "style": "lede",
+      "text": "$17.9 million in grants to Horizon.",
+      "size": 140,
+      "evidence": "sponsors",
+      "bounds": [
+        135,
+        851,
+        2245.4375,
+        998
+      ]
+    },
+    {
+      "style": "subhead",
+      "text": "Those entries do not name the underlying donors.",
+      "size": 109,
+      "evidence": "sponsors",
+      "bounds": [
+        135,
+        1028,
+        2663,
+        1133
+      ]
+    },
+    {
+      "style": "hero",
+      "text": "58.8%",
+      "size": 390,
+      "evidence": "ratio",
+      "bounds": [
+        135,
+        1258,
+        1294,
+        1542
+      ]
+    },
+    {
+      "style": "fraction",
+      "text": "$17,928,014 of $30,511,030",
+      "size": 96,
+      "evidence": "ratio",
+      "bounds": [
+        1420,
+        1228,
+        2786,
+        1325
+      ]
+    },
+    {
+      "style": "description",
+      "text": "in grants to Horizon reported",
+      "size": 96,
+      "evidence": "all",
+      "bounds": [
+        1420,
+        1358,
+        2693,
+        1449
+      ]
+    },
+    {
+      "style": "description",
+      "text": "by 15 identified grantmakers.",
+      "size": 96,
+      "evidence": "all",
+      "bounds": [
+        1420,
+        1478,
+        2696,
+        1570
+      ]
+    },
+    {
+      "style": "share",
+      "evidence": "ratio",
+      "bounds": [
+        135,
+        1662,
+        2865,
+        1726
+      ],
+      "split": 1739
+    },
+    {
+      "style": "column",
+      "text": "The seven sponsors",
+      "size": 82,
+      "evidence": "sponsors",
+      "bounds": [
+        135,
+        1831,
+        926,
+        1908
+      ]
+    },
+    {
+      "style": "column",
+      "text": "Grants to Horizon",
+      "size": 82,
+      "evidence": "sponsors",
+      "bounds": [
+        2179,
+        1829,
+        2865,
+        1893
+      ]
+    },
+    {
+      "style": "rule",
+      "bounds": [
+        135,
+        1957,
+        2865,
+        1961
+      ]
+    },
+    {
+      "style": "name",
+      "text": "National Philanthropic Trust",
+      "size": 95,
+      "evidence": "202511339349301311/RecipientTable/7801",
+      "bounds": [
+        135,
+        2000,
+        1339,
+        2092
+      ]
+    },
+    {
+      "style": "value",
+      "text": "$7,527,232",
+      "size": 97,
+      "evidence": "202511339349301311/RecipientTable/7801",
+      "bounds": [
+        2311,
+        1990,
+        2865,
+        2089
+      ]
+    },
+    {
+      "style": "rule",
+      "bounds": [
+        135,
+        2129,
+        2865,
+        2133
+      ]
+    },
+    {
+      "style": "name",
+      "text": "Silicon Valley Community Foundation",
+      "size": 95,
+      "evidence": "202333189349318948/RecipientTable/1516",
+      "bounds": [
+        135,
+        2172,
+        1755,
+        2264
+      ]
+    },
+    {
+      "style": "value",
+      "text": "$6,451,344",
+      "size": 97,
+      "evidence": "202333189349318948/RecipientTable/1516",
+      "bounds": [
+        2311,
+        2162,
+        2865,
+        2261
+      ]
+    },
+    {
+      "style": "rule",
+      "bounds": [
+        135,
+        2301,
+        2865,
+        2305
+      ]
+    },
+    {
+      "style": "name",
+      "text": "Vanguard Charitable Endowment Program",
+      "size": 95,
+      "evidence": "202511349349313096/RecipientTable/10008",
+      "bounds": [
+        135,
+        2344,
+        1971,
+        2437
+      ]
+    },
+    {
+      "style": "value",
+      "text": "$3,398,603",
+      "size": 97,
+      "evidence": "202511349349313096/RecipientTable/10008",
+      "bounds": [
+        2311,
+        2334,
+        2865,
+        2433
+      ]
+    },
+    {
+      "style": "rule",
+      "bounds": [
+        135,
+        2473,
+        2865,
+        2477
+      ]
+    },
+    {
+      "style": "name",
+      "text": "Daffy Charitable Fund",
+      "size": 95,
+      "evidence": "202513209349301201/RecipientTable/354",
+      "bounds": [
+        135,
+        2516,
+        1087,
+        2608
+      ]
+    },
+    {
+      "style": "value",
+      "text": "$300,000",
+      "size": 97,
+      "evidence": "202513209349301201/RecipientTable/354",
+      "bounds": [
+        2400,
+        2506,
+        2865,
+        2605
+      ]
+    },
+    {
+      "style": "rule",
+      "bounds": [
+        135,
+        2645,
+        2865,
+        2649
+      ]
+    },
+    {
+      "style": "name",
+      "text": "Donor Advised Charitable Giving, Inc.",
+      "size": 95,
+      "evidence": "202541069349300729/RecipientTable/4733",
+      "bounds": [
+        135,
+        2688,
+        1765,
+        2781
+      ]
+    },
+    {
+      "style": "value",
+      "text": "$141,835",
+      "size": 97,
+      "evidence": "202541069349300729/RecipientTable/4733",
+      "bounds": [
+        2400,
+        2678,
+        2865,
+        2777
+      ]
+    },
+    {
+      "style": "rule",
+      "bounds": [
+        135,
+        2817,
+        2865,
+        2821
+      ]
+    },
+    {
+      "style": "name",
+      "text": "Fidelity Investments Charitable Gift Fund",
+      "size": 95,
+      "evidence": "202521349349310887/RecipientTable/11481",
+      "bounds": [
+        135,
+        2860,
+        1905,
+        2952
+      ]
+    },
+    {
+      "style": "value",
+      "text": "$104,000",
+      "size": 97,
+      "evidence": "202521349349310887/RecipientTable/11481",
+      "bounds": [
+        2400,
+        2850,
+        2865,
+        2949
+      ]
+    },
+    {
+      "style": "rule",
+      "bounds": [
+        135,
+        2989,
+        2865,
+        2993
+      ]
+    },
+    {
+      "style": "name",
+      "text": "Morgan Stanley Global Impact Funding Trust, Inc.",
+      "size": 95,
+      "evidence": "202403209349313980/RecipientTable/15539",
+      "bounds": [
+        135,
+        3032,
+        2280,
+        3125
+      ]
+    },
+    {
+      "style": "value",
+      "text": "$5,000",
+      "size": 97,
+      "evidence": "202403209349313980/RecipientTable/15539",
+      "bounds": [
+        2525,
+        3022,
+        2865,
+        3121
+      ]
+    },
+    {
+      "style": "rule",
+      "bounds": [
+        135,
+        3161,
+        2865,
+        3165
+      ]
+    },
+    {
+      "style": "note",
+      "text": "The entries don’t say whether the grants came from",
+      "size": 86,
+      "evidence": "sponsors",
+      "bounds": [
+        135,
+        3244,
+        2247,
+        3328
+      ]
+    },
+    {
+      "style": "note",
+      "text": "donor-advised accounts or paid for a particular fellowship.",
+      "size": 86,
+      "evidence": "sponsors",
+      "bounds": [
+        135,
+        3353,
+        2525,
+        3436
+      ]
+    },
+    {
+      "style": "source",
+      "text": "43 IRS Forms 990 and 990-PF for periods ending in 2022–24.",
+      "size": 82,
+      "evidence": "returns",
+      "bounds": [
+        135,
+        3506,
+        2498,
+        3586
+      ]
+    }
+  ],
+  "groups": {
+    "website": [
+      "records/sources/website.tsv: Horizon home page, Fellowship",
+      "records/sources/website.tsv: Horizon fellowship page, Program description and potential hosts"
+    ],
+    "all": [
+      "202303199349323610/RecipientTable/25",
+      "202333189349318948/RecipientTable/1516",
+      "202403209349313980/RecipientTable/15539",
+      "202420869349101012/GrantOrContributionPdDurYrGrp/1",
+      "202433199349103718/GrantOrContributionPdDurYrGrp/6",
+      "202441369349105564/GrantOrContributionPdDurYrGrp/106",
+      "202441639349101314/GrantOrContributionPdDurYrGrp/40",
+      "202503179349304265/RecipientTable/5",
+      "202511339349301311/RecipientTable/7801",
+      "202511349349313096/RecipientTable/10008",
+      "202512459349100211/GrantOrContributionPdDurYrGrp/29",
+      "202513209349301201/RecipientTable/354",
+      "202521349349310887/RecipientTable/11481",
+      "202523119349101942/GrantOrContributionPdDurYrGrp/1",
+      "202533179349308523/RecipientTable/7",
+      "202533209349100148/GrantOrContributionPdDurYrGrp/375",
+      "202541069349300729/RecipientTable/4733"
+    ],
+    "sponsors": [
+      "202511339349301311/RecipientTable/7801",
+      "202333189349318948/RecipientTable/1516",
+      "202511349349313096/RecipientTable/10008",
+      "202513209349301201/RecipientTable/354",
+      "202541069349300729/RecipientTable/4733",
+      "202521349349310887/RecipientTable/11481",
+      "202403209349313980/RecipientTable/15539"
+    ],
+    "ratio": {
+      "numerator": "sponsors",
+      "denominator": "all"
+    },
+    "returns": [
+      "202301749349100760",
+      "202302999349301010",
+      "202303149349102680",
+      "202303189349317760",
+      "202303199349323610",
+      "202311359349313966",
+      "202313069349100031",
+      "202330939349300403",
+      "202331359349303108",
+      "202333189349318948",
+      "202341359349105939",
+      "202342659349100509",
+      "202403209349313635",
+      "202403209349313980",
+      "202411039349301716",
+      "202413129349304911",
+      "202420869349101012",
+      "202430459349302913",
+      "202431219349300708",
+      "202431429349301368",
+      "202433199349102603",
+      "202433199349103718",
+      "202441359349309439",
+      "202441369349105564",
+      "202441369349301334",
+      "202441639349101314",
+      "202443189349306809",
+      "202501349349105365",
+      "202503179349304265",
+      "202503239349300435",
+      "202511339349301311",
+      "202511349349313096",
+      "202512459349100211",
+      "202513209349100451",
+      "202513209349301201",
+      "202513209349301211",
+      "202513219349104131",
+      "202521349349310887",
+      "202523119349101942",
+      "202533179349308523",
+      "202533209349100148",
+      "202541069349300729",
+      "202543149349305759"
+    ]
+  }
+}
