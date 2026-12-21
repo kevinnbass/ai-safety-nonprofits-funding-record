@@ -1,0 +1,1037 @@
+{
+  "lines": [
+    {
+      "account_link": "not classified as DAF sponsor",
+      "amount": 100000,
+      "category": "Other Form 990 filer",
+      "ein": "812644663",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202303199349323610/DonorAdvisedFundInd.xml",
+          "sha256": "0b42c6e0b51940285f7be672782f9fad53a948381e92a16f5daf77ca77d99486",
+          "xml_lines": "130-130"
+        },
+        "RecipientTable_25": {
+          "path": "202303199349323610/IRS990ScheduleI/RecipientTable[25].xml",
+          "sha256": "36e990f1958f02e016a3e507b68918228d8189e73dbcdefaf32c44b278331b69",
+          "xml_lines": "1416-1431"
+        },
+        "ReturnHeader": {
+          "path": "202303199349323610/ReturnHeader.xml",
+          "sha256": "b751f4879e921399edf02bc83f5abbbb84796154aeee969fffd79c82dddc32f8",
+          "xml_lines": "3-63"
+        }
+      },
+      "identity": "filed EIN",
+      "key": "202303199349323610/RecipientTable/25",
+      "name": "OPEN PHILANTHROPY ACTION FUND",
+      "object_id": "202303199349323610",
+      "recipient": "HORIZON INSTITUTE FOR PUBLIC SERVICE"
+    },
+    {
+      "account_link": "not identified on this line",
+      "amount": 6451344,
+      "category": "DAF sponsor",
+      "ein": "205205488",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202333189349318948/DonorAdvisedFundInd.xml",
+          "sha256": "53a4c4ed918746d98f9e026eb71762ca864fd7409601dcbbfdb5ea760540e694",
+          "xml_lines": "124-124"
+        },
+        "IRS990ScheduleD": {
+          "path": "202333189349318948/IRS990ScheduleD.xml",
+          "sha256": "de7ceadb09b3738b249987d3ab8a85a52fe82792b156e8ffe1ba508aa6372019",
+          "xml_lines": "1133-1263"
+        },
+        "RecipientTable_1516": {
+          "path": "202333189349318948/IRS990ScheduleI/RecipientTable[1516].xml",
+          "sha256": "d18a23f71ed2562690d531aa8113a641903b32a724c45e6ea784e17d9bae52c4",
+          "xml_lines": "25822-25836"
+        },
+        "ReturnHeader": {
+          "path": "202333189349318948/ReturnHeader.xml",
+          "sha256": "d983e35e38002c194f2bdd7c4d7cdc1bf0f2fce77ebe6273f3b95628b3b8daf6",
+          "xml_lines": "3-56"
+        }
+      },
+      "identity": "filed EIN",
+      "key": "202333189349318948/RecipientTable/1516",
+      "name": "Silicon Valley Community Foundation",
+      "object_id": "202333189349318948",
+      "recipient": "Horizon Institute for Public Service"
+    },
+    {
+      "account_link": "not identified on this line",
+      "amount": 5000,
+      "category": "DAF sponsor",
+      "ein": "527082731",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202403209349313980/DonorAdvisedFundInd.xml",
+          "sha256": "53a4c4ed918746d98f9e026eb71762ca864fd7409601dcbbfdb5ea760540e694",
+          "xml_lines": "114-114"
+        },
+        "IRS990ScheduleD": {
+          "path": "202403209349313980/IRS990ScheduleD.xml",
+          "sha256": "5d508fd733c2fac598f74398017fa891b830c6fce68c4f244fe19f463bee50ce",
+          "xml_lines": "748-781"
+        },
+        "RecipientTable_15539": {
+          "path": "202403209349313980/IRS990ScheduleI/RecipientTable[15539].xml",
+          "sha256": "e4c8a3f47c79fb7fe2723ed83734e4b211542306a5ebafdc667a90210231d536",
+          "xml_lines": "281072-281089"
+        },
+        "ReturnHeader": {
+          "path": "202403209349313980/ReturnHeader.xml",
+          "sha256": "80467c2d3102b5541e23c021fa4f666db0b46f3d2feab1c9e0ba360a138909cc",
+          "xml_lines": "3-49"
+        }
+      },
+      "identity": "filed EIN",
+      "key": "202403209349313980/RecipientTable/15539",
+      "name": "MORGAN STANLEY GLOBAL IMPACT FUNDING TRUST INC",
+      "object_id": "202403209349313980",
+      "recipient": "Horizon Institute for Public Service"
+    },
+    {
+      "account_link": "not classified as DAF sponsor",
+      "amount": 125000,
+      "category": "Private foundation",
+      "ein": "202542368",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202420869349101012/DonorAdvisedFundInd.xml",
+          "sha256": "12c361fffd0e81bd0eeb069c75d818e32fcbc6e939700fac3c0f1f2bb1ac8fc0",
+          "xml_lines": "246-246"
+        },
+        "GrantOrContributionPdDurYrGrp_1": {
+          "path": "202420869349101012/IRS990PF/SupplementaryInformationGrp/GrantOrContributionPdDurYrGrp[1].xml",
+          "sha256": "4c51b954952ef9592527e7d3fb9cb7f93bca04bda8594bbd9bde1c780190ce40",
+          "xml_lines": "443-456"
+        },
+        "ReturnHeader": {
+          "path": "202420869349101012/ReturnHeader.xml",
+          "sha256": "299cffd342cffdba80ebeed9b2a8589f335d725a1bf0656de999533b8a9fb293",
+          "xml_lines": "3-63"
+        }
+      },
+      "identity": "exact name and confirmed street",
+      "key": "202420869349101012/GrantOrContributionPdDurYrGrp/1",
+      "name": "THE GUARDIAN OF ANGELS FOUNDATION",
+      "object_id": "202420869349101012",
+      "recipient": "HORIZON INSTITUTE FOR PUBLIC SERVICE"
+    },
+    {
+      "account_link": "not classified as DAF sponsor",
+      "amount": 74000,
+      "category": "Private foundation",
+      "ein": "261643643",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202433199349103718/DonorAdvisedFundInd.xml",
+          "sha256": "12c361fffd0e81bd0eeb069c75d818e32fcbc6e939700fac3c0f1f2bb1ac8fc0",
+          "xml_lines": "141-141"
+        },
+        "GrantOrContributionPdDurYrGrp_6": {
+          "path": "202433199349103718/IRS990PF/SupplementaryInformationGrp/GrantOrContributionPdDurYrGrp[6].xml",
+          "sha256": "c05f10eec747bd08a580d0cb37b28ea4c675df818557e5a1374f7387bb9af52e",
+          "xml_lines": "346-359"
+        },
+        "ReturnHeader": {
+          "path": "202433199349103718/ReturnHeader.xml",
+          "sha256": "2b4b317f4cded1a72d3a9b6c4170ab80e206fdd85d238f851611bf7767e2a10f",
+          "xml_lines": "3-49"
+        }
+      },
+      "identity": "OF variant, confirmed street and mission",
+      "key": "202433199349103718/GrantOrContributionPdDurYrGrp/6",
+      "name": "WAKING UP FOUNDATION",
+      "object_id": "202433199349103718",
+      "recipient": "HORIZON INSTITUTE OF PUBLIC SERVICE"
+    },
+    {
+      "account_link": "not classified as DAF sponsor",
+      "amount": 11837990,
+      "category": "Private foundation",
+      "ein": "461008520",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202441369349105564/DonorAdvisedFundInd.xml",
+          "sha256": "12c361fffd0e81bd0eeb069c75d818e32fcbc6e939700fac3c0f1f2bb1ac8fc0",
+          "xml_lines": "216-216"
+        },
+        "GrantOrContributionPdDurYrGrp_106": {
+          "path": "202441369349105564/IRS990PF/SupplementaryInformationGrp/GrantOrContributionPdDurYrGrp[106].xml",
+          "sha256": "b68b4cefd531ffee978223acf373e98e765ce3d383cb5dd0748b20f71fc0251a",
+          "xml_lines": "1916-1929"
+        },
+        "ReturnHeader": {
+          "path": "202441369349105564/ReturnHeader.xml",
+          "sha256": "9696cb6be9a2088d5fcc5e51a1ad1f70e6687614afc35640f09f201a1c6dab2d",
+          "xml_lines": "3-64"
+        }
+      },
+      "identity": "exact name and confirmed street",
+      "key": "202441369349105564/GrantOrContributionPdDurYrGrp/106",
+      "name": "GOOD VENTURES FOUNDATION",
+      "object_id": "202441369349105564",
+      "recipient": "HORIZON INSTITUTE FOR PUBLIC SERVICE"
+    },
+    {
+      "account_link": "not classified as DAF sponsor",
+      "amount": 10000,
+      "category": "Private foundation",
+      "ein": "956041700",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202441639349101314/DonorAdvisedFundInd.xml",
+          "sha256": "12c361fffd0e81bd0eeb069c75d818e32fcbc6e939700fac3c0f1f2bb1ac8fc0",
+          "xml_lines": "209-209"
+        },
+        "GrantOrContributionPdDurYrGrp_40": {
+          "path": "202441639349101314/IRS990PF/SupplementaryInformationGrp/GrantOrContributionPdDurYrGrp[40].xml",
+          "sha256": "dd045457654c134d882fafc0d797f0883f88153b0d58b22c5763f3ac4432ff57",
+          "xml_lines": "1003-1017"
+        },
+        "ReturnHeader": {
+          "path": "202441639349101314/ReturnHeader.xml",
+          "sha256": "f09060d4860a2caa0bd72b3326014f1aef27cac97d94780c84efb2258bd5557b",
+          "xml_lines": "3-64"
+        }
+      },
+      "identity": "exact name and confirmed street",
+      "key": "202441639349101314/GrantOrContributionPdDurYrGrp/40",
+      "name": "MAURICE AMADO FOUNDATION",
+      "object_id": "202441639349101314",
+      "recipient": "HORIZON INSTITUTE FOR PUBLIC SERVICE"
+    },
+    {
+      "account_link": "not classified as DAF sponsor",
+      "amount": 116285,
+      "category": "Other Form 990 filer",
+      "ein": "932664730",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202503179349304265/DonorAdvisedFundInd.xml",
+          "sha256": "0b42c6e0b51940285f7be672782f9fad53a948381e92a16f5daf77ca77d99486",
+          "xml_lines": "131-131"
+        },
+        "RecipientTable_5": {
+          "path": "202503179349304265/IRS990ScheduleI/RecipientTable[5].xml",
+          "sha256": "d0178a08202239bc7d99ea5395d6d6b75337fa80f571d01366d09b7f57f7dd03",
+          "xml_lines": "648-663"
+        },
+        "ReturnHeader": {
+          "path": "202503179349304265/ReturnHeader.xml",
+          "sha256": "bb7ef963fd2807987b9de930147a0a35f9cddad8e5e4114838e23acbac7fa7b1",
+          "xml_lines": "3-50"
+        }
+      },
+      "identity": "filed EIN",
+      "key": "202503179349304265/RecipientTable/5",
+      "name": "LONGVIEW PHILANTHROPY USA INC",
+      "object_id": "202503179349304265",
+      "recipient": "HORIZON INSTITUTE FOR PUBLIC SERVICES"
+    },
+    {
+      "account_link": "not identified on this line",
+      "amount": 7527232,
+      "category": "DAF sponsor",
+      "ein": "237825575",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202511339349301311/DonorAdvisedFundInd.xml",
+          "sha256": "946884cf5fd248a178efbfb4969cbd4b0481e8ff38c8757236086f78a99add36",
+          "xml_lines": "117-117"
+        },
+        "IRS990ScheduleD": {
+          "path": "202511339349301311/IRS990ScheduleD.xml",
+          "sha256": "2604293ef0d76c13d75f50148edcaa0998ac6f2a5de6c463d61be44556588df8",
+          "xml_lines": "1086-1138"
+        },
+        "RecipientTable_7801": {
+          "path": "202511339349301311/IRS990ScheduleI/RecipientTable[7801].xml",
+          "sha256": "81a8123c373ba8681879f54855b9ee1280cfa6c1acfa16596587d133705523b5",
+          "xml_lines": "129593-129608"
+        },
+        "ReturnHeader": {
+          "path": "202511339349301311/ReturnHeader.xml",
+          "sha256": "36ca1e76cbd00b75f1bf14b459357edbb13c6ab91373913684f4905f3ea3d3bc",
+          "xml_lines": "3-49"
+        }
+      },
+      "identity": "filed EIN",
+      "key": "202511339349301311/RecipientTable/7801",
+      "name": "NATIONAL PHILANTHROPIC TRUST",
+      "object_id": "202511339349301311",
+      "recipient": "HORIZON INSTITUTE FOR PUBLIC SERVICE"
+    },
+    {
+      "account_link": "not identified on this line",
+      "amount": 3398603,
+      "category": "DAF sponsor",
+      "ein": "232888152",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202511349349313096/DonorAdvisedFundInd.xml",
+          "sha256": "53a4c4ed918746d98f9e026eb71762ca864fd7409601dcbbfdb5ea760540e694",
+          "xml_lines": "119-119"
+        },
+        "IRS990ScheduleD": {
+          "path": "202511349349313096/IRS990ScheduleD.xml",
+          "sha256": "19099e6b590b55d5c7423107fa792f83147047005c1dab9134c563690ab69430",
+          "xml_lines": "1000-1060"
+        },
+        "RecipientTable_10008": {
+          "path": "202511349349313096/IRS990ScheduleI/RecipientTable[10008].xml",
+          "sha256": "a2efabfa1a834499f184be6ebee8bcbc6723a2d34becca24af4ed10207303262",
+          "xml_lines": "171453-171469"
+        },
+        "ReturnHeader": {
+          "path": "202511349349313096/ReturnHeader.xml",
+          "sha256": "cbab56fc51336bd3f835adb93c6da3717709ef4387ef9608e6e42fa3b851a7d5",
+          "xml_lines": "3-50"
+        }
+      },
+      "identity": "filed EIN",
+      "key": "202511349349313096/RecipientTable/10008",
+      "name": "VANGUARD CHARITABLE ENDOWMENT PROGRAM",
+      "object_id": "202511349349313096",
+      "recipient": "HORIZON INSTITUTE FOR PUBLIC SERVICE"
+    },
+    {
+      "account_link": "not classified as DAF sponsor",
+      "amount": 15000,
+      "category": "Private foundation",
+      "ein": "956041700",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202512459349100211/DonorAdvisedFundInd.xml",
+          "sha256": "3787ec23adc42e9adfd83e0dd4e5fb47525edea096a5304e51c1e65020d67d8a",
+          "xml_lines": "209-209"
+        },
+        "GrantOrContributionPdDurYrGrp_29": {
+          "path": "202512459349100211/IRS990PF/SupplementaryInformationGrp/GrantOrContributionPdDurYrGrp[29].xml",
+          "sha256": "c9f04ba8ca89a7444b8ac14c0062d1451e947043a248b74a48d34ed9a12ac471",
+          "xml_lines": "853-867"
+        },
+        "ReturnHeader": {
+          "path": "202512459349100211/ReturnHeader.xml",
+          "sha256": "f6b4e3833d6fbe64dc6cd6661a92c8672536f6d5ed6447cdeea4ac8106115a29",
+          "xml_lines": "3-50"
+        }
+      },
+      "identity": "exact name and confirmed street",
+      "key": "202512459349100211/GrantOrContributionPdDurYrGrp/29",
+      "name": "MAURICE AMADO FOUNDATION",
+      "object_id": "202512459349100211",
+      "recipient": "HORIZON INSTITUTE FOR PUBLIC SERVICE"
+    },
+    {
+      "account_link": "not identified on this line",
+      "amount": 300000,
+      "category": "DAF sponsor",
+      "ein": "863177440",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202513209349301201/DonorAdvisedFundInd.xml",
+          "sha256": "946884cf5fd248a178efbfb4969cbd4b0481e8ff38c8757236086f78a99add36",
+          "xml_lines": "118-118"
+        },
+        "IRS990ScheduleD": {
+          "path": "202513209349301201/IRS990ScheduleD.xml",
+          "sha256": "6b7f1336eb167dbff7395723163860622bfc3193907738d1e9d3cfceb2a4e006",
+          "xml_lines": "496-538"
+        },
+        "RecipientTable_354": {
+          "path": "202513209349301201/IRS990ScheduleI/RecipientTable[354].xml",
+          "sha256": "c9560592f543dd3a1395f3dc5a6e63e17ceba78a4d91aeff6d0096ccb17d5912",
+          "xml_lines": "6195-6210"
+        },
+        "ReturnHeader": {
+          "path": "202513209349301201/ReturnHeader.xml",
+          "sha256": "46a18dc567fa64bcf15ebee99d3ef565ca98ee54f3687301eef9bb8c705e8d53",
+          "xml_lines": "3-50"
+        }
+      },
+      "identity": "filed EIN",
+      "key": "202513209349301201/RecipientTable/354",
+      "name": "Daffy Charitable Fund",
+      "object_id": "202513209349301201",
+      "recipient": "Horizon Institute for Public Service"
+    },
+    {
+      "account_link": "not identified on this line",
+      "amount": 104000,
+      "category": "DAF sponsor",
+      "ein": "110303001",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202521349349310887/DonorAdvisedFundInd.xml",
+          "sha256": "53a4c4ed918746d98f9e026eb71762ca864fd7409601dcbbfdb5ea760540e694",
+          "xml_lines": "119-119"
+        },
+        "IRS990ScheduleD": {
+          "path": "202521349349310887/IRS990ScheduleD.xml",
+          "sha256": "37a031aa73948e0d0e9fbfeb598f7dd28a4be1740d6cb683ab5c7cf7874f3345",
+          "xml_lines": "857-933"
+        },
+        "RecipientTable_11481": {
+          "path": "202521349349310887/IRS990ScheduleI/RecipientTable[11481].xml",
+          "sha256": "ac24373e875918f94abbc1909ed1ddca1d8b373026caf3467cd2a5c727c20bc0",
+          "xml_lines": "198071-198087"
+        },
+        "ReturnHeader": {
+          "path": "202521349349310887/ReturnHeader.xml",
+          "sha256": "9d967ac5c48fd99de686fce9cb318ecfbf7fa03b42e566c8722ef577ad39fdc2",
+          "xml_lines": "3-50"
+        }
+      },
+      "identity": "filed EIN",
+      "key": "202521349349310887/RecipientTable/11481",
+      "name": "FIDELITY INVESTMENTS CHARITABLE GIFT FUND",
+      "object_id": "202521349349310887",
+      "recipient": "HORIZON INSTITUTE FOR PUBLIC SERVICE"
+    },
+    {
+      "account_link": "not classified as DAF sponsor",
+      "amount": 125000,
+      "category": "Private foundation",
+      "ein": "202542368",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202523119349101942/DonorAdvisedFundInd.xml",
+          "sha256": "12c361fffd0e81bd0eeb069c75d818e32fcbc6e939700fac3c0f1f2bb1ac8fc0",
+          "xml_lines": "183-183"
+        },
+        "GrantOrContributionPdDurYrGrp_1": {
+          "path": "202523119349101942/IRS990PF/SupplementaryInformationGrp/GrantOrContributionPdDurYrGrp[1].xml",
+          "sha256": "4c51b954952ef9592527e7d3fb9cb7f93bca04bda8594bbd9bde1c780190ce40",
+          "xml_lines": "378-391"
+        },
+        "ReturnHeader": {
+          "path": "202523119349101942/ReturnHeader.xml",
+          "sha256": "abe7c73a4189a7ddc3fd609a5dfef24d778f623608e502d3482eb4b67cbdba0d",
+          "xml_lines": "3-49"
+        }
+      },
+      "identity": "exact name and confirmed street",
+      "key": "202523119349101942/GrantOrContributionPdDurYrGrp/1",
+      "name": "THE GUARDIAN OF ANGELS FOUNDATION",
+      "object_id": "202523119349101942",
+      "recipient": "HORIZON INSTITUTE FOR PUBLIC SERVICE"
+    },
+    {
+      "account_link": "not classified as DAF sponsor",
+      "amount": 104741,
+      "category": "Other Form 990 filer",
+      "ein": "933629215",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202533179349308523/DonorAdvisedFundInd.xml",
+          "sha256": "12c361fffd0e81bd0eeb069c75d818e32fcbc6e939700fac3c0f1f2bb1ac8fc0",
+          "xml_lines": "119-119"
+        },
+        "RecipientTable_7": {
+          "path": "202533179349308523/IRS990ScheduleI/RecipientTable[7].xml",
+          "sha256": "bd2cdbad9e7dba2ae6f8e33fb4b34bdb3ad5e6f3c448e825e231e7c60911b285",
+          "xml_lines": "700-715"
+        },
+        "ReturnHeader": {
+          "path": "202533179349308523/ReturnHeader.xml",
+          "sha256": "16622b3d225759a2c7138e1880974ffb4d24843a47a0aec0c0003c3853d7edd0",
+          "xml_lines": "3-50"
+        }
+      },
+      "identity": "filed EIN",
+      "key": "202533179349308523/RecipientTable/7",
+      "name": "GIVING WHAT WE CAN USA INC",
+      "object_id": "202533179349308523",
+      "recipient": "HORIZON INSTITUTE FOR PUBLIC SERVICE"
+    },
+    {
+      "account_link": "not classified as DAF sponsor",
+      "amount": 75000,
+      "category": "Private foundation",
+      "ein": "942278431",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202533209349100148/DonorAdvisedFundInd.xml",
+          "sha256": "fca43738ffaae95b1a551b384f4a614043ee805f87bcdd4b1245ccd4e359e5da",
+          "xml_lines": "253-253"
+        },
+        "GrantOrContributionPdDurYrGrp_375": {
+          "path": "202533209349100148/IRS990PF/SupplementaryInformationGrp/GrantOrContributionPdDurYrGrp[375].xml",
+          "sha256": "bd5fcea2990995675b6f686b0c62e7894ca5bd9983ec48c2731a7ed7c4997e0b",
+          "xml_lines": "6518-6532"
+        },
+        "ReturnHeader": {
+          "path": "202533209349100148/ReturnHeader.xml",
+          "sha256": "a85c43025c4fc4d889a0c8b2a6ce7de175f519a1628ebe88fa26c439019d2abf",
+          "xml_lines": "3-48"
+        }
+      },
+      "identity": "exact name and confirmed street",
+      "key": "202533209349100148/GrantOrContributionPdDurYrGrp/375",
+      "name": "The David and Lucile Packard Foundation",
+      "object_id": "202533209349100148",
+      "recipient": "Horizon Institute for Public Service"
+    },
+    {
+      "account_link": "not identified on this line",
+      "amount": 141835,
+      "category": "DAF sponsor",
+      "ein": "311640316",
+      "fragments": {
+        "DonorAdvisedFundInd": {
+          "path": "202541069349300729/DonorAdvisedFundInd.xml",
+          "sha256": "946884cf5fd248a178efbfb4969cbd4b0481e8ff38c8757236086f78a99add36",
+          "xml_lines": "122-122"
+        },
+        "IRS990ScheduleD": {
+          "path": "202541069349300729/IRS990ScheduleD.xml",
+          "sha256": "2197ae72212f1b519a1f24853d5d2b08ef27d93eb8d5f7b64855d2f992222749",
+          "xml_lines": "808-837"
+        },
+        "RecipientTable_4733": {
+          "path": "202541069349300729/IRS990ScheduleI/RecipientTable[4733].xml",
+          "sha256": "1d1e471f9e7f809f5dd8deb3a804c2f45c173455e4371b0dc3c6ea7302fbd2ca",
+          "xml_lines": "82395-82411"
+        },
+        "ReturnHeader": {
+          "path": "202541069349300729/ReturnHeader.xml",
+          "sha256": "fd7a41ef4cfb475f03bcf5241bd1ba8c303135d96ac4039ee1c5c932003b3978",
+          "xml_lines": "3-49"
+        }
+      },
+      "identity": "filed EIN",
+      "key": "202541069349300729/RecipientTable/4733",
+      "name": "DONOR ADVISED CHARITABLE GIVING INC",
+      "object_id": "202541069349300729",
+      "recipient": "HORIZON INSTITUTE FOR PUBLIC SERVICE"
+    }
+  ],
+  "period_end_years": [
+    2022,
+    2024
+  ],
+  "returns": [
+    {
+      "basis": "Cash",
+      "begin": "2022-01-01",
+      "ein": "261643643",
+      "end": "2022-12-31",
+      "filer": "WAKING UP FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202301749349100760",
+      "xml_sha256": "dc3c67b26371392393c609e75e14d5fc9fa92480942a871c6011aab0a1bdd44f"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2022-01-01",
+      "ein": "527082731",
+      "end": "2022-12-31",
+      "filer": "MORGAN STANLEY GLOBAL IMPACT FUNDING TRUST INC",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202302999349301010",
+      "xml_sha256": "a7082593fb57c9bd4e33d8e6e46d717d6d940136386317f6038f2746ba4cf636"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2022-01-01",
+      "ein": "942278431",
+      "end": "2022-12-31",
+      "filer": "THE DAVID AND LUCILE PACKARD FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202303149349102680",
+      "xml_sha256": "3aa7312084ff79a12ccdf27a43ace14f494ab1a6e4392c8d1d89efaad9466904"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2022-01-01",
+      "ein": "863177440",
+      "end": "2022-12-31",
+      "filer": "Daffy Charitable Fund",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202303189349317760",
+      "xml_sha256": "03fe601efc04e3f5928f5c6ce5fce6f2424d644848836cb0060732750d8939b1"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2022-01-01",
+      "ein": "812644663",
+      "end": "2022-12-31",
+      "filer": "OPEN PHILANTHROPY ACTION FUND",
+      "form": "990",
+      "horizon_dollars": "100000",
+      "horizon_lines": "1",
+      "object_id": "202303199349323610",
+      "xml_sha256": "a79275d54347a5daf431be9e8de9d8012bbc233f608846288bcb912e3d097224"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2021-07-01",
+      "ein": "237825575",
+      "end": "2022-06-30",
+      "filer": "NATIONAL PHILANTHROPIC TRUST",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202311359349313966",
+      "xml_sha256": "0af4073b325fa40f4c456a671a148f4ebc2993e3c76cc7573fb8ce9eb3f609ad"
+    },
+    {
+      "basis": "Cash",
+      "begin": "2022-01-01",
+      "ein": "202542368",
+      "end": "2022-12-31",
+      "filer": "THE GUARDIAN OF ANGELS FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202313069349100031",
+      "xml_sha256": "04ff028451eae84eb783683e3abfc21a2a7364d11a2d3ca7906d624995cecc38"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2021-07-01",
+      "ein": "311640316",
+      "end": "2022-06-30",
+      "filer": "SCHWAB CHARITABLE FUND",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202330939349300403",
+      "xml_sha256": "e2eaf6472cbfa3395ebe18a309915b452115c3e583650f27061abb21fb364ff8"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2021-07-01",
+      "ein": "232888152",
+      "end": "2022-06-30",
+      "filer": "Vanguard Charitable Endowment Program",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202331359349303108",
+      "xml_sha256": "8a433559ea4286d5414f64dda031e0d31bbb606a78b33a739a8695c88837b3b0"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2022-01-01",
+      "ein": "205205488",
+      "end": "2022-12-31",
+      "filer": "Silicon Valley Community Foundation",
+      "form": "990",
+      "horizon_dollars": "6451344",
+      "horizon_lines": "1",
+      "object_id": "202333189349318948",
+      "xml_sha256": "8788d292e8a53b88784a8c40d33954dfe5a9ceca47b0fcc8308724ff17c5cae1"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2021-07-01",
+      "ein": "461008520",
+      "end": "2022-06-30",
+      "filer": "GOOD VENTURES FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202341359349105939",
+      "xml_sha256": "2d7fb0b95fe48143b48e82970152ba6d8d0b25d06522d1beacc835833ec3d4a9"
+    },
+    {
+      "basis": "Cash",
+      "begin": "2021-12-01",
+      "ein": "956041700",
+      "end": "2022-11-30",
+      "filer": "MAURICE AMADO FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202342659349100509",
+      "xml_sha256": "1c9a67a070fc9e3d5bf91051afb49cd79107369b24d5230a62ce541860c89046"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2023-01-01",
+      "ein": "812644663",
+      "end": "2023-12-31",
+      "filer": "OPEN PHILANTHROPY ACTION FUND",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202403209349313635",
+      "xml_sha256": "a6d3e15eb35d22064fbf2c91fde307781ad2f4397bae0488c8fb5d3114874243"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2023-01-01",
+      "ein": "527082731",
+      "end": "2023-12-31",
+      "filer": "MORGAN STANLEY GLOBAL IMPACT FUNDING TRUST INC",
+      "form": "990",
+      "horizon_dollars": "5000",
+      "horizon_lines": "1",
+      "object_id": "202403209349313980",
+      "xml_sha256": "089ceb797ff05e84d76aa77714a624250ba795f1e168d04354344356ba53e04e"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2022-07-01",
+      "ein": "311640316",
+      "end": "2023-06-30",
+      "filer": "SCHWAB CHARITABLE FUND",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202411039349301716",
+      "xml_sha256": "f1dab9899fd9f1d793948fcbdf9ab489f03e5fa141738b2bec3e93d92277135c"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2023-01-01",
+      "ein": "205205488",
+      "end": "2023-12-31",
+      "filer": "Silicon Valley Community Foundation",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202413129349304911",
+      "xml_sha256": "c84608f827f1e1281368f5f7b66c070ead647298b2b358110d5b92ab630860de"
+    },
+    {
+      "basis": "Cash",
+      "begin": "2023-01-01",
+      "ein": "202542368",
+      "end": "2023-12-31",
+      "filer": "THE GUARDIAN OF ANGELS FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "125000",
+      "horizon_lines": "1",
+      "object_id": "202420869349101012",
+      "xml_sha256": "0eca45bf2a5abd56e4414b6d92ff87c98a04c996e5b03a662ee09b848b35c6de"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2021-07-01",
+      "ein": "110303001",
+      "end": "2022-06-30",
+      "filer": "FIDELITY INVESTMENTS CHARITABLE GIFT FUND",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202430459349302913",
+      "xml_sha256": "9f45f351e24adbbc584bfc08acbaa6f5a5c68e16d9ce6c51dfd31f7508439bef"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2023-01-01",
+      "ein": "933629215",
+      "end": "2023-12-31",
+      "filer": "GIVING WHAT WE CAN USA INC",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202431219349300708",
+      "xml_sha256": "0aed7037ff4568845f0d1289c1a37bff2bbb286cf82ee925cc9df7c9a419db84"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2022-07-01",
+      "ein": "237825575",
+      "end": "2023-06-30",
+      "filer": "NATIONAL PHILANTHROPIC TRUST",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202431429349301368",
+      "xml_sha256": "77f80a549086c9712696a8caec623a39ef19c6d8af5b9938ae4ece747a22db19"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2023-01-01",
+      "ein": "942278431",
+      "end": "2023-12-31",
+      "filer": "The David and Lucile Packard Foundation",
+      "form": "990PF",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202433199349102603",
+      "xml_sha256": "10055d10e561fa7773ac513c68b219c58612f98086b358a21b729915856c29bc"
+    },
+    {
+      "basis": "Cash",
+      "begin": "2023-01-01",
+      "ein": "261643643",
+      "end": "2023-12-31",
+      "filer": "WAKING UP FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "74000",
+      "horizon_lines": "1",
+      "object_id": "202433199349103718",
+      "xml_sha256": "0a2a9723e2912f3414e7305e9ea4cbaaba738ae26ce6e560e38556e2cce20a0b"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2022-07-01",
+      "ein": "232888152",
+      "end": "2023-06-30",
+      "filer": "VANGUARD CHARITABLE ENDOWMENT PROGRAM",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202441359349309439",
+      "xml_sha256": "4e434bf572dea637ad3a5546adb98f0cccfbd5aad61ef89e24b2d1b122e9eef3"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2022-07-01",
+      "ein": "461008520",
+      "end": "2023-06-30",
+      "filer": "GOOD VENTURES FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "11837990",
+      "horizon_lines": "1",
+      "object_id": "202441369349105564",
+      "xml_sha256": "1f76a64e398481f72660787dbf7ad936aa4da995776eea9f19947e94d8a8536e"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2022-07-01",
+      "ein": "110303001",
+      "end": "2023-06-30",
+      "filer": "FIDELITY INVESTMENTS CHARITABLE GIFT FUND",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202441369349301334",
+      "xml_sha256": "b169a66a3d757387f80f615e6ab7df4a432890df23870934be3fe288d37a2d62"
+    },
+    {
+      "basis": "Cash",
+      "begin": "2022-12-01",
+      "ein": "956041700",
+      "end": "2023-11-30",
+      "filer": "MAURICE AMADO FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "10000",
+      "horizon_lines": "1",
+      "object_id": "202441639349101314",
+      "xml_sha256": "6e95f886f2a3836fdf93c58d03209d89900d643c54506a07805f4325e17f298e"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2023-01-01",
+      "ein": "863177440",
+      "end": "2023-12-31",
+      "filer": "Daffy Charitable Fund",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202443189349306809",
+      "xml_sha256": "1f9a8dacbc1db737c5357bbb478928777f516ef8afa625c53ba032466432e38e"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2023-07-01",
+      "ein": "461008520",
+      "end": "2024-06-30",
+      "filer": "GOOD VENTURES FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202501349349105365",
+      "xml_sha256": "1b7151409a085e9b8bf0dd51ad8dabee8a5854b540fd5bf28f9d5d2de1a6ba09"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2024-01-01",
+      "ein": "932664730",
+      "end": "2024-12-31",
+      "filer": "LONGVIEW PHILANTHROPY USA INC",
+      "form": "990",
+      "horizon_dollars": "116285",
+      "horizon_lines": "1",
+      "object_id": "202503179349304265",
+      "xml_sha256": "ec94d5323f626a8ff74262bac133c69ee4651f593db9a4f72aabe48b1903b60b"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2024-01-01",
+      "ein": "527082731",
+      "end": "2024-12-31",
+      "filer": "MORGAN STANLEY GLOBAL IMPACT FUNDING TRUST INC",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202503239349300435",
+      "xml_sha256": "e131ae1f68a361ae6c27019f1c177f88e99d0e3196c7dafee020c1f654670e95"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2023-07-01",
+      "ein": "237825575",
+      "end": "2024-06-30",
+      "filer": "NATIONAL PHILANTHROPIC TRUST",
+      "form": "990",
+      "horizon_dollars": "7527232",
+      "horizon_lines": "1",
+      "object_id": "202511339349301311",
+      "xml_sha256": "e0c19ba8e4ec3ddb00560ad6f0e25b2f1d7b6280cab48ffe66b2e36112e1b7f1"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2023-07-01",
+      "ein": "232888152",
+      "end": "2024-06-30",
+      "filer": "VANGUARD CHARITABLE ENDOWMENT PROGRAM",
+      "form": "990",
+      "horizon_dollars": "3398603",
+      "horizon_lines": "1",
+      "object_id": "202511349349313096",
+      "xml_sha256": "1b8848341b506797d1b74468fa03033eab103d4e0f2a76b5537196f1e36a42d0"
+    },
+    {
+      "basis": "Cash",
+      "begin": "2023-12-01",
+      "ein": "956041700",
+      "end": "2024-11-30",
+      "filer": "MAURICE AMADO FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "15000",
+      "horizon_lines": "1",
+      "object_id": "202512459349100211",
+      "xml_sha256": "3c9392baf5d764af9eaabc8889f4401ec564b6fefb33aad6ab4ee2f1ef8a6871"
+    },
+    {
+      "basis": "Cash",
+      "begin": "2024-12-01",
+      "ein": "956041700",
+      "end": "2024-12-31",
+      "filer": "MAURICE AMADO FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202513209349100451",
+      "xml_sha256": "491686a10c9a7ffb475d18e33bd626712d97f197ba250e3b24d3a32153e407ce"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2024-01-01",
+      "ein": "863177440",
+      "end": "2024-12-31",
+      "filer": "Daffy Charitable Fund",
+      "form": "990",
+      "horizon_dollars": "300000",
+      "horizon_lines": "1",
+      "object_id": "202513209349301201",
+      "xml_sha256": "5cd13f1a8ba47c237926ab0f0313edbd9c0dc5974fa00e21839eb4bda28b5728"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2024-01-01",
+      "ein": "812644663",
+      "end": "2024-12-31",
+      "filer": "OPEN PHILANTHROPY ACTION FUND",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202513209349301211",
+      "xml_sha256": "532d78e8e0749b254f1f67098f374ea3de74d0f2040f067e747c7e44fb5101ea"
+    },
+    {
+      "basis": "Cash",
+      "begin": "2024-01-01",
+      "ein": "261643643",
+      "end": "2024-12-31",
+      "filer": "WAKING UP FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202513219349104131",
+      "xml_sha256": "37a0547c4b7fd05af87cd532cdd651823c880b2875460be0f49b7bb5da1848e2"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2023-07-01",
+      "ein": "110303001",
+      "end": "2024-06-30",
+      "filer": "FIDELITY INVESTMENTS CHARITABLE GIFT FUND",
+      "form": "990",
+      "horizon_dollars": "104000",
+      "horizon_lines": "1",
+      "object_id": "202521349349310887",
+      "xml_sha256": "ee7bdcc4994c0edf52fb6b3576513d9f8376387314a19cf241476ac4a9c0c7be"
+    },
+    {
+      "basis": "Cash",
+      "begin": "2024-01-01",
+      "ein": "202542368",
+      "end": "2024-12-31",
+      "filer": "THE GUARDIAN OF ANGELS FOUNDATION",
+      "form": "990PF",
+      "horizon_dollars": "125000",
+      "horizon_lines": "1",
+      "object_id": "202523119349101942",
+      "xml_sha256": "3f7f742cf5449bce110ca96a2ea21fc809d77194d3ff7ef00ca48e0120cdb24a"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2024-01-01",
+      "ein": "933629215",
+      "end": "2024-12-31",
+      "filer": "GIVING WHAT WE CAN USA INC",
+      "form": "990",
+      "horizon_dollars": "104741",
+      "horizon_lines": "1",
+      "object_id": "202533179349308523",
+      "xml_sha256": "ccb484b90b17d09c32e92240ef0c02e6c6fe1b1ff62057b69490066ded1bc264"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2024-01-01",
+      "ein": "942278431",
+      "end": "2024-12-31",
+      "filer": "The David and Lucile Packard Foundation",
+      "form": "990PF",
+      "horizon_dollars": "75000",
+      "horizon_lines": "1",
+      "object_id": "202533209349100148",
+      "xml_sha256": "bcddaac31f7b59ad52d594abba0e6df7ad4121116e9551180b4368e535d20361"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2023-07-01",
+      "ein": "311640316",
+      "end": "2024-06-30",
+      "filer": "DONOR ADVISED CHARITABLE GIVING INC",
+      "form": "990",
+      "horizon_dollars": "141835",
+      "horizon_lines": "1",
+      "object_id": "202541069349300729",
+      "xml_sha256": "95e0827265350fb98f3694f3094b9aea0e4ba5426f950049320ac4493f995f44"
+    },
+    {
+      "basis": "Accrual",
+      "begin": "2024-01-01",
+      "ein": "205205488",
+      "end": "2024-12-31",
+      "filer": "Silicon Valley Community Foundation",
+      "form": "990",
+      "horizon_dollars": "0",
+      "horizon_lines": "0",
+      "object_id": "202543149349305759",
+      "xml_sha256": "24fad57059f4fb65b9eb726f0aa83f1eb2a04951844d32ad9fa258e1f23ea706"
+    }
+  ]
+}
