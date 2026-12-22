@@ -1,0 +1,241 @@
+{
+ "card": {
+  "cut": {
+   "caption": "Anthropic’s prospectus, November 18, 2026, page 255",
+   "marks": [
+    [
+     1352,
+     2,
+     2301,
+     94
+    ],
+    [
+     2347,
+     4,
+     5030,
+     88
+    ],
+    [
+     27,
+     124,
+     1098,
+     194
+    ]
+   ],
+   "reads": "we made a $450,000 charitable donation to CNAS, of which Mr. Fontaine is the Chief Executive Officer.",
+   "rows": [
+    [
+     0,
+     0,
+     2321,
+     97
+    ],
+    [
+     2327,
+     2,
+     5058,
+     91
+    ],
+    [
+     0,
+     122,
+     2364,
+     197
+    ]
+   ]
+  },
+  "foot": [
+   "A trust pays the $400,000, with money from Anthropic (page 254).",
+   "Articles: CNAS, November 12. Foreign Affairs, November 24, 2026."
+  ],
+  "high": 2740,
+  "kind": "purse",
+  "note": [
+   "In November its experts wrote two articles on the Nvidia scandal.",
+   "Neither article mentions the money."
+  ],
+  "sums": [
+   {
+    "name": "For its boss",
+    "number": "$400,000",
+    "said": "a year. Richard Fontaine is a trustee of Anthropic"
+   },
+   {
+    "name": "For the think tank",
+    "number": "$450,000",
+    "said": "in August 2026, to the Center for a New American Security, CNAS"
+   }
+  ],
+  "title": [
+   "Anthropic’s money at a think tank"
+  ],
+  "under": "whose experts tell Congress what to do about Nvidia"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2281,
+    257
+   ],
+   "text": "Anthropic’s money at a think tank"
+  },
+  {
+   "box": [
+    130,
+    305,
+    2504,
+    405
+   ],
+   "text": "whose experts tell Congress what to do about Nvidia"
+  },
+  {
+   "box": [
+    130,
+    2557,
+    2195,
+    2625
+   ],
+   "text": "Articles: CNAS, November 12. Foreign Affairs, November 24, 2026."
+  },
+  {
+   "box": [
+    130,
+    2456,
+    2218,
+    2531
+   ],
+   "text": "A trust pays the $400,000, with money from Anthropic (page 254)."
+  },
+  {
+   "box": [
+    130,
+    1804,
+    2113,
+    1880
+   ],
+   "text": "Anthropic’s prospectus, November 18, 2026, page 255"
+  },
+  {
+   "box": [
+    130,
+    515,
+    725,
+    599
+   ],
+   "text": "For its boss"
+  },
+  {
+   "box": [
+    130,
+    665,
+    1416,
+    929
+   ],
+   "text": "$400,000"
+  },
+  {
+   "box": [
+    130,
+    991,
+    960,
+    1065
+   ],
+   "text": "a year. Richard Fontaine"
+  },
+  {
+   "box": [
+    130,
+    1093,
+    954,
+    1167
+   ],
+   "text": "is a trustee of Anthropic"
+  },
+  {
+   "box": [
+    1560,
+    515,
+    2467,
+    598
+   ],
+   "text": "For the think tank"
+  },
+  {
+   "box": [
+    1560,
+    664,
+    2846,
+    928
+   ],
+   "text": "$450,000"
+  },
+  {
+   "box": [
+    1560,
+    990,
+    2700,
+    1066
+   ],
+   "text": "in August 2026, to the Center for"
+  },
+  {
+   "box": [
+    1560,
+    1092,
+    2689,
+    1167
+   ],
+   "text": "a New American Security, CNAS"
+  },
+  {
+   "box": [
+    130,
+    1358,
+    2846,
+    1448
+   ],
+   "text": "In November its experts wrote two articles on the Nvidia scandal."
+  },
+  {
+   "box": [
+    130,
+    1492,
+    2226,
+    1613
+   ],
+   "text": "Neither article mentions the money."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1920,
+    2469,
+    2062
+   ],
+   "name": "the cut"
+  },
+  {
+   "box": [
+    130,
+    2089,
+    2869,
+    2223
+   ],
+   "name": "the cut"
+  },
+  {
+   "box": [
+    130,
+    2250,
+    2511,
+    2370
+   ],
+   "name": "the cut"
+  }
+ ],
+ "size": 1
+}

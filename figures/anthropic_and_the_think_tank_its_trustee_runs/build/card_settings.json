@@ -1,0 +1,49 @@
+{
+ "card": {
+  "title": [
+   "Anthropic's money at a think tank"
+  ],
+  "under": "whose experts tell Congress what to do about Nvidia",
+  "cut": "Anthropic's prospectus, November 18, 2026, page 255",
+  "reads": "we made a $450,000 charitable donation to CNAS, of which Mr. Fontaine is the Chief Executive Officer.",
+  "foot": [
+   "A trust pays the $400,000, with money from Anthropic (page 254).",
+   "Articles: CNAS, November 12. Foreign Affairs, November 24, 2026."
+  ]
+ },
+ "picture": {
+  "kind": "purse",
+  "table": "timeline",
+  "tables": [
+   "timeline",
+   "what_the_articles_say"
+  ],
+  "high": 2740,
+  "by": "date",
+  "sum": "amount",
+  "what": "what",
+  "when": "date_words",
+  "articles": "what_the_articles_say",
+  "silent": [
+   "names_the_donation",
+   "names_the_trustee_seat"
+  ],
+  "sums": [
+   {
+    "date": "2025-04",
+    "name": "For its boss",
+    "said": "a year. Richard Fontaine is a trustee of Anthropic"
+   },
+   {
+    "date": "2026-08",
+    "name": "For the think tank",
+    "said": "in August 2026, to the Center for a New American Security, CNAS",
+    "when": "August 2026"
+   }
+  ],
+  "note": [
+   "In November its experts wrote two articles on the Nvidia scandal.",
+   "Neither article mentions the money."
+  ]
+ }
+}

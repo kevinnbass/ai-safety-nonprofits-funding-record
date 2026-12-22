@@ -1,0 +1,61 @@
+{
+ "sha256": "f2de84a46199aefe827f3d19793e96751a3d2a37a74605919e0e90268d9dc882",
+ "document": "Anthropic's prospectus of November 18, 2026, page 255",
+ "box": [
+  910,
+  3557,
+  5968,
+  3754
+ ],
+ "words": "In addition, in August 2026, we made a $450,000 charitable donation to CNAS, of which Mr. Fontaine is the Chief Executive Officer. The donation will be used",
+ "marked_words": "we made a $450,000 charitable donation to CNAS, of which Mr. Fontaine is the Chief Executive Officer.",
+ "marks": [
+  [
+   1352,
+   2,
+   2301,
+   94
+  ],
+  [
+   2347,
+   4,
+   5030,
+   88
+  ],
+  [
+   27,
+   124,
+   1098,
+   194
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2321,
+   97
+  ],
+  [
+   2327,
+   2,
+   5058,
+   91
+  ],
+  [
+   0,
+   122,
+   2364,
+   197
+  ]
+ ],
+ "row_words": [
+  "In addition, in August 2026, we made a $450,000",
+  "charitable donation to CNAS, of which Mr. Fontaine is the",
+  "Chief Executive Officer. The donation will be used"
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "seen": "2026-12-22T22:28:42Z",
+ "how": "Whole words of two lines of page 255, as an ordinary browser showed the saved filing on December 22, 2026, the first line cut once, all pieces at one scale, nothing set anew."
+}
