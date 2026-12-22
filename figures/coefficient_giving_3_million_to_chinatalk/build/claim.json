@@ -1,0 +1,85 @@
+{
+ "folder": "figures/coefficient_giving_3_million_to_chinatalk",
+ "subject": "ai field",
+ "finding": "Coefficient Giving committed {all} to ChinaTalk, which names Anthropic among its givers, too",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$ million"
+  }
+ },
+ "holds": [
+  [
+   "all",
+   ">",
+   2999999
+  ]
+ ],
+ "card": {
+  "title": "The AI safety charity's money for ChinaTalk",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in July 2026 to a podcast and newsletter"
+   }
+  ],
+  "line": "Its readers \"quite literally write the policies\", it says.",
+  "note": "ChinaTalk names Anthropic among those who gave it grants, too.",
+  "foot": "Coefficient Giving's own list of grants, read December 21, 2026. ChinaTalk, About, read December 22, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over a line with ChinaTalk's own words on its readers",
+  "text": [
+   "ChinaTalk is a podcast and newsletter on China, technology and American policy. Coefficient Giving, the charity behind much of AI safety, committed {all:exact} to it on July 9, 2026, for \"Podcast, Newsletter, and Related Content\".",
+   "ChinaTalk says of its audience: \"ChinaTalk readers quite literally write the policies that govern America's relations with and response to China\". On the same page it answers the question who has funded it: \"We've received grants in the past from Coefficient Giving, Emergent Ventures, Macroscopic Ventures, the Andrew Marshall Foundation, CSIS, Anthropic and the US-Japan Foundation\".",
+   "In August 2026 it told its readers of the new grant: \"Thanks to a generous new grant from Coefficient Giving, ChinaTalk is now hiring\"."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "date",
+    "usd",
+    "grantee",
+    "title"
+   ],
+   "heads": [
+    "Date",
+    "Sum",
+    "Grantee",
+    "Title on the list"
+   ],
+   "dollars": [
+    "usd"
+   ]
+  },
+  "tables": {
+   "grants": "the grant on the charity's list",
+   "words": "ChinaTalk's own words"
+  },
+  "not_shown": "that a giver has a say in what ChinaTalk says.",
+  "limits": [
+   "ChinaTalk names its givers itself, on its own page. That is where this comes from.",
+   "It gives no sum and no year for the grant from Anthropic.",
+   "The sentence on its readers is from a passage for sponsors. It is ChinaTalk's own claim.",
+   "The sums are commitments on the charity's own list. They can run over several years."
+  ],
+  "sources": [
+   {
+    "what": "Coefficient Giving, the public list of grants, all years, read December 21, 2026",
+    "address": "https://coefficientgiving.org/grants/",
+    "sha256": "09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94"
+   },
+   {
+    "what": "ChinaTalk, About, read December 22, 2026",
+    "address": "https://www.chinatalk.media/about",
+    "sha256": "6b322286086aeecb33d2aa083108d310419d7e3136603f723ab07f19fe5c28aa"
+   },
+   {
+    "what": "ChinaTalk, \"$50k ChinaTalk Submission + Hiring Contest!\", August 3, 2026, read December 22, 2026",
+    "address": "https://www.chinatalk.media/p/50k-chinatalk-submission-hiring-contest",
+    "sha256": "193505e164927a61e62ccbd51414d25953a76328283385d3945da7e5015bacd7"
+   }
+  ]
+ }
+}
