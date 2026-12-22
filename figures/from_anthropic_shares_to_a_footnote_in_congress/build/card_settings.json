@@ -1,0 +1,45 @@
+{
+ "card": {
+  "title": [
+   "From Anthropic stock",
+   "to a footnote in Congress"
+  ],
+  "cut": "A Tarbell fellow's TIME story, footnote 3 of a House committee's letter to Jensen Huang, April 16, 2025",
+  "foot": [
+   "Who funds whom, not the path of one dollar.",
+   "Tarbell says its donors have no editorial control."
+  ]
+ },
+ "picture": {
+  "kind": "pipe",
+  "table": "numbers",
+  "tables": [
+   "numbers"
+  ],
+  "stations": [
+   {
+    "number": "first_round",
+    "show": "year",
+    "name": "Dustin Moskovitz"
+   },
+   {
+    "number": "committed_usd",
+    "show": "$ million",
+    "name": "Coefficient Giving"
+   },
+   {
+    "number": "fellows",
+    "name": "Tarbell"
+   },
+   {
+    "number": "newsrooms",
+    "name": "Newsrooms"
+   },
+   {
+    "number": "documents",
+    "name": "Congress"
+   }
+  ],
+  "words": "words_under_the_number"
+ }
+}

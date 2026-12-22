@@ -1,0 +1,25 @@
+{
+ "sha256": "b08cf4a55ceaff13892c09f0ce52d9eb4c72a5a2bfeafd2dcb4e4f37abf279ed",
+ "document": "House Select Committee on the Chinese Communist Party, letter to Jensen Huang, April 16, 2025, page 2, footnote 3",
+ "box": [
+  787,
+  3782,
+  2829,
+  3837
+ ],
+ "pad": 16,
+ "page": 2,
+ "words": "How China Is Advancing in AI Despite U.S. Chip Restrictions, T IME (Jan. 28, 2025)",
+ "marked_words": "T IME",
+ "marks": [
+  [
+   1526,
+   17,
+   1654,
+   74
+  ]
+ ],
+ "address": "https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/Nvidia%20Letter.pdf",
+ "page_sha256": "ff653b322859c90575ca8149b5129d785d0a3bd86b07b2200e9ee4e400a965a8",
+ "how": "Whole words of page 2, rendered from the PDF at 432 dots an inch, with blank paper above and below, nothing set anew."
+}

@@ -1,0 +1,410 @@
+{
+ "card": {
+  "cut": {
+   "caption": "A Tarbell fellow’s TIME story, footnote 3 of a House committee’s letter to Jensen Huang, April 16, 2025",
+   "marks": [
+    [
+     1526,
+     17,
+     1654,
+     74
+    ]
+   ],
+   "reads": "",
+   "rows": []
+  },
+  "foot": [
+   "Who funds whom, not the path of one dollar.",
+   "Tarbell says its donors have no editorial control."
+  ],
+  "kind": "pipe",
+  "stations": [
+   {
+    "more": "invests in Anthropic’s first round",
+    "name": "Dustin Moskovitz",
+    "number": "2021"
+   },
+   {
+    "more": "committed to Tarbell, main funder Moskovitz",
+    "name": "Coefficient Giving",
+    "number": "$22.1 million"
+   },
+   {
+    "more": "fellows, their pay from Tarbell",
+    "name": "Tarbell",
+    "number": "51"
+   },
+   {
+    "more": "that hosted them",
+    "name": "Newsrooms",
+    "number": "31"
+   },
+   {
+    "more": "and its China commission, papers that cite them",
+    "name": "Congress",
+    "number": "7"
+   }
+  ],
+  "title": [
+   "From Anthropic stock",
+   "to a footnote in Congress"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1533,
+    257
+   ],
+   "text": "From Anthropic stock"
+  },
+  {
+   "box": [
+    130,
+    291,
+    1757,
+    425
+   ],
+   "text": "to a footnote in Congress"
+  },
+  {
+   "box": [
+    130,
+    2818,
+    1594,
+    2885
+   ],
+   "text": "Tarbell says its donors have no editorial control."
+  },
+  {
+   "box": [
+    130,
+    2725,
+    1509,
+    2792
+   ],
+   "text": "Who funds whom, not the path of one dollar."
+  },
+  {
+   "box": [
+    130,
+    2298,
+    1993,
+    2373
+   ],
+   "text": "A Tarbell fellow’s TIME story, footnote 3 of a House"
+  },
+  {
+   "box": [
+    130,
+    2400,
+    1966,
+    2476
+   ],
+   "text": "committee’s letter to Jensen Huang, April 16, 2025"
+  },
+  {
+   "box": [
+    177,
+    935,
+    632,
+    1066
+   ],
+   "text": "2021"
+  },
+  {
+   "box": [
+    278,
+    1434,
+    531,
+    1497
+   ],
+   "text": "Dustin"
+  },
+  {
+   "box": [
+    203,
+    1538,
+    605,
+    1601
+   ],
+   "text": "Moskovitz"
+  },
+  {
+   "box": [
+    268,
+    1646,
+    541,
+    1697
+   ],
+   "text": "invests in"
+  },
+  {
+   "box": [
+    242,
+    1734,
+    567,
+    1798
+   ],
+   "text": "Anthropic’s"
+  },
+  {
+   "box": [
+    255,
+    1822,
+    554,
+    1873
+   ],
+   "text": "first round"
+  },
+  {
+   "box": [
+    801,
+    991,
+    1104,
+    1066
+   ],
+   "text": "million"
+  },
+  {
+   "box": [
+    702,
+    806,
+    1202,
+    967
+   ],
+   "text": "$22.1"
+  },
+  {
+   "box": [
+    737,
+    1434,
+    1167,
+    1497
+   ],
+   "text": "Coefficient"
+  },
+  {
+   "box": [
+    828,
+    1538,
+    1077,
+    1618
+   ],
+   "text": "Giving"
+  },
+  {
+   "box": [
+    757,
+    1646,
+    1148,
+    1697
+   ],
+   "text": "committed to"
+  },
+  {
+   "box": [
+    768,
+    1734,
+    1137,
+    1793
+   ],
+   "text": "Tarbell, main"
+  },
+  {
+   "box": [
+    856,
+    1822,
+    1048,
+    1873
+   ],
+   "text": "funder"
+  },
+  {
+   "box": [
+    802,
+    1910,
+    1102,
+    1961
+   ],
+   "text": "Moskovitz"
+  },
+  {
+   "box": [
+    1387,
+    936,
+    1614,
+    1066
+   ],
+   "text": "51"
+  },
+  {
+   "box": [
+    1370,
+    1435,
+    1631,
+    1497
+   ],
+   "text": "Tarbell"
+  },
+  {
+   "box": [
+    1317,
+    1542,
+    1684,
+    1601
+   ],
+   "text": "fellows, their"
+  },
+  {
+   "box": [
+    1265,
+    1630,
+    1736,
+    1694
+   ],
+   "text": "pay from Tarbell"
+  },
+  {
+   "box": [
+    1935,
+    938,
+    2162,
+    1066
+   ],
+   "text": "31"
+  },
+  {
+   "box": [
+    1815,
+    1435,
+    2281,
+    1497
+   ],
+   "text": "Newsrooms"
+  },
+  {
+   "box": [
+    1797,
+    1542,
+    2300,
+    1593
+   ],
+   "text": "that hosted them"
+  },
+  {
+   "box": [
+    2539,
+    934,
+    2653,
+    1066
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    2409,
+    1434,
+    2784,
+    1514
+   ],
+   "text": "Congress"
+  },
+  {
+   "box": [
+    2404,
+    1542,
+    2789,
+    1593
+   ],
+   "text": "and its China"
+  },
+  {
+   "box": [
+    2412,
+    1630,
+    2781,
+    1689
+   ],
+   "text": "commission,"
+  },
+  {
+   "box": [
+    2429,
+    1718,
+    2764,
+    1782
+   ],
+   "text": "papers that"
+  },
+  {
+   "box": [
+    2458,
+    1806,
+    2734,
+    1857
+   ],
+   "text": "cite them"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2516,
+    2869,
+    2639
+   ],
+   "name": "the cut"
+  },
+  {
+   "box": [
+    280,
+    1126,
+    528,
+    1374
+   ],
+   "name": "Dustin Moskovitz"
+  },
+  {
+   "box": [
+    828,
+    1126,
+    1076,
+    1374
+   ],
+   "name": "Coefficient Giving"
+  },
+  {
+   "box": [
+    1376,
+    1126,
+    1624,
+    1374
+   ],
+   "name": "Tarbell"
+  },
+  {
+   "box": [
+    1924,
+    1126,
+    2172,
+    1374
+   ],
+   "name": "Newsrooms"
+  },
+  {
+   "box": [
+    2472,
+    1126,
+    2720,
+    1374
+   ],
+   "name": "Congress"
+  }
+ ],
+ "size": 1
+}

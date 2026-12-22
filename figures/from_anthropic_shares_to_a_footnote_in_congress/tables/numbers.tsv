@@ -1,0 +1,11 @@
+number	value	rule	words_under_the_number
+first_round	2021	year of the round, words.tsv	invests in Anthropic's first round
+fellows_with_a_newsroom	47	names on that page with a newsroom beside them	
+fellows	51	names on Tarbell's page of fellows, read November 24, 2026	fellows, their pay from Tarbell
+newsrooms	31	different newsrooms and publications on that page, Tarbell's own Transformer among them	that hosted them
+documents_searched	4713	saved pages and papers of U.S. government sites, searched for all the names	
+documents	7	different documents in citations.tsv	and its China commission, papers that cite them
+documents_during_the_fellowship	6	documents that cite at least one article written during the fellowship	
+citations	8	rows of citations.tsv	
+fellows_cited	5	different names in citations.tsv	
+committed_usd	22101930	sum of grants.tsv	committed to Tarbell, main funder Moskovitz
