@@ -1,0 +1,276 @@
+{
+ "folder": "figures/coefficient_giving_tarbell_center_from_5_to_22_million",
+ "subject": "ai field",
+ "finding": "One grant to the Tarbell Center for AI Journalism is three times everything before it",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "counted": "yes"
+   }
+  },
+  "grants": {
+   "table": "grants",
+   "count": "rows",
+   "where": {
+    "counted": "yes"
+   },
+   "show": "0"
+  },
+  "first": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "award_date": "2024-11-17"
+   }
+  },
+  "second": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "award_date": "2025-03-06"
+   }
+  },
+  "third": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "award_date": "2025-07-15"
+   }
+  },
+  "fourth": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "award_date": "2026-02-11"
+   }
+  },
+  "before": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "counted": "yes",
+    "on_the_list_of_sept_11_2026": "yes"
+   }
+  },
+  "before_n": {
+   "table": "grants",
+   "count": "rows",
+   "where": {
+    "counted": "yes",
+    "on_the_list_of_sept_11_2026": "yes"
+   },
+   "show": "0"
+  },
+  "times": {
+   "times": [
+    "fourth",
+    "before"
+   ],
+   "show": "0.0"
+  },
+  "predecessor": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "award_date": "2023-09-26"
+   }
+  },
+  "sf1": {
+   "table": "pay",
+   "add": "from_usd",
+   "where": {
+    "page_saved_by_the_archive": "2026-08-12",
+    "for_whom": "senior fellows"
+   },
+   "show": "$"
+  },
+  "st1": {
+   "table": "pay",
+   "add": "to_usd",
+   "where": {
+    "page_saved_by_the_archive": "2026-08-12",
+    "for_whom": "senior fellows"
+   },
+   "show": "$"
+  },
+  "sf2": {
+   "table": "pay",
+   "add": "from_usd",
+   "where": {
+    "page_saved_by_the_archive": "2026-10-19",
+    "for_whom": "senior fellows"
+   },
+   "show": "$"
+  },
+  "st2": {
+   "table": "pay",
+   "add": "to_usd",
+   "where": {
+    "page_saved_by_the_archive": "2026-10-19",
+    "for_whom": "senior fellows"
+   },
+   "show": "$"
+  },
+  "f1": {
+   "table": "pay",
+   "add": "from_usd",
+   "where": {
+    "page_saved_by_the_archive": "2026-08-12",
+    "for_whom": "fellows"
+   },
+   "show": "$"
+  },
+  "t1": {
+   "table": "pay",
+   "add": "to_usd",
+   "where": {
+    "page_saved_by_the_archive": "2026-08-12",
+    "for_whom": "fellows"
+   },
+   "show": "$"
+  },
+  "f2": {
+   "table": "pay",
+   "add": "from_usd",
+   "where": {
+    "page_saved_by_the_archive": "2026-10-19",
+    "for_whom": "fellows"
+   },
+   "show": "$"
+  },
+  "t2": {
+   "table": "pay",
+   "add": "to_usd",
+   "where": {
+    "page_saved_by_the_archive": "2026-10-19",
+    "for_whom": "fellows"
+   },
+   "show": "$"
+  }
+ },
+ "holds": [
+  [
+   "fourth",
+   ">",
+   "before"
+  ]
+ ],
+ "card": {
+  "title": "Coefficient Giving's grants to the Tarbell Center for AI Journalism",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in four grants on its own list",
+    "tone": "ink"
+   }
+  ],
+  "columns": [
+   {
+    "name": "Nov. 17, 2024",
+    "number": "first",
+    "tone": "grey"
+   },
+   {
+    "name": "March 6, 2025",
+    "number": "second"
+   },
+   {
+    "name": "July 15, 2025",
+    "number": "third"
+   },
+   {
+    "name": "Feb. 11, 2026",
+    "number": "fourth"
+   }
+  ],
+  "line": "The first three together: {before}. The last one: {times} times that.",
+  "foot": "The charity's own list, read December 21, 2026. The last grant appeared there on September 16, 2026."
+ },
+ "page": {
+  "picture": "Four columns by date, {first}, {second}, {third} and {fourth}, the last far taller than the others, under the total {all}",
+  "text": [
+   "Coefficient Giving committed {all} in {grants} grants to the Tarbell Center for AI Journalism. The first three together are {before}. The fourth, of February 11, 2026, is {fourth}, {times} times as much.",
+   "A copy of the same list saved on September 11, 2026 has only the first three. The fourth carries September 16, 2026 as its day of publication. So {before} was the right sum until then, and it is the one that was read out on the Principled podcast in December 2026.",
+   "Tarbell places reporters in newsrooms to cover AI, and their salaries come from Tarbell. In August 2026 its page offered senior fellows {sf1} to {st1}, in October 2026, for the next class, {sf2} to {st2}. Other fellows were offered {f1} to {t1} in August and {f2} to {t2} in October. The page does not say why."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "award_date",
+    "usd",
+    "grantee",
+    "title",
+    "published_on_the_list",
+    "on_the_list_of_sept_11_2026",
+    "counted"
+   ],
+   "heads": [
+    "Awarded",
+    "Sum",
+    "Grantee",
+    "Title on the list",
+    "Published on the list",
+    "On the list of Sept. 11",
+    "In the number"
+   ],
+   "dollars": [
+    "usd"
+   ]
+  },
+  "tables": {
+   "grants": "the {grants} grants with the day of award and the day of publication, and one of 2023 to the group that first ran the fellowship, which is not counted",
+   "pay": "what Tarbell's page offered fellows in August and in October 2026, with the Archive's address of each copy",
+   "words": "the words quoted from Tarbell's pages"
+  },
+  "not_shown": "that a donor told a reporter what to write, or why the pay went up. Tarbell says: \"Our donors have no editorial control over the work of Tarbell, our fellows, or our grantees.\"",
+  "limits": [
+   "Tarbell names its donors on its own page and says that they have no editorial control. Others give to it too, among them the Survival and Flourishing Fund, Longview Philanthropy and the Future of Life Institute.",
+   "The number is for the whole group, which also gives grants to reporters and publishes the newsletter Transformer. It is not for salaries alone.",
+   "The sums are commitments on the charity's own list. They can run over several years.",
+   "Weeks or months between award and publication are usual on this list, and other grants were published on the same day. The day of publication says nothing about a reason.",
+   "The pay of August is for the class of 2026, that of October for the class of 2027. For senior fellows the page asked for five years of experience in August and for seven in October.",
+   "A grant of 2023 to Training for Good, which first ran the fellowship, is not in the number: {predecessor} for \"Operating Costs and Tarbell Fellowship\"."
+  ],
+  "sources": [
+   {
+    "what": "Coefficient Giving, the public list of grants, all years, read December 21, 2026",
+    "address": "https://coefficientgiving.org/grants/",
+    "sha256": "09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94"
+   },
+   {
+    "what": "The same list as saved on September 11, 2026",
+    "address": "https://coefficientgiving.org/grants/",
+    "sha256": "91a9543d4a55153e900af29eb1f5dbd618b9a13ac361f209128f5e98c4c36022"
+   },
+   {
+    "what": "Tarbell Center for AI Journalism, Fellowship, as saved by the Internet Archive on August 12, 2026",
+    "address": "https://web.archive.org/web/20260812132116/https://www.tarbellcenter.org/fellowship",
+    "sha256": "be47c43244995cff63f94604a72b6e6a0b99dff1041fc72e19236276087b5237"
+   },
+   {
+    "what": "The same page as saved by the Internet Archive on October 19, 2026",
+    "address": "https://web.archive.org/web/20261019153005/https://www.tarbellcenter.org/fellowship",
+    "sha256": "e9f36c55fd814aee2c6efb5016e3078e41fa35cffa37fb1ac0fffaabddcd3548"
+   },
+   {
+    "what": "Tarbell Center for AI Journalism, About, read November 24, 2026",
+    "address": "https://www.tarbellcenter.org/about",
+    "sha256": "5f84c6d6f5feeeac7491c707a3e41e6f358cc33e2b4c0f4ad107083e4aef3dd7"
+   },
+   {
+    "what": "Tarbell Center for AI Journalism, Fellowship, read November 24, 2026",
+    "address": "https://www.tarbellcenter.org/fellowship",
+    "sha256": "47f014ffb4cd26b254bb68347101ee4d0f14f74188f4305bf7cb30eb65678b96"
+   }
+  ]
+ }
+}

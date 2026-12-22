@@ -1,0 +1,235 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "ink",
+    "under": "committed in four grants on its own list",
+    "value": "$22,101,930"
+   }
+  ],
+  "columns": [
+   {
+    "name": "Nov. 17, 2024",
+    "sum": "816000",
+    "tone": "grey",
+    "value": "$816,000"
+   },
+   {
+    "name": "March 6, 2025",
+    "sum": "2888000",
+    "tone": "grey",
+    "value": "$2,888,000"
+   },
+   {
+    "name": "July 15, 2025",
+    "sum": "1587930",
+    "tone": "grey",
+    "value": "$1,587,930"
+   },
+   {
+    "name": "Feb. 11, 2026",
+    "sum": "16810000",
+    "tone": "accent",
+    "value": "$16,810,000"
+   }
+  ],
+  "cut": null,
+  "foot": "The charity’s own list, read December 21, 2026. The last grant appeared there on September 16, 2026.",
+  "line": "The first three together: $5,291,930. The last one: 3.2 times that.",
+  "note": "",
+  "stack": null,
+  "title": "Coefficient Giving’s grants to the Tarbell Center for AI Journalism"
+ },
+ "columns": [
+  {
+   "box": [
+    130,
+    2097,
+    757,
+    2133
+   ],
+   "color": "#a29c8e",
+   "name": "Nov. 17, 2024"
+  },
+  {
+   "box": [
+    833,
+    2003,
+    1460,
+    2133
+   ],
+   "color": "#a29c8e",
+   "name": "March 6, 2025"
+  },
+  {
+   "box": [
+    1536,
+    2062,
+    2163,
+    2133
+   ],
+   "color": "#a29c8e",
+   "name": "July 15, 2025"
+  },
+  {
+   "box": [
+    2239,
+    1371,
+    2866,
+    2133
+   ],
+   "color": "#c96442",
+   "name": "Feb. 11, 2026"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2238,
+    259
+   ],
+   "text": "Coefficient Giving’s grants to the"
+  },
+  {
+   "box": [
+    130,
+    304,
+    2169,
+    410
+   ],
+   "text": "Tarbell Center for AI Journalism"
+  },
+  {
+   "box": [
+    130,
+    531,
+    2856,
+    953
+   ],
+   "text": "$22,101,930"
+  },
+  {
+   "box": [
+    130,
+    1006,
+    1833,
+    1102
+   ],
+   "text": "committed in four grants on its own list"
+  },
+  {
+   "box": [
+    209,
+    1971,
+    678,
+    2069
+   ],
+   "text": "$816,000"
+  },
+  {
+   "box": [
+    232,
+    2166,
+    655,
+    2231
+   ],
+   "text": "Nov. 17, 2024"
+  },
+  {
+   "box": [
+    867,
+    1877,
+    1426,
+    1975
+   ],
+   "text": "$2,888,000"
+  },
+  {
+   "box": [
+    912,
+    2166,
+    1382,
+    2231
+   ],
+   "text": "March 6, 2025"
+  },
+  {
+   "box": [
+    1570,
+    1936,
+    2129,
+    2034
+   ],
+   "text": "$1,587,930"
+  },
+  {
+   "box": [
+    1637,
+    2166,
+    2062,
+    2236
+   ],
+   "text": "July 15, 2025"
+  },
+  {
+   "box": [
+    2242,
+    1245,
+    2864,
+    1343
+   ],
+   "text": "$16,810,000"
+  },
+  {
+   "box": [
+    2344,
+    2166,
+    2761,
+    2231
+   ],
+   "text": "Feb. 11, 2026"
+  },
+  {
+   "box": [
+    130,
+    2357,
+    1859,
+    2467
+   ],
+   "text": "The first three together: $5,291,930."
+  },
+  {
+   "box": [
+    130,
+    2500,
+    1448,
+    2579
+   ],
+   "text": "The last one: 3.2 times that."
+  },
+  {
+   "box": [
+    130,
+    2690,
+    1786,
+    2768
+   ],
+   "text": "The charity’s own list, read December 21, 2026."
+  },
+  {
+   "box": [
+    130,
+    2794,
+    2025,
+    2872
+   ],
+   "text": "The last grant appeared there on September 16, 2026."
+  }
+ ],
+ "size": 1.06
+}
