@@ -6,6 +6,7 @@ Grants to organizations that work on AI safety and AI policy, taken from the gra
 
 ![Coefficient Giving's AI safety commitments: $351 million in all of 2025, $352 million in August 2026 alone](figures/coefficient_giving_ai_safety_352_million_in_august/CARD.png)
 
+- [Half of the money that Coefficient Giving has committed to AI went to ten groups](figures/half_of_the_ai_money_went_to_ten_groups/) · On its own public list, read on December 21, 2026, ten of 291 names have $597.3 million of $1,170.6 million, 51.0%. At least seven of the ten write on their own websites that they advise, inform or work with governments. The page gives each sum, each sentence and the share counted in other ways.
 - [In August 2026 Coefficient Giving committed as much to AI safety as in all of 2025](figures/coefficient_giving_ai_safety_352_million_in_august/) · The charity says that it committed $351 million to "technical AI safety, security, and fieldbuilding work" in 2025 and $352 million in August 2026 alone, and that it is on track to commit over $1 billion in 2026. Its public list, read on December 21, 2026, has 640 AI grants with $1.17 billion since 2015, under 291 names.
 
 ## Horizon Institute for Public Service

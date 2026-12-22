@@ -1,0 +1,391 @@
+{
+ "blocks": [
+  {
+   "after": 66,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    164,
+    140
+   ],
+   "text": "Half of Coefficient Giving's AI money went to ten groups",
+   "weight": "bold"
+  },
+  {
+   "after": 44,
+   "color": "emphasis",
+   "face": "serif",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    340,
+    280
+   ],
+   "text": "$597 million",
+   "weight": "regular"
+  },
+  {
+   "after": 76,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    104,
+    92
+   ],
+   "text": "of the $1,171 million it has committed to AI",
+   "weight": "regular"
+  },
+  {
+   "after": 56,
+   "height": 1700,
+   "key": "Writes on its own website that it advises, informs or works with governments",
+   "kind": "whole",
+   "rest": {
+    "label": "281 other names",
+    "usd": 573288991
+   },
+   "rows": [
+    {
+     "label": "Center for Security and Emerging Technology",
+     "mark": true,
+     "usd": 104420000,
+     "value": "$104.4 million"
+    },
+    {
+     "label": "Redwood Research",
+     "mark": true,
+     "usd": 99414603,
+     "value": "$99.4 million"
+    },
+    {
+     "label": "Epoch",
+     "mark": true,
+     "usd": 84809897,
+     "value": "$84.8 million"
+    },
+    {
+     "label": "FAR AI",
+     "mark": true,
+     "usd": 59347676,
+     "value": "$59.3 million"
+    },
+    {
+     "label": "RAND Corporation",
+     "mark": true,
+     "usd": 56030751,
+     "value": "$56.0 million"
+    },
+    {
+     "label": "Mathematical AI Safety Institute",
+     "mark": false,
+     "usd": 50500767,
+     "value": "$50.5 million"
+    },
+    {
+     "label": "Centre for the Governance of AI",
+     "mark": true,
+     "usd": 46705815,
+     "value": "$46.7 million"
+    },
+    {
+     "label": "Institute for AI Policy and Strategy",
+     "mark": true,
+     "usd": 34207471,
+     "value": "$34.2 million"
+    },
+    {
+     "label": "University of California, Berkeley",
+     "mark": false,
+     "usd": 31828304,
+     "value": "$31.8 million"
+    },
+    {
+     "label": "OpenAI",
+     "mark": false,
+     "usd": 30000000,
+     "value": "$30.0 million"
+    }
+   ]
+  },
+  {
+   "after": 0,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    76,
+    68
+   ],
+   "text": "Grants committed, on the charity's own public list, read Dec. 21, 2026.",
+   "weight": "regular"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2152,
+    282
+   ],
+   "text": "Half of Coefficient Giving's"
+  },
+  {
+   "box": [
+    130,
+    337,
+    2297,
+    492
+   ],
+   "text": "AI money went to ten groups"
+  },
+  {
+   "box": [
+    130,
+    558,
+    2253,
+    871
+   ],
+   "text": "$597 million"
+  },
+  {
+   "box": [
+    130,
+    915,
+    1981,
+    1017
+   ],
+   "text": "of the $1,171 million it has committed to AI"
+  },
+  {
+   "box": [
+    572,
+    1163,
+    1306,
+    1227
+   ],
+   "text": "Center for Security and"
+  },
+  {
+   "box": [
+    625,
+    1250,
+    1306,
+    1314
+   ],
+   "text": "Emerging Technology"
+  },
+  {
+   "box": [
+    1444,
+    1204,
+    1906,
+    1270
+   ],
+   "text": "$104.4 million"
+  },
+  {
+   "box": [
+    701,
+    1502,
+    1306,
+    1553
+   ],
+   "text": "Redwood Research"
+  },
+  {
+   "box": [
+    1444,
+    1494,
+    1863,
+    1560
+   ],
+   "text": "$99.4 million"
+  },
+  {
+   "box": [
+    1107,
+    1765,
+    1306,
+    1829
+   ],
+   "text": "Epoch"
+  },
+  {
+   "box": [
+    1444,
+    1757,
+    1863,
+    1823
+   ],
+   "text": "$84.8 million"
+  },
+  {
+   "box": [
+    1099,
+    1970,
+    1306,
+    2020
+   ],
+   "text": "FAR AI"
+  },
+  {
+   "box": [
+    1444,
+    1962,
+    1863,
+    2028
+   ],
+   "text": "$59.3 million"
+  },
+  {
+   "box": [
+    723,
+    2134,
+    1306,
+    2198
+   ],
+   "text": "RAND Corporation"
+  },
+  {
+   "box": [
+    1444,
+    2126,
+    1863,
+    2192
+   ],
+   "text": "$56.0 million"
+  },
+  {
+   "box": [
+    290,
+    2286,
+    1306,
+    2350
+   ],
+   "text": "Mathematical AI Safety Institute"
+  },
+  {
+   "box": [
+    1444,
+    2278,
+    1863,
+    2344
+   ],
+   "text": "$50.5 million"
+  },
+  {
+   "box": [
+    312,
+    2424,
+    1306,
+    2475
+   ],
+   "text": "Centre for the Governance of AI"
+  },
+  {
+   "box": [
+    1444,
+    2416,
+    1863,
+    2482
+   ],
+   "text": "$46.7 million"
+  },
+  {
+   "box": [
+    235,
+    2539,
+    1306,
+    2603
+   ],
+   "text": "Institute for AI Policy and Strategy"
+  },
+  {
+   "box": [
+    1444,
+    2531,
+    1863,
+    2597
+   ],
+   "text": "$34.2 million"
+  },
+  {
+   "box": [
+    284,
+    2633,
+    1306,
+    2697
+   ],
+   "text": "University of California, Berkeley"
+  },
+  {
+   "box": [
+    1444,
+    2625,
+    1863,
+    2691
+   ],
+   "text": "$31.8 million"
+  },
+  {
+   "box": [
+    1070,
+    2721,
+    1306,
+    2785
+   ],
+   "text": "OpenAI"
+  },
+  {
+   "box": [
+    1444,
+    2713,
+    1863,
+    2779
+   ],
+   "text": "$30.0 million"
+  },
+  {
+   "box": [
+    2289,
+    1837,
+    2735,
+    1915
+   ],
+   "text": "281 other"
+  },
+  {
+   "box": [
+    2289,
+    1992,
+    2612,
+    2048
+   ],
+   "text": "names"
+  },
+  {
+   "box": [
+    194,
+    2847,
+    2701,
+    2918
+   ],
+   "text": "Writes on its own website that it advises, informs or works with governments"
+  },
+  {
+   "box": [
+    130,
+    2974,
+    2417,
+    3045
+   ],
+   "text": "Grants committed, on the charity's own public list, read Dec. 21, 2026."
+  }
+ ]
+}
