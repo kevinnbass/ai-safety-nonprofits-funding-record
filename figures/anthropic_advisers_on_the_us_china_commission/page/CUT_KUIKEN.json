@@ -1,0 +1,31 @@
+{
+ "sha256": "c9e5961bc78efb2fb607a6d9e426151a8cb84e87f99d1b5369ed48e71b788020",
+ "document": "the commission's page on Mike Kuiken",
+ "box": [
+  134,
+  4536,
+  2643,
+  4770
+ ],
+ "pad": 23,
+ "words": "a member of Anthropic's National Security and Public Sector Advisory Council. He serves on the boards of the National",
+ "marked_words": "a member of Anthropic's National Security and Public Sector Advisory Council",
+ "marks": [
+  [
+   40,
+   36,
+   2469,
+   130
+  ],
+  [
+   40,
+   156,
+   732,
+   250
+  ]
+ ],
+ "address": "https://www.uscc.gov/commission-members/mike-kuiken",
+ "page_sha256": "80753803cf82332ef690a91f2ebce16d7f11520bc85082d8686d6ddca404c356",
+ "seen": "2026-12-22T22:20:26Z",
+ "how": "Whole lines, as an ordinary browser 476 points wide showed the page on December 22, 2026, with blank paper above and below, nothing set anew."
+}

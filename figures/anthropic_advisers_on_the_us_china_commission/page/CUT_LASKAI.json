@@ -1,0 +1,31 @@
+{
+ "sha256": "4c8a1a6b68b231b38a3735179224779acf31227a04775b32cfedef4651e19dc3",
+ "document": "the commission's release of December 21, 2026",
+ "box": [
+  134,
+  6000,
+  2526,
+  6234
+ ],
+ "pad": 23,
+ "words": "Mr. Lorand Laskai is currently a Program Officer at Coefficient Giving, a philanthropic funder and advisor. He",
+ "marked_words": "is currently a Program Officer at Coefficient Giving",
+ "marks": [
+  [
+   807,
+   37,
+   2116,
+   130
+  ],
+  [
+   40,
+   157,
+   810,
+   250
+  ]
+ ],
+ "address": "https://www.uscc.gov/press-releases/press-release-lorand-laskai-appointed-us-china-commission",
+ "page_sha256": "fc480f46ccf347c512bf0441c32704dec09c7a7feb3b7efcc086d7637a2a99c2",
+ "seen": "2026-12-22T22:20:27Z",
+ "how": "Whole lines, as an ordinary browser 480 points wide showed the page on December 22, 2026, with blank paper above and below, nothing set anew."
+}

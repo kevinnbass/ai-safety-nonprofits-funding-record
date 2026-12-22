@@ -1,0 +1,360 @@
+{
+ "card": {
+  "cuts": [
+   {
+    "caption": "The U.S.-China Commission on its vice chair, Mike Kuiken",
+    "cut": "CUT_KUIKEN",
+    "marks": [
+     [
+      40,
+      36,
+      2469,
+      130
+     ],
+     [
+      40,
+      156,
+      732,
+      250
+     ]
+    ],
+    "says": "a member of Anthropic’s National Security and Public Sector Advisory Council"
+   },
+   {
+    "caption": "The commission’s release of December 21, 2026",
+    "cut": "CUT_LASKAI",
+    "marks": [
+     [
+      807,
+      37,
+      2116,
+      130
+     ],
+     [
+      40,
+      157,
+      810,
+      250
+     ]
+    ],
+    "says": "is currently a Program Officer at Coefficient Giving"
+   }
+  ],
+  "foot": [
+   "U.S.-China Economic and Security Review Commission, bios of all",
+   "twelve members, December 22, 2026. The other nine name neither."
+  ],
+  "high": 3230,
+  "kind": "seats",
+  "note": "In November the commission asked Congress to limit Chinese open-weight AI models. All ten members at the time voted for it.",
+  "seats": [
+   {
+    "name": "Mike Kuiken",
+    "said": "on Anthropic’s council",
+    "tone": "accent"
+   },
+   null,
+   null,
+   null,
+   {
+    "name": "Joshua Hodges",
+    "said": "on Anthropic’s council",
+    "tone": "accent"
+   },
+   null,
+   null,
+   null,
+   {
+    "name": "Lorand Laskai",
+    "said": "at a big AI safety funder",
+    "tone": "ink"
+   },
+   null,
+   null,
+   null
+  ],
+  "title": [
+   "Two of the twelve who advise Congress",
+   "on China also advise Anthropic"
+  ],
+  "under": "The newest member works at Coefficient Giving"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2690,
+    259
+   ],
+   "text": "Two of the twelve who advise Congress"
+  },
+  {
+   "box": [
+    130,
+    293,
+    2126,
+    426
+   ],
+   "text": "on China also advise Anthropic"
+  },
+  {
+   "box": [
+    130,
+    474,
+    2299,
+    574
+   ],
+   "text": "The newest member works at Coefficient Giving"
+  },
+  {
+   "box": [
+    130,
+    3052,
+    2235,
+    3115
+   ],
+   "text": "twelve members, December 22, 2026. The other nine name neither."
+  },
+  {
+   "box": [
+    130,
+    2958,
+    2187,
+    3026
+   ],
+   "text": "U.S.-China Economic and Security Review Commission, bios of all"
+  },
+  {
+   "box": [
+    130,
+    2674,
+    2494,
+    2759
+   ],
+   "text": "In November the commission asked Congress to limit Chinese"
+  },
+  {
+   "box": [
+    130,
+    2788,
+    2558,
+    2872
+   ],
+   "text": "open-weight AI models. All ten members at the time voted for it."
+  },
+  {
+   "box": [
+    130,
+    2173,
+    1899,
+    2244
+   ],
+   "text": "The commission’s release of December 21, 2026"
+  },
+  {
+   "box": [
+    130,
+    1682,
+    2233,
+    1753
+   ],
+   "text": "The U.S.-China Commission on its vice chair, Mike Kuiken"
+  },
+  {
+   "box": [
+    130,
+    1288,
+    690,
+    1363
+   ],
+   "text": "Mike Kuiken"
+  },
+  {
+   "box": [
+    130,
+    1422,
+    888,
+    1496
+   ],
+   "text": "on Anthropic’s council"
+  },
+  {
+   "box": [
+    1057,
+    1289,
+    1775,
+    1383
+   ],
+   "text": "Joshua Hodges"
+  },
+  {
+   "box": [
+    1057,
+    1422,
+    1815,
+    1496
+   ],
+   "text": "on Anthropic’s council"
+  },
+  {
+   "box": [
+    1984,
+    1288,
+    2627,
+    1363
+   ],
+   "text": "Lorand Laskai"
+  },
+  {
+   "box": [
+    1984,
+    1422,
+    2810,
+    1497
+   ],
+   "text": "at a big AI safety funder"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2278,
+    2742,
+    2590
+   ],
+   "name": "CUT_LASKAI"
+  },
+  {
+   "box": [
+    130,
+    1787,
+    2869,
+    2099
+   ],
+   "name": "CUT_KUIKEN"
+  },
+  {
+   "box": [
+    130,
+    684,
+    320,
+    1244
+   ],
+   "name": "a figure",
+   "tone": "accent"
+  },
+  {
+   "box": [
+    362,
+    684,
+    552,
+    1244
+   ],
+   "name": "a figure",
+   "tone": "pale"
+  },
+  {
+   "box": [
+    594,
+    684,
+    784,
+    1244
+   ],
+   "name": "a figure",
+   "tone": "pale"
+  },
+  {
+   "box": [
+    825,
+    684,
+    1016,
+    1244
+   ],
+   "name": "a figure",
+   "tone": "pale"
+  },
+  {
+   "box": [
+    1057,
+    684,
+    1248,
+    1244
+   ],
+   "name": "a figure",
+   "tone": "accent"
+  },
+  {
+   "box": [
+    1289,
+    684,
+    1479,
+    1244
+   ],
+   "name": "a figure",
+   "tone": "pale"
+  },
+  {
+   "box": [
+    1521,
+    684,
+    1711,
+    1244
+   ],
+   "name": "a figure",
+   "tone": "pale"
+  },
+  {
+   "box": [
+    1752,
+    684,
+    1943,
+    1244
+   ],
+   "name": "a figure",
+   "tone": "pale"
+  },
+  {
+   "box": [
+    1984,
+    684,
+    2175,
+    1244
+   ],
+   "name": "a figure",
+   "tone": "ink"
+  },
+  {
+   "box": [
+    2216,
+    684,
+    2406,
+    1244
+   ],
+   "name": "a figure",
+   "tone": "pale"
+  },
+  {
+   "box": [
+    2448,
+    684,
+    2638,
+    1244
+   ],
+   "name": "a figure",
+   "tone": "pale"
+  },
+  {
+   "box": [
+    2680,
+    684,
+    2870,
+    1244
+   ],
+   "name": "a figure",
+   "tone": "pale"
+  }
+ ],
+ "size": 1
+}

@@ -1,0 +1,47 @@
+{
+ "card": {
+  "title": [
+   "Two of the twelve who advise Congress",
+   "on China also advise Anthropic"
+  ],
+  "under": "The newest member works at Coefficient Giving",
+  "foot": [
+   "U.S.-China Economic and Security Review Commission, bios of all",
+   "twelve members, December 22, 2026. The other nine name neither."
+  ]
+ },
+ "picture": {
+  "kind": "seats",
+  "table": "the_twelve",
+  "tables": [
+   "the_twelve"
+  ],
+  "high": 3230,
+  "names": "member",
+  "words": "words",
+  "voted": "voted_for_the_report_of_2026",
+  "groups": [
+   {
+    "column": "bio_names_anthropic",
+    "tone": "accent",
+    "said": "on Anthropic's council"
+   },
+   {
+    "column": "bio_names_coefficient_giving",
+    "tone": "ink",
+    "said": "at a big AI safety funder"
+   }
+  ],
+  "cuts": [
+   {
+    "cut": "CUT_KUIKEN",
+    "caption": "The U.S.-China Commission on its vice chair, Mike Kuiken"
+   },
+   {
+    "cut": "CUT_LASKAI",
+    "caption": "The commission's release of December 21, 2026"
+   }
+  ],
+  "note": "In November the commission asked Congress to limit Chinese open-weight AI models. All ten members at the time voted for it."
+ }
+}
