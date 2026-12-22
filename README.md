@@ -2,6 +2,12 @@
 
 Grants to organizations that work on AI safety and AI policy, taken from the grantmakers' own IRS returns (Forms 990 and 990-PF), their announcements and their public lists. Each folder holds the figure, the records behind every mark, their sources, the scripts that rebuild it and a statement of its limits.
 
+## Coefficient Giving, formerly Open Philanthropy
+
+![Coefficient Giving's AI safety commitments: $351 million in all of 2025, $352 million in August 2026 alone](figures/coefficient_giving_ai_safety_352_million_in_august/CARD.png)
+
+- [In August 2026 Coefficient Giving committed as much to AI safety as in all of 2025](figures/coefficient_giving_ai_safety_352_million_in_august/) · The charity says that it committed $351 million to "technical AI safety, security, and fieldbuilding work" in 2025 and $352 million in August 2026 alone, and that it is on track to commit over $1 billion in 2026. Its public list, read on December 21, 2026, has 640 AI grants with $1.17 billion since 2015, under 291 names.
+
 ## Horizon Institute for Public Service
 
 ![Horizon places fully funded fellows in congressional offices. Seven sponsors of donor-advised funds reported $17.9 million in grants to Horizon. Those entries do not name the underlying donors. That is 58.8% of the $30,511,030 in grants to Horizon reported by 15 identified grantmakers. A table lists the seven sponsors, from National Philanthropic Trust at $7,527,232 to Morgan Stanley Global Impact Funding Trust at $5,000. The entries don’t say whether the grants came from donor-advised accounts or paid for a particular fellowship. The source is 43 IRS Forms 990 and 990-PF for periods ending in 2022 through 2024.](figures/HZ2-horizon-institute-grants/Horizon.png)
@@ -10,6 +16,8 @@ Grants to organizations that work on AI safety and AI policy, taken from the gra
 - [The same figure in its earlier layout](figures/HZ1-horizon-institute-grants/) · Same records and limits, only the headline and the layout differ.
 
 ## What the dollars are
+
+For Coefficient Giving the sums are what the charity itself says it committed. Committed is not paid.
 
 In the Horizon figures an amount is a grant as the grantmaker reported it on its own IRS return, for the period that return covers. A grant entry names the organization that reported the grant. It does not identify the underlying donors or accounts. No figure here gives an organization's total funding, and no grant is tied to a particular program, fellow or office.
 

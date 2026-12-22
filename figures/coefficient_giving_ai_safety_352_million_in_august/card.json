@@ -1,0 +1,416 @@
+{
+ "blocks": [
+  {
+   "after": 40,
+   "color": "ink",
+   "face": "serif",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    190,
+    150
+   ],
+   "text": "Coefficient Giving",
+   "weight": "regular"
+  },
+  {
+   "after": 70,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    84,
+    74
+   ],
+   "text": "Launched by Dustin Moskovitz and Cari Tuna. Money committed to AI safety.",
+   "weight": "regular"
+  },
+  {
+   "after": 60,
+   "bars": false,
+   "kind": "pair",
+   "sides": [
+    {
+     "color": "ink",
+     "label": "All of 2025",
+     "note": "",
+     "parts": [],
+     "value": "$351 million"
+    },
+    {
+     "color": "emphasis",
+     "label": "August 2026 alone",
+     "note": "",
+     "parts": [],
+     "value": "$352 million"
+    }
+   ]
+  },
+  {
+   "after": 50,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    92,
+    84
+   ],
+   "text": "Committed, can run over several years.",
+   "weight": "medium"
+  },
+  {
+   "after": 40,
+   "kind": "rule"
+  },
+  {
+   "after": 34,
+   "full": 1000000000,
+   "kind": "bars",
+   "rows": [
+    {
+     "label": "2024",
+     "strong": false,
+     "tone": "grey",
+     "usd": 168000000,
+     "value": "$168 million"
+    },
+    {
+     "label": "2025",
+     "strong": false,
+     "tone": "ink",
+     "usd": 351000000,
+     "value": "$351 million"
+    },
+    {
+     "label": "August 2026 alone",
+     "strong": true,
+     "tone": "accent",
+     "usd": 352000000,
+     "value": "$352 million"
+    },
+    {
+     "label": "2026: its own forecast",
+     "strong": false,
+     "tone": "open",
+     "usd": 1000000000,
+     "value": "over $1 billion"
+    }
+   ]
+  },
+  {
+   "after": 44,
+   "kind": "rule"
+  },
+  {
+   "after": 40,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    80,
+    76
+   ],
+   "text": "In its own words, Sept. 9, 2026",
+   "weight": "regular"
+  },
+  {
+   "after": 30,
+   "color": "body",
+   "face": "serif",
+   "kind": "text",
+   "lines": 4,
+   "sizes": [
+    112,
+    96
+   ],
+   "text": "“In 2025, we more than doubled that to $351 million, and this year we’re on track to commit over $1 billion.",
+   "weight": "regular"
+  },
+  {
+   "after": 56,
+   "color": "emphasis",
+   "face": "serif",
+   "kind": "text",
+   "lines": 3,
+   "sizes": [
+    124,
+    100
+   ],
+   "text": "In August alone, we committed $352 million across this portfolio.”",
+   "weight": "regular"
+  },
+  {
+   "after": 44,
+   "kind": "rule"
+  },
+  {
+   "after": 34,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    84,
+    76
+   ],
+   "text": "Dustin Moskovitz took part in Anthropic’s Series A, May 28, 2021.",
+   "weight": "bold"
+  },
+  {
+   "after": 32,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    80,
+    74
+   ],
+   "text": "Its public list runs behind. It shows $81 million of that August.",
+   "weight": "regular"
+  },
+  {
+   "after": 0,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    76,
+    70
+   ],
+   "text": "Committed means grants formally recommended, not paid. Technical AI safety, security and fieldbuilding. Coefficient Giving, Sept. 9, 2026.",
+   "weight": "regular"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1771,
+    312
+   ],
+   "text": "Coefficient Giving"
+  },
+  {
+   "box": [
+    130,
+    352,
+    2858,
+    429
+   ],
+   "text": "Launched by Dustin Moskovitz and Cari Tuna. Money committed to AI safety."
+  },
+  {
+   "box": [
+    130,
+    499,
+    714,
+    586
+   ],
+   "text": "All of 2025"
+  },
+  {
+   "box": [
+    130,
+    661,
+    1429,
+    853
+   ],
+   "text": "$351 million"
+  },
+  {
+   "box": [
+    1565,
+    499,
+    2586,
+    609
+   ],
+   "text": "August 2026 alone"
+  },
+  {
+   "box": [
+    1565,
+    661,
+    2864,
+    853
+   ],
+   "text": "$352 million"
+  },
+  {
+   "box": [
+    130,
+    911,
+    1741,
+    999
+   ],
+   "text": "Committed, can run over several years."
+  },
+  {
+   "box": [
+    130,
+    1114,
+    317,
+    1174
+   ],
+   "text": "2024"
+  },
+  {
+   "box": [
+    2424,
+    1106,
+    2870,
+    1182
+   ],
+   "text": "$168 million"
+  },
+  {
+   "box": [
+    130,
+    1234,
+    315,
+    1294
+   ],
+   "text": "2025"
+  },
+  {
+   "box": [
+    2424,
+    1226,
+    2870,
+    1302
+   ],
+   "text": "$351 million"
+  },
+  {
+   "box": [
+    130,
+    1354,
+    834,
+    1430
+   ],
+   "text": "August 2026 alone"
+  },
+  {
+   "box": [
+    2399,
+    1346,
+    2870,
+    1422
+   ],
+   "text": "$352 million"
+  },
+  {
+   "box": [
+    130,
+    1474,
+    902,
+    1534
+   ],
+   "text": "2026: its own forecast"
+  },
+  {
+   "box": [
+    2377,
+    1466,
+    2870,
+    1542
+   ],
+   "text": "over $1 billion"
+  },
+  {
+   "box": [
+    130,
+    1655,
+    1194,
+    1730
+   ],
+   "text": "In its own words, Sept. 9, 2026"
+  },
+  {
+   "box": [
+    130,
+    1770,
+    2249,
+    1874
+   ],
+   "text": "“In 2025, we more than doubled that to"
+  },
+  {
+   "box": [
+    130,
+    1904,
+    1876,
+    2023
+   ],
+   "text": "$351 million, and this year we’re"
+  },
+  {
+   "box": [
+    130,
+    2047,
+    1986,
+    2152
+   ],
+   "text": "on track to commit over $1 billion."
+  },
+  {
+   "box": [
+    130,
+    2182,
+    1960,
+    2304
+   ],
+   "text": "In August alone, we committed"
+  },
+  {
+   "box": [
+    130,
+    2333,
+    2193,
+    2462
+   ],
+   "text": "$352 million across this portfolio.”"
+  },
+  {
+   "box": [
+    130,
+    2566,
+    2628,
+    2645
+   ],
+   "text": "Dustin Moskovitz took part in Anthropic’s Series A, May 28, 2021."
+  },
+  {
+   "box": [
+    130,
+    2679,
+    2224,
+    2763
+   ],
+   "text": "Its public list runs behind. It shows $81 million of that August."
+  },
+  {
+   "box": [
+    130,
+    2795,
+    2398,
+    2867
+   ],
+   "text": "Committed means grants formally recommended, not paid. Technical"
+  },
+  {
+   "box": [
+    130,
+    2892,
+    2392,
+    2964
+   ],
+   "text": "AI safety, security and fieldbuilding. Coefficient Giving, Sept. 9, 2026."
+  }
+ ]
+}
