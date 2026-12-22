@@ -1,0 +1,9 @@
+what	shown	exact	rule
+all	$50.8 million	50777035	sum of usd, 36 rows in tables/grants.tsv
+n	36	36	rows in tables/grants.tsv
+fr	$16.7 million	16670675	sum of usd, 5 rows in tables/grants.tsv, where bar is "FRI"
+me	$14.6 million	14646000	sum of usd, 5 rows in tables/grants.tsv, where bar is "Metaculus"
+ot	$19.5 million	19460360	sum of usd, 26 rows in tables/grants.tsv, where bar is "others"
+xr	$75,000	75000	sum of usd, 1 row in tables/grants.tsv, where title is "Existential Risk Persuasion Tournament"
+a	2016	2016	the first year of date in tables/grants.tsv
+b	2026	2026	the last year of date in tables/grants.tsv

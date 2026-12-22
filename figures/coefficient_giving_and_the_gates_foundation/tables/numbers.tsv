@@ -1,0 +1,6 @@
+what	shown	exact	rule
+out	$70 million	70050000	sum of usd, 3 rows in tables/grants.tsv, where from is "Coefficient Giving"
+inn	$10 million	10000000	sum of usd, 1 row in tables/grants.tsv, where from is "Gates Foundation"
+tb	$40,050,000	40050000	sum of usd, 1 row in tables/grants.tsv, where purpose is "Tuberculosis Vaccine Candidate"
+ch	$25,000,000	25000000	sum of usd, 1 row in tables/grants.tsv, where purpose is "Oral Cholera Vaccine Production"
+ed	$5,000,000	5000000	sum of usd, 1 row in tables/grants.tsv, where purpose is "Global Education Regranting"

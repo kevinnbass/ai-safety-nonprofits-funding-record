@@ -23,31 +23,6 @@ Broilers are chickens raised for meat. Cage-free reforms are for hens that lay e
 | 2022-01-24 | $3,374,424 | Compassion in World Farming | Broiler Chicken Welfare and Efforts to End Cages and Crates |
 | 2018-12-19 | $3,000,000 | Foundation for Food and Agriculture Research | Egg Tech Challenge |
 | 2021-06-01 | $3,000,000 | Mercy For Animals | Corporate Campaigns |
-| 2018-06-25 | $2,772,430 | Animal Equality | Corporate Animal Welfare Campaigns |
-| 2026-05-27 | $2,225,000 | Animal Equality | Cage-Free Accountability Work |
-| 2026-02-27 | $2,026,241 | Compassion in World Farming USA | Implementation of Corporate Pledges |
-| 2017-09-07 | $2,000,000 | The Humane League | Open Wing Alliance |
-| 2025-09-22 | $2,000,000 | Global Food Partners | Cage-Free Implementation in Asia and Latin America |
-| 2020-02-02 | $1,901,000 | Animal Equality | Cage-Free and Broiler Welfare |
-| 2019-10-18 | $1,700,000 | Anima International | Chicken Welfare Campaigns |
-| 2020-11-02 | $1,642,046 | L214 | Broiler Welfare Campaigns in France |
-| 2019-03-01 | $1,565,000 | The Humane League | Open Wing Alliance |
-| 2018-03-29 | $1,500,000 | Compassion in World Farming USA | General Support |
-| 2025-08-22 | $1,500,000 | The Navigation Fund | Cage-Free Implementation Fund |
-| 2017-03-01 | $1,364,000 | Humane Society International | East Asian and OIE Projects |
-| 2017-12-22 | $1,347,742 | L214 | Broiler Welfare Campaigns in France |
-| 2024-05-27 | $1,300,000 | Compassion in World Farming USA | Implementation of Corporate Pledges |
-| 2022-05-20 | $1,170,000 | Global Food Partners | Cage-free Implementation in Asia |
-| 2025-10-14 | $1,131,231 | Animal Kingdom Foundation | Cage-Free Reforms in the Philippines |
-| 2026-02-11 | $1,089,613 | European Institute for Animal Law & Policy | Farm Animal Welfare Advocacy |
-| 2026-04-09 | $1,009,725 | Compassion in World Farming | Farm Animal Welfare Advocacy |
-| 2016-02-17 | $1,000,000 | The Humane League | Corporate Cage-Free Campaigns |
-| 2016-02-19 | $1,000,000 | Mercy For Animals | Corporate Cage-Free Campaigns |
-| 2016-07-26 | $1,000,000 | The Humane League | International Cage-Free Advocacy |
-| 2016-08-10 | $1,000,000 | Mercy For Animals | International Cage-Free Advocacy |
-| 2016-08-10 | $1,000,000 | Humane Society International | International Cage-Free Outreach |
-| 2016-11-09 | $1,000,000 | Mercy For Animals | Broiler Chicken Welfare Corporate Campaigns |
-| 2016-11-09 | $1,000,000 | Humane Society of the United States | Broiler Welfare Corporate Campaigns |
 
 - **The tables behind the card:**
   - [grants.tsv](tables/grants.tsv): all 132 grants. The table above shows the fifteen largest

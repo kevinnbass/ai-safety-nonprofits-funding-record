@@ -64,7 +64,7 @@
    "dollars": [
     "usd"
    ],
-   "first": 15
+   "top": 15
   },
   "tables": {
    "grants": "all {n} grants. The table above shows the fifteen largest"

@@ -1,0 +1,183 @@
+{
+ "bars": [
+  {
+   "box": [
+    130,
+    1707,
+    1783,
+    1901
+   ],
+   "color": "#c96442",
+   "name": "Forecasting Research Institute"
+  },
+  {
+   "box": [
+    130,
+    2085,
+    1582,
+    2279
+   ],
+   "color": "#141413",
+   "name": "Metaculus"
+  },
+  {
+   "box": [
+    130,
+    2463,
+    2060,
+    2657
+   ],
+   "color": "#141413",
+   "name": "All others"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "Forecasting Research Institute",
+    "sum": "16670675",
+    "tone": "accent",
+    "value": "$16.7 million"
+   },
+   {
+    "name": "Metaculus",
+    "sum": "14646000",
+    "tone": "ink",
+    "value": "$14.6 million"
+   },
+   {
+    "name": "All others",
+    "sum": "19460360",
+    "tone": "ink",
+    "value": "$19.5 million"
+   }
+  ],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 36 grants for forecasting, 2016 to 2026",
+    "value": "$50.8 million"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "Coefficient Giving’s own list of grants, read Dec. 21, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "Coefficient Giving’s money for predicting the future"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2252,
+    289
+   ],
+   "text": "Coefficient Giving’s money"
+  },
+  {
+   "box": [
+    130,
+    347,
+    2028,
+    509
+   ],
+   "text": "for predicting the future"
+  },
+  {
+   "box": [
+    130,
+    649,
+    2854,
+    1037
+   ],
+   "text": "$50.8 million"
+  },
+  {
+   "box": [
+    130,
+    1102,
+    1563,
+    1221
+   ],
+   "text": "committed in 36 grants for"
+  },
+  {
+   "box": [
+    130,
+    1262,
+    1519,
+    1381
+   ],
+   "text": "forecasting, 2016 to 2026"
+  },
+  {
+   "box": [
+    130,
+    1560,
+    1830,
+    1673
+   ],
+   "text": "Forecasting Research Institute"
+  },
+  {
+   "box": [
+    1824,
+    1745,
+    2593,
+    1863
+   ],
+   "text": "$16.7 million"
+  },
+  {
+   "box": [
+    130,
+    1962,
+    715,
+    2051
+   ],
+   "text": "Metaculus"
+  },
+  {
+   "box": [
+    1623,
+    2123,
+    2392,
+    2241
+   ],
+   "text": "$14.6 million"
+  },
+  {
+   "box": [
+    130,
+    2340,
+    659,
+    2429
+   ],
+   "text": "All others"
+  },
+  {
+   "box": [
+    2101,
+    2501,
+    2870,
+    2619
+   ],
+   "text": "$19.5 million"
+  },
+  {
+   "box": [
+    130,
+    2785,
+    2404,
+    2874
+   ],
+   "text": "Coefficient Giving’s own list of grants, read Dec. 21, 2026."
+  }
+ ],
+ "size": 1.3
+}

@@ -1,0 +1,137 @@
+{
+ "folder": "figures/coefficient_giving_50_million_for_forecasting",
+ "subject": "ai field",
+ "finding": "Coefficient Giving, the charity behind much of AI safety, committed {all} to forecasting",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million"
+  },
+  "n": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0"
+  },
+  "fr": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million",
+   "where": {
+    "bar": "FRI"
+   }
+  },
+  "me": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million",
+   "where": {
+    "bar": "Metaculus"
+   }
+  },
+  "ot": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million",
+   "where": {
+    "bar": "others"
+   }
+  },
+  "xr": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "title": "Existential Risk Persuasion Tournament"
+   }
+  },
+  "a": {
+   "table": "grants",
+   "first": "date",
+   "show": "year"
+  },
+  "b": {
+   "table": "grants",
+   "last": "date",
+   "show": "year"
+  }
+ },
+ "holds": [
+  [
+   "all",
+   ">",
+   50000000
+  ],
+  [
+   "fr",
+   ">",
+   "me"
+  ]
+ ],
+ "card": {
+  "title": "Coefficient Giving's money for predicting the future",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in {n} grants for forecasting, {a} to {b}"
+   }
+  ],
+  "bars": [
+   {
+    "name": "Forecasting Research Institute",
+    "number": "fr"
+   },
+   {
+    "name": "Metaculus",
+    "number": "me"
+   },
+   {
+    "name": "All others",
+    "number": "ot"
+   }
+  ],
+  "foot": "Coefficient Giving's own list of grants, read Dec. 21, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over three bars: the Forecasting Research Institute, Metaculus and all others",
+  "text": [
+   "Coefficient Giving files {n} grants under \"Forecasting\", {all:exact} together, from {a} to {b}.",
+   "One of them, {xr}, went on the list in September 2023 for an \"Existential Risk Persuasion Tournament\"."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "date",
+    "usd",
+    "grantee",
+    "title"
+   ],
+   "heads": [
+    "Date",
+    "Sum",
+    "Grantee",
+    "Title on the list"
+   ],
+   "dollars": [
+    "usd"
+   ],
+   "top": 15
+  },
+  "tables": {
+   "grants": "all {n} grants. The table above shows the fifteen largest"
+  },
+  "not_shown": "how many of the forecasts came true.",
+  "limits": [
+   "Forecasting is used for pandemics, wars and new technology. Some of the grants are for software and workshops.",
+   "Counted by the label \"Forecasting\" on the charity's own list.",
+   "The sums are commitments on the charity's own list. They can run over several years."
+  ],
+  "sources": [
+   {
+    "what": "Coefficient Giving, the public list of grants, all years, read December 21, 2026",
+    "address": "https://coefficientgiving.org/grants/",
+    "sha256": "09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94"
+   }
+  ]
+ }
+}

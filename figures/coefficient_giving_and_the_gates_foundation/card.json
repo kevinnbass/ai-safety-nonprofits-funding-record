@@ -1,0 +1,112 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "From Coefficient Giving, 2023",
+    "tone": "accent",
+    "under": "committed to Gates Philanthropy Partners",
+    "value": "$70 million"
+   },
+   {
+    "name": "From the Gates Foundation, 2024",
+    "tone": "ink",
+    "under": "committed to Coefficient Giving Advisors",
+    "value": "$10 million"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "From each foundation’s own list of grants, December 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "Coefficient Giving and the Gates charities"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2292,
+    325
+   ],
+   "text": "Coefficient Giving and"
+  },
+  {
+   "box": [
+    130,
+    395,
+    1965,
+    554
+   ],
+   "text": "the Gates charities"
+  },
+  {
+   "box": [
+    130,
+    716,
+    2519,
+    880
+   ],
+   "text": "From Coefficient Giving, 2023"
+  },
+  {
+   "box": [
+    130,
+    944,
+    2858,
+    1395
+   ],
+   "text": "$70 million"
+  },
+  {
+   "box": [
+    130,
+    1459,
+    2556,
+    1585
+   ],
+   "text": "committed to Gates Philanthropy Partners"
+  },
+  {
+   "box": [
+    130,
+    1779,
+    2806,
+    1933
+   ],
+   "text": "From the Gates Foundation, 2024"
+  },
+  {
+   "box": [
+    130,
+    1997,
+    2858,
+    2448
+   ],
+   "text": "$10 million"
+  },
+  {
+   "box": [
+    130,
+    2512,
+    2505,
+    2639
+   ],
+   "text": "committed to Coefficient Giving Advisors"
+  },
+  {
+   "box": [
+    130,
+    2785,
+    2470,
+    2874
+   ],
+   "text": "From each foundation’s own list of grants, December 2026."
+  }
+ ],
+ "size": 1.6
+}

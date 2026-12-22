@@ -1,0 +1,125 @@
+{
+ "folder": "figures/coefficient_giving_and_the_gates_foundation",
+ "subject": "ai field",
+ "finding": "Coefficient Giving committed {out} to a charity set up by the Gates Foundation, and the foundation {inn} to Coefficient Giving",
+ "numbers": {
+  "out": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$ million",
+   "where": {
+    "from": "Coefficient Giving"
+   }
+  },
+  "inn": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$ million",
+   "where": {
+    "from": "Gates Foundation"
+   }
+  },
+  "tb": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "purpose": "Tuberculosis Vaccine Candidate"
+   }
+  },
+  "ch": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "purpose": "Oral Cholera Vaccine Production"
+   }
+  },
+  "ed": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "purpose": "Global Education Regranting"
+   }
+  }
+ },
+ "holds": [
+  [
+   "out",
+   ">",
+   "inn"
+  ]
+ ],
+ "card": {
+  "title": "Coefficient Giving and the Gates charities",
+  "big": [
+   {
+    "name": "From Coefficient Giving, 2023",
+    "number": "out",
+    "under": "committed to Gates Philanthropy Partners"
+   },
+   {
+    "name": "From the Gates Foundation, 2024",
+    "number": "inn",
+    "under": "committed to Coefficient Giving Advisors"
+   }
+  ],
+  "foot": "From each foundation's own list of grants, December 2026."
+ },
+ "page": {
+  "picture": "Two large numbers side by side, {out} from Coefficient Giving and {inn} from the Gates Foundation",
+  "text": [
+   "On February 7, 2023 Coefficient Giving, then called Open Philanthropy, committed {out:exact} in three grants to Gates Philanthropy Partners: {tb} for a tuberculosis vaccine candidate, {ch} for the production of cholera vaccine and {ed} for education.",
+   "In July 2024 the Gates Foundation committed {inn:exact} to Coefficient Giving Advisors, Inc. \"To support the Lead Exposure Action Fund (LEAF) and its key objectives of accelerating progress towards a world free of lead exposure for women and children\".",
+   "Gates Philanthropy Partners says on its own page that it \"was established by the Gates Foundation to harness the enthusiasm of individual donors who wanted to give alongside the foundation\"."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "from",
+    "to",
+    "committed",
+    "usd",
+    "purpose"
+   ],
+   "heads": [
+    "From",
+    "To",
+    "Committed",
+    "Sum",
+    "For"
+   ],
+   "dollars": [
+    "usd"
+   ]
+  },
+  "tables": {
+   "grants": "the four grants",
+   "words": "the words quoted here and where they stand"
+  },
+  "not_shown": "that one grant was made because of the other.",
+  "limits": [
+   "Most of the money is for vaccines against tuberculosis and cholera, and the grant of 2024 is against lead poisoning.",
+   "Gates Philanthropy Partners is a body of its own. It takes donations from others and works with the Gates Foundation.",
+   "The sums are commitments on each foundation's own list. They can run over several years."
+  ],
+  "sources": [
+   {
+    "what": "Coefficient Giving, the public list of grants, all years, read December 21, 2026",
+    "address": "https://coefficientgiving.org/grants/",
+    "sha256": "09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94"
+   },
+   {
+    "what": "Gates Foundation, committed grants, the download of the whole list, \"Updated 1 December, 2026\"",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+    "sha256": "e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c"
+   },
+   {
+    "what": "Gates Philanthropy Partners, About, read December 22, 2026, Central time",
+    "address": "https://www.gatesphilanthropypartners.org/about/",
+    "sha256": "71709e4d6600cebcbeb2624e45d423099b91b74910e704b385696cae6bde8342"
+   }
+  ]
+ }
+}
