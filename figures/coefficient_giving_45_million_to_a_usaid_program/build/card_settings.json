@@ -1,0 +1,43 @@
+{
+ "numbers": {
+  "award": {
+   "table": "contest",
+   "add": "awarded",
+   "where": {
+    "awardee_as_printed": "Development Innovation Ventures"
+   },
+   "show": "$ million"
+  }
+ },
+ "card": {
+  "title": "Coefficient Giving,\nthe charity that pays for AI safety",
+  "big": [
+   {
+    "number": "award",
+    "under": "awarded to a program inside USAID, January 2023"
+   }
+  ],
+  "cut": "USAID newsletter, January 12, 2023\nDIV is the program, Open Philanthropy the charity's old name",
+  "cut_width": 2300,
+  "steps": [
+   [
+    "2022",
+    "applied"
+   ],
+   [
+    "2023",
+    "won"
+   ],
+   [
+    "2025",
+    "shut down"
+   ],
+   [
+    "today",
+    "a private nonprofit with the same charity as a donor"
+   ]
+  ],
+  "note": "After the shutdown the charity ended the agreement and took back what was not spent.",
+  "foot": "Coefficient Giving, USAID's newsletter and the Associated Press, read Dec. 22, 2026."
+ }
+}

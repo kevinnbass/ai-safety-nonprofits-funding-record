@@ -1,0 +1,218 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "awarded to a program inside USAID, January 2023",
+    "value": "$45 million"
+   }
+  ],
+  "cut": {
+   "caption": "USAID newsletter, January 12, 2023\nDIV is the program, Open Philanthropy the charity’s old name",
+   "marks": [
+    [
+     860,
+     259,
+     951,
+     311
+    ],
+    [
+     22,
+     337,
+     1098,
+     389
+    ],
+    [
+     22,
+     415,
+     880,
+     468
+    ]
+   ],
+   "words": "it is humbling for donors to be on the other side of the funding application process!"
+  },
+  "cut_width": 2300,
+  "foot": "Coefficient Giving, USAID’s newsletter and the Associated Press, read Dec. 22, 2026.",
+  "line": "",
+  "note": "After the shutdown the charity ended the agreement and took back what was not spent.",
+  "stack": null,
+  "steps": [
+   [
+    "2022",
+    "applied"
+   ],
+   [
+    "2023",
+    "won"
+   ],
+   [
+    "2025",
+    "shut down"
+   ],
+   [
+    "today",
+    "a private nonprofit with the same charity as a donor"
+   ]
+  ],
+  "title": "Coefficient Giving,\nthe charity that pays for AI safety"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1189,
+    244
+   ],
+   "text": "Coefficient Giving,"
+  },
+  {
+   "box": [
+    130,
+    276,
+    2037,
+    394
+   ],
+   "text": "the charity that pays for AI safety"
+  },
+  {
+   "box": [
+    130,
+    479,
+    2601,
+    888
+   ],
+   "text": "$45 million"
+  },
+  {
+   "box": [
+    130,
+    935,
+    2108,
+    1021
+   ],
+   "text": "awarded to a program inside USAID, January 2023"
+  },
+  {
+   "box": [
+    130,
+    1115,
+    1262,
+    1185
+   ],
+   "text": "USAID newsletter, January 12, 2023"
+  },
+  {
+   "box": [
+    130,
+    1209,
+    2053,
+    1279
+   ],
+   "text": "DIV is the program, Open Philanthropy the charity’s old name"
+  },
+  {
+   "box": [
+    130,
+    2421,
+    340,
+    2485
+   ],
+   "text": "2022"
+  },
+  {
+   "box": [
+    130,
+    2592,
+    354,
+    2659
+   ],
+   "text": "applied"
+  },
+  {
+   "box": [
+    667,
+    2421,
+    879,
+    2486
+   ],
+   "text": "2023"
+  },
+  {
+   "box": [
+    667,
+    2606,
+    797,
+    2645
+   ],
+   "text": "won"
+  },
+  {
+   "box": [
+    1204,
+    2421,
+    1415,
+    2485
+   ],
+   "text": "2025"
+  },
+  {
+   "box": [
+    1204,
+    2592,
+    1525,
+    2645
+   ],
+   "text": "shut down"
+  },
+  {
+   "box": [
+    1741,
+    2422,
+    1967,
+    2501
+   ],
+   "text": "today"
+  },
+  {
+   "box": [
+    1741,
+    2592,
+    2564,
+    2659
+   ],
+   "text": "a private nonprofit with the"
+  },
+  {
+   "box": [
+    1741,
+    2683,
+    2478,
+    2750
+   ],
+   "text": "same charity as a donor"
+  },
+  {
+   "box": [
+    130,
+    2825,
+    2831,
+    2892
+   ],
+   "text": "After the shutdown the charity ended the agreement and took back what was not spent."
+  },
+  {
+   "box": [
+    130,
+    2920,
+    2729,
+    2988
+   ],
+   "text": "Coefficient Giving, USAID’s newsletter and the Associated Press, read Dec. 22, 2026."
+  }
+ ],
+ "size": 0.94
+}
