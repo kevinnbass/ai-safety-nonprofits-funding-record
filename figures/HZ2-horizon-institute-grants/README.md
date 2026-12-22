@@ -8,6 +8,8 @@ The description of the program comes from Horizon’s own website. The [Fellowsh
 
 ![Horizon places fully funded fellows in congressional offices. Seven sponsors of donor-advised funds reported $17.9 million in grants to Horizon. Those entries do not name the underlying donors. That is 58.8% of the $30,511,030 in grants to Horizon reported by 15 identified grantmakers. A table lists the seven sponsors, from National Philanthropic Trust at $7,527,232 to Morgan Stanley Global Impact Funding Trust at $5,000. The entries don’t say whether the grants came from donor-advised accounts or paid for a particular fellowship. The source is 43 IRS Forms 990 and 990-PF for periods ending in 2022 through 2024.](Horizon.png)
 
+Sources: the grantmakers' IRS returns, from the IRS's public e-file archives (for example https://apps.irs.gov/pub/epostcard/990/xml/2023/2023_TEOS_XML_02A.zip; every return with its archive address is in [the list of sources, records/sources/filings.tsv](records/sources/filings.tsv)), and Horizon's home page, https://horizonpublicservice.org/ ([records/sources/website.tsv](records/sources/website.tsv)).
+
 ## What went into the percentage
 
 The [43 effective returns](records/coverage.tsv) contain [17 entries for Horizon](records/grant_lines.tsv) under the period-end rule. Filter both tables to `period_end_set = yes`. A recipient entry can combine several grants.

@@ -6,6 +6,8 @@ The grant entries identify the organizations reporting the grants. They leave th
 
 ![Seven donor-advised fund sponsors accounted for 58.8% of the grant dollars these 15 grantmakers reported for Horizon.](Horizon.png)
 
+Sources: the grantmakers' IRS returns, from the IRS's public e-file archives (for example https://apps.irs.gov/pub/epostcard/990/xml/2023/2023_TEOS_XML_02A.zip; every return with its archive address is in [the list of sources, records/sources/filings.tsv](records/sources/filings.tsv)), and Horizon's home page, https://horizonpublicservice.org/ ([records/sources/website.tsv](records/sources/website.tsv)).
+
 ## What went into the percentage
 
 The [43 effective returns](records/coverage.tsv) contain [17 entries for Horizon](records/grant_lines.tsv) under the period-end rule. Filter both tables to `period_end_set = yes`. A recipient entry can combine several grants.
