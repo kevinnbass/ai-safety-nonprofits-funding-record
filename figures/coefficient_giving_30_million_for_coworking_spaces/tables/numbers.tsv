@@ -1,0 +1,7 @@
+what	shown	exact	rule
+all	$30.6 million	30619962	sum of usd, 13 rows in tables/grants.tsv, where counted is "yes"
+n	13	13	rows in tables/grants.tsv, where counted is "yes"
+hs	$16.5 million	16519020	sum of usd, 2 rows in tables/grants.tsv, where counted is "yes" and harvard_square is "yes"
+ot	$14.1 million	14100942	sum of usd, 11 rows in tables/grants.tsv, where counted is "yes" and harvard_square is "no"
+a	2022	2022	the first year of date in tables/grants.tsv
+b	2026	2026	the last year of date in tables/grants.tsv

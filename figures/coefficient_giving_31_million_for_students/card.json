@@ -1,0 +1,174 @@
+{
+ "bars": [
+  {
+   "box": [
+    130,
+    1601,
+    2023,
+    1804
+   ],
+   "color": "#c96442",
+   "name": "Campus groups"
+  },
+  {
+   "box": [
+    130,
+    2022,
+    2005,
+    2225
+   ],
+   "color": "#141413",
+   "name": "Scholarships and courses"
+  },
+  {
+   "box": [
+    130,
+    2443,
+    1611,
+    2646
+   ],
+   "color": "#141413",
+   "name": "Summer programs"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "Campus groups",
+    "sum": "11409535",
+    "tone": "accent",
+    "value": "$11.4 million"
+   },
+   {
+    "name": "Scholarships and courses",
+    "sum": "11301063",
+    "tone": "ink",
+    "value": "$11.3 million"
+   },
+   {
+    "name": "Summer programs",
+    "sum": "8927662",
+    "tone": "ink",
+    "value": "$8.9 million"
+   }
+  ],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 23 grants, 2016 to 2026",
+    "value": "$31.6 million"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "Coefficient Giving’s own list of grants, read Dec. 21, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "Coefficient Giving’s money for students"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1745,
+    296
+   ],
+   "text": "Coefficient Giving’s"
+  },
+  {
+   "box": [
+    130,
+    357,
+    1750,
+    525
+   ],
+   "text": "money for students"
+  },
+  {
+   "box": [
+    130,
+    675,
+    2861,
+    1063
+   ],
+   "text": "$31.6 million"
+  },
+  {
+   "box": [
+    130,
+    1131,
+    2263,
+    1256
+   ],
+   "text": "committed in 23 grants, 2016 to 2026"
+  },
+  {
+   "box": [
+    130,
+    1447,
+    1046,
+    1566
+   ],
+   "text": "Campus groups"
+  },
+  {
+   "box": [
+    2064,
+    1641,
+    2870,
+    1765
+   ],
+   "text": "$11.4 million"
+  },
+  {
+   "box": [
+    130,
+    1868,
+    1614,
+    1987
+   ],
+   "text": "Scholarships and courses"
+  },
+  {
+   "box": [
+    2046,
+    2062,
+    2852,
+    2186
+   ],
+   "text": "$11.3 million"
+  },
+  {
+   "box": [
+    130,
+    2289,
+    1208,
+    2408
+   ],
+   "text": "Summer programs"
+  },
+  {
+   "box": [
+    1652,
+    2483,
+    2374,
+    2607
+   ],
+   "text": "$8.9 million"
+  },
+  {
+   "box": [
+    130,
+    2784,
+    2404,
+    2873
+   ],
+   "text": "Coefficient Giving’s own list of grants, read Dec. 21, 2026."
+  }
+ ],
+ "size": 1.36
+}

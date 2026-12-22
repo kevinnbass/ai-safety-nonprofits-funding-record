@@ -1,0 +1,8 @@
+what	shown	exact	rule
+all	$31.6 million	31638260	sum of usd, 23 rows in tables/grants.tsv
+n	23	23	rows in tables/grants.tsv
+ca	$11.4 million	11409535	sum of usd, 7 rows in tables/grants.tsv, where kind is "campus groups"
+sc	$11.3 million	11301063	sum of usd, 5 rows in tables/grants.tsv, where kind is "scholarships and courses"
+su	$8.9 million	8927662	sum of usd, 11 rows in tables/grants.tsv, where kind is "summer programs"
+a	2016	2016	the first year of date in tables/grants.tsv
+b	2026	2026	the last year of date in tables/grants.tsv

@@ -1,0 +1,126 @@
+{
+ "folder": "figures/coefficient_giving_31_million_for_students",
+ "subject": "ai field",
+ "finding": "Coefficient Giving committed {all} to campus groups, scholarships and summer programs for students",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million"
+  },
+  "n": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0"
+  },
+  "ca": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million",
+   "where": {
+    "kind": "campus groups"
+   }
+  },
+  "sc": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million",
+   "where": {
+    "kind": "scholarships and courses"
+   }
+  },
+  "su": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million",
+   "where": {
+    "kind": "summer programs"
+   }
+  },
+  "a": {
+   "table": "grants",
+   "first": "date",
+   "show": "year"
+  },
+  "b": {
+   "table": "grants",
+   "last": "date",
+   "show": "year"
+  }
+ },
+ "holds": [
+  [
+   "all",
+   ">",
+   31000000
+  ]
+ ],
+ "card": {
+  "title": "Coefficient Giving's money for students",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in {n} grants, {a} to {b}"
+   }
+  ],
+  "bars": [
+   {
+    "name": "Campus groups",
+    "number": "ca"
+   },
+   {
+    "name": "Scholarships and courses",
+    "number": "sc"
+   },
+   {
+    "name": "Summer programs",
+    "number": "su"
+   }
+  ],
+  "foot": "Coefficient Giving's own list of grants, read Dec. 21, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over three bars for campus groups, scholarships and courses, and summer programs",
+  "text": [
+   "Coefficient Giving's own list has {n} grants to groups, scholarships and programs for students, {all:exact} together, from {a} to {b}.",
+   "Among them are the \"University Organizer Fellowship\", the \"Atlas Fellowship\" and the \"European Summer Program on Rationality\"."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "date",
+    "usd",
+    "grantee",
+    "title",
+    "kind"
+   ],
+   "heads": [
+    "Date",
+    "Sum",
+    "Grantee",
+    "Title on the list",
+    "Kind"
+   ],
+   "dollars": [
+    "usd"
+   ]
+  },
+  "tables": {
+   "grants": "all {n} grants, with the kind in the last column"
+  },
+  "not_shown": "what the students did afterwards.",
+  "limits": [
+   "Students apply by themselves, and many of the programs teach mathematics and probability. Not all of them are about AI.",
+   "The grants were chosen by title and grantee and sorted into three kinds by hand. Some programs do more than one of these things.",
+   "Grants to universities for research and for graduate students are not in it.",
+   "The sums are commitments on the charity's own list. They can run over several years."
+  ],
+  "sources": [
+   {
+    "what": "Coefficient Giving, the public list of grants, all years, read December 21, 2026",
+    "address": "https://coefficientgiving.org/grants/",
+    "sha256": "09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94"
+   }
+  ]
+ }
+}

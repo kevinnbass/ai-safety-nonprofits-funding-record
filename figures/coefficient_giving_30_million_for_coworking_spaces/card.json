@@ -1,0 +1,140 @@
+{
+ "bars": [
+  {
+   "box": [
+    130,
+    1864,
+    1918,
+    2094
+   ],
+   "color": "#c96442",
+   "name": "Harvard Square"
+  },
+  {
+   "box": [
+    130,
+    2339,
+    1656,
+    2569
+   ],
+   "color": "#141413",
+   "name": "All other places"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "Harvard Square",
+    "sum": "16519020",
+    "tone": "accent",
+    "value": "$16.5 million"
+   },
+   {
+    "name": "All other places",
+    "sum": "14100942",
+    "tone": "ink",
+    "value": "$14.1 million"
+   }
+  ],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 13 grants, 2022 to 2026",
+    "value": "$30.6 million"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "Coefficient Giving’s own list of grants, read Dec. 21, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "Coefficient Giving’s money for coworking spaces"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2634,
+    318
+   ],
+   "text": "Coefficient Giving’s money"
+  },
+  {
+   "box": [
+    130,
+    386,
+    2143,
+    578
+   ],
+   "text": "for coworking spaces"
+  },
+  {
+   "box": [
+    130,
+    808,
+    2861,
+    1196
+   ],
+   "text": "$30.6 million"
+  },
+  {
+   "box": [
+    130,
+    1273,
+    2536,
+    1414
+   ],
+   "text": "committed in 13 grants, 2022 to 2026"
+  },
+  {
+   "box": [
+    130,
+    1690,
+    1159,
+    1824
+   ],
+   "text": "Harvard Square"
+  },
+  {
+   "box": [
+    1959,
+    1910,
+    2870,
+    2049
+   ],
+   "text": "$16.5 million"
+  },
+  {
+   "box": [
+    130,
+    2166,
+    1143,
+    2299
+   ],
+   "text": "All other places"
+  },
+  {
+   "box": [
+    1697,
+    2385,
+    2608,
+    2524
+   ],
+   "text": "$14.1 million"
+  },
+  {
+   "box": [
+    130,
+    2784,
+    2404,
+    2873
+   ],
+   "text": "Coefficient Giving’s own list of grants, read Dec. 21, 2026."
+  }
+ ],
+ "size": 1.54
+}

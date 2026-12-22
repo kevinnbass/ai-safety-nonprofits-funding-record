@@ -1,0 +1,70 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 132 grants, 2016 to 2026",
+    "value": "$177.6 million"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "Coefficient Giving’s own list of grants, read Dec. 21, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "Coefficient Giving’s money for the welfare of chickens"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    372,
+    2437,
+    551
+   ],
+   "text": "Coefficient Giving’s money"
+  },
+  {
+   "box": [
+    130,
+    612,
+    2415,
+    752
+   ],
+   "text": "for the welfare of chickens"
+  },
+  {
+   "box": [
+    130,
+    1008,
+    2849,
+    1359
+   ],
+   "text": "$177.6 million"
+  },
+  {
+   "box": [
+    130,
+    1430,
+    2393,
+    1560
+   ],
+   "text": "committed in 132 grants, 2016 to 2026"
+  },
+  {
+   "box": [
+    130,
+    1788,
+    2404,
+    1877
+   ],
+   "text": "Coefficient Giving’s own list of grants, read Dec. 21, 2026."
+  }
+ ],
+ "size": 1.42
+}

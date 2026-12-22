@@ -1,0 +1,127 @@
+{
+ "folder": "figures/coefficient_giving_30_million_for_coworking_spaces",
+ "subject": "ai field",
+ "finding": "Coefficient Giving committed {all} to coworking spaces, {hs} of it at Harvard Square",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million",
+   "where": {
+    "counted": "yes"
+   }
+  },
+  "n": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "counted": "yes"
+   }
+  },
+  "hs": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million",
+   "where": {
+    "counted": "yes",
+    "harvard_square": "yes"
+   }
+  },
+  "ot": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million",
+   "where": {
+    "counted": "yes",
+    "harvard_square": "no"
+   }
+  },
+  "a": {
+   "table": "grants",
+   "first": "date",
+   "show": "year"
+  },
+  "b": {
+   "table": "grants",
+   "last": "date",
+   "show": "year"
+  }
+ },
+ "holds": [
+  [
+   "hs",
+   ">",
+   "ot"
+  ],
+  [
+   "all",
+   ">",
+   30000000
+  ]
+ ],
+ "card": {
+  "title": "Coefficient Giving's money for coworking spaces",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in {n} grants, {a} to {b}"
+   }
+  ],
+  "bars": [
+   {
+    "name": "Harvard Square",
+    "number": "hs"
+   },
+   {
+    "name": "All other places",
+    "number": "ot"
+   }
+  ],
+  "foot": "Coefficient Giving's own list of grants, read Dec. 21, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over two bars for Harvard Square and all other places",
+  "text": [
+   "Coefficient Giving's own list has {n} grants with \"coworking\" in the title, {all:exact} together, from {a} to {b}. {hs} of it is for the \"Harvard Square Coworking Space\".",
+   "The list has the Harvard Square grant of April 26, 2023 twice, with sums that differ by one dollar. It is counted once."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "date",
+    "usd",
+    "grantee",
+    "title",
+    "counted"
+   ],
+   "heads": [
+    "Date",
+    "Sum",
+    "Grantee",
+    "Title on the list",
+    "Counted"
+   ],
+   "dollars": [
+    "usd"
+   ]
+  },
+  "tables": {
+   "grants": "every grant with coworking in the title, the twin row marked"
+  },
+  "not_shown": "who sat there, or what the rent was.",
+  "limits": [
+   "People who work need a room, and the charity lists these grants openly.",
+   "Not all of the places are for work on AI. Some are for work on pandemics or for effective altruism in general.",
+   "Grants for offices without the word coworking are not in it, nor is the manor house near Oxford.",
+   "The sums are commitments on the charity's own list. They can run over several years."
+  ],
+  "sources": [
+   {
+    "what": "Coefficient Giving, the public list of grants, all years, read December 21, 2026",
+    "address": "https://coefficientgiving.org/grants/",
+    "sha256": "09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94"
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+what	shown	exact	rule
+all	$177.6 million	177628731	sum of usd, 132 rows in tables/grants.tsv
+n	132	132	rows in tables/grants.tsv
+a	2016	2016	the first year of date in tables/grants.tsv
+b	2026	2026	the last year of date in tables/grants.tsv

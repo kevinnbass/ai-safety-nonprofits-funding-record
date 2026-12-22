@@ -1,0 +1,87 @@
+{
+ "folder": "figures/coefficient_giving_177_million_for_chickens",
+ "subject": "ai field",
+ "finding": "Coefficient Giving, the charity behind much of AI safety, committed {all} to the welfare of chickens",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million"
+  },
+  "n": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0"
+  },
+  "a": {
+   "table": "grants",
+   "first": "date",
+   "show": "year"
+  },
+  "b": {
+   "table": "grants",
+   "last": "date",
+   "show": "year"
+  }
+ },
+ "holds": [
+  [
+   "all",
+   ">",
+   175000000
+  ]
+ ],
+ "card": {
+  "title": "Coefficient Giving's money for the welfare of chickens",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in {n} grants, {a} to {b}"
+   }
+  ],
+  "foot": "Coefficient Giving's own list of grants, read Dec. 21, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, committed to the welfare of chickens",
+  "text": [
+   "Coefficient Giving files {n} grants under \"Broiler Chicken Welfare\" or \"Cage-Free Reforms\" and not under fish, {all:exact} together, from {a} to {b}.",
+   "Broilers are chickens raised for meat. Cage-free reforms are for hens that lay eggs."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "date",
+    "usd",
+    "grantee",
+    "title"
+   ],
+   "heads": [
+    "Date",
+    "Sum",
+    "Grantee",
+    "Title on the list"
+   ],
+   "dollars": [
+    "usd"
+   ],
+   "first": 15
+  },
+  "tables": {
+   "grants": "all {n} grants. The table above shows the fifteen largest"
+  },
+  "not_shown": "that this money was taken from AI safety. The charity funds many things and says so.",
+  "limits": [
+   "This is private money, and the charity says openly that it does this.",
+   "Some of the groups work for other farm animals too. Their grants are counted whole where the list gives them a label for chickens.",
+   "Grants that also carry a label for fish are not counted here.",
+   "The sums are commitments on the charity's own list. They can run over several years."
+  ],
+  "sources": [
+   {
+    "what": "Coefficient Giving, the public list of grants, all years, read December 21, 2026",
+    "address": "https://coefficientgiving.org/grants/",
+    "sha256": "09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94"
+   }
+  ]
+ }
+}
