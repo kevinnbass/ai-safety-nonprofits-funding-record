@@ -1,0 +1,4 @@
+what	shown	exact	rule
+gift	$23 million	23212677	sum of usd, 1 row in tables/grants.tsv, where on_the_card is "yes"
+sale	£5.95 million	5950000	sum of amount, 1 row in tables/words.tsv, where words contains "unnamed buyer"
+others	45	45	rows in tables/grants.tsv

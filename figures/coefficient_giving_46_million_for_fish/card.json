@@ -1,0 +1,94 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 71 grants, 2017 to 2026",
+    "value": "$46 million"
+   }
+  ],
+  "cut": null,
+  "foot": "Coefficient Giving’s own list of grants, read Dec. 21, 2026.",
+  "line": "Three of the grants: “Developing a Method of Humane Slaughter for Fish”",
+  "stack": null,
+  "title": "Coefficient Giving’s money for the welfare of fish"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2733,
+    325
+   ],
+   "text": "Coefficient Giving’s money"
+  },
+  {
+   "box": [
+    130,
+    397,
+    2199,
+    554
+   ],
+   "text": "for the welfare of fish"
+  },
+  {
+   "box": [
+    130,
+    842,
+    2858,
+    1293
+   ],
+   "text": "$46 million"
+  },
+  {
+   "box": [
+    130,
+    1373,
+    2583,
+    1519
+   ],
+   "text": "committed in 71 grants, 2017 to 2026"
+  },
+  {
+   "box": [
+    130,
+    1807,
+    1551,
+    1955
+   ],
+   "text": "Three of the grants:"
+  },
+  {
+   "box": [
+    130,
+    2008,
+    1914,
+    2156
+   ],
+   "text": "“Developing a Method of"
+  },
+  {
+   "box": [
+    130,
+    2208,
+    2122,
+    2357
+   ],
+   "text": "Humane Slaughter for Fish”"
+  },
+  {
+   "box": [
+    130,
+    2613,
+    2404,
+    2702
+   ],
+   "text": "Coefficient Giving’s own list of grants, read Dec. 21, 2026."
+  }
+ ],
+ "size": 1.6
+}

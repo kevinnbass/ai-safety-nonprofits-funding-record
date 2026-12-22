@@ -1,0 +1,94 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 14 grants, 2017 to 2025",
+    "value": "$47 million"
+   }
+  ],
+  "cut": {
+   "caption": "The home page of 80,000 Hours, Dec. 22, 2026",
+   "marks": [
+    [
+     65,
+     71,
+     2837,
+     228
+    ],
+    [
+     508,
+     941,
+     1274,
+     1013
+    ]
+   ],
+   "words": "The world faces urgent risks from AI.” and “find your role right away"
+  },
+  "foot": "Coefficient Giving’s own list of grants, read Dec. 21, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "Coefficient Giving’s money for a career adviser called 80,000 Hours"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2530,
+    282
+   ],
+   "text": "Coefficient Giving’s money for a"
+  },
+  {
+   "box": [
+    130,
+    335,
+    2786,
+    482
+   ],
+   "text": "career adviser called 80,000 Hours"
+  },
+  {
+   "box": [
+    130,
+    663,
+    2853,
+    1114
+   ],
+   "text": "$47 million"
+  },
+  {
+   "box": [
+    130,
+    1176,
+    2037,
+    1290
+   ],
+   "text": "committed in 14 grants, 2017 to 2025"
+  },
+  {
+   "box": [
+    130,
+    1483,
+    1882,
+    1563
+   ],
+   "text": "The home page of 80,000 Hours, Dec. 22, 2026"
+  },
+  {
+   "box": [
+    130,
+    2786,
+    2404,
+    2875
+   ],
+   "text": "Coefficient Giving’s own list of grants, read Dec. 21, 2026."
+  }
+ ],
+ "size": 1.24
+}

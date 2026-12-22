@@ -1,0 +1,5 @@
+what	shown	exact	rule
+all	$47 million	47055325	sum of usd, 14 rows in tables/grants.tsv
+grants	14	14	rows in tables/grants.tsv
+from	2017	2017	the first year of award_date_utc in tables/grants.tsv
+to	2025	2025	the last year of award_date_utc in tables/grants.tsv

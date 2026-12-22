@@ -1,0 +1,113 @@
+{
+ "folder": "figures/coefficient_giving_23_million_for_a_manor_house",
+ "subject": "ai field",
+ "digits": [
+  "about $8 million",
+  "27 bedrooms",
+  "$7.8 and $8.2 million"
+ ],
+ "finding": "Coefficient Giving committed {gift} for a manor house near Oxford",
+ "numbers": {
+  "gift": {
+   "table": "grants",
+   "add": "usd",
+   "where": {
+    "on_the_card": "yes"
+   },
+   "show": "$ million"
+  },
+  "sale": {
+   "table": "words",
+   "add": "amount",
+   "where": {
+    "words": {
+     "has": "unnamed buyer"
+    }
+   },
+   "show": "£0.00 million"
+  },
+  "others": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0"
+  }
+ },
+ "card": {
+  "title": "Coefficient Giving's money for a manor house near Oxford",
+  "big": [
+   {
+    "name": "Committed in 2021 for an \"Event Venue\"",
+    "number": "gift"
+   },
+   {
+    "name": "Sold for",
+    "number": "sale",
+    "under": "about $8 million"
+   }
+  ],
+  "foot": "27 bedrooms. The grant was for buying, renovating and running the house. Coefficient Giving's own list of grants, read Dec. 21, 2026."
+ },
+ "page": {
+  "picture": "Two large numbers, {gift} committed in 2021 for an event venue, and {sale}, the price the house was sold for",
+  "text": [
+   "On December 23, 2021 Coefficient Giving, then called Open Philanthropy, committed {gift:exact} to the Effective Ventures Foundation. The title on its own list is \"Event Venue\".",
+   "The house is Wytham Abbey near Oxford, a \"27-bedroom, 18-bathroom Oxfordshire estate\". The funder's own page said that the grant was \"to support the purchase, renovation, and operation of Wytham Abbey\". The charity later \"sold the property to an unnamed buyer for a discounted price of £5.95m\"."
+  ],
+  "table": {
+   "heads": [
+    "What",
+    "Sum"
+   ],
+   "lines": [
+    [
+     "Committed on December 23, 2021 for buying, renovating and running the house",
+     "{gift:exact}"
+    ],
+    [
+     "Sold for",
+     "{sale:exact}"
+    ]
+   ]
+  },
+  "tables": {
+   "grants": "all {others} grants on the list to the same charity and its sister bodies, the venue marked in the last column",
+   "words": "the words quoted on this page and where they stand"
+  },
+  "not_shown": "a loss of the whole difference. The grant was for more than the house, and the money from the sale stays with the charity's work.",
+  "limits": [
+   "The grant was for buying, renovating and running the place. It is not the price of the house.",
+   "The price is about $8 million: at the Federal Reserve's daily rates from August 2025 to February 2026 it is between $7.8 and $8.2 million. The report does not give the day of the sale.",
+   "The list itself says only \"Event Venue\". That it is Wytham Abbey rests on the report that quotes the funder's own page: the same month, the same grantee, the same sum in pounds.",
+   "The charity said: \"There was no money from FTX or affiliated individuals or organisations\". Coefficient Giving later withdrew its support for the venue.",
+   "The house was a place for workshops. Nothing here says that it was for anybody's private use.",
+   "The sums are commitments on the charity's own list. They can run over several years."
+  ],
+  "sources": [
+   {
+    "what": "Coefficient Giving, the public list of grants, all years, read December 21, 2026",
+    "address": "https://coefficientgiving.org/grants/",
+    "sha256": "09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94"
+   },
+   {
+    "what": "Civil Society News, \"Historic manor house sold by crypto-backed charity for under £6m amid closure plans\", February 17, 2026",
+    "address": "https://www.civilsociety.co.uk/news/historic-manor-house-sold-by-crypto-backed-charity-for-under-6m-amid-closure-plans.html",
+    "sha256": "b7a7455f2e634964bb5ea0bf0d24256cfc3263d66543aeaea19765bc1e740399"
+   },
+   {
+    "what": "Civil Society News, \"£15m Oxford property purchase not funded by failed crypto platform, says charity\", February 22, 2023",
+    "address": "https://www.civilsociety.co.uk/news/15m-oxford-property-purchase-not-funded-by-failed-crypto-platform-says-charity.html",
+    "sha256": "bfdb4402137468f8505f11c70a25a5a4e17f94a9ce11b8bb2a2bacce71c86d5d"
+   },
+   {
+    "what": "The Guardian, \"Wytham Abbey's asking price slashed by 60% after failure to find buyer\", opening lines as carried by Inkl",
+    "address": "https://www.inkl.com/news/wytham-abbey-s-asking-price-slashed-by-60-after-failure-to-find-buyer",
+    "sha256": "f346e491f63d9999cd227577136956c04a6db1d1573f2575dffbbd14cd4cea6a"
+   },
+   {
+    "what": "Federal Reserve, dollars to one pound, daily, series DEXUSUK, August 2025 to February 2026",
+    "address": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSUK&cosd=2025-08-01&coed=2026-02-28",
+    "sha256": "90e05a23c153d8478eccbe89f59e88a00c6c4490c9ee5a3be5b03d233527a738"
+   }
+  ]
+ }
+}

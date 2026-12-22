@@ -1,0 +1,103 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 4 grants, 2024 to 2026",
+    "value": "$22 million"
+   }
+  ],
+  "cut": {
+   "caption": "The group is the Tarbell Center for AI Journalism. From its own page:",
+   "marks": [
+    [
+     1077,
+     26,
+     1405,
+     85
+    ],
+    [
+     25,
+     116,
+     287,
+     175
+    ]
+   ],
+   "words": "$115,000 to $135,000"
+  },
+  "foot": "Coefficient Giving’s own list of grants, read Dec. 21, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "Coefficient Giving’s money for a group that places AI reporters in newsrooms"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2733,
+    325
+   ],
+   "text": "Coefficient Giving’s money"
+  },
+  {
+   "box": [
+    130,
+    398,
+    2567,
+    595
+   ],
+   "text": "for a group that places AI"
+  },
+  {
+   "box": [
+    130,
+    667,
+    2447,
+    864
+   ],
+   "text": "reporters in newsrooms"
+  },
+  {
+   "box": [
+    130,
+    1059,
+    2858,
+    1510
+   ],
+   "text": "$22 million"
+  },
+  {
+   "box": [
+    130,
+    1590,
+    2587,
+    1736
+   ],
+   "text": "committed in 4 grants, 2024 to 2026"
+  },
+  {
+   "box": [
+    130,
+    1947,
+    2617,
+    2027
+   ],
+   "text": "The group is the Tarbell Center for AI Journalism. From its own page:"
+  },
+  {
+   "box": [
+    130,
+    2784,
+    2404,
+    2873
+   ],
+   "text": "Coefficient Giving’s own list of grants, read Dec. 21, 2026."
+  }
+ ],
+ "size": 1.6
+}

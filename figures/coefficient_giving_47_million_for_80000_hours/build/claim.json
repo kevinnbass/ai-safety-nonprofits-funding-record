@@ -1,0 +1,90 @@
+{
+ "folder": "figures/coefficient_giving_47_million_for_80000_hours",
+ "subject": "ai field",
+ "digits": [
+  "80,000 Hours"
+ ],
+ "finding": "Coefficient Giving committed {all} to 80,000 Hours, a career adviser for AI safety",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$ million"
+  },
+  "grants": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0"
+  },
+  "from": {
+   "table": "grants",
+   "first": "award_date_utc",
+   "show": "year"
+  },
+  "to": {
+   "table": "grants",
+   "last": "award_date_utc",
+   "show": "year"
+  }
+ },
+ "card": {
+  "title": "Coefficient Giving's money for a career adviser called 80,000 Hours",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in {grants} grants, {from} to {to}"
+   }
+  ],
+  "cut": "The home page of 80,000 Hours, Dec. 22, 2026",
+  "foot": "Coefficient Giving's own list of grants, read Dec. 21, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over a cut from the home page of 80,000 Hours with two lines marked",
+  "text": [
+   "Coefficient Giving's own list has {grants} grants to 80,000 Hours, {all:exact} together, from {from} to {to}.",
+   "The home page of 80,000 Hours opens with \"The world faces urgent risks from AI. What can you do about it?\" and offers to help a reader \"Skill up, or find your role right away\"."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "award_date_utc",
+    "usd",
+    "title"
+   ],
+   "heads": [
+    "Date",
+    "Sum",
+    "Title on the list"
+   ],
+   "dollars": [
+    "usd"
+   ]
+  },
+  "tables": {
+   "grants": "all {grants} grants to 80,000 Hours under its own name"
+  },
+  "not_shown": "where the people it advised went to work.",
+  "limits": [
+   "80,000 Hours is open about who funds it, its advice is free, and it says that it advises on other problems too.",
+   "Earlier money went through the Centre for Effective Altruism and is not counted, so this is a low number.",
+   "The sums are commitments on the charity's own list. They can run over several years."
+  ],
+  "sources": [
+   {
+    "what": "Coefficient Giving, the public list of grants, all years, read December 21, 2026",
+    "address": "https://coefficientgiving.org/grants/",
+    "sha256": "09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94"
+   },
+   {
+    "what": "80,000 Hours, home page, seen December 22, 2026, Central time",
+    "address": "https://80000hours.org/",
+    "sha256": "349f8a7f933e2e324dcc3a4931b037aed0d70b12ccc83e06a64bf62df0e69064"
+   },
+   {
+    "what": "80,000 Hours, About",
+    "address": "https://80000hours.org/about/",
+    "sha256": "cae56a6a37914ff33fa2289512e4532719f14c79e9bd16babe0cc5c83f0d7d08"
+   }
+  ]
+ }
+}

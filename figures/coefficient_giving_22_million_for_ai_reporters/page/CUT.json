@@ -1,0 +1,30 @@
+{
+ "sha256": "e08aec6cd4b025c466ee7d3ff0d5ec991506b39d7bd47d6a4d4a27ce8403c030",
+ "document": "Tarbell Center for AI Journalism, the page on its fellowship",
+ "box": [
+  51,
+  5937,
+  1533,
+  6228
+ ],
+ "words": "Salaries for senior fellows range from $115,000 to $135,000, depending on the cost of living in the city where the fellowship placement is located. Senior",
+ "marked_words": "$115,000 to $135,000",
+ "marks": [
+  [
+   1077,
+   26,
+   1405,
+   85
+  ],
+  [
+   25,
+   116,
+   287,
+   175
+  ]
+ ],
+ "address": "https://www.tarbellcenter.org/fellowship",
+ "page_sha256": "9b02b977bd3dd530988bb3f3c52910448a1d8ea8ea3915ca1835b00836587b05",
+ "seen": "2026-12-22T06:10:25Z",
+ "how": "Whole lines, as an ordinary browser 430 points wide showed the page on December 22, 2026, nothing set anew."
+}

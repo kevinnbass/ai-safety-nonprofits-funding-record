@@ -1,0 +1,119 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "Committed in 2021 for an “Event Venue”",
+    "tone": "accent",
+    "under": "",
+    "value": "$23 million"
+   },
+   {
+    "name": "Sold for",
+    "tone": "ink",
+    "under": "about $8 million",
+    "value": "£5.95 million"
+   }
+  ],
+  "cut": null,
+  "foot": "27 bedrooms. The grant was for buying, renovating and running the house. Coefficient Giving’s own list of grants, read Dec. 21, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "Coefficient Giving’s money for a manor house near Oxford"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2834,
+    311
+   ],
+   "text": "Coefficient Giving’s money for"
+  },
+  {
+   "box": [
+    130,
+    375,
+    2569,
+    522
+   ],
+   "text": "a manor house near Oxford"
+  },
+  {
+   "box": [
+    130,
+    747,
+    1517,
+    868
+   ],
+   "text": "Committed in 2021"
+  },
+  {
+   "box": [
+    130,
+    953,
+    1652,
+    1073
+   ],
+   "text": "for an “Event Venue”"
+  },
+  {
+   "box": [
+    130,
+    1132,
+    2478,
+    1520
+   ],
+   "text": "$23 million"
+  },
+  {
+   "box": [
+    130,
+    1775,
+    707,
+    1896
+   ],
+   "text": "Sold for"
+  },
+  {
+   "box": [
+    130,
+    1955,
+    2861,
+    2280
+   ],
+   "text": "£5.95 million"
+  },
+  {
+   "box": [
+    130,
+    2339,
+    991,
+    2457
+   ],
+   "text": "about $8 million"
+  },
+  {
+   "box": [
+    130,
+    2667,
+    2805,
+    2756
+   ],
+   "text": "27 bedrooms. The grant was for buying, renovating and running the"
+  },
+  {
+   "box": [
+    130,
+    2785,
+    2691,
+    2874
+   ],
+   "text": "house. Coefficient Giving’s own list of grants, read Dec. 21, 2026."
+  }
+ ],
+ "size": 1.48
+}

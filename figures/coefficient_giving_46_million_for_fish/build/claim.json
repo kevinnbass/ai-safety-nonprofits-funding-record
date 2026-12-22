@@ -1,0 +1,106 @@
+{
+ "folder": "figures/coefficient_giving_46_million_for_fish",
+ "subject": "ai field",
+ "finding": "Coefficient Giving, the charity behind much of AI safety, also committed {all} to the welfare of fish",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$ million",
+   "down": true
+  },
+  "grants": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0"
+  },
+  "slaughter": {
+   "table": "grants",
+   "add": "usd",
+   "where": {
+    "title": "Developing a Method of Humane Slaughter for Fish"
+   },
+   "show": "$0.0 million"
+  },
+  "slaughter_grants": {
+   "table": "grants",
+   "count": "rows",
+   "where": {
+    "title": "Developing a Method of Humane Slaughter for Fish"
+   },
+   "show": "0"
+  },
+  "from": {
+   "table": "grants",
+   "first": "award_date_utc",
+   "show": "year"
+  },
+  "to": {
+   "table": "grants",
+   "last": "award_date_utc",
+   "show": "year"
+  }
+ },
+ "holds": [
+  [
+   "slaughter_grants",
+   "=",
+   3
+  ]
+ ],
+ "card": {
+  "title": "Coefficient Giving's money for the welfare of fish",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in {grants} grants, {from} to {to}"
+   }
+  ],
+  "line": "Three of the grants: \"Developing a Method of Humane Slaughter for Fish\"",
+  "foot": "Coefficient Giving's own list of grants, read Dec. 21, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, committed to the welfare of fish, and the title of three of the grants",
+  "text": [
+   "Coefficient Giving files {grants} grants under \"Farm Animal Welfare; Fish Welfare\", {all:exact} together, from {from} to {to}.",
+   "Three of them, {slaughter:exact} together, have the title \"Developing a Method of Humane Slaughter for Fish\". They are of May and July 2026."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "award_date_utc",
+    "usd",
+    "grantee",
+    "title"
+   ],
+   "heads": [
+    "Date",
+    "Sum",
+    "Grantee",
+    "Title on the list"
+   ],
+   "dollars": [
+    "usd"
+   ],
+   "sort": "usd",
+   "top": 15
+  },
+  "tables": {
+   "grants": "all {grants} grants that the list files under fish welfare. The table above shows the fifteen largest"
+  },
+  "not_shown": "that this money was taken from AI safety. The charity funds many things and says so.",
+  "limits": [
+   "This is private money, it is legal, and the charity says openly that it does this.",
+   "Counted are the grants that the list files under fish welfare and no other animal. With grants that also carry a label for chickens or cages the sum is larger.",
+   "A few of the grants are for shrimp and other water animals.",
+   "The sums are commitments on the charity's own list. They can run over several years."
+  ],
+  "sources": [
+   {
+    "what": "Coefficient Giving, the public list of grants, all years, read December 21, 2026",
+    "address": "https://coefficientgiving.org/grants/",
+    "sha256": "09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94"
+   }
+  ]
+ }
+}

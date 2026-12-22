@@ -1,0 +1,7 @@
+what	shown	exact	rule
+all	$46 million	46507761	sum of usd, 71 rows in tables/grants.tsv
+grants	71	71	rows in tables/grants.tsv
+slaughter	$1.9 million	1933502	sum of usd, 3 rows in tables/grants.tsv, where title is "Developing a Method of Humane Slaughter for Fish"
+slaughter_grants	3	3	rows in tables/grants.tsv, where title is "Developing a Method of Humane Slaughter for Fish"
+from	2017	2017	the first year of award_date_utc in tables/grants.tsv
+to	2026	2026	the last year of award_date_utc in tables/grants.tsv

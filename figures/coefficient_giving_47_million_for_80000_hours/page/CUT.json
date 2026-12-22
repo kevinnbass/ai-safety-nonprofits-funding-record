@@ -1,0 +1,30 @@
+{
+ "sha256": "a27188bc38c3e847d54fe8f0c4f1c38d73f97e4ddbe54d4f2ffe0113cc21682f",
+ "document": "80,000 Hours, home page",
+ "box": [
+  43,
+  420,
+  2945,
+  1496
+ ],
+ "words": "The world faces urgent risks from AI. What can you do about it? We exist to answer this question. Our research, podcast, and advisors will help you: Understand AI and the key risks Figure out where you fit in Skill up, or find your role right away",
+ "marked_words": "The world faces urgent risks from AI. ... find your role right away",
+ "marks": [
+  [
+   65,
+   71,
+   2837,
+   228
+  ],
+  [
+   508,
+   941,
+   1274,
+   1013
+  ]
+ ],
+ "address": "https://80000hours.org/",
+ "page_sha256": "349f8a7f933e2e324dcc3a4931b037aed0d70b12ccc83e06a64bf62df0e69064",
+ "seen": "2026-12-22T06:07:14Z",
+ "how": "Whole lines, as an ordinary browser 760 points wide showed the page on December 22, 2026, nothing set anew."
+}

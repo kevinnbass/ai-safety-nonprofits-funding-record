@@ -1,0 +1,118 @@
+{
+ "folder": "figures/coefficient_giving_22_million_for_ai_reporters",
+ "subject": "ai field",
+ "finding": "Coefficient Giving committed {all} to a group that places AI reporters in newsrooms",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "where": {
+    "counted": "yes"
+   },
+   "show": "$ million"
+  },
+  "grants": {
+   "table": "grants",
+   "count": "rows",
+   "where": {
+    "counted": "yes"
+   },
+   "show": "0"
+  },
+  "largest": {
+   "table": "grants",
+   "largest": "usd",
+   "where": {
+    "counted": "yes"
+   },
+   "show": "$0.0 million"
+  },
+  "from": {
+   "table": "grants",
+   "first": "award_date_utc",
+   "where": {
+    "counted": "yes"
+   },
+   "show": "year"
+  },
+  "to": {
+   "table": "grants",
+   "last": "award_date_utc",
+   "where": {
+    "counted": "yes"
+   },
+   "show": "year"
+  }
+ },
+ "card": {
+  "title": "Coefficient Giving's money for a group that places AI reporters in newsrooms",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in {grants} grants, {from} to {to}"
+   }
+  ],
+  "cut": "The group is the Tarbell Center for AI Journalism. From its own page:",
+  "foot": "Coefficient Giving's own list of grants, read Dec. 21, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over a cut from the Tarbell Center's own page on what its senior fellows earn",
+  "text": [
+   "Coefficient Giving committed {all:exact} in {grants} grants to the Tarbell Center for AI Journalism, from {from} to {to}. The largest is {largest}, of February 2026.",
+   "Tarbell's own page says: \"Fellows are placed as reporters at a newsroom covering artificial intelligence for nine months.\" Their salaries come from Tarbell, for senior fellows \"from $115,000 to $135,000\". And it says: \"Host newsrooms in the past have included CBS News, The Bureau of Investigative Journalism, MIT Technology Review, TIME, and many other leading outlets.\""
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "award_date_utc",
+    "usd",
+    "grantee",
+    "title",
+    "counted"
+   ],
+   "heads": [
+    "Date",
+    "Sum",
+    "Grantee",
+    "Title on the list",
+    "In the number"
+   ],
+   "dollars": [
+    "usd"
+   ]
+  },
+  "tables": {
+   "grants": "the {grants} grants, and one of 2023 to the group that first ran the fellowship, which is not counted",
+   "words": "the words quoted from Tarbell's page"
+  },
+  "not_shown": "that a donor told a reporter what to write. Tarbell says that its donors have no control over that.",
+  "limits": [
+   "Tarbell names its donors on its own page and says that they have no control over what its fellows write.",
+   "The number is for the whole group, which also gives grants to reporters. It is not for salaries alone.",
+   "The highest salary is for senior fellows. The others have less.",
+   "The sums are commitments on the charity's own list. They can run over several years."
+  ],
+  "sources": [
+   {
+    "what": "Coefficient Giving, the public list of grants, all years, read December 21, 2026",
+    "address": "https://coefficientgiving.org/grants/",
+    "sha256": "09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94"
+   },
+   {
+    "what": "Tarbell Center for AI Journalism, Fellowship, read November 24, 2026",
+    "address": "https://www.tarbellcenter.org/fellowship",
+    "sha256": "47f014ffb4cd26b254bb68347101ee4d0f14f74188f4305bf7cb30eb65678b96"
+   },
+   {
+    "what": "Tarbell Center for AI Journalism, About, read November 24, 2026",
+    "address": "https://www.tarbellcenter.org/about",
+    "sha256": "5f84c6d6f5feeeac7491c707a3e41e6f358cc33e2b4c0f4ad107083e4aef3dd7"
+   },
+   {
+    "what": "The same page on the fellowship, seen December 22, 2026, Central time, for the cut on the card",
+    "address": "https://www.tarbellcenter.org/fellowship",
+    "sha256": "9b02b977bd3dd530988bb3f3c52910448a1d8ea8ea3915ca1835b00836587b05"
+   }
+  ]
+ }
+}

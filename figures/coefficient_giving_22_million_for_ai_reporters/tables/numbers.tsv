@@ -1,0 +1,6 @@
+what	shown	exact	rule
+all	$22 million	22101930	sum of usd, 4 rows in tables/grants.tsv, where counted is "yes"
+grants	4	4	rows in tables/grants.tsv, where counted is "yes"
+largest	$16.8 million	16810000	largest of usd, 4 rows in tables/grants.tsv, where counted is "yes"
+from	2024	2024	the first year of award_date_utc in tables/grants.tsv, where counted is "yes"
+to	2026	2026	the last year of award_date_utc in tables/grants.tsv, where counted is "yes"
