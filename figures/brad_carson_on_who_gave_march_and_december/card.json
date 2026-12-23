@@ -1,0 +1,287 @@
+{
+ "card": {
+  "answers": [
+   {
+    "head": "March 19, 2026, minute 6:55",
+    "lines": [
+     "that super PAC network, of which",
+     "Anthropic is a contributor,",
+     "I actually run that as well"
+    ],
+    "mark": "Anthropic is a contributor"
+   },
+   {
+    "head": "December 7, 2026, minute 54:43",
+    "lines": [
+     "We did run a big super PAC where",
+     "some people from industry contributed."
+    ],
+    "mark": "some people from industry"
+   }
+  ],
+  "beneath": [
+   "Anthropic announced $20 million for Public First Action on",
+   "Feb. 12, 2026, and another $20 million on July 21."
+  ],
+  "foot": [
+   "Anthropic says its gifts went to the nonprofit and cannot be used for elections.",
+   "The super PACs’ reports have no gift of the company.",
+   "No page says whose money is in the $24.3 million.",
+   "In March Chuck Todd had named Anthropic first."
+  ],
+  "high": 3360,
+  "kind": "answers",
+  "over": "Where the three super PACs got their money, through Nov. 23, 2026",
+  "parts": [
+   {
+    "number": "$24.3 million",
+    "said": [
+     "from Public First Action, the nonprofit he runs"
+    ]
+   },
+   {
+    "number": "$4.4 million",
+    "said": [
+     "from 16 people"
+    ]
+   }
+  ],
+  "share": 0.8466329209711209,
+  "size": 128,
+  "title": [
+   "March: “Anthropic is a contributor”.",
+   "December: “some people from industry”."
+  ],
+  "under": "Brad Carson, on the same show, on who gave to the super PACs"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2382,
+    257
+   ],
+   "text": "March: “Anthropic is a contributor”."
+  },
+  {
+   "box": [
+    130,
+    291,
+    2736,
+    423
+   ],
+   "text": "December: “some people from industry”."
+  },
+  {
+   "box": [
+    130,
+    471,
+    2851,
+    565
+   ],
+   "text": "Brad Carson, on the same show, on who gave to the super PACs"
+  },
+  {
+   "box": [
+    130,
+    3177,
+    1642,
+    3245
+   ],
+   "text": "In March Chuck Todd had named Anthropic first."
+  },
+  {
+   "box": [
+    130,
+    3076,
+    1701,
+    3151
+   ],
+   "text": "No page says whose money is in the $24.3 million."
+  },
+  {
+   "box": [
+    130,
+    2982,
+    1784,
+    3050
+   ],
+   "text": "The super PACs’ reports have no gift of the company."
+  },
+  {
+   "box": [
+    130,
+    2889,
+    2551,
+    2956
+   ],
+   "text": "Anthropic says its gifts went to the nonprofit and cannot be used for elections."
+  },
+  {
+   "box": [
+    130,
+    658,
+    1217,
+    733
+   ],
+   "text": "March 19, 2026, minute 6:55"
+  },
+  {
+   "box": [
+    130,
+    777,
+    2255,
+    901
+   ],
+   "text": "“that super PAC network, of which"
+  },
+  {
+   "box": [
+    130,
+    943,
+    1768,
+    1067
+   ],
+   "text": "Anthropic is a contributor,"
+  },
+  {
+   "box": [
+    130,
+    1108,
+    1730,
+    1233
+   ],
+   "text": "I actually run that as well”"
+  },
+  {
+   "box": [
+    130,
+    1344,
+    1385,
+    1419
+   ],
+   "text": "December 7, 2026, minute 54:43"
+  },
+  {
+   "box": [
+    130,
+    1462,
+    2261,
+    1588
+   ],
+   "text": "“We did run a big super PAC where"
+  },
+  {
+   "box": [
+    130,
+    1628,
+    2619,
+    1753
+   ],
+   "text": "some people from industry contributed.”"
+  },
+  {
+   "box": [
+    130,
+    1914,
+    2735,
+    1994
+   ],
+   "text": "Where the three super PACs got their money, through Nov. 23, 2026"
+  },
+  {
+   "box": [
+    126,
+    2014,
+    1270,
+    2176
+   ],
+   "text": "$24.3 million"
+  },
+  {
+   "box": [
+    2215,
+    2065,
+    2870,
+    2170
+   ],
+   "text": "$4.4 million"
+  },
+  {
+   "box": [
+    130,
+    2415,
+    1720,
+    2485
+   ],
+   "text": "from Public First Action, the nonprofit he runs"
+  },
+  {
+   "box": [
+    130,
+    2495,
+    1895,
+    2568
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on"
+  },
+  {
+   "box": [
+    130,
+    2579,
+    1623,
+    2652
+   ],
+   "text": "Feb. 12, 2026, and another $20 million on July 21."
+  },
+  {
+   "box": [
+    2354,
+    2415,
+    2870,
+    2485
+   ],
+   "text": "from 16 people"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    122,
+    930,
+    1751,
+    1074
+   ],
+   "name": "under the words"
+  },
+  {
+   "box": [
+    122,
+    1616,
+    1790,
+    1760
+   ],
+   "name": "under the words"
+  },
+  {
+   "box": [
+    130,
+    2208,
+    2445,
+    2378
+   ],
+   "name": "the part"
+  },
+  {
+   "box": [
+    2455,
+    2208,
+    2870,
+    2378
+   ],
+   "name": "the rest"
+  }
+ ],
+ "size": 1
+}
