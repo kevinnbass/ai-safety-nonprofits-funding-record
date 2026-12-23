@@ -1,0 +1,49 @@
+{
+ "sha256": "79886d77039f04f143a3d0de9c9a94853d34cb1075cc8d66ef6ce667c0125016",
+ "document": "Institute for Progress, its page on Caleb Watney",
+ "box": [
+  25,
+  80,
+  4265,
+  385
+ ],
+ "words": "Caleb Watney is the Managing Director of Public Policy at Coefficient Giving and a board member of the Institute for Progress.",
+ "marked_words": "board member",
+ "marks": [
+  [
+   44,
+   187,
+   826,
+   302
+  ]
+ ],
+ "rows": [
+  [
+   45,
+   0,
+   2168,
+   121
+  ],
+  [
+   2177,
+   0,
+   4240,
+   121
+  ],
+  [
+   50,
+   185,
+   2257,
+   305
+  ]
+ ],
+ "row_words": [
+  "Caleb Watney is the Managing Director of",
+  "Public Policy at Coefficient Giving and a",
+  "board member of the Institute for Progress."
+ ],
+ "address": "https://ifp.org/author/caleb-watney/",
+ "page_sha256": "f4c35b491a8d85b84177b8126c5f4faf5a5abd404718cd338837ec89850a3e0b",
+ "seen": "2026-12-23T09:52:20Z",
+ "how": "The saved page in its own type, the browser's window 632 dots wide. Nothing set anew."
+}

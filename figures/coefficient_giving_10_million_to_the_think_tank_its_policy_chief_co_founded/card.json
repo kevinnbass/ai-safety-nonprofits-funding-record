@@ -1,0 +1,394 @@
+{
+ "card": {
+  "copies": [
+   {
+    "day": "2026-06-09",
+    "label": [
+     "saved on September 11"
+    ],
+    "said": "$1 million",
+    "usd": "1000000",
+    "when": "June 9"
+   },
+   {
+    "day": "2026-07-13",
+    "label": [
+     "saved on November 25",
+     "and again on December 23"
+    ],
+    "said": "$10.5 million",
+    "usd": "10500000",
+    "when": "July 13"
+   }
+  ],
+  "days": 34,
+  "foot": [
+   "2,907 grants stand in the lists of September and December. 41 have another sum, only this",
+   "one has another date. The rule allows board seats “under certain conditions”, and Watney said",
+   "openly that the seat stays. Who decided on the grant isn’t public."
+  ],
+  "foot_size": 64,
+  "high": 3740,
+  "kind": "moved",
+  "news": {
+   "at": 30,
+   "lines": [
+    "July 9: the charity announces Watney",
+    "as managing director of public policy"
+   ]
+  },
+  "over": "The same line of the charity’s grant list, saved on three days:",
+  "papers": [
+   {
+    "cut": "",
+    "label": "The charity’s rule on boards:",
+    "lines": [
+     "“we generally discourage board service,",
+     "especially on the boards of grantees",
+     "or potential grantees.”"
+    ],
+    "says": "“we generally discourage board service, especially on the boards of grantees or potential grantees.”"
+   },
+   {
+    "cut": "CUT_bio",
+    "label": "The think tank’s own page, December 23:",
+    "marks": [
+     [
+      44,
+      187,
+      826,
+      302
+     ]
+    ],
+    "rows": [
+     [
+      45,
+      0,
+      2168,
+      121
+     ],
+     [
+      2177,
+      0,
+      4240,
+      121
+     ],
+     [
+      50,
+      185,
+      2257,
+      305
+     ]
+    ],
+    "says": "Caleb Watney is the Managing Director of Public Policy at Coefficient Giving and a board member of the Institute for Progress."
+   }
+  ],
+  "title": [
+   "A charity’s new policy chief,",
+   "and $10.5 million for his think tank"
+  ],
+  "title_size": 170,
+  "under": "",
+  "who": [
+   "Coefficient Giving and Caleb Watney, who co-founded the",
+   "Institute for Progress and is still on its board"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2301,
+    285
+   ],
+   "text": "A charity’s new policy chief,"
+  },
+  {
+   "box": [
+    130,
+    319,
+    2788,
+    481
+   ],
+   "text": "and $10.5 million for his think tank"
+  },
+  {
+   "box": [
+    130,
+    3565,
+    1916,
+    3625
+   ],
+   "text": "openly that the seat stays. Who decided on the grant isn’t public."
+  },
+  {
+   "box": [
+    130,
+    3479,
+    2719,
+    3539
+   ],
+   "text": "one has another date. The rule allows board seats “under certain conditions”, and Watney said"
+  },
+  {
+   "box": [
+    130,
+    3392,
+    2624,
+    3453
+   ],
+   "text": "2,907 grants stand in the lists of September and December. 41 have another sum, only this"
+  },
+  {
+   "box": [
+    130,
+    545,
+    2249,
+    625
+   ],
+   "text": "Coefficient Giving and Caleb Watney, who co-founded the"
+  },
+  {
+   "box": [
+    130,
+    649,
+    1710,
+    728
+   ],
+   "text": "Institute for Progress and is still on its board"
+  },
+  {
+   "box": [
+    130,
+    798,
+    2670,
+    887
+   ],
+   "text": "The same line of the charity’s grant list, saved on three days:"
+  },
+  {
+   "box": [
+    130,
+    1667,
+    846,
+    1735
+   ],
+   "text": "saved on September 11"
+  },
+  {
+   "box": [
+    130,
+    1426,
+    1167,
+    1620
+   ],
+   "text": "$1 million"
+  },
+  {
+   "box": [
+    1244,
+    956,
+    2870,
+    1187
+   ],
+   "text": "$10.5 million"
+  },
+  {
+   "box": [
+    1949,
+    1226,
+    2674,
+    1280
+   ],
+   "text": "saved on November 25"
+  },
+  {
+   "box": [
+    1825,
+    1314,
+    2674,
+    1382
+   ],
+   "text": "and again on December 23"
+  },
+  {
+   "box": [
+    130,
+    1867,
+    294,
+    1916
+   ],
+   "text": "dated"
+  },
+  {
+   "box": [
+    130,
+    1943,
+    393,
+    2006
+   ],
+   "text": "June 9"
+  },
+  {
+   "box": [
+    2706,
+    1867,
+    2870,
+    1916
+   ],
+   "text": "dated"
+  },
+  {
+   "box": [
+    2603,
+    1943,
+    2870,
+    2022
+   ],
+   "text": "July 13"
+  },
+  {
+   "box": [
+    2508,
+    1735,
+    2700,
+    1797
+   ],
+   "text": "4 days"
+  },
+  {
+   "box": [
+    1206,
+    1869,
+    2454,
+    1936
+   ],
+   "text": "July 9: the charity announces Watney"
+  },
+  {
+   "box": [
+    1311,
+    1957,
+    2454,
+    2024
+   ],
+   "text": "as managing director of public policy"
+  },
+  {
+   "box": [
+    130,
+    2117,
+    1146,
+    2191
+   ],
+   "text": "The charity’s rule on boards:"
+  },
+  {
+   "box": [
+    130,
+    2215,
+    2460,
+    2337
+   ],
+   "text": "“we generally discourage board service,"
+  },
+  {
+   "box": [
+    130,
+    2359,
+    2237,
+    2481
+   ],
+   "text": "especially on the boards of grantees"
+  },
+  {
+   "box": [
+    130,
+    2503,
+    1442,
+    2625
+   ],
+   "text": "or potential grantees.”"
+  },
+  {
+   "box": [
+    130,
+    2711,
+    1605,
+    2785
+   ],
+   "text": "The think tank’s own page, December 23:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1760,
+    282,
+    1817
+   ],
+   "name": "June 9",
+   "usd": "1000000"
+  },
+  {
+   "box": [
+    2718,
+    1217,
+    2870,
+    1817
+   ],
+   "name": "July 13",
+   "usd": "10500000"
+  },
+  {
+   "box": [
+    206,
+    1817,
+    2794,
+    1823
+   ],
+   "count": 34,
+   "name": "the days"
+  },
+  {
+   "at": 30,
+   "box": [
+    2485,
+    1823,
+    2496,
+    2028
+   ],
+   "name": "the mark"
+  },
+  {
+   "box": [
+    130,
+    2809,
+    2260,
+    2951
+   ],
+   "name": "line 1 of CUT_bio"
+  },
+  {
+   "box": [
+    130,
+    2961,
+    2202,
+    3103
+   ],
+   "name": "line 2 of CUT_bio"
+  },
+  {
+   "box": [
+    130,
+    3113,
+    2342,
+    3254
+   ],
+   "name": "line 3 of CUT_bio"
+  }
+ ],
+ "size": 1
+}

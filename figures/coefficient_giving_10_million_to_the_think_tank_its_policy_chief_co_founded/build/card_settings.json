@@ -1,0 +1,71 @@
+{
+ "card": {
+  "title": [
+   "A charity's new policy chief,",
+   "and $10.5 million for his think tank"
+  ],
+  "under": "",
+  "foot_size": 64,
+  "foot": [
+   "2,907 grants stand in the lists of September and December. 41 have another sum, only this",
+   "one has another date. The rule allows board seats \"under certain conditions\", and Watney said",
+   "openly that the seat stays. Who decided on the grant isn't public."
+  ]
+ },
+ "picture": {
+  "kind": "moved",
+  "table": "what_changed",
+  "tables": [
+   "what_changed",
+   "quotations"
+  ],
+  "high": 3740,
+  "title_size": 170,
+  "record": "39794",
+  "who": [
+   "Coefficient Giving and Caleb Watney, who co-founded the",
+   "Institute for Progress and is still on its board"
+  ],
+  "over": "The same line of the charity's grant list, saved on three days:",
+  "copies": [
+   {
+    "copy": "sept_11",
+    "label": [
+     "saved on September 11"
+    ]
+   },
+   {
+    "copy": "nov_25",
+    "label": [
+     "saved on November 25",
+     "and again on December 23"
+    ]
+   }
+  ],
+  "news": {
+   "day": "2026-07-09",
+   "row": "Q01",
+   "title": "managing director of public policy",
+   "lines": [
+    "July 9: the charity announces Watney",
+    "as managing director of public policy"
+   ]
+  },
+  "papers": [
+   {
+    "row": "Q05",
+    "label": "The charity's rule on boards:",
+    "lines": [
+     "\"we generally discourage board service,",
+     "especially on the boards of grantees",
+     "or potential grantees.\""
+    ]
+   },
+   {
+    "cut": "CUT_bio",
+    "row": "Q11",
+    "label": "The think tank's own page, December 23:"
+   }
+  ]
+ }
+}
