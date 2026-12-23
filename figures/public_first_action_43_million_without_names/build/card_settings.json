@@ -1,0 +1,69 @@
+{
+ "card": {
+  "title": [
+   "They want transparency from AI companies.",
+   "They won't say who gave them $43 million."
+  ],
+  "under": "Public First Action, the political group that Anthropic funds",
+  "foot_size": 72,
+  "foot": [
+   "The numbers on the right are the group's own, Bloomberg, September 24, 2026.",
+   "Only 16 people had to be named, for $4.4 million straight to its super PACs.",
+   "Keeping the others back is legal, and a group on the other side does it, too."
+  ]
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "summary"
+  ],
+  "words": "words",
+  "high": 3720,
+  "row_of": {
+   "CUT_ISSUE": [
+    "quotations",
+    "Q01"
+   ]
+  },
+  "blocks": [
+   {
+    "label": "What it asks of AI companies, on its own website",
+    "size": 88,
+    "scale": 0.79,
+    "cuts": [
+     "CUT_ISSUE"
+    ]
+   }
+  ],
+  "unnamed": {
+   "head": "What it says about its own donors",
+   "table": "summary",
+   "by": "what",
+   "value": "value",
+   "one": "of that Anthropic, in dollars",
+   "many": "the rest, from 1,000 people by Brad Carson, in dollars",
+   "all": "raised by the network, by the group, September 2026, in dollars",
+   "names": [
+    "Anthropic",
+    "1,000 people it won't name"
+   ],
+   "across": 50,
+   "down": 20,
+   "size": 70,
+   "said": [
+    [
+     "Anthropic announced $20 million for",
+     "Public First Action on Feb. 12, 2026,",
+     "and another $20 million on July 21."
+    ],
+    [
+     "In August its spokesman “declined",
+     "to disclose the other donors”,",
+     "as Reuters put it."
+    ]
+   ]
+  }
+ }
+}

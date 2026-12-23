@@ -1,0 +1,290 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_ISSUE",
+      "ground": null,
+      "marks": [
+       [
+        0,
+        205,
+        2187,
+        411
+       ],
+       [
+        1005,
+        937,
+        2144,
+        1143
+       ]
+      ],
+      "pieces": [
+       [
+        0,
+        0,
+        3264,
+        1160
+       ]
+      ],
+      "says": "To identify and mitigate emerging risks, we need transparency from AI companies, and companies developing advanced AI should be required to inform policymakers and other authorities of what they are doing, before they do it.",
+      "source": "",
+      "who": ""
+     }
+    ],
+    "gifts": [],
+    "label": "What it asks of AI companies, on its own website",
+    "own": {},
+    "scale": 0.79,
+    "size": 88,
+    "then": [],
+    "total": "",
+    "under": ""
+   }
+  ],
+  "foot": [
+   "The numbers on the right are the group’s own, Bloomberg, September 24, 2026.",
+   "Only 16 people had to be named, for $4.4 million straight to its super PACs.",
+   "Keeping the others back is legal, and a group on the other side does it, too."
+  ],
+  "foot_size": 72,
+  "high": 3720,
+  "kind": "papers",
+  "title": [
+   "They want transparency from AI companies.",
+   "They won’t say who gave them $43 million."
+  ],
+  "under": "Public First Action, the political group that Anthropic funds",
+  "unnamed": {
+   "across": 50,
+   "down": 20,
+   "head": "What it says about its own donors",
+   "names": [
+    "Anthropic",
+    "1,000 people it won’t name"
+   ],
+   "said": [
+    [
+     "Anthropic announced $20 million for",
+     "Public First Action on Feb. 12, 2026,",
+     "and another $20 million on July 21."
+    ],
+    [
+     "In August its spokesman “declined",
+     "to disclose the other donors”,",
+     "as Reuters put it."
+    ]
+   ],
+   "size": 70,
+   "sums": [
+    "$40 million",
+    "$43 million"
+   ],
+   "usd": [
+    40000000,
+    43000000
+   ]
+  }
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2860,
+    251
+   ],
+   "text": "They want transparency from AI companies."
+  },
+  {
+   "box": [
+    130,
+    285,
+    2782,
+    425
+   ],
+   "text": "They won’t say who gave them $43 million."
+  },
+  {
+   "box": [
+    130,
+    473,
+    2741,
+    571
+   ],
+   "text": "Public First Action, the political group that Anthropic funds"
+  },
+  {
+   "box": [
+    130,
+    3538,
+    2449,
+    3605
+   ],
+   "text": "Keeping the others back is legal, and a group on the other side does it, too."
+  },
+  {
+   "box": [
+    130,
+    3437,
+    2456,
+    3512
+   ],
+   "text": "Only 16 people had to be named, for $4.4 million straight to its super PACs."
+  },
+  {
+   "box": [
+    130,
+    3343,
+    2617,
+    3411
+   ],
+   "text": "The numbers on the right are the group’s own, Bloomberg, September 24, 2026."
+  },
+  {
+   "box": [
+    130,
+    1835,
+    1499,
+    1919
+   ],
+   "text": "What it says about its own donors"
+  },
+  {
+   "box": [
+    130,
+    1981,
+    590,
+    2076
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    126,
+    2118,
+    1412,
+    2331
+   ],
+   "text": "$40 million"
+  },
+  {
+   "box": [
+    130,
+    2378,
+    1237,
+    2451
+   ],
+   "text": "Anthropic announced $20 million for"
+  },
+  {
+   "box": [
+    130,
+    2469,
+    1210,
+    2531
+   ],
+   "text": "Public First Action on Feb. 12, 2026,"
+  },
+  {
+   "box": [
+    130,
+    2546,
+    1183,
+    2619
+   ],
+   "text": "and another $20 million on July 21."
+  },
+  {
+   "box": [
+    1507,
+    1981,
+    2739,
+    2076
+   ],
+   "text": "1,000 people it won’t name"
+  },
+  {
+   "box": [
+    1503,
+    2118,
+    2789,
+    2331
+   ],
+   "text": "$43 million"
+  },
+  {
+   "box": [
+    1507,
+    2386,
+    2546,
+    2451
+   ],
+   "text": "In August its spokesman “declined"
+  },
+  {
+   "box": [
+    1507,
+    2470,
+    2383,
+    2531
+   ],
+   "text": "to disclose the other donors”,"
+  },
+  {
+   "box": [
+    1507,
+    2554,
+    2014,
+    2619
+   ],
+   "text": "as Reuters put it."
+  },
+  {
+   "box": [
+    130,
+    634,
+    2097,
+    718
+   ],
+   "text": "What it asks of AI companies, on its own website"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2677,
+    1397,
+    3217
+   ],
+   "name": "the named one"
+  },
+  {
+   "box": [
+    1507,
+    2677,
+    2870,
+    3217
+   ],
+   "name": "the unnamed",
+   "side": 19,
+   "step": 27.42
+  },
+  {
+   "box": [
+    130,
+    756,
+    2776,
+    1711
+   ],
+   "name": "CUT_ISSUE"
+  }
+ ],
+ "size": 1
+}

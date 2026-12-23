@@ -1,0 +1,42 @@
+{
+ "sha256": "b10d1fbf6addba3eca09b17f5ce0bb8c579eb51a61e774f201e878b5536470eb",
+ "document": "Public First Action, On the Issues, under Accountability and Transparency",
+ "box": [
+  0,
+  55,
+  3264,
+  1215
+ ],
+ "page": 1,
+ "words": "To identify and mitigate emerging risks, we need transparency from AI companies, and companies developing advanced AI should be required to inform policymakers and other authorities of what they are doing, before they do it.",
+ "marked_words": "transparency from AI companies, / before they do it.",
+ "marks": [
+  [
+   0,
+   205,
+   2187,
+   411
+  ],
+  [
+   1005,
+   937,
+   2144,
+   1143
+  ]
+ ],
+ "address": "https://publicfirstaction.us/issues",
+ "page_sha256": "bcdde03ff79cddf3ebb921e40560d04380adc7dc2ae8f87966b831f4e8919314",
+ "picture_sha256": "5ae8a5251b5bdf19b9ba1c36122661d98d1937fc4f451ebe7fd24660ce2d466b",
+ "how": "The whole sentence as the page shows it in a browser, nothing set anew.",
+ "rows": [
+  [
+   0,
+   0,
+   3264,
+   1160
+  ]
+ ],
+ "row_words": [
+  "To identify and mitigate emerging risks, we need transparency from AI companies, and companies developing advanced AI should be required to inform policymakers and other authorities of what they are doing, before they do it."
+ ]
+}

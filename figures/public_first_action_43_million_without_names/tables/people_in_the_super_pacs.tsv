@@ -1,0 +1,27 @@
+name	employer_as_printed	occupation_as_printed	committee_id	committee	report	day	dollars
+Dario Amodei	Anthropic PBC	CEO	C00930503	Public First	2020830	2026-05-04	1000000.00
+Peter Lofgren	Anthropic PBC	Member of Technical Staff	C00930503	Public First	2020830	2026-06-08	999900.00
+Michael Cohen	University of California	Post Doctoral Researcher	C00930503	Public First	2020829	2026-01-08	500000.00
+Shauna Kravec	Anthropic PBC	Member of Technical Staff	C00930503	Public First	2020830	2026-06-11	500000.00
+Jan Leike	Anthropic PBC	Member of Technical Staff	C00930503	Public First	2020830	2026-06-08	400000.00
+Kate Woolverton	Google DeepMind	Software Engineer	C00930503	Public First	2020830	2026-06-10	250000.00
+Nicholas Joseph	Anthropic PBC	Member of Technical Staff	C00930503	Public First	2020830	2026-06-10	250000.00
+Jan Leike	Anthropic	Researcher	C00928374	Jobs and Democracy PAC	2020738	2026-02-23	100000.00
+Jan Leike	Anthropic	Researcher	C00928390	Defending Our Values PAC	2007298	2026-02-23	100000.00
+Todor Markov	Meta Superintelligence Labs	Research Scientist	C00928374	Jobs and Democracy PAC	2056692	2026-10-15	90000.00
+Girish Sastry	Self Employed	Independent Research and Advising	C00928374	Jobs and Democracy PAC	2020738	2026-02-17	75000.00
+Todor Markov	Meta Superintelligence Labs	Research Scientist	C00928374	Jobs and Democracy PAC	2056808	2026-05-13	50000.00
+Todor Markov	Meta Superintelligence Labs	Research Scientist	C00928390	Defending Our Values PAC	1981393	2026-05-13	50000.00
+Steven Adler	Clear-Eyed AI	AI Researcher	C00928374	Jobs and Democracy PAC	2056808	2026-04-22	10000.00
+Todor Markov	Meta Superintelligence Labs	Research Scientist	C00928374	Jobs and Democracy PAC	2056692	2026-10-14	10000.00
+Adam Jermyn	Anthropic PBC	Research Scientist	C00930503	Public First	2020830	2026-06-22	5000.00
+Dillon Bowen	OpenAI	Member of Technical Staff	C00930503	Public First	2020830	2026-06-13	5000.00
+Donovan Liam	Self Employed	Trader	C00928390	Defending Our Values PAC	2007298	2026-03-19	5000.00
+Peter Lofgren	Anthropic	Member of Technical Staff	C00928390	Defending Our Values PAC	2007298	2026-03-28	5000.00
+Avi Green	Green Mountain Strategies Inc	Strategy Consultant	C00928374	Jobs and Democracy PAC	2027566	2026-09-30	1000.00
+Matthew Fisher	Adobe	Research Scientist	C00928390	Defending Our Values PAC	2007298	2026-03-31	1000.00
+Matthew Fisher	Adobe	Research Scientist	C00928374	Jobs and Democracy PAC	2056808	2026-04-24	1000.00
+Blaire Yancy	IHeartMedia	Sales	C00930503	Public First	2027572	2026-07-25	50.00
+Blaire Yancy	IHeartMedia	Sales	C00930503	Public First	2027572	2026-08-25	50.00
+Blaire Yancy	IHeartMedia	Sales	C00930503	Public First	2027572	2026-09-25	50.00
+Blaire Yancy	IHeartMedia	Sales	C00930503	Public First	2056871	2026-10-25	50.00

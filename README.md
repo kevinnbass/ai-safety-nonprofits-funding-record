@@ -1,6 +1,10 @@
 # Who funds the nonprofits that work on AI safety and AI policy
 
-Grants to organizations that work on AI safety and AI policy, taken from the grantmakers' own IRS returns (Forms 990 and 990-PF), their announcements and their public lists. Each folder holds the figure, the records behind every mark, their sources, the scripts that rebuild it and a statement of its limits.
+Grants to organizations that work on AI safety and AI policy, taken from the grantmakers' own IRS returns (Forms 990 and 990-PF), their announcements and their public lists. One page is about a group that does not name its donors, Public First Action. It is taken from the group's own words and from reports to the Federal Election Commission. Each folder holds the figure, the records behind every mark, their sources, the scripts that rebuild it and a statement of its limits.
+
+## Public First Action, the political group that Anthropic funds
+
+- [Public First Action says that 1,000 people gave it $43 million, and it does not say who they are](figures/public_first_action_43_million_without_names/) · The group asks that AI companies tell the government what they are doing "before they do it". Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. The page has what the group has said about the rest, its $30.4 million for seven political committees, and the 16 people who are named in the reports of its super PACs. It is legal not to name the donors, and a group on the other side does the same.
 
 ## Coefficient Giving, formerly Open Philanthropy
 
@@ -34,6 +38,8 @@ Grants to organizations that work on AI safety and AI policy, taken from the gra
 ## What the dollars are
 
 For Coefficient Giving the sums are what the charity itself says it committed. Committed is not paid.
+
+For Public First Action the $43 million is the group's own number, as the press prints it. Its payments to political committees are the ones that the committees reported.
 
 In the Horizon figures an amount is a grant as the grantmaker reported it on its own IRS return, for the period that return covers. A grant entry names the organization that reported the grant. It does not identify the underlying donors or accounts. No figure here gives an organization's total funding, and no grant is tied to a particular program, fellow or office.
 
