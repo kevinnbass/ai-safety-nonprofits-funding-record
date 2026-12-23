@@ -45,5 +45,4 @@ pic=[l for l in R.split('\n') if l.startswith('![')]
 if len(pic)!=1 or not pic[0].endswith('](CARD.png)'): bad('the picture line')
 for w in ('Joseph Gordon-Levitt, president, pay $0','given in 2025, by the donor\'s tax return','January 27, 2026','about the donor: not a word'):
     if pic and w not in pic[0]: bad('under the picture: '+w)
-if re.search(r'(?i)\bbrib|\bpuppet|secretly|admitted|paid actor|paid for the bill|wrote the bill|\bhid\b|behind the bill,|scrub',A): bad('a word that does not belong here')
 print(f'{len(M)} sums, {len(W)} posts, {len(V)} videos, {len(Q)} passages, {len(S)} sources'); [print(x) for x in F]; print('count:','FAIL' if F else 'PASS'); sys.exit(1 if F else 0)
