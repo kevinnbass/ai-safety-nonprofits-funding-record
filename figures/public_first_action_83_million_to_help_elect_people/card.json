@@ -1,0 +1,272 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "air": "#faf9f5",
+      "beside": [],
+      "cut": "CUT_GIFT",
+      "ground": null,
+      "marks": [
+       [
+        1417,
+        380,
+        2489,
+        514
+       ],
+       [
+        0,
+        576,
+        2318,
+        710
+       ]
+      ],
+      "pieces": [
+       [
+        0,
+        0,
+        2824,
+        932
+       ]
+      ],
+      "says": "Both of our donations were made exclusively to support Public First Action’s public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office.",
+      "source": "",
+      "who": ""
+     }
+    ],
+    "gifts": [],
+    "label": "What Anthropic says about its money",
+    "own": {},
+    "scale": 0.95,
+    "size": 88,
+    "then": [],
+    "total": "",
+    "under": ""
+   }
+  ],
+  "both_bars": {
+   "heads": [
+    "Raised by October 9, 2026",
+    "Spent, he said on the Chuck ToddCast, Dec. 7, 2026, at 4:48"
+   ],
+   "inside": [
+    "“We spent $83 million to help elect people",
+    "who were good on the question of AI regulation.”"
+   ],
+   "names": [
+    "everybody else, $43 million",
+    "Anthropic, $40 million"
+   ],
+   "part": 40000000,
+   "said": [
+    "Anthropic announced $20 million for",
+    "Public First Action on Feb. 12, 2026,",
+    "and another $20 million on July 21."
+   ],
+   "thick": 260,
+   "whole": 83000000
+  },
+  "foot": [
+   "He may have meant raised, and more money may have come in after October.",
+   "The federal reports show less than half of the $83 million.",
+   "No page says whose money paid for what."
+  ],
+  "foot_size": 72,
+  "high": 3640,
+  "kind": "papers",
+  "title": [
+   "Raised: $83 million.",
+   "Spent “to help elect people”: $83 million."
+  ],
+  "under": "Both from Brad Carson, who runs the group that Anthropic funds"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1383,
+    258
+   ],
+   "text": "Raised: $83 million."
+  },
+  {
+   "box": [
+    130,
+    292,
+    2736,
+    438
+   ],
+   "text": "Spent “to help elect people”: $83 million."
+  },
+  {
+   "box": [
+    130,
+    486,
+    2840,
+    578
+   ],
+   "text": "Both from Brad Carson, who runs the group that Anthropic funds"
+  },
+  {
+   "box": [
+    130,
+    3458,
+    1450,
+    3525
+   ],
+   "text": "No page says whose money paid for what."
+  },
+  {
+   "box": [
+    130,
+    3357,
+    1912,
+    3432
+   ],
+   "text": "The federal reports show less than half of the $83 million."
+  },
+  {
+   "box": [
+    130,
+    3263,
+    2548,
+    3331
+   ],
+   "text": "He may have meant raised, and more money may have come in after October."
+  },
+  {
+   "box": [
+    130,
+    652,
+    1199,
+    736
+   ],
+   "text": "Raised by October 9, 2026"
+  },
+  {
+   "box": [
+    174,
+    848,
+    1336,
+    945
+   ],
+   "text": "everybody else, $43 million"
+  },
+  {
+   "box": [
+    1599,
+    848,
+    2541,
+    945
+   ],
+   "text": "Anthropic, $40 million"
+  },
+  {
+   "box": [
+    1555,
+    1053,
+    2662,
+    1126
+   ],
+   "text": "Anthropic announced $20 million for"
+  },
+  {
+   "box": [
+    1555,
+    1144,
+    2635,
+    1206
+   ],
+   "text": "Public First Action on Feb. 12, 2026,"
+  },
+  {
+   "box": [
+    1555,
+    1221,
+    2608,
+    1294
+   ],
+   "text": "and another $20 million on July 21."
+  },
+  {
+   "box": [
+    130,
+    1378,
+    2522,
+    1462
+   ],
+   "text": "Spent, he said on the Chuck ToddCast, Dec. 7, 2026, at 4:48"
+  },
+  {
+   "box": [
+    174,
+    1540,
+    2478,
+    1659
+   ],
+   "text": "“We spent $83 million to help elect people"
+  },
+  {
+   "box": [
+    174,
+    1694,
+    2817,
+    1807
+   ],
+   "text": "who were good on the question of AI regulation.”"
+  },
+  {
+   "box": [
+    130,
+    2011,
+    1649,
+    2095
+   ],
+   "text": "What Anthropic says about its money"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    764,
+    1545,
+    1024
+   ],
+   "name": "the rest"
+  },
+  {
+   "box": [
+    1555,
+    764,
+    2870,
+    1024
+   ],
+   "name": "the part"
+  },
+  {
+   "box": [
+    130,
+    1490,
+    2870,
+    1860
+   ],
+   "name": "the whole again"
+  },
+  {
+   "box": [
+    130,
+    2133,
+    2869,
+    3054
+   ],
+   "name": "CUT_GIFT"
+  }
+ ],
+ "size": 1
+}

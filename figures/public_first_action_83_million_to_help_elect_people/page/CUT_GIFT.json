@@ -1,0 +1,43 @@
+{
+ "sha256": "2d28d0add4d0b6e6a807d5151c8de749cc177bf87fa75c4445ad726039c3bc0e",
+ "document": "Anthropic, Donating another $20 million to Public First Action, July 21, 2026",
+ "box": [
+  0,
+  1419,
+  2824,
+  2351
+ ],
+ "page": 1,
+ "words": "Both of our donations were made exclusively to support Public First Action’s public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office.",
+ "marked_words": "cannot be used to / influence the election of any candidate",
+ "marks": [
+  [
+   1417,
+   380,
+   2489,
+   514
+  ],
+  [
+   0,
+   576,
+   2318,
+   710
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/donation-public-first-action",
+ "page_sha256": "bdfc2da1d49084851ad8287b9e144c3b15edfe30f79ff11ede9d480741ebfa67",
+ "picture_sha256": "6ce238a8cfd0cd30658005cb76ff23bd503650fd5088b687690f6d32feeb8088",
+ "how": "The whole sentence as the page shows it in a browser, nothing set anew.",
+ "air": "#faf9f5",
+ "rows": [
+  [
+   0,
+   0,
+   2824,
+   932
+  ]
+ ],
+ "row_words": [
+  "Both of our donations were made exclusively to support Public First Action’s public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office."
+ ]
+}

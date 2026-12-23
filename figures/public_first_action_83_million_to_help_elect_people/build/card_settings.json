@@ -1,0 +1,69 @@
+{
+ "card": {
+  "title": [
+   "Raised: $83 million.",
+   "Spent \"to help elect people\": $83 million."
+  ],
+  "under": "Both from Brad Carson, who runs the group that Anthropic funds",
+  "foot_size": 72,
+  "foot": [
+   "He may have meant raised, and more money may have come in after October.",
+   "The federal reports show less than half of the $83 million.",
+   "No page says whose money paid for what."
+  ]
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "three_statements"
+  ],
+  "words": "words",
+  "high": 3640,
+  "row_of": {
+   "CUT_GIFT": [
+    "quotations",
+    "Q09"
+   ]
+  },
+  "both_bars": {
+   "table": "three_statements",
+   "by": "day",
+   "value": "dollars",
+   "part": "2026-07-21",
+   "whole": "2026-10-09",
+   "again": "2026-12-07",
+   "thick": 260,
+   "spoken": "Q02",
+   "minute": "minute_in_the_show",
+   "inside": [
+    "\"We spent $83 million to help elect people",
+    "who were good on the question of AI regulation.\""
+   ],
+   "heads": [
+    "Raised by October 9, 2026",
+    "Spent, he said on the Chuck ToddCast, Dec. 7, 2026, at 4:48"
+   ],
+   "names": [
+    "everybody else, $43 million",
+    "Anthropic, $40 million"
+   ],
+   "said": [
+    "Anthropic announced $20 million for",
+    "Public First Action on Feb. 12, 2026,",
+    "and another $20 million on July 21."
+   ]
+  },
+  "blocks": [
+   {
+    "label": "What Anthropic says about its money",
+    "size": 88,
+    "scale": 0.95,
+    "cuts": [
+     "CUT_GIFT"
+    ]
+   }
+  ]
+ }
+}
