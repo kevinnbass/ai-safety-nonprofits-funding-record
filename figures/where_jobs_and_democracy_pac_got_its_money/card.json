@@ -1,0 +1,586 @@
+{
+ "card": {
+  "air": 44,
+  "beside": [
+   "of what it was given came from",
+   "the political group that Anthropic funds"
+  ],
+  "big": "98%",
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. It says its gifts can’t be used for elections.",
+   "A gift by a person at Anthropic is that person’s own money."
+  ],
+  "head": "The last $350,500, drawn large",
+  "high": 3380,
+  "kind": "pot",
+  "names": [],
+  "parts": [
+   {
+    "kind": "nonprofit",
+    "usd": "15398985.04",
+    "words": "Public First Action, the group’s nonprofit"
+   },
+   {
+    "kind": "sister",
+    "usd": "4239000.00",
+    "words": "Public First, another super PAC of the group"
+   },
+   {
+    "kind": "others",
+    "usd": "250500.00",
+    "words": "Five other people and one other group"
+   },
+   {
+    "kind": "lab",
+    "usd": "100000.00",
+    "words": "One person at Anthropic"
+   }
+  ],
+  "rest": [
+   {
+    "kind": "others",
+    "name": "Todor Markov",
+    "usd": "150000.00",
+    "what": "Meta’s AI lab"
+   },
+   {
+    "kind": "lab",
+    "name": "Jan Leike",
+    "usd": "100000.00",
+    "what": "Anthropic"
+   },
+   {
+    "kind": "others",
+    "name": "Girish Sastry",
+    "usd": "75000.00",
+    "what": "independent research"
+   },
+   {
+    "kind": "others",
+    "name": "Steven Adler",
+    "usd": "10000.00",
+    "what": "AI researcher"
+   },
+   {
+    "kind": "others",
+    "name": "Matthew Fisher",
+    "usd": "1000.00",
+    "what": "Adobe"
+   },
+   {
+    "kind": "others",
+    "name": "Avi Green",
+    "usd": "1000.00",
+    "what": "consultant"
+   },
+   {
+    "kind": "others",
+    "name": "Stronger Together PA",
+    "usd": "13500.00",
+    "what": "a political group"
+   }
+  ],
+  "story": "rest",
+  "tiny": "",
+  "title": [
+   "Jobs and Democracy PAC.",
+   "$18.4 million in ads, six people named."
+  ],
+  "under": "",
+  "whole": "19988485.04"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1827,
+    258
+   ],
+   "text": "Jobs and Democracy PAC."
+  },
+  {
+   "box": [
+    130,
+    292,
+    2573,
+    438
+   ],
+   "text": "$18.4 million in ads, six people named."
+  },
+  {
+   "box": [
+    130,
+    3198,
+    1947,
+    3265
+   ],
+   "text": "A gift by a person at Anthropic is that person’s own money."
+  },
+  {
+   "box": [
+    130,
+    3097,
+    2519,
+    3172
+   ],
+   "text": "and another $20 million on July 21. It says its gifts can’t be used for elections."
+  },
+  {
+   "box": [
+    130,
+    2996,
+    2397,
+    3071
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,"
+  },
+  {
+   "box": [
+    130,
+    532,
+    833,
+    783
+   ],
+   "text": "98%"
+  },
+  {
+   "box": [
+    893,
+    615,
+    1975,
+    690
+   ],
+   "text": "of what it was given came from"
+  },
+  {
+   "box": [
+    893,
+    715,
+    2239,
+    790
+   ],
+   "text": "the political group that Anthropic funds"
+  },
+  {
+   "box": [
+    222,
+    898,
+    1562,
+    971
+   ],
+   "text": "Public First Action, the group’s nonprofit"
+  },
+  {
+   "box": [
+    2375,
+    889,
+    2870,
+    967
+   ],
+   "text": "$15,398,985"
+  },
+  {
+   "box": [
+    222,
+    998,
+    1700,
+    1071
+   ],
+   "text": "Public First, another super PAC of the group"
+  },
+  {
+   "box": [
+    2425,
+    989,
+    2870,
+    1067
+   ],
+   "text": "$4,239,000"
+  },
+  {
+   "box": [
+    222,
+    1098,
+    1515,
+    1171
+   ],
+   "text": "Five other people and one other group"
+  },
+  {
+   "box": [
+    2496,
+    1089,
+    2870,
+    1167
+   ],
+   "text": "$250,500"
+  },
+  {
+   "box": [
+    222,
+    1198,
+    1050,
+    1271
+   ],
+   "text": "One person at Anthropic"
+  },
+  {
+   "box": [
+    2496,
+    1189,
+    2870,
+    1267
+   ],
+   "text": "$100,000"
+  },
+  {
+   "box": [
+    1582,
+    1632,
+    2830,
+    1721
+   ],
+   "text": "The last $350,500, drawn large"
+  },
+  {
+   "box": [
+    210,
+    2005,
+    678,
+    2060
+   ],
+   "text": "Todor Markov"
+  },
+  {
+   "box": [
+    712,
+    2005,
+    1116,
+    2060
+   ],
+   "text": "Meta’s AI lab"
+  },
+  {
+   "box": [
+    2516,
+    1997,
+    2870,
+    2070
+   ],
+   "text": "$150,000"
+  },
+  {
+   "box": [
+    210,
+    2099,
+    533,
+    2154
+   ],
+   "text": "Jan Leike"
+  },
+  {
+   "box": [
+    567,
+    2099,
+    879,
+    2168
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    2516,
+    2091,
+    2870,
+    2164
+   ],
+   "text": "$100,000"
+  },
+  {
+   "box": [
+    210,
+    2193,
+    652,
+    2262
+   ],
+   "text": "Girish Sastry"
+  },
+  {
+   "box": [
+    686,
+    2193,
+    1387,
+    2262
+   ],
+   "text": "independent research"
+  },
+  {
+   "box": [
+    2563,
+    2185,
+    2870,
+    2258
+   ],
+   "text": "$75,000"
+  },
+  {
+   "box": [
+    210,
+    2287,
+    648,
+    2342
+   ],
+   "text": "Steven Adler"
+  },
+  {
+   "box": [
+    682,
+    2287,
+    1108,
+    2342
+   ],
+   "text": "AI researcher"
+  },
+  {
+   "box": [
+    2563,
+    2279,
+    2870,
+    2352
+   ],
+   "text": "$10,000"
+  },
+  {
+   "box": [
+    210,
+    2381,
+    741,
+    2436
+   ],
+   "text": "Matthew Fisher"
+  },
+  {
+   "box": [
+    775,
+    2381,
+    986,
+    2436
+   ],
+   "text": "Adobe"
+  },
+  {
+   "box": [
+    2611,
+    2373,
+    2870,
+    2446
+   ],
+   "text": "$1,000"
+  },
+  {
+   "box": [
+    210,
+    2475,
+    541,
+    2531
+   ],
+   "text": "Avi Green"
+  },
+  {
+   "box": [
+    575,
+    2475,
+    912,
+    2530
+   ],
+   "text": "consultant"
+  },
+  {
+   "box": [
+    2611,
+    2467,
+    2870,
+    2540
+   ],
+   "text": "$1,000"
+  },
+  {
+   "box": [
+    210,
+    2569,
+    944,
+    2639
+   ],
+   "text": "Stronger Together PA"
+  },
+  {
+   "box": [
+    978,
+    2569,
+    1486,
+    2639
+   ],
+   "text": "a political group"
+  },
+  {
+   "box": [
+    2563,
+    2561,
+    2870,
+    2634
+   ],
+   "text": "$13,500"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    899,
+    188,
+    957
+   ],
+   "name": "the color of nonprofit"
+  },
+  {
+   "box": [
+    130,
+    999,
+    188,
+    1057
+   ],
+   "name": "the color of sister"
+  },
+  {
+   "box": [
+    130,
+    1099,
+    188,
+    1157
+   ],
+   "name": "the color of others"
+  },
+  {
+   "box": [
+    130,
+    1199,
+    188,
+    1257
+   ],
+   "name": "the color of lab"
+  },
+  {
+   "box": [
+    130,
+    1331,
+    2241,
+    1531
+   ],
+   "name": "the bar: nonprofit",
+   "usd": "15398985.04"
+  },
+  {
+   "box": [
+    2241,
+    1331,
+    2822,
+    1531
+   ],
+   "name": "the bar: sister",
+   "usd": "4239000.00"
+  },
+  {
+   "box": [
+    2822,
+    1331,
+    2856,
+    1531
+   ],
+   "name": "the bar: others",
+   "usd": "250500.00"
+  },
+  {
+   "box": [
+    2856,
+    1331,
+    2870,
+    1531
+   ],
+   "name": "the bar: lab",
+   "usd": "100000.00"
+  },
+  {
+   "box": [
+    130,
+    1741,
+    1303,
+    1941
+   ],
+   "name": "the rest: Todor Markov",
+   "usd": "150000.00"
+  },
+  {
+   "box": [
+    1303,
+    1741,
+    2084,
+    1941
+   ],
+   "name": "the rest: Jan Leike",
+   "usd": "100000.00"
+  },
+  {
+   "box": [
+    2084,
+    1741,
+    2671,
+    1941
+   ],
+   "name": "the rest: Girish Sastry",
+   "usd": "75000.00"
+  },
+  {
+   "box": [
+    2671,
+    1741,
+    2749,
+    1941
+   ],
+   "name": "the rest: Steven Adler",
+   "usd": "10000.00"
+  },
+  {
+   "box": [
+    2749,
+    1741,
+    2757,
+    1941
+   ],
+   "name": "the rest: Matthew Fisher",
+   "usd": "1000.00"
+  },
+  {
+   "box": [
+    2757,
+    1741,
+    2764,
+    1941
+   ],
+   "name": "the rest: Avi Green",
+   "usd": "1000.00"
+  },
+  {
+   "box": [
+    2764,
+    1741,
+    2870,
+    1941
+   ],
+   "name": "the rest: Stronger Together PA",
+   "usd": "13500.00"
+  }
+ ],
+ "size": 1
+}

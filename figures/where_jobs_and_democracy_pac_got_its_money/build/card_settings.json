@@ -1,0 +1,66 @@
+{
+ "card": {
+  "title": [
+   "Jobs and Democracy PAC.",
+   "$18.4 million in ads, six people named."
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. It says its gifts can't be used for elections.",
+   "A gift by a person at Anthropic is that person's own money."
+  ]
+ },
+ "picture": {
+  "kind": "pot",
+  "table": "where_from",
+  "air": 44,
+  "tables": [
+   "where_from",
+   "people",
+   "gifts"
+  ],
+  "high": 3380,
+  "big": [
+   "nonprofit",
+   "sister"
+  ],
+  "beside": [
+   "of what it was given came from",
+   "the political group that Anthropic funds"
+  ],
+  "parts": [
+   [
+    "nonprofit",
+    "Public First Action, the group's nonprofit"
+   ],
+   [
+    "sister",
+    "Public First, another super PAC of the group"
+   ],
+   [
+    "others",
+    "Five other people and one other group"
+   ],
+   [
+    "lab",
+    "One person at Anthropic"
+   ]
+  ],
+  "story": "rest",
+  "head": "The last $350,500, drawn large",
+  "calls": {
+   "Jan Leike": "Anthropic",
+   "Todor Markov": "Meta's AI lab",
+   "Girish Sastry": "independent research",
+   "Matthew Fisher": "Adobe",
+   "Avi Green": "consultant",
+   "Steven Adler": "AI researcher",
+   "STRONGER TOGETHER PA": [
+    "Stronger Together PA",
+    "a political group"
+   ]
+  }
+ }
+}
