@@ -1,0 +1,98 @@
+{
+ "card": {
+  "apart": 40,
+  "columns": [],
+  "foot": [],
+  "high": 3740,
+  "kind": "frames",
+  "rows": [
+   {
+    "films": [
+     {
+      "big": "February",
+      "box": null,
+      "cut": "CUT_FEBRUARY.png",
+      "label": "",
+      "paid": null,
+      "payer": "Jobs and Democracy PAC",
+      "says": "OVERHAUL ICE"
+     }
+    ],
+    "head": ""
+   },
+   {
+    "films": [
+     {
+      "big": "May",
+      "box": [
+       115,
+       582,
+       487,
+       641
+      ],
+      "cut": "CUT_MAY.png",
+      "label": "",
+      "paid": "CUT_MAY_PAID.jpg",
+      "payer": "Jobs and Democracy PAC",
+      "says": "ABOLISH ICE"
+     }
+    ],
+    "head": ""
+   }
+  ],
+  "space": 74,
+  "title": [],
+  "under": "",
+  "wide": 2380
+ },
+ "lines": [
+  {
+   "box": [
+    310,
+    99,
+    982,
+    248
+   ],
+   "text": "February"
+  },
+  {
+   "box": [
+    310,
+    1664,
+    637,
+    1807
+   ],
+   "text": "May"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    310,
+    251,
+    2690,
+    1590
+   ],
+   "name": "CUT_FEBRUARY.png"
+  },
+  {
+   "box": [
+    310,
+    1810,
+    2690,
+    3149
+   ],
+   "name": "CUT_MAY.png"
+  },
+  {
+   "box": [
+    310,
+    3189,
+    2690,
+    3566
+   ],
+   "name": "CUT_MAY_PAID.jpg"
+  }
+ ],
+ "size": 1
+}

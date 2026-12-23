@@ -1,0 +1,45 @@
+{
+ "card": {
+  "title": [],
+  "under": "",
+  "foot": []
+ },
+ "picture": {
+  "kind": "frames",
+  "table": "the_two_films",
+  "tables": [
+   "the_two_films"
+  ],
+  "says": "word_on_the_screen",
+  "big": "{film}",
+  "apart": 40,
+  "space": 74,
+  "high": 3740,
+  "wide": 2380,
+  "rows": [
+   {
+    "films": [
+     {
+      "film": "February",
+      "cut": "CUT_FEBRUARY.png"
+     }
+    ]
+   },
+   {
+    "films": [
+     {
+      "film": "May",
+      "cut": "CUT_MAY.png",
+      "paid": "CUT_MAY_PAID.jpg",
+      "box": [
+       115,
+       582,
+       487,
+       641
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
