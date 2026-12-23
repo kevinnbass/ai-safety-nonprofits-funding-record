@@ -1,0 +1,42 @@
+{
+ "card": {
+  "title": [
+   "$26 million in ads, 16 candidates.",
+   "More than half was for one man. He lost."
+  ],
+  "under": "By two super PACs of the political group that Anthropic funds",
+  "foot_size": 70,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. It says its gifts can't be used for elections.",
+   "Public First Action also gave about $6 million to four other committees.",
+   "Its own ads that praise 20 members of Congress are not in here."
+  ]
+ },
+ "picture": {
+  "kind": "list",
+  "table": "candidates",
+  "tables": [
+   "candidates",
+   "who_funds_the_two"
+  ],
+  "givers": "who_funds_the_two",
+  "giver": "Public First Action, the nonprofit",
+  "high": 3560,
+  "pacs": [
+   {
+    "pac": "Jobs and Democracy PAC",
+    "head": "Jobs and Democracy PAC, on the Democrats' side",
+    "sum": "$18.4 million",
+    "share": "77 percent of what it was given is from Public First Action, the nonprofit"
+   },
+   {
+    "pac": "Defending Our Values PAC",
+    "head": "Defending Our Values PAC, on the Republicans' side",
+    "sum": "$7.9 million",
+    "share": "94 percent of what it was given is from Public First Action, too"
+   }
+  ],
+  "over": "In the end"
+ }
+}

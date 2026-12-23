@@ -1,0 +1,35 @@
+cand_id	name	election	day	votes	percent	outcome	main_opponent	source_kind	address
+H6NY12214	Alex Bores	Democratic primary	2026-06-23	37637	34.9	lost	Micah Lasher (41,940)	state office	https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary%20Election/01101600012New%20York%20Democratic%20Representative%20in%20Congress%2012th%20Congressional%20District%20Recap.pdf
+H2NC06114	Valerie Foushee	Democratic primary	2026-03-03	61776	49.16	won	Nida Allam (60,605)	state office	https://er.ncsbe.gov/enr/20260303/data/results_0.txt
+H2NC06114	Valerie Foushee	general	2026-11-03	284548	79.14	won	Mahesh (Max) Ganorkar (R, 68,019)	state office	https://er.ncsbe.gov/enr/20261103/data/results_0.txt
+H6TX35087	Carlos De La Cruz	Republican primary	2026-03-03	12637	26.8	advanced to runoff	John Lujan	other	https://ballotpedia.org/Texas%27_35th_Congressional_District_election,_2026
+H6TX35087	Carlos De La Cruz	Republican primary runoff	2026-05-26	18927	57.6	won	John Lujan	other	https://ballotpedia.org/Texas%27_35th_Congressional_District_election,_2026
+H6TX35087	Carlos De La Cruz	general	2026-11-03	112574	44.6	lost	Johnny C. Garcia (Democrat)	state office	https://electionresults.sos.state.tx.us/results.html
+H4UT02296	Celeste Maloy	Republican primary	2026-06-23	67135	65.7	won	Phil Lyman	state office	https://vote.utah.gov/wp-content/uploads/2026/07/2026-Primary-Election-Certification.pdf
+H4UT02296	Celeste Maloy	general	2026-11-03	146856	56.4	won	Kent S. Udell (Democrat)	state office	https://electionresults.utah.gov/results/public/api/elections/Utah/General11032026/data
+H6AL01086	Rhett Marques	special Republican primary	2026-08-11	16425	50.02	won	Hampton Harris	state office	https://www.sos.alabama.gov/sites/default/files/election-data/2026-09/Republication%20Results%20From%20The%20Special%20Congressional%20Election.xlsx
+H6AL01086	Rhett Marques	general	2026-11-03	107209	46.1	lost	Shomari C. Figures (Democrat)	state office	https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+H6TX09140	Alex Mealer	Republican primary	2026-03-03	11343	36.0	advanced to runoff	Briscoe Cain	other	https://ballotpedia.org/Texas%27_9th_Congressional_District_election,_2026
+H6TX09140	Alex Mealer	Republican primary runoff	2026-05-26	15625	68.3	won	Briscoe Cain	county	https://appfiles.harrisvotes.com/harrisvotes/prd/Data/0526/rep-cumulative.pdf
+H6TX09140	Alex Mealer	general	2026-11-03	72489	42.4	lost	Leticia Gutierrez (Democrat)	county	https://appfiles.harrisvotes.com/harrisvotes/prd/Data/1126/cumulative.pdf
+H6FL23188	Scott Singer	Republican primary	2026-08-18	11896	31.4	won	George R. Moraitis (2nd); Dan Franzese (3rd) was the one the ads attacked	state office	https://results.elections.myflorida.com/DetailRpt.Asp?ELECTIONDATE=8/18/2026&RACE=USR&PARTY=REP&DIST=025&GRP=&DATAMODE=
+H6FL23188	Scott Singer	general	2026-11-03	130899	46.62	lost	Jared Moskowitz (Democrat)	state office	https://floridaelectionwatch.gov/FederalOffices/USRepresentative
+S6OK04247	Kevin Hern	Republican primary	2026-06-16	267222	69.8	won	Gary England	other	https://ballotpedia.org/United_States_Senate_election_in_Oklahoma,_2026
+S6OK04247	Kevin Hern	general	2026-11-03	639510	57.2	won	N'Kiyla Thomas (Democrat)	other	https://ballotpedia.org/United_States_Senate_election_in_Oklahoma,_2026
+H0GA14048	John Cowan	Republican primary	2026-05-19	34150	42.6	advanced to runoff	Rob Adkerson	state office	https://results.sos.ga.gov/results/public/api/elections/Georgia/GeneralPrimary51926/data
+H0GA14048	John Cowan	Republican primary runoff	2026-06-16	44799	65.0	won	Rob Adkerson	state office	https://results.sos.ga.gov/results/public/api/elections/Georgia/06162026GeneralPrimaryRunoff/data
+H0GA14048	John Cowan	general	2026-11-03	182230	55.4	won	Chris Harden (Democrat)	state office	https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/data
+H2FL21108	Dan Franzese	Republican primary	2026-08-18	9711	25.6	lost	Scott Singer	state office	https://results.elections.myflorida.com/DetailRpt.Asp?ELECTIONDATE=8/18/2026&RACE=USR&PARTY=REP&DIST=025&GRP=&DATAMODE=
+H4CO08034	Gabe Evans	Republican primary	2026-06-30	48012	100.0	won	none	state office	https://www.coloradosos.gov/pubs/elections/Results/2026/2026PrimaryElectionStateResults.xlsx
+H4CO08034	Gabe Evans	general	2026-11-03	117709	40.6	lost	Manny Rutinel (D, 160,955, 55.5%)	state office	https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralCandidateResults.xlsx
+H6OH07168	Brian Poindexter	Democratic primary	2026-05-05	23167	37.0	won	Ed FitzGerald (13,505)	other	https://ballotpedia.org/Ohio%27s_7th_Congressional_District_election,_2026
+H6OH07168	Brian Poindexter	general	2026-11-03	183279	55.0	won	Max Miller (R, incumbent, 149,965)	other	https://ballotpedia.org/Ohio%27s_7th_Congressional_District_election,_2026
+H6TX33082	Colin Allred	Democratic primary	2026-03-03	31482	43.96	advanced to runoff	Julie Johnson (incumbent U.S. Representative, 23,770)	county	https://www.dallascountyvotes.org/wp-content/uploads/2026/03/Democratic-Party-Unofficial-Final-Results_03.12.26.pdf
+H6TX33082	Colin Allred	Democratic primary runoff	2026-05-26	11354	53.99	won	Julie Johnson (incumbent U.S. Representative, 9,677)	county	https://www.dallascountyvotes.org/wp-content/uploads/2026/06/Democratic-Runoff-Unofficial-Final.pdf
+H6TX33082	Colin Allred	general	2026-11-03	151104	78.6	won	Patrick David Gillespie (R, 41,198)	other	https://ballotpedia.org/Texas%27_33rd_Congressional_District_election,_2026
+S6NE00129	Pete Ricketts	Republican primary	2026-05-12	160547	81.5	won	Todd Knobel	state office	https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_Primary_Canvass_Book.pdf
+S6NE00129	Pete Ricketts	general	2026-11-03	382401	49.8	won	Dan Osborn (by petition)	state office	https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf
+H6PA07188	Bob Brooks	Democratic primary	2026-05-19	28232	41.0	won	Ryan Crosswell (14,660)	state office	https://www.electionreturns.pa.gov/api/ElectionReturn/GetOfficeData?officeId=11&methodName=GetOfficeDetails&electionid=117&electiontype=P&isactive=0
+H6PA07188	Bob Brooks	general	2026-11-03	166667	56.29	won	Ryan Mackenzie (R, incumbent, 129,432)	state office	https://www.electionreturns.pa.gov/api/ElectionReturn/GetOfficeData?officeId=11&methodName=GetOfficeDetails&electionid=117&electiontype=G&isactive=1
+H6TX09124	Briscoe Cain	Republican primary	2026-03-03	9886	31.3	advanced to runoff	Alex Mealer	other	https://ballotpedia.org/Texas%27_9th_Congressional_District_election,_2026
+H6TX09124	Briscoe Cain	Republican primary runoff	2026-05-26	7257	31.7	lost	Alex Mealer	county	https://appfiles.harrisvotes.com/harrisvotes/prd/Data/0526/rep-cumulative.pdf
