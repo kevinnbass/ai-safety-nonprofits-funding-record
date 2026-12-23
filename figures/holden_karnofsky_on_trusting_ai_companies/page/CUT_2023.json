@@ -1,0 +1,50 @@
+{
+ "sha256": "ddb30269e737a44f6fdd4964637a1889e5d5793f5bb5c2a7699787dde7588dc7",
+ "document": "Anthropic, Responsible Scaling Policy, version 1.0",
+ "box": [
+  1021,
+  1585,
+  6118,
+  1907
+ ],
+ "pad": 44,
+ "page": 4,
+ "words": "measures. We commit to pause training before a model's capability level outstrips the Containment Measures we have implemented.",
+ "marked_words": "We commit to pause training",
+ "marks": [
+  [
+   703,
+   41,
+   2381,
+   197
+  ]
+ ],
+ "rows": [
+  [
+   695,
+   44,
+   3405,
+   192
+  ],
+  [
+   3409,
+   44,
+   5082,
+   192
+  ],
+  [
+   43,
+   219,
+   2823,
+   366
+  ]
+ ],
+ "row_words": [
+  "We commit to pause training before a model's",
+  "capability level outstrips the",
+  "Containment Measures we have implemented."
+ ],
+ "address": "https://www-cdn.anthropic.com/1adf000c8f675958c2ee23805d91aaade1cd4613/responsible-scaling-policy.pdf",
+ "page_sha256": "14785337769bee567dd488d346f9cf6e36fed7792da9656a0a8b55b2f6d21c43",
+ "how": "Whole words of page 4, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

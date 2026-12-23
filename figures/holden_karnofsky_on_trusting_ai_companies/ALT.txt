@@ -1,0 +1,10 @@
+“You shouldn’t trust them.”
+Holden Karnofsky of Anthropic in July 2025, on people who talk for AI companies.
+2023, Anthropic’s first safety policy: “We commit to pause training before a model’s capability level outstrips the Containment Measures we have implemented.”
+“I take significant responsibility for this change.” Holden Karnofsky in February 2026, when the promise to pause was dropped.
+2026, the same policy today, version 3.4: “Mitigating the risks from our models is a top priority for us, and we would strongly consider pausing development and/or deployment to improve the safety profiles of our models even in cases not covered below.”
+The Anthropic shares of Karnofsky’s wife, Daniela Amodei: $19.8 billion at the IPO price. Amodei co-founded Anthropic and is its president. One bar for it, and a small part of the bar in a darker color. The same shares at the price of June 2025, a month before the podcast: $1.3 billion.
+Karnofsky said openly that there’s “a lot of equity”. The reason given for the change:
+one company shouldn’t slow down when the others won’t. The founders have pledged
+80 percent of their shares to charity. The policy still commits to delay in two cases:
+a clear lead, or competitors that are all careful.

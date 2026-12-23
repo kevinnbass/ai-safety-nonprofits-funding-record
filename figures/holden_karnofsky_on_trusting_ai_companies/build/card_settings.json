@@ -1,0 +1,66 @@
+{
+ "card": {
+  "title": [
+   "\"You shouldn't trust them.\""
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Karnofsky said openly that there's \"a lot of equity\". The reason given for the change:",
+   "one company shouldn't slow down when the others won't. The founders have pledged",
+   "80 percent of their shares to charity. The policy still commits to delay in two cases:",
+   "a clear lead, or competitors that are all careful."
+  ]
+ },
+ "picture": {
+  "kind": "promise",
+  "table": "the_policy",
+  "tables": [
+   "quotations",
+   "the_policy",
+   "the_shares"
+  ],
+  "high": 3580,
+  "title_size": 230,
+  "said": "Q03",
+  "who": [
+   "Holden Karnofsky of Anthropic in July 2025,",
+   "on people who talk for AI companies"
+  ],
+  "papers": [
+   {
+    "cut": "CUT_2023",
+    "version": "1.0",
+    "year": "2023",
+    "label": [
+     "Anthropic's first",
+     "safety policy"
+    ]
+   },
+   {
+    "cut": "CUT_today",
+    "version": "3.4",
+    "year": "2026",
+    "label": [
+     "the same policy",
+     "today, version 3.4"
+    ]
+   }
+  ],
+  "hinge": {
+   "row": "Q24",
+   "words": "\"I take significant responsibility for this change.\"",
+   "who": "Holden Karnofsky in February 2026, when the promise to pause was dropped"
+  },
+  "now": "November 2026",
+  "then": "June 2025",
+  "over": "The Anthropic shares of Karnofsky's wife, Daniela Amodei:",
+  "beside": [
+   "at the IPO price. Amodei",
+   "co-founded Anthropic",
+   "and is its president"
+  ],
+  "below": "The same shares at the price of June 2025, a month before the podcast: {then}",
+  "below_size": 68
+ }
+}

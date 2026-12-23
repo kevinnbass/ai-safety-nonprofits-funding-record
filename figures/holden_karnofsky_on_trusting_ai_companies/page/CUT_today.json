@@ -1,0 +1,64 @@
+{
+ "sha256": "64dd761dce670015805f8e613524d2ecf40ce101dca11034417901ec04f3f5ee",
+ "document": "Anthropic, Responsible Scaling Policy, version 3.4",
+ "box": [
+  810,
+  2657,
+  6528,
+  3064
+ ],
+ "pad": 41,
+ "page": 17,
+ "words": "cautionary action, such as refraining from training or deploying models, in other circumstances. Mitigating the risks from our models is a top priority for us, and we would strongly consider pausing development and/or deployment to improve the safety profiles of our models even in cases not covered below.",
+ "marked_words": "we would strongly consider pausing",
+ "marks": [
+  [
+   2752,
+   179,
+   4586,
+   318
+  ]
+ ],
+ "rows": [
+  [
+   4963,
+   41,
+   5581,
+   177
+  ],
+  [
+   43,
+   177,
+   2746,
+   313
+  ],
+  [
+   2749,
+   177,
+   5704,
+   313
+  ],
+  [
+   43,
+   313,
+   2914,
+   448
+  ],
+  [
+   2917,
+   313,
+   4629,
+   448
+  ]
+ ],
+ "row_words": [
+  "Mitigating",
+  "the risks from our models is a top priority for us, and",
+  "we would strongly consider pausing development and/or",
+  "deployment to improve the safety profiles of our models",
+  "even in cases not covered below."
+ ],
+ "address": "https://www-cdn.anthropic.com/files/4zrzovbb/website/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
+ "page_sha256": "6247b9e4001fd342827526fabc476c9d4dd6b2041ac00055f0ccda26f4d0b07d",
+ "how": "Whole words of page 17, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}
