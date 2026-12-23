@@ -1,0 +1,68 @@
+{
+ "card": {
+  "title": [
+   "“Silicon Valley Is Spending",
+   "$10 Million Against My Campaign”"
+  ],
+  "under": "Alex Bores, running for Congress, in The Nation, June 16, 2026",
+  "foot_size": 66,
+  "foot": [
+   "Four super PACs bought the ads for Bores. The largest, $15.0 million, got 98 percent of",
+   "its gifts from the political group that Anthropic funds. Candidates don't run super PACs.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. It says its gifts can't be used for elections.",
+   "Each ad counts on the day it was first seen."
+  ]
+ },
+ "picture": {
+  "kind": "climb",
+  "table": "day_by_day",
+  "tables": [
+   "day_by_day",
+   "quotations"
+  ],
+  "high": 3360,
+  "title_size": 165,
+  "said": "Q01",
+  "ahead": "for_bores_so_far",
+  "end": "Bores loses",
+  "head": "Super PAC ads for and against Bores, added up day by day",
+  "lines": {
+   "for_bores_so_far": {
+    "tone": "for",
+    "words": [
+     "million",
+     "for Bores"
+    ]
+   },
+   "against_bores_so_far": {
+    "tone": "against",
+    "words": [
+     "million",
+     "against Bores"
+    ]
+   }
+  },
+  "article": {
+   "day": "2026-06-16",
+   "words": "the day of the article:"
+  },
+  "cross": {
+   "day": "2026-05-02",
+   "lines": [
+    "May 2:",
+    "more for Bores"
+   ]
+  },
+  "word": {
+   "day": "2026-02-27",
+   "row": "Q07",
+   "quote": "\"20 times more\"",
+   "lines": [
+    "Feb. 27: Bores says the",
+    "other side pledged",
+    "\"20 times more\""
+   ]
+  }
+ }
+}

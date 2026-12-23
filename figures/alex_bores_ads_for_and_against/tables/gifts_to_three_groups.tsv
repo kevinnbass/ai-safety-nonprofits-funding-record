@@ -1,0 +1,56 @@
+group	giver	employer	occupation	day	dollars	line	report
+Dream NYC	Elevate America			2026-06-04	1150000.00	SA17	1994102
+Dream NYC	Ziegler Daniel	Anthropic PBC	Machine Learning Researcher	2026-05-05	500000.00	SA11AI	1982720
+Dream NYC	Liam Donavan	Self Employed	Trader	2026-06-11	250000.00	SA11AI	1994102
+Dream NYC	Daniel Ziegler	Anthropic PBC	Machine Learning Researcher	2026-02-11	200000.00	SA11AI	1965294
+Dream NYC	Juan Ceron Uribe	OpenAI	Member of Technical Staff	2026-04-23	200000.00	SA11AI	1982720
+Dream NYC	Aft Solidarity			2026-06-05	150000.00	SA11C	1994102
+Dream NYC	Dylan Mavrides	Jane Street	Quantitive Trader	2026-02-11	100000.00	SA11AI	1965294
+Dream NYC	You Can Push Back			2026-06-22	75000.00	SA11C	1994102
+Dream NYC	Lisa Mennet	Not Employed	Retired	2026-04-23	50000.00	SA11AI	1982720
+Dream NYC	Zane Grube	Jane Street	Trader	2026-06-01	50000.00	SA11AI	1982720
+Dream NYC	Daniel Ziegler	Anthropic PBC	Machine Learning Researcher	2026-01-15	25000.00	SA11AI	1965294
+Dream NYC	Daniel Ziegler	Anthropic PBC	Machine Learning Researcher	2026-01-16	15000.00	SA11AI	1965294
+Dream NYC	Elizabeth Wirsching	Not Employed	Retired	2026-02-02	5000.00	SA11AI	1965294
+Dream NYC	Elizabeth Wirsching	Not Employed	Retired	2026-02-09	5000.00	SA11AI	1965294
+Dream NYC	Elizabeth Wirsching	Not Employed	Retired	2026-03-13	2500.00	SA11AI	1965294
+Dream NYC	Norbert Wirsching	Not Employed	Retired	2026-04-21	1500.00	SA11AI	1982720
+Guardrails Alliance	Juan Ceron Uribe	OpenAI	Research Engineer	2026-06-30	200000.00	SA11AI	1993865
+Guardrails Alliance	Jacob Eliosoff	Calibrated Markets LLC	Investment Manager	2026-06-09	100000.00	SA11AI	1993865
+Guardrails Alliance	Dylan Mavrides	Jane Street Capital	Quantitative Trader	2026-06-18	100000.00	SA11AI	1993865
+Guardrails Alliance	AFT Solidarity 527			2026-06-05	50000.00	SA11AI	1993865
+Guardrails Alliance	Benjamin West	Trajectory Labs PBC	CTO	2026-06-09	50000.00	SA11AI	1993865
+Guardrails Alliance	John O'Farrell	Not Employed	Retired	2026-06-12	50000.00	SA11AI	1993865
+Guardrails Alliance	Chris Hyams	Not Employed	Not Employed	2026-06-02	25000.00	SA11AI	1993865
+Guardrails Alliance	Leah Hunt-Hendrix	Self Employed	Organizer	2026-06-02	25000.00	SA11AI	1993865
+Guardrails Alliance	Adam Pisoni	Self Employed	Entrepreneur	2026-06-17	25000.00	SA11AI	1993865
+Guardrails Alliance	Working Families Party PAC			2026-06-30	25000.00	SA11C	1993865
+Guardrails Alliance	Guardrails Action, Inc.			2026-06-30	19181.75	SA11AI	1993865
+Guardrails Alliance	Naomi Aberly	Not Employed	Not Employed	2026-06-22	15000.00	SA11AI	1993865
+Guardrails Alliance	Movement Voter PAC			2026-06-15	10000.00	SA11C	1993865
+Guardrails Alliance	Marina Park-Sutton	Not Employed	Retired	2026-06-16	10000.00	SA11AI	1993865
+Guardrails Alliance	Holmes Wilson	Quiet	Co-Founder	2026-06-09	5000.00	SA11AI	1993865
+Guardrails Alliance	Elizabeth Braun	Not Employed	Not Employed	2026-06-16	5000.00	SA11AI	1993865
+Guardrails Alliance	UltraViolet Action			2026-06-26	5000.00	SA11AI	1993865
+Guardrails Alliance	Gabriel Wu	OpenAI	AI Researcher	2026-06-30	5000.00	SA11AI	1993865
+Guardrails Alliance	David Farhi	Self Employed	Research Manager	2026-06-16	3000.00	SA11AI	1993865
+Guardrails Alliance	Susan Pritzker	Not Employed	Not Employed	2026-06-18	2500.00	SA11AI	1993865
+Guardrails Alliance	Astra Taylor	Self Employed	Writer	2026-06-18	2000.00	SA11AI	1993865
+Guardrails Alliance	Shaunna Thomas	SLT Strategies	Principle	2026-06-04	1000.00	SA11AI	1993865
+Guardrails Alliance	Nicholas Reville	CASPR	Executive Director	2026-06-09	1000.00	SA11AI	1993865
+Guardrails Alliance	Bob Fertik	Democrats.com	Web Developer	2026-06-15	1000.00	SA11AI	1993865
+Guardrails Alliance	Taylor Abess	Parlor Interiors	Interior Designer	2026-06-18	1000.00	SA11AI	1993865
+Guardrails Alliance	Janet Levinger	Not Employed	Not Employed	2026-06-19	1000.00	SA11AI	1993865
+Guardrails Alliance	Sharon Chen	Self Employed	Non-Profit Consultant	2026-06-24	1000.00	SA11AI	1993865
+Guardrails Alliance	Richard Voelbel	Not Employed	Not Employed	2026-06-16	500.00	SA11AI	1993865
+Guardrails Alliance	Kraig Peck	Not Employed	Not Employed	2026-06-09	250.00	SA11AI	1993865
+Guardrails Alliance	Connor Farrell	Left Rising	CEO	2026-06-11	250.00	SA11AI	1993865
+Guardrails Alliance	Ilya Sheyman	AGIS Partners LLC	Strategy Consultant	2026-06-18	250.00	SA11AI	1993865
+Guardrails Alliance	Edith Lycke	Not Employed	Not Employed	2026-06-20	250.00	SA11AI	1993865
+Guardrails Alliance	Richard Voelbel	Not Employed	Not Employed	2026-06-09	100.00	SA11AI	1993865
+Guardrails Alliance	Movement Voter PAC			2026-06-11	0.01	SA11C	1993865
+You Can Push Back	Christian Larsen	RIPPLE	CHIEF EXECUTIVE OFFICER	2026-04-10	3000000.00	SA11AI	2015529
+You Can Push Back	Christian Larsen	RIPPLE	CHIEF EXECUTIVE OFFICER	2026-06-01	1000000.00	SA11AI	2032581
+You Can Push Back	Christian Larsen	RIPPLE	CHIEF EXECUTIVE OFFICER	2026-04-21	500000.00	SA11AI	2015529
+You Can Push Back	Christian Larsen	RIPPLE	CHIEF EXECUTIVE OFFICER	2026-05-14	14411.93	SA11AI	2017459
+You Can Push Back	Rutan & Tucker Llp			2026-05-01	1500.00	SA11AI	2017459
