@@ -1,0 +1,469 @@
+{
+ "card": {
+  "air": 44,
+  "beside": [
+   "of what a super PAC called",
+   "Public First was given"
+  ],
+  "big": "64%",
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. It says its gifts can’t be used for elections.",
+   "A gift by a person at Anthropic is that person’s own money."
+  ],
+  "head": "Its reports have no ad for or against a candidate. / It gave to two super PACs that bought them:",
+  "high": 3280,
+  "kind": "pot",
+  "names": [
+   [
+    "Dario Amodei",
+    "$1,000,000"
+   ],
+   [
+    "Peter Lofgren",
+    "$999,900"
+   ],
+   [
+    "Shauna Kravec",
+    "$500,000"
+   ],
+   [
+    "Jan Leike",
+    "$400,000"
+   ],
+   [
+    "Nicholas Joseph",
+    "$250,000"
+   ],
+   [
+    "Adam Jermyn",
+    "$5,000"
+   ]
+  ],
+  "out": [
+   {
+    "pac": "Jobs and Democracy PAC",
+    "side": "for Democrats",
+    "usd": "4239000.00"
+   },
+   {
+    "pac": "Defending Our Values PAC",
+    "side": "for Republicans",
+    "usd": "360000.00"
+   }
+  ],
+  "parts": [
+   {
+    "kind": "lab",
+    "usd": "3154900.00",
+    "words": "Six people at Anthropic"
+   },
+   {
+    "kind": "nonprofit",
+    "usd": "1000000.00",
+    "words": "Public First Action, the group’s nonprofit"
+   },
+   {
+    "kind": "others",
+    "usd": "755200.00",
+    "words": "Four other people"
+   }
+  ],
+  "story": "out",
+  "tiny": "",
+  "title": [
+   "Six people at Anthropic gave this",
+   "super PAC most of its money."
+  ],
+  "under": "",
+  "whole": "4910100.00"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2247,
+    258
+   ],
+   "text": "Six people at Anthropic gave this"
+  },
+  {
+   "box": [
+    130,
+    292,
+    2010,
+    425
+   ],
+   "text": "super PAC most of its money."
+  },
+  {
+   "box": [
+    130,
+    3098,
+    1947,
+    3165
+   ],
+   "text": "A gift by a person at Anthropic is that person’s own money."
+  },
+  {
+   "box": [
+    130,
+    2997,
+    2519,
+    3072
+   ],
+   "text": "and another $20 million on July 21. It says its gifts can’t be used for elections."
+  },
+  {
+   "box": [
+    130,
+    2896,
+    2397,
+    2971
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,"
+  },
+  {
+   "box": [
+    130,
+    519,
+    833,
+    768
+   ],
+   "text": "64%"
+  },
+  {
+   "box": [
+    893,
+    605,
+    1824,
+    680
+   ],
+   "text": "of what a super PAC called"
+  },
+  {
+   "box": [
+    893,
+    706,
+    1643,
+    781
+   ],
+   "text": "Public First was given"
+  },
+  {
+   "box": [
+    222,
+    883,
+    1008,
+    956
+   ],
+   "text": "Six people at Anthropic"
+  },
+  {
+   "box": [
+    2425,
+    874,
+    2870,
+    952
+   ],
+   "text": "$3,154,900"
+  },
+  {
+   "box": [
+    222,
+    973,
+    599,
+    1021
+   ],
+   "text": "Dario Amodei"
+  },
+  {
+   "box": [
+    1010,
+    966,
+    1372,
+    1029
+   ],
+   "text": "$1,000,000"
+  },
+  {
+   "box": [
+    1552,
+    973,
+    1928,
+    1033
+   ],
+   "text": "Peter Lofgren"
+  },
+  {
+   "box": [
+    2398,
+    966,
+    2702,
+    1029
+   ],
+   "text": "$999,900"
+  },
+  {
+   "box": [
+    222,
+    1057,
+    640,
+    1105
+   ],
+   "text": "Shauna Kravec"
+  },
+  {
+   "box": [
+    1068,
+    1050,
+    1372,
+    1113
+   ],
+   "text": "$500,000"
+  },
+  {
+   "box": [
+    1552,
+    1057,
+    1817,
+    1105
+   ],
+   "text": "Jan Leike"
+  },
+  {
+   "box": [
+    2398,
+    1050,
+    2702,
+    1113
+   ],
+   "text": "$400,000"
+  },
+  {
+   "box": [
+    222,
+    1141,
+    682,
+    1201
+   ],
+   "text": "Nicholas Joseph"
+  },
+  {
+   "box": [
+    1068,
+    1134,
+    1372,
+    1197
+   ],
+   "text": "$250,000"
+  },
+  {
+   "box": [
+    1552,
+    1141,
+    1941,
+    1201
+   ],
+   "text": "Adam Jermyn"
+  },
+  {
+   "box": [
+    2480,
+    1134,
+    2702,
+    1197
+   ],
+   "text": "$5,000"
+  },
+  {
+   "box": [
+    222,
+    1251,
+    1562,
+    1324
+   ],
+   "text": "Public First Action, the group’s nonprofit"
+  },
+  {
+   "box": [
+    2425,
+    1242,
+    2870,
+    1320
+   ],
+   "text": "$1,000,000"
+  },
+  {
+   "box": [
+    222,
+    1351,
+    822,
+    1424
+   ],
+   "text": "Four other people"
+  },
+  {
+   "box": [
+    2496,
+    1342,
+    2870,
+    1420
+   ],
+   "text": "$755,200"
+  },
+  {
+   "box": [
+    130,
+    1798,
+    1987,
+    1878
+   ],
+   "text": "Its reports have no ad for or against a candidate."
+  },
+  {
+   "box": [
+    130,
+    1908,
+    1830,
+    1988
+   ],
+   "text": "It gave to two super PACs that bought them:"
+  },
+  {
+   "box": [
+    130,
+    2260,
+    992,
+    2409
+   ],
+   "text": "$4,239,000"
+  },
+  {
+   "box": [
+    130,
+    2432,
+    985,
+    2499
+   ],
+   "text": "Jobs and Democracy PAC"
+  },
+  {
+   "box": [
+    130,
+    2522,
+    573,
+    2575
+   ],
+   "text": "for Democrats"
+  },
+  {
+   "box": [
+    2145,
+    2260,
+    2870,
+    2409
+   ],
+   "text": "$360,000"
+  },
+  {
+   "box": [
+    1992,
+    2432,
+    2870,
+    2499
+   ],
+   "text": "Defending Our Values PAC"
+  },
+  {
+   "box": [
+    2386,
+    2522,
+    2870,
+    2589
+   ],
+   "text": "for Republicans"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    884,
+    188,
+    942
+   ],
+   "name": "the color of lab"
+  },
+  {
+   "box": [
+    130,
+    1252,
+    188,
+    1310
+   ],
+   "name": "the color of nonprofit"
+  },
+  {
+   "box": [
+    130,
+    1352,
+    188,
+    1410
+   ],
+   "name": "the color of others"
+  },
+  {
+   "box": [
+    130,
+    1484,
+    1891,
+    1684
+   ],
+   "name": "the bar: lab",
+   "usd": "3154900.00"
+  },
+  {
+   "box": [
+    1891,
+    1484,
+    2449,
+    1684
+   ],
+   "name": "the bar: nonprofit",
+   "usd": "1000000.00"
+  },
+  {
+   "box": [
+    2449,
+    1484,
+    2870,
+    1684
+   ],
+   "name": "the bar: others",
+   "usd": "755200.00"
+  },
+  {
+   "box": [
+    130,
+    2034,
+    2496,
+    2234
+   ],
+   "name": "to Jobs and Democracy PAC",
+   "usd": "4239000.00"
+  },
+  {
+   "box": [
+    2669,
+    2034,
+    2870,
+    2234
+   ],
+   "name": "to Defending Our Values PAC",
+   "usd": "360000.00"
+  }
+ ],
+ "size": 1
+}

@@ -1,0 +1,54 @@
+{
+ "card": {
+  "title": [
+   "Six people at Anthropic gave this",
+   "super PAC most of its money."
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. It says its gifts can't be used for elections.",
+   "A gift by a person at Anthropic is that person's own money."
+  ]
+ },
+ "picture": {
+  "kind": "pot",
+  "table": "where_from",
+  "air": 44,
+  "tables": [
+   "where_from",
+   "people",
+   "where_it_went"
+  ],
+  "high": 3280,
+  "big": [
+   "lab"
+  ],
+  "beside": [
+   "of what a super PAC called",
+   "Public First was given"
+  ],
+  "names": true,
+  "parts": [
+   [
+    "lab",
+    "Six people at Anthropic"
+   ],
+   [
+    "nonprofit",
+    "Public First Action, the group's nonprofit"
+   ],
+   [
+    "others",
+    "Four other people"
+   ]
+  ],
+  "story": "out",
+  "head": "Its reports have no ad for or against a candidate. / It gave to two super PACs that bought them:",
+  "sides": {
+   "Jobs and Democracy PAC": "for Democrats",
+   "Defending Our Values PAC": "for Republicans"
+  }
+ }
+}
