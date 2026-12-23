@@ -1,0 +1,17 @@
+cand_id	name	party	race	pac	for_or_against	dollars_as_filed	refund	dollars	first_day	last_day	the_election_of_the_ads	in_the_end	in_congress_from_january
+H6NY12214	Alex Bores	Democratic	House, New York 12	Jobs and Democracy PAC	for	15034048.24	0.00	15034048.24	2026-02-19	2026-06-23	lost the primary	lost	no
+H2NC06114	Valerie Foushee	Democratic	House, North Carolina 4	Jobs and Democracy PAC	for	1621658.36	0.00	1621658.36	2026-02-20	2026-02-24	won the primary	won	yes
+H6TX35087	Carlos De La Cruz	Republican	House, Texas 35	Defending Our Values PAC	for	1492321.36	0.00	1492321.36	2026-02-19	2026-05-20	won the runoff	lost	no
+H4UT02296	Celeste Maloy	Republican	House, Utah 3	Defending Our Values PAC	for	998739.00	0.00	998739.00	2026-05-28	2026-06-16	won the primary	won	yes
+H6AL01086	Rhett Marques	Republican	House, Alabama 2	Defending Our Values PAC	for	959908.28	0.00	959908.28	2026-07-21	2026-08-05	won the special primary	lost	no
+H6TX09140	Alex Mealer	Republican	House, Texas 9	Defending Our Values PAC	for	904612.11	0.00	904612.11	2026-02-18	2026-10-23	won the runoff	lost	no
+H6FL23188	Scott Singer	Republican	House, Florida 25	Defending Our Values PAC	for	857425.53	0.00	857425.53	2026-07-22	2026-08-08	won the primary	lost	no
+S6OK04247	Kevin Hern	Republican	Senate, Oklahoma	Defending Our Values PAC	for	808341.40	0.00	808341.40	2026-05-12	2026-05-12	won the primary	won	yes
+H0GA14048	John Cowan	Republican	House, Georgia 11	Defending Our Values PAC	for	758575.50	0.00	758575.50	2026-05-22	2026-10-23	won the runoff	won	yes
+H2FL21108	Dan Franzese	Republican	House, Florida 25	Defending Our Values PAC	against	740264.91	0.00	740264.91	2026-07-25	2026-08-05	lost the primary	lost	no
+H4CO08034	Gabe Evans	Republican	House, Colorado 8	Jobs and Democracy PAC	against	599445.00	0.00	599445.00	2026-10-21	2026-10-21	lost in November	lost	no
+H6OH07168	Brian Poindexter	Democratic	House, Ohio 7	Jobs and Democracy PAC	for	570203.89	57720.00	512483.89	2026-04-22	2026-05-04	won the primary	won	yes
+H6TX33082	Colin Allred	Democratic	House, Texas 33	Jobs and Democracy PAC	for	399676.00	0.00	399676.00	2026-02-26	2026-05-16	won the runoff	won	yes
+S6NE00129	Pete Ricketts	Republican	Senate, Nebraska	Defending Our Values PAC	for	262625.00	0.00	262625.00	2026-02-13	2026-02-13	won the primary	won	yes
+H6PA07188	Bob Brooks	Democratic	House, Pennsylvania 7	Jobs and Democracy PAC	for	249750.00	0.00	249750.00	2026-05-16	2026-05-16	won the primary	won	yes
+H6TX09124	Briscoe Cain	Republican	House, Texas 9	Defending Our Values PAC	against	98042.01	0.00	98042.01	2026-05-06	2026-05-21	lost the runoff	lost	no

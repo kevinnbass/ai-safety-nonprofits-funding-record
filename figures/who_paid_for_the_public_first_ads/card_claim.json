@@ -1,0 +1,1020 @@
+{
+ "card": {
+  "ads": [
+   {
+    "committee": "Jobs and Democracy PAC",
+    "id": "H6NY12214",
+    "name": "Alex Bores",
+    "party": "Democratic",
+    "short": "N.Y. 12",
+    "side": "for",
+    "usd": "15034048.24",
+    "where": "House, New York 12"
+   },
+   {
+    "committee": "Jobs and Democracy PAC",
+    "id": "H2NC06114",
+    "name": "Valerie Foushee",
+    "party": "Democratic",
+    "short": "N.C. 4",
+    "side": "for",
+    "usd": "1621658.36",
+    "where": "House, North Carolina 4"
+   },
+   {
+    "committee": "Defending Our Values PAC",
+    "id": "H6TX35087",
+    "name": "Carlos De La Cruz",
+    "party": "Republican",
+    "short": "Texas 35",
+    "side": "for",
+    "usd": "1492321.36",
+    "where": "House, Texas 35"
+   },
+   {
+    "committee": "Defending Our Values PAC",
+    "id": "H4UT02296",
+    "name": "Celeste Maloy",
+    "party": "Republican",
+    "short": "Utah 3",
+    "side": "for",
+    "usd": "998739.00",
+    "where": "House, Utah 3"
+   },
+   {
+    "committee": "Defending Our Values PAC",
+    "id": "H6AL01086",
+    "name": "Rhett Marques",
+    "party": "Republican",
+    "short": "Ala. 2",
+    "side": "for",
+    "usd": "959908.28",
+    "where": "House, Alabama 2"
+   },
+   {
+    "committee": "Defending Our Values PAC",
+    "id": "H6TX09140",
+    "name": "Alex Mealer",
+    "party": "Republican",
+    "short": "Texas 9",
+    "side": "for",
+    "usd": "904612.11",
+    "where": "House, Texas 9"
+   },
+   {
+    "committee": "Defending Our Values PAC",
+    "id": "H6FL23188",
+    "name": "Scott Singer",
+    "party": "Republican",
+    "short": "Fla. 25",
+    "side": "for",
+    "usd": "857425.53",
+    "where": "House, Florida 25"
+   },
+   {
+    "committee": "Defending Our Values PAC",
+    "id": "S6OK04247",
+    "name": "Kevin Hern",
+    "party": "Republican",
+    "short": "Okla. Senate",
+    "side": "for",
+    "usd": "808341.40",
+    "where": "Senate, Oklahoma"
+   },
+   {
+    "committee": "Defending Our Values PAC",
+    "id": "H0GA14048",
+    "name": "John Cowan",
+    "party": "Republican",
+    "short": "Ga. 11",
+    "side": "for",
+    "usd": "758575.50",
+    "where": "House, Georgia 11"
+   },
+   {
+    "committee": "Defending Our Values PAC",
+    "id": "H2FL21108",
+    "name": "Dan Franzese",
+    "party": "Republican",
+    "short": "Fla. 25",
+    "side": "against",
+    "usd": "740264.91",
+    "where": "House, Florida 25"
+   },
+   {
+    "committee": "Jobs and Democracy PAC",
+    "id": "H4CO08034",
+    "name": "Gabe Evans",
+    "party": "Republican",
+    "short": "Colo. 8",
+    "side": "against",
+    "usd": "599445.00",
+    "where": "House, Colorado 8"
+   },
+   {
+    "committee": "Jobs and Democracy PAC",
+    "id": "H6OH07168",
+    "name": "Brian Poindexter",
+    "party": "Democratic",
+    "short": "Ohio 7",
+    "side": "for",
+    "usd": "512483.89",
+    "where": "House, Ohio 7"
+   },
+   {
+    "committee": "Jobs and Democracy PAC",
+    "id": "H6TX33082",
+    "name": "Colin Allred",
+    "party": "Democratic",
+    "short": "Texas 33",
+    "side": "for",
+    "usd": "399676.00",
+    "where": "House, Texas 33"
+   },
+   {
+    "committee": "Defending Our Values PAC",
+    "id": "S6NE00129",
+    "name": "Pete Ricketts",
+    "party": "Republican",
+    "short": "Neb. Senate",
+    "side": "for",
+    "usd": "262625.00",
+    "where": "Senate, Nebraska"
+   },
+   {
+    "committee": "Jobs and Democracy PAC",
+    "id": "H6PA07188",
+    "name": "Bob Brooks",
+    "party": "Democratic",
+    "short": "Pa. 7",
+    "side": "for",
+    "usd": "249750.00",
+    "where": "House, Pennsylvania 7"
+   },
+   {
+    "committee": "Defending Our Values PAC",
+    "id": "H6TX09124",
+    "name": "Briscoe Cain",
+    "party": "Republican",
+    "short": "Texas 9",
+    "side": "against",
+    "usd": "98042.01",
+    "where": "House, Texas 9"
+   }
+  ],
+  "announced": 40,
+  "at_lab": "3359900.00",
+  "every": false,
+  "foot": [
+   "Anthropic says its gifts can’t be used for elections.",
+   "The group’s $83 million may count the 16 people with names, too.",
+   "The second $20 million was announced after the ads for Bores were over."
+  ],
+  "from_it": {
+   "Abundant Future": "3500000.00",
+   "Commonwealth Together PAC": "500000.00",
+   "Defending Our Values PAC": "7935067.63",
+   "Jobs and Democracy PAC": "15398985.04",
+   "Latino Victory Fund": "2000000.00",
+   "Public First": "1000000.00",
+   "UnidosUS Action PAC": "50000.00"
+  },
+  "front": "H6NY12214",
+  "giver": "Public First Action",
+  "high": 3480,
+  "kind": "flow",
+  "lab": "Anthropic",
+  "named": {
+   "Defending Our Values PAC": "161000.00",
+   "Jobs and Democracy PAC": "337000.00",
+   "Public First": "3910100.00"
+  },
+  "names": {
+   "Abundant Future": [
+    "Abundant Future"
+   ],
+   "Commonwealth Together PAC": [
+    "Commonwealth Together"
+   ],
+   "Defending Our Values PAC": [
+    "Defending Our",
+    "Values PAC"
+   ],
+   "Jobs and Democracy PAC": [
+    "Jobs and",
+    "Democracy PAC"
+   ],
+   "Latino Victory Fund": [
+    "Latino Victory Fund"
+   ],
+   "Public First": [
+    "Public First,",
+    "a third PAC"
+   ],
+   "UnidosUS Action PAC": [
+    "UnidosUS Action"
+   ]
+  },
+  "passed": {
+   "Defending Our Values PAC": "360000.00",
+   "Jobs and Democracy PAC": "4239000.00"
+  },
+  "people": 16,
+  "point": [
+   "The nonprofit",
+   "doesn’t say whose",
+   "dollars went on."
+  ],
+  "said": 43,
+  "scale": 21,
+  "title": [
+   "Who paid for these ads?",
+   "One donor has a name. 1,000 don’t."
+  ],
+  "under": "The donors of the nonprofit that funds two super PACs"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1694,
+    258
+   ],
+   "text": "Who paid for these ads?"
+  },
+  {
+   "box": [
+    130,
+    292,
+    2378,
+    417
+   ],
+   "text": "One donor has a name. 1,000 don’t."
+  },
+  {
+   "box": [
+    130,
+    465,
+    2590,
+    564
+   ],
+   "text": "The donors of the nonprofit that funds two super PACs"
+  },
+  {
+   "box": [
+    130,
+    3297,
+    2419,
+    3365
+   ],
+   "text": "The second $20 million was announced after the ads for Bores were over."
+  },
+  {
+   "box": [
+    130,
+    3196,
+    2168,
+    3271
+   ],
+   "text": "The group’s $83 million may count the 16 people with names, too."
+  },
+  {
+   "box": [
+    130,
+    3103,
+    1681,
+    3170
+   ],
+   "text": "Anthropic says its gifts can’t be used for elections."
+  },
+  {
+   "box": [
+    174,
+    667,
+    597,
+    755
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    174,
+    778,
+    834,
+    888
+   ],
+   "text": "$40 million"
+  },
+  {
+   "box": [
+    174,
+    931,
+    828,
+    996
+   ],
+   "text": "Anthropic announced"
+  },
+  {
+   "box": [
+    174,
+    1010,
+    813,
+    1077
+   ],
+   "text": "$20 million for Public"
+  },
+  {
+   "box": [
+    174,
+    1105,
+    611,
+    1157
+   ],
+   "text": "First Action on"
+  },
+  {
+   "box": [
+    174,
+    1191,
+    727,
+    1253
+   ],
+   "text": "Feb. 12, 2026, and"
+  },
+  {
+   "box": [
+    174,
+    1271,
+    760,
+    1338
+   ],
+   "text": "another $20 million"
+  },
+  {
+   "box": [
+    174,
+    1365,
+    492,
+    1431
+   ],
+   "text": "on July 21."
+  },
+  {
+   "box": [
+    174,
+    1529,
+    718,
+    1617
+   ],
+   "text": "1,000 people"
+  },
+  {
+   "box": [
+    174,
+    1641,
+    845,
+    1752
+   ],
+   "text": "$43 million"
+  },
+  {
+   "box": [
+    174,
+    1828,
+    778,
+    1921
+   ],
+   "text": "No names."
+  },
+  {
+   "box": [
+    174,
+    1984,
+    831,
+    2036
+   ],
+   "text": "Both numbers are the"
+  },
+  {
+   "box": [
+    174,
+    2071,
+    721,
+    2136
+   ],
+   "text": "group’s own word."
+  },
+  {
+   "box": [
+    1024,
+    664,
+    1397,
+    717
+   ],
+   "text": "Public First"
+  },
+  {
+   "box": [
+    1024,
+    753,
+    1260,
+    816
+   ],
+   "text": "Action,"
+  },
+  {
+   "box": [
+    1024,
+    841,
+    1351,
+    906
+   ],
+   "text": "a nonprofit"
+  },
+  {
+   "box": [
+    1024,
+    948,
+    1427,
+    1015
+   ],
+   "text": "$83 million"
+  },
+  {
+   "box": [
+    1024,
+    1043,
+    1331,
+    1108
+   ],
+   "text": "by its own"
+  },
+  {
+   "box": [
+    1024,
+    1130,
+    1175,
+    1182
+   ],
+   "text": "word"
+  },
+  {
+   "box": [
+    1024,
+    1389,
+    1393,
+    1441
+   ],
+   "text": "Most of the"
+  },
+  {
+   "box": [
+    1024,
+    1476,
+    1390,
+    1528
+   ],
+   "text": "rest is in no"
+  },
+  {
+   "box": [
+    1024,
+    1563,
+    1427,
+    1628
+   ],
+   "text": "report to the"
+  },
+  {
+   "box": [
+    1024,
+    1650,
+    1283,
+    1702
+   ],
+   "text": "election"
+  },
+  {
+   "box": [
+    1024,
+    1736,
+    1427,
+    1788
+   ],
+   "text": "commission."
+  },
+  {
+   "box": [
+    1024,
+    2499,
+    1414,
+    2562
+   ],
+   "text": "Public First,"
+  },
+  {
+   "box": [
+    1024,
+    2586,
+    1363,
+    2639
+   ],
+   "text": "a third PAC"
+  },
+  {
+   "box": [
+    1024,
+    2667,
+    1411,
+    2736
+   ],
+   "text": "$4.9 million"
+  },
+  {
+   "box": [
+    174,
+    2449,
+    725,
+    2512
+   ],
+   "text": "16 with names"
+  },
+  {
+   "box": [
+    174,
+    2544,
+    630,
+    2624
+   ],
+   "text": "$4.4 million"
+  },
+  {
+   "box": [
+    174,
+    2646,
+    816,
+    2713
+   ],
+   "text": "$3.4 million of it from"
+  },
+  {
+   "box": [
+    174,
+    2740,
+    830,
+    2802
+   ],
+   "text": "six people at Anthropic"
+  },
+  {
+   "box": [
+    1684,
+    658,
+    1987,
+    711
+   ],
+   "text": "Jobs and"
+  },
+  {
+   "box": [
+    1684,
+    745,
+    2176,
+    807
+   ],
+   "text": "Democracy PAC"
+  },
+  {
+   "box": [
+    1684,
+    818,
+    2176,
+    876
+   ],
+   "text": "$18.4 million in ads"
+  },
+  {
+   "box": [
+    1684,
+    1153,
+    2168,
+    1220
+   ],
+   "text": "Defending Our"
+  },
+  {
+   "box": [
+    1684,
+    1242,
+    2063,
+    1297
+   ],
+   "text": "Values PAC"
+  },
+  {
+   "box": [
+    1684,
+    1321,
+    2172,
+    1382
+   ],
+   "text": "$7.9 million in ads"
+  },
+  {
+   "box": [
+    1684,
+    1505,
+    2030,
+    1558
+   ],
+   "text": "Four other"
+  },
+  {
+   "box": [
+    1684,
+    1594,
+    2079,
+    1647
+   ],
+   "text": "committees"
+  },
+  {
+   "box": [
+    1684,
+    1675,
+    2170,
+    1742
+   ],
+   "text": "about $6 million"
+  },
+  {
+   "box": [
+    2266,
+    654,
+    2489,
+    707
+   ],
+   "text": "Ads for"
+  },
+  {
+   "box": [
+    2266,
+    732,
+    2738,
+    803
+   ],
+   "text": "Alex Bores"
+  },
+  {
+   "box": [
+    2266,
+    838,
+    2832,
+    919
+   ],
+   "text": "$15.0 million"
+  },
+  {
+   "box": [
+    2350,
+    1424,
+    2851,
+    1473
+   ],
+   "text": "Ads on 15 others"
+  },
+  {
+   "box": [
+    2350,
+    1503,
+    2857,
+    1575
+   ],
+   "text": "$11.3 million"
+  },
+  {
+   "box": [
+    2350,
+    1603,
+    2827,
+    1669
+   ],
+   "text": "for 12, against 3"
+  },
+  {
+   "box": [
+    1640,
+    1918,
+    2626,
+    2062
+   ],
+   "text": "The nonprofit"
+  },
+  {
+   "box": [
+    1640,
+    2100,
+    2858,
+    2242
+   ],
+   "text": "doesn’t say whose"
+  },
+  {
+   "box": [
+    1640,
+    2279,
+    2752,
+    2392
+   ],
+   "text": "dollars went on."
+  },
+  {
+   "box": [
+    234,
+    2942,
+    980,
+    3007
+   ],
+   "text": "announced by Anthropic"
+  },
+  {
+   "box": [
+    1146,
+    2942,
+    1671,
+    3007
+   ],
+   "text": "said by the group"
+  },
+  {
+   "box": [
+    1837,
+    2942,
+    2863,
+    2994
+   ],
+   "text": "filed with the election commission"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    630,
+    980,
+    1470
+   ],
+   "name": "announced"
+  },
+  {
+   "box": [
+    130,
+    1470,
+    980,
+    2373
+   ],
+   "name": "said"
+  },
+  {
+   "box": [
+    980,
+    630,
+    1440,
+    2373
+   ],
+   "name": "the nonprofit"
+  },
+  {
+   "box": [
+    1440,
+    630,
+    1640,
+    953
+   ],
+   "name": "out to Jobs and Democracy PAC",
+   "usd": "15398985.04"
+  },
+  {
+   "box": [
+    1440,
+    953,
+    1640,
+    1292
+   ],
+   "name": "out to Defending Our Values PAC",
+   "usd": "7935067.63"
+  },
+  {
+   "box": [
+    1440,
+    1120,
+    1640,
+    1551
+   ],
+   "name": "out to Abundant Future",
+   "usd": "3500000.00"
+  },
+  {
+   "box": [
+    1440,
+    1194,
+    1640,
+    1593
+   ],
+   "name": "out to Latino Victory Fund",
+   "usd": "2000000.00"
+  },
+  {
+   "box": [
+    1440,
+    1236,
+    1640,
+    1603
+   ],
+   "name": "out to Commonwealth Together PAC",
+   "usd": "500000.00"
+  },
+  {
+   "box": [
+    1440,
+    1246,
+    1640,
+    1605
+   ],
+   "name": "out to UnidosUS Action PAC",
+   "usd": "50000.00"
+  },
+  {
+   "box": [
+    1299,
+    2373,
+    1320,
+    2469
+   ],
+   "name": "out to Public First",
+   "usd": "1000000.00"
+  },
+  {
+   "box": [
+    2350,
+    630,
+    2870,
+    946
+   ],
+   "name": "Alex Bores",
+   "usd": "15034048.24"
+  },
+  {
+   "box": [
+    2350,
+    1076,
+    2870,
+    1110
+   ],
+   "name": "Valerie Foushee",
+   "usd": "1621658.36"
+  },
+  {
+   "box": [
+    2350,
+    1116,
+    2870,
+    1128
+   ],
+   "name": "Gabe Evans",
+   "usd": "599445.00"
+  },
+  {
+   "box": [
+    2350,
+    1134,
+    2870,
+    1145
+   ],
+   "name": "Brian Poindexter",
+   "usd": "512483.89"
+  },
+  {
+   "box": [
+    2350,
+    1151,
+    2870,
+    1160
+   ],
+   "name": "Colin Allred",
+   "usd": "399676.00"
+  },
+  {
+   "box": [
+    2350,
+    1166,
+    2870,
+    1171
+   ],
+   "name": "Bob Brooks",
+   "usd": "249750.00"
+  },
+  {
+   "box": [
+    2350,
+    1177,
+    2870,
+    1208
+   ],
+   "name": "Carlos De La Cruz",
+   "usd": "1492321.36"
+  },
+  {
+   "box": [
+    2350,
+    1214,
+    2870,
+    1235
+   ],
+   "name": "Celeste Maloy",
+   "usd": "998739.00"
+  },
+  {
+   "box": [
+    2350,
+    1241,
+    2870,
+    1261
+   ],
+   "name": "Rhett Marques",
+   "usd": "959908.28"
+  },
+  {
+   "box": [
+    2350,
+    1267,
+    2870,
+    1286
+   ],
+   "name": "Alex Mealer",
+   "usd": "904612.11"
+  },
+  {
+   "box": [
+    2350,
+    1292,
+    2870,
+    1310
+   ],
+   "name": "Scott Singer",
+   "usd": "857425.53"
+  },
+  {
+   "box": [
+    2350,
+    1316,
+    2870,
+    1333
+   ],
+   "name": "Kevin Hern",
+   "usd": "808341.40"
+  },
+  {
+   "box": [
+    2350,
+    1339,
+    2870,
+    1355
+   ],
+   "name": "John Cowan",
+   "usd": "758575.50"
+  },
+  {
+   "box": [
+    2350,
+    1361,
+    2870,
+    1377
+   ],
+   "name": "Dan Franzese",
+   "usd": "740264.91"
+  },
+  {
+   "box": [
+    2350,
+    1383,
+    2870,
+    1388
+   ],
+   "name": "Pete Ricketts",
+   "usd": "262625.00"
+  },
+  {
+   "box": [
+    2350,
+    1394,
+    2870,
+    1396
+   ],
+   "name": "Briscoe Cain",
+   "usd": "98042.01"
+  }
+ ],
+ "size": 1
+}

@@ -1,0 +1,122 @@
+{
+ "card": {
+  "title": [
+   "Who paid for these ads?",
+   "One donor has a name. 1,000 don't."
+  ],
+  "under": "The donors of the nonprofit that funds two super PACs",
+  "foot_size": 70,
+  "foot": [
+   "Anthropic says its gifts can't be used for elections.",
+   "The group's $83 million may count the 16 people with names, too.",
+   "The second $20 million was announced after the ads for Bores were over."
+  ]
+ },
+ "picture": {
+  "kind": "flow",
+  "table": "candidates",
+  "tables": [
+   "candidates",
+   "gifts"
+  ],
+  "gifts": "gifts",
+  "giver": "Public First Action",
+  "high": 3480,
+  "scale": 21,
+  "every": false,
+  "front": "H6NY12214",
+  "point": [
+   "The nonprofit",
+   "doesn't say whose",
+   "dollars went on."
+  ],
+  "announced": 40,
+  "said": 43,
+  "lab": "Anthropic",
+  "brief": [
+   [
+    "New York",
+    "N.Y."
+   ],
+   [
+    "North Carolina",
+    "N.C."
+   ],
+   [
+    "Colorado",
+    "Colo."
+   ],
+   [
+    "Pennsylvania",
+    "Pa."
+   ],
+   [
+    "Alabama",
+    "Ala."
+   ],
+   [
+    "Florida",
+    "Fla."
+   ],
+   [
+    "Oklahoma",
+    "Okla."
+   ],
+   [
+    "Georgia",
+    "Ga."
+   ],
+   [
+    "Nebraska",
+    "Neb."
+   ]
+  ],
+  "names": [
+   [
+    "Jobs and Democracy PAC",
+    [
+     "Jobs and",
+     "Democracy PAC"
+    ]
+   ],
+   [
+    "Defending Our Values PAC",
+    [
+     "Defending Our",
+     "Values PAC"
+    ]
+   ],
+   [
+    "Public First",
+    [
+     "Public First,",
+     "a third PAC"
+    ]
+   ],
+   [
+    "Abundant Future",
+    [
+     "Abundant Future"
+    ]
+   ],
+   [
+    "Latino Victory Fund",
+    [
+     "Latino Victory Fund"
+    ]
+   ],
+   [
+    "Commonwealth Together PAC",
+    [
+     "Commonwealth Together"
+    ]
+   ],
+   [
+    "UnidosUS Action PAC",
+    [
+     "UnidosUS Action"
+    ]
+   ]
+  ]
+ }
+}
