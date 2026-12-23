@@ -40,10 +40,13 @@ ok(one == tot and usd(small) + ' together' in L, 'the sums of the committees'); 
 kind = sum(cents(r['dollars']) for r in pay if 'in-kind' in r['what'].lower()); ok(usd(kind) + ' of it is staff time and a consultant' in L, 'the work given in kind')
 # what the group has said
 for r in said: ok('| {} | [{}]({}) | {} | {} |'.format(r['day'], r['who_to_whom'], S[r['source_id']]['address'], r['raised'], r['on_the_donors']) in R, 'the row of ' + r['day'])
-ok(len(said) == 6 and [r['day'] for r in said] == sorted(r['day'] for r in said) and 83 - 40 == 43, 'the days')
+ok(len(said) == 7 and [r['day'] for r in said] == sorted(r['day'] for r in said) and 83 - 40 == 43, 'the days')
 ok('Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.' in R, 'the sentence on the forty million')
 want = ['{:.2f}'.format(al / 100), '{:.2f}'.format(own / 100), str(len(pay)), str(len(names)), '{:.2f}'.format(tot / 100), str(len(ann)), '{:.2f}'.format(ant / 100), '{:.1f}'.format(100 * ant / tot), '83000000', '40000000', '43000000']
 ok([v for _, v in Z] == want, 'summary.tsv')
+c = R[R.index('The totals do not fit.'):R.index('## $30 million for political committees')]
+val = lambda d: re.findall(r'\$(\d+) million', next(r['raised'] for r in said if r['day'] == d))
+ok('It was ${} million in August and ${} million in September and October.'.format(val('2026-08-20')[0], val('2026-09-24')[0]) in c and val('2026-09-24')[0] == val('2026-10-09')[0] and 'risen by ${} million since June'.format(int(val('2026-10-09')[0]) - int(val('2026-10-09')[1])) in c and val('2026-10-09')[1] == val('2026-06-30')[0], 'the sentence on the totals'); ok('Corrected on Dec. 22, 2026: ' in c and 'went down once' in c and 'went down once, between August 27 and September 24' in L, 'the correction')
 # the quotations
 for q in Q: ok(q['source_id'] in S and q['words'] in R, q['id'] + ' is not in README.md'); ok('](' + S[q['source_id']]['address'] + ')' in R, 'address of ' + q['source_id'])
 rest = '\n'.join(l for l in R.splitlines() if not l.startswith('!['))

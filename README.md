@@ -4,7 +4,7 @@ Grants to organizations that work on AI safety and AI policy, taken from the gra
 
 ## Public First Action, the political group that Anthropic funds
 
-- [Public First Action says that 1,000 people gave it $43 million, and it does not say who they are](figures/public_first_action_43_million_without_names/) · The group asks that AI companies tell the government what they are doing "before they do it". Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. The page has what the group has said about the rest, its $30.4 million for seven political committees, and the 16 people who are named in the reports of its super PACs. It is legal not to name the donors, and a group on the other side does the same.
+- [Public First Action says that 1,000 people gave it $43 million, and it does not say who they are](figures/public_first_action_43_million_without_names/) · The group asks that AI companies tell the government what they are doing "before they do it". Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. The page has what the group has said about the rest, its $30.4 million for seven political committees, and the 16 people who are named in the reports of its super PACs. It also has the sentence of the group's co-founder on its other "multimillion-dollar guys who are anonymous". Corrected on Dec. 22, 2026: the group's total went down once and did not keep falling. It is legal not to name the donors, and a group on the other side does the same.
 
 ## Coefficient Giving, formerly Open Philanthropy
 
