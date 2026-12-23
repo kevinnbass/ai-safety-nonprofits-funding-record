@@ -1,0 +1,66 @@
+{
+ "card": {
+  "title": [
+   "Joseph Gordon-Levitt asked Utah",
+   "for an AI law \"as a dad\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The money went to the nonprofit and not to him, and he takes no pay from it. The donor has the grant on its",
+   "website since October 2026, and the lines under his podcast on YouTube name the donor since November.",
+   "Nothing shows that the donor asked him to testify."
+  ]
+ },
+ "picture": {
+  "kind": "witness",
+  "table": "money",
+  "tables": [
+   "money"
+  ],
+  "high": 3230,
+  "title_size": 168,
+  "said_under": [
+   "The actor runs a nonprofit, and a group that lobbies for AI laws",
+   "had given it $1 million."
+  ],
+  "gift": {
+   "head": "The website of the donor, the Future of Life Institute:",
+   "asks": "grant to HITRECORD AI SAFETY DIGITAL MEDIA FUND",
+   "number": "$1,000,000",
+   "lines": [
+    "Given in 2025 for content on AI safety,",
+    "says the donor's tax return"
+   ],
+   "cut": "CUT_grant"
+  },
+  "runs": {
+   "head": "The nonprofit is called Creator Impact Fund now. Its own tax return for 2025, Part VII:",
+   "asks": "pay of its president, Joseph Gordon-Levitt",
+   "name": "Joseph Gordon-Levitt",
+   "office": "president",
+   "pay_is": "pay",
+   "pay": "$0"
+  },
+  "minutes": {
+   "head": "January 27, 2026, the minutes of the committee in Utah:",
+   "cut": "CUT_utah"
+  },
+  "said": [
+   {
+    "head": "The end of his testimony:",
+    "big": "",
+    "small": [
+     "\"as a tech enthusiast and as a businessman",
+     "and as a fellow American, and as a dad,",
+     "please do the right thing, and pass this bill.\""
+    ]
+   },
+   {
+    "head": "And about the donor:",
+    "big": "not a word",
+    "small": []
+   }
+  ]
+ }
+}

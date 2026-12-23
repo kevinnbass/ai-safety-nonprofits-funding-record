@@ -1,0 +1,328 @@
+{
+ "card": {
+  "foot": [
+   "The money went to the nonprofit and not to him, and he takes no pay from it. The donor has the grant on its",
+   "website since October 2026, and the lines under his podcast on YouTube name the donor since November.",
+   "Nothing shows that the donor asked him to testify."
+  ],
+  "foot_size": 56,
+  "gift": {
+   "address": "https://futureoflife.org/grant/hitrecord/",
+   "cut": "CUT_grant",
+   "head": "The website of the donor, the Future of Life Institute:",
+   "lines": [
+    "Given in 2025 for content on AI safety,",
+    "says the donor’s tax return"
+   ],
+   "marks": [
+    [
+     274,
+     983,
+     1203,
+     1127
+    ]
+   ],
+   "number": "$1,000,000",
+   "says": "HITRECORD Amount recommended $1,000,000.00"
+  },
+  "high": 3230,
+  "kind": "witness",
+  "minutes": {
+   "address": "https://le.utah.gov/av/committeeArchive.jsp?mtgID=20306",
+   "cut": "CUT_utah",
+   "head": "January 27, 2026, the minutes of the committee in Utah:",
+   "marks": [
+    [
+     2313,
+     2,
+     3642,
+     99
+    ],
+    [
+     29,
+     122,
+     605,
+     219
+    ]
+   ],
+   "rows": [
+    [
+     27,
+     0,
+     3672,
+     102
+    ],
+    [
+     0,
+     120,
+     3065,
+     222
+    ]
+   ],
+   "says": "Rep. Fiefia presented the bill with assistance of Joseph Gordon-Levitt, actor and activist, and Scott Wisor, Policy Director, Secure AI Project."
+  },
+  "runs": {
+   "head": "The nonprofit is called Creator Impact Fund now. Its own tax return for 2025, Part VII:",
+   "name": "Joseph Gordon-Levitt",
+   "office": "president",
+   "pay": "$0",
+   "pay_is": "pay"
+  },
+  "said": [
+   {
+    "big": "",
+    "head": "The end of his testimony:",
+    "small": [
+     "“as a tech enthusiast and as a businessman",
+     "and as a fellow American, and as a dad,",
+     "please do the right thing, and pass this bill.”"
+    ]
+   },
+   {
+    "big": "not a word",
+    "head": "And about the donor:",
+    "small": []
+   }
+  ],
+  "title": [
+   "Joseph Gordon-Levitt asked Utah",
+   "for an AI law “as a dad”"
+  ],
+  "title_size": 168,
+  "under": "",
+  "under_": [
+   "The actor runs a nonprofit, and a group that lobbies for AI laws",
+   "had given it $1 million."
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2738,
+    284
+   ],
+   "text": "Joseph Gordon-Levitt asked Utah"
+  },
+  {
+   "box": [
+    130,
+    318,
+    1904,
+    443
+   ],
+   "text": "for an AI law “as a dad”"
+  },
+  {
+   "box": [
+    130,
+    3062,
+    1343,
+    3115
+   ],
+   "text": "Nothing shows that the donor asked him to testify."
+  },
+  {
+   "box": [
+    130,
+    2982,
+    2715,
+    3036
+   ],
+   "text": "website since October 2026, and the lines under his podcast on YouTube name the donor since November."
+  },
+  {
+   "box": [
+    130,
+    2903,
+    2726,
+    2956
+   ],
+   "text": "The money went to the nonprofit and not to him, and he takes no pay from it. The donor has the grant on its"
+  },
+  {
+   "box": [
+    130,
+    526,
+    2176,
+    597
+   ],
+   "text": "The actor runs a nonprofit, and a group that lobbies for AI laws"
+  },
+  {
+   "box": [
+    130,
+    615,
+    849,
+    695
+   ],
+   "text": "had given it $1 million."
+  },
+  {
+   "box": [
+    130,
+    781,
+    1618,
+    838
+   ],
+   "text": "The website of the donor, the Future of Life Institute:"
+  },
+  {
+   "box": [
+    1140,
+    930,
+    2637,
+    1208
+   ],
+   "text": "$1,000,000"
+  },
+  {
+   "box": [
+    1148,
+    1252,
+    2345,
+    1320
+   ],
+   "text": "Given in 2025 for content on AI safety,"
+  },
+  {
+   "box": [
+    1148,
+    1349,
+    1969,
+    1416
+   ],
+   "text": "says the donor’s tax return"
+  },
+  {
+   "box": [
+    130,
+    1662,
+    2541,
+    1725
+   ],
+   "text": "The nonprofit is called Creator Impact Fund now. Its own tax return for 2025, Part VII:"
+  },
+  {
+   "box": [
+    130,
+    1764,
+    1263,
+    1870
+   ],
+   "text": "Joseph Gordon-Levitt"
+  },
+  {
+   "box": [
+    1323,
+    1766,
+    1777,
+    1870
+   ],
+   "text": "president"
+  },
+  {
+   "box": [
+    2528,
+    1753,
+    2870,
+    1870
+   ],
+   "text": "pay $0"
+  },
+  {
+   "box": [
+    130,
+    1952,
+    1728,
+    2015
+   ],
+   "text": "January 27, 2026, the minutes of the committee in Utah:"
+  },
+  {
+   "box": [
+    130,
+    2357,
+    850,
+    2419
+   ],
+   "text": "The end of his testimony:"
+  },
+  {
+   "box": [
+    130,
+    2479,
+    1493,
+    2530
+   ],
+   "text": "“as a tech enthusiast and as a businessman"
+  },
+  {
+   "box": [
+    130,
+    2571,
+    1349,
+    2631
+   ],
+   "text": "and as a fellow American, and as a dad,"
+  },
+  {
+   "box": [
+    130,
+    2663,
+    1476,
+    2727
+   ],
+   "text": "please do the right thing, and pass this bill.”"
+  },
+  {
+   "box": [
+    1870,
+    2357,
+    2474,
+    2406
+   ],
+   "text": "And about the donor:"
+  },
+  {
+   "box": [
+    1866,
+    2487,
+    2840,
+    2635
+   ],
+   "text": "not a word"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    865,
+    1058,
+    1567
+   ],
+   "name": "the giver's page"
+  },
+  {
+   "box": [
+    130,
+    2037,
+    2870,
+    2140
+   ],
+   "name": "line 1 of the minutes"
+  },
+  {
+   "box": [
+    130,
+    2148,
+    2442,
+    2251
+   ],
+   "name": "line 2 of the minutes"
+  }
+ ],
+ "size": 1
+}

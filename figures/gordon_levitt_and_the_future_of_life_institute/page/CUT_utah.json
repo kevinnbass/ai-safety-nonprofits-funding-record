@@ -1,0 +1,48 @@
+{
+ "sha256": "33a1b80a4ff17398f3888242b3aedab4e5b0b75823349c1bacb1dfba67fe94cb",
+ "document": "Utah House Economic Development and Workforce Services Committee, minutes of January 27, 2026",
+ "box": [
+  12,
+  61,
+  3684,
+  283
+ ],
+ "words": "Rep. Fiefia presented the bill with assistance of Joseph Gordon-Levitt, actor and activist, and Scott Wisor, Policy Director, Secure AI Project.",
+ "marked_words": "Joseph Gordon-Levitt, actor and activist,",
+ "marks": [
+  [
+   2313,
+   2,
+   3642,
+   99
+  ],
+  [
+   29,
+   122,
+   605,
+   219
+  ]
+ ],
+ "rows": [
+  [
+   27,
+   0,
+   3672,
+   102
+  ],
+  [
+   0,
+   120,
+   3065,
+   222
+  ]
+ ],
+ "row_words": [
+  "Rep. Fiefia presented the bill with assistance of Joseph Gordon-Levitt, actor",
+  "and activist, and Scott Wisor, Policy Director, Secure AI Project."
+ ],
+ "address": "https://le.utah.gov/av/committeeArchive.jsp?mtgID=20306",
+ "page_sha256": "21db94ceb53f28afecae4db2a350ba58ac191e70ec402d2e96b06afc8399a69f",
+ "seen": "2026-12-23T14:17:50Z",
+ "how": "a line of the page, shown by a browser from its saved bytes without the site's own type, nothing set anew"
+}

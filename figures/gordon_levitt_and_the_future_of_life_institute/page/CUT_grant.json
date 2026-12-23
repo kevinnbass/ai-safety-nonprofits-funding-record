@@ -1,0 +1,43 @@
+{
+ "sha256": "b2d649c6dc163142d87185543c9fd372ddfadc929ac2eb90fdc0d62d21755f7d",
+ "document": "Future of Life Institute, its page on the grant to HITRECORD, published October 1, 2026",
+ "box": [
+  0,
+  0,
+  1720,
+  1288
+ ],
+ "words": "Amount recommended $1,000,000.00",
+ "all_words": "HITRECORD Amount recommended $1,000,000.00",
+ "marked_words": "$1,000,000.00",
+ "marks": [
+  [
+   274,
+   983,
+   1203,
+   1127
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1719,
+   629
+  ],
+  [
+   170,
+   697,
+   1719,
+   1228
+  ]
+ ],
+ "row_words": [
+  "HITRECORD",
+  "Amount recommended $1,000,000.00"
+ ],
+ "address": "https://futureoflife.org/grant/hitrecord/",
+ "page_sha256": "6d6e48369fad3517db31325f1866c7f2a1afbdf3363cae07f50525d70ccb53c2",
+ "seen": "2026-12-23T14:17:51Z",
+ "how": "a piece of the page as a browser shows it from its saved bytes, with the site's own type, nothing set anew"
+}
