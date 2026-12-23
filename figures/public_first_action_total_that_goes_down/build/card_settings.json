@@ -1,0 +1,55 @@
+{
+ "card": {
+  "title": [
+   "The political group that Anthropic funds",
+   "has a fundraising total that went down"
+  ],
+  "under": "Public First Action, money raised so far, by its own word",
+  "foot_size": 72,
+  "foot": [
+   "September's total has the group's super PAC in it, August's does not.",
+   "On October 9 its head, Brad Carson, still said $83 million, up from $80 million in June.",
+   "No page found explains the difference."
+  ]
+ },
+ "picture": {
+  "kind": "falls",
+  "table": "totals",
+  "tables": [
+   "totals"
+  ],
+  "high": 3280,
+  "tall": 1150,
+  "value": "millions",
+  "as_said": "as_said",
+  "part": "anthropic_announced_by_then_millions",
+  "rest": "everybody_else_millions_our_subtraction",
+  "bars": {
+   "2026-06-30": {
+    "number": "$80",
+    "over": "more than",
+    "who": "its own release"
+   },
+   "2026-08-20": {
+    "number": "$100",
+    "who": "to Reuters",
+    "large": true
+   },
+   "2026-09-24": {
+    "number": "$83",
+    "who": "to Bloomberg",
+    "large": true
+   }
+  },
+  "no_total": [
+   "2026-10-14"
+  ],
+  "less": [
+   "$17 million less"
+  ],
+  "beneath": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21."
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+# Limits
+
+- **Which total is right.** Only the group knows. This page takes no side between August and September.
+- **Two innocent reasons.** The gift that Anthropic announced on July 21 may have been in the $80 million of June already, as a promise, and then somebody counted it twice in August. Brad Carson's words of October fit that. Against it stand Axios and CNBC, which have Anthropic at $20 million on June 30 and July 9. Or a total had promises in it that were not kept. No page says either.
+- **No money is said to be gone.** A total that goes down says that one of the numbers was wrong or counted something else. It does not say that anybody took or lost money.
+- **It went down once in this table.** Between August 27 and September 24. On October 9 it was still $83 million. The half of October 14 is a round number and no new total.
+- **Everybody else.** The last column is our own subtraction, the total less what Anthropic had announced by that day. The group has given that number once, in September: $43 million, from 1,000 people. For February and April it is $30 million, and in October Brad Carson said that early donors had committed about that much before Anthropic came.
+- **June.** The group said more than $80 million, so the $60 million beside it is the least.
+- **The super PAC.** By Reuters it had raised $3.9 million by August. On the same basis the difference between August and September would be larger than $17 million. The page and the card use the two totals as they were said.
+- **Reporters in between.** All but the one of June reached the public through a news outlet and not in the group's own print. Reuters has the $100 million in two articles a week apart, and no correction stands on either. The page of Bloomberg is the outlet's own Spanish edition.
+- **Other numbers.** This table has the totals of money raised that were found on December 22 and 23, 2026, and there may be more. The sum of March 4 was said as "we've raised, um, or hope to raise, about $75 million" and is not a total raised. Numbers on cash in hand (April) and on money spent (November and December) are not totals raised and are not in it. No total raised after October 14 was found.
+- **Two articles that were not opened.** Leading the Future, which works against this group, wrote on X on March 20, 2026, that Brad Carson had named $100 million to the Washington Post and $75 million to the Wall Street Journal. Both articles are behind a paywall. Neither number is in the table. ([its post](https://x.com/LeadingFutureAI/status/2034990352868815098))
+- **It is legal.** A nonprofit of this kind need not name its donors, and no law makes it publish a running total.
+- **What Anthropic's money may be used for.** Anthropic says that it cannot be used to influence the election of a candidate. Nothing here says that it was.

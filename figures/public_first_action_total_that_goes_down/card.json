@@ -1,0 +1,306 @@
+{
+ "card": {
+  "bars": [
+   {
+    "day": "June 30",
+    "large": false,
+    "number": "$80",
+    "over": "more than",
+    "parts": [
+     20,
+     60
+    ],
+    "value": 80,
+    "who": "its own release"
+   },
+   {
+    "day": "August 20",
+    "large": true,
+    "number": "$100",
+    "over": "",
+    "parts": [
+     40,
+     60
+    ],
+    "value": 100,
+    "who": "to Reuters"
+   },
+   {
+    "day": "September 24",
+    "large": true,
+    "number": "$83",
+    "over": "",
+    "parts": [
+     40,
+     43
+    ],
+    "value": 83,
+    "who": "to Bloomberg"
+   }
+  ],
+  "beneath": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21."
+  ],
+  "foot": [
+   "September’s total has the group’s super PAC in it, August’s does not.",
+   "On October 9 its head, Brad Carson, still said $83 million, up from $80 million in June.",
+   "No page found explains the difference."
+  ],
+  "high": 3280,
+  "kind": "falls",
+  "less": [
+   "$17 million less"
+  ],
+  "names": [],
+  "tall": 1150,
+  "title": [
+   "The political group that Anthropic funds",
+   "has a fundraising total that went down"
+  ],
+  "under": "Public First Action, money raised so far, by its own word"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2702,
+    258
+   ],
+   "text": "The political group that Anthropic funds"
+  },
+  {
+   "box": [
+    130,
+    292,
+    2599,
+    425
+   ],
+   "text": "has a fundraising total that went down"
+  },
+  {
+   "box": [
+    130,
+    473,
+    2621,
+    570
+   ],
+   "text": "Public First Action, money raised so far, by its own word"
+  },
+  {
+   "box": [
+    130,
+    3098,
+    1331,
+    3165
+   ],
+   "text": "No page found explains the difference."
+  },
+  {
+   "box": [
+    130,
+    2997,
+    2792,
+    3072
+   ],
+   "text": "On October 9 its head, Brad Carson, still said $83 million, up from $80 million in June."
+  },
+  {
+   "box": [
+    130,
+    2903,
+    2248,
+    2971
+   ],
+   "text": "September’s total has the group’s super PAC in it, August’s does not."
+  },
+  {
+   "box": [
+    134,
+    1205,
+    344,
+    1261
+   ],
+   "text": "million"
+  },
+  {
+   "box": [
+    126,
+    1001,
+    479,
+    1169
+   ],
+   "text": "$80"
+  },
+  {
+   "box": [
+    134,
+    922,
+    469,
+    978
+   ],
+   "text": "more than"
+  },
+  {
+   "box": [
+    132,
+    2262,
+    449,
+    2325
+   ],
+   "text": "June 30"
+  },
+  {
+   "box": [
+    132,
+    2365,
+    583,
+    2417
+   ],
+   "text": "its own release"
+  },
+  {
+   "box": [
+    1077,
+    964,
+    1344,
+    1031
+   ],
+   "text": "million"
+  },
+  {
+   "box": [
+    1069,
+    649,
+    1932,
+    954
+   ],
+   "text": "$100"
+  },
+  {
+   "box": [
+    1075,
+    2262,
+    1482,
+    2342
+   ],
+   "text": "August 20"
+  },
+  {
+   "box": [
+    1075,
+    2365,
+    1385,
+    2417
+   ],
+   "text": "to Reuters"
+  },
+  {
+   "box": [
+    2153,
+    1122,
+    2733,
+    1202
+   ],
+   "text": "$17 million less"
+  },
+  {
+   "box": [
+    2021,
+    964,
+    2288,
+    1031
+   ],
+   "text": "million"
+  },
+  {
+   "box": [
+    2013,
+    649,
+    2660,
+    954
+   ],
+   "text": "$83"
+  },
+  {
+   "box": [
+    2019,
+    2262,
+    2574,
+    2341
+   ],
+   "text": "September 24"
+  },
+  {
+   "box": [
+    2019,
+    2365,
+    2429,
+    2430
+   ],
+   "text": "to Bloomberg"
+  },
+  {
+   "box": [
+    130,
+    2504,
+    2523,
+    2583
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,"
+  },
+  {
+   "box": [
+    130,
+    2596,
+    1274,
+    2675
+   ],
+   "text": "and another $20 million on July 21."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1300,
+    983,
+    2220
+   ],
+   "day": "June 30",
+   "name": "a bar"
+  },
+  {
+   "box": [
+    1073,
+    1070,
+    1926,
+    2220
+   ],
+   "day": "August 20",
+   "name": "a bar"
+  },
+  {
+   "box": [
+    2017,
+    1266,
+    2870,
+    2220
+   ],
+   "day": "September 24",
+   "name": "a bar"
+  },
+  {
+   "box": [
+    2017,
+    1070,
+    2870,
+    1256
+   ],
+   "day": "September 24",
+   "name": "the outline"
+  }
+ ],
+ "size": 1
+}
