@@ -1,0 +1,26 @@
+id	source_id	place	words
+Q01	S2	Chuck Todd, 5:19	So tell me about your organization and tell me who's behind it.
+Q02	S2	Brad Carson, 5:39	We're funded by family foundations or charities. We take no money from the tech sector at all. So our biggest funders are groups like Coefficient Giving, Omidyar, Packard Foundation, and a number of family offices. So we're independent of the tech sector entirely, and we're often critical of them.
+Q03	S2	Chuck Todd, 6:05	You say you're entirely independent from the tech sector, and then you also mentioned the Packard family. I mean, that's part of Hewlett-Packard. I mean, I assume you have some family offices that made money in the tech sector.
+Q04	S2	Brad Carson, 6:16	Sure, some people who give to us actually even work for the labs today. They might work for OpenAI or Anthropic. We don't take any kind of corporate contributions like you might see in other groups in Washington, D.C.
+Q05	S3	on its money	we do not take money from for-profit corporations or non-U.S. entities
+Q06	S3	right behind it	our organization is run fully independently of our donors
+Q07	S3	Our Supporters	ARI is supported by organizations including Inclusive Abundance Action, Omidyar Network, and Coefficient Giving
+Q08	S4	fifth paragraph	To avoid conflicts of interest, we are funded by individuals who share our concern for responsible innovation, rather than by industry
+Q09	S6	Schedule O, on Part VI, line 2	DIRECTORS DUSTIN MOSKOVITZ AND CARI TUNA HAVE A FAMILY RELATIONSHIP.
+Q10	S7	on its first partner	our founding partnership with Good Ventures, the foundation of Cari Tuna and Dustin Moskovitz
+Q11	S7	on other donors	In 2024, we directed over $100 million to high-impact causes from donors besides Good Ventures.
+Q12	S8	first point	Open Phil never invested in Anthropic, dustin did early on.
+Q25	S8	second point	He's since donated his stake (and not to us).
+Q13	S9	on the first round	He invested $15 million to $25 million of the $124 million Anthropic raised overall in its first round of funding in 2021, according to two people familiar with the funding round.
+Q14	S10	the last sentence of the post	Our Anthropic shares are entirely in our foundation - no personal benefit.
+Q15	S11	first sentence	Omidyar Network, alongside Ford Foundation and Nathan Cummings Foundation, recently purchased just under 50,000 shares of Anthropic stock that were made available for sale as part of FTX's bankruptcy proceedings.
+Q16	S12	third paragraph	the philanthropic investment arm of eBay founder Pierre Omidyar and his wife Pam
+Q17	S12	on the sum	Omidyar Network $1.5 million
+Q18	S12	Mike Kubzansky, on a call to Anthropic	Hey, would you be interested in having somebody on your cap table who is invested in the mission components?
+Q19	S13	Mike Kubzansky	to be a voice on their cap table with Ford Foundation, Nathan Cummings, and others.
+Q20	S13	the next sentence	To help them push back against the growth-at-all-costs pressure that they would be getting from the rest of their investors
+Q21	S13	a few sentences later	we've invested in Anthropic to open a channel to have a conversation with them on their policies
+Q22	S14	on both owners	both say their stakes in Anthropic do not guide their policy work
+Q23	S14	on Dustin Moskovitz	a Series A investor in the company, has since donated his shares to a non-Open Philanthropy nonprofit
+Q24	S15	1964	one of the founders of the technology company Hewlett-Packard
