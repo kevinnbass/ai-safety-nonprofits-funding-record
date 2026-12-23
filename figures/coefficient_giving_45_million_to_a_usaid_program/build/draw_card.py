@@ -17,11 +17,12 @@ sys.path.insert(0, str(HERE))
 import claim
 
 FOLDER = HERE.parent
+CLAIM = {"CARD.png": "CARD_CLAIM.png", "ALT.txt": "ALT_CLAIM.txt", "card.json": "card_claim.json"}          # a second card, where a folder has one
 
 
 def outputs(settings, tables, pictures, fonts=HERE / "fonts"):
-    if "timeline" in settings:
-        import time_art as art
+    if "timeline" in settings or "picture" in settings:
+        art = __import__("time_art" if "timeline" in settings else "field_art")
         card, alt = art.spec(settings, tables, pictures), art.alt
     else:
         art, card, alt = claim.claim_art, claim.spec(settings, claim.number(settings, tables), pictures), claim.alt
@@ -32,7 +33,8 @@ def outputs(settings, tables, pictures, fonts=HERE / "fonts"):
 
 
 def claim_tables(settings):
-    return settings["timeline"]["tables"] if "timeline" in settings else sorted({v["table"] for v in settings["numbers"].values() if "table" in v})
+    own = settings.get("timeline") or settings.get("picture")
+    return own["tables"] if own else sorted({v["table"] for v in settings["numbers"].values() if "table" in v})
 
 
 def main():
@@ -43,9 +45,12 @@ def main():
         digest, name = line.split("  ", 1)
         if sha256((FOLDER / name).read_bytes()).hexdigest() != digest:
             raise SystemExit("changed file: " + name)
-    settings = json.loads((HERE / "card_settings.json").read_text(encoding="utf-8"))
-    tables = {n: (FOLDER / f"tables/{n}.tsv").read_bytes() for n in claim_tables(settings)}
-    made, wrong = outputs(settings, tables, {p.name: p.read_bytes() for p in sorted((FOLDER / "page").glob("*"))}), []
+    pictures, made, wrong = {p.name: p.read_bytes() for p in sorted((FOLDER / "page").glob("*"))}, {}, []
+    for file, names in (("card_settings.json", {}), ("card_claim_settings.json", CLAIM)):
+        if (HERE / file).exists():
+            settings = json.loads((HERE / file).read_text(encoding="utf-8"))
+            tables = {n: (FOLDER / f"tables/{n}.tsv").read_bytes() for n in claim_tables(settings)}
+            made.update({names.get(n, n): v for n, v in outputs(settings, tables, pictures).items()})
     for name, data in sorted(made.items()):
         same = (FOLDER / name).read_bytes() == data
         print("SAME " if same else "OTHER", name)
