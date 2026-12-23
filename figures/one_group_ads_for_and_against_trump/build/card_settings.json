@@ -1,0 +1,95 @@
+{
+ "card": {
+  "title": [
+   "Same political group.",
+   "Same two weeks of June."
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. It says its gifts can't be used for elections.",
+   "The nonprofit hasn't said whose money it gave to the super PACs."
+  ]
+ },
+ "picture": {
+  "kind": "frames",
+  "table": "side_by_side",
+  "tables": [
+   "side_by_side",
+   "who_funds_the_two"
+  ],
+  "money": "who_funds_the_two",
+  "says": "words_on_screen",
+  "high": 3680,
+  "wide": 1340,
+  "label": "{month}, for {candidate}, {state}",
+  "columns": [
+   {
+    "pac": "Jobs and Democracy PAC",
+    "said": "for Democrats",
+    "share": "{part} percent of its gifts from Public First Action"
+   },
+   {
+    "pac": "Defending Our Values PAC",
+    "said": "for Republicans",
+    "share": "{part} percent of its gifts from Public First Action"
+   }
+  ],
+  "rows": [
+   {
+    "films": [
+     {
+      "film": "CR00120183570173001729",
+      "cut": "CUT_BORES.jpg",
+      "paid": "CUT_BORES_PAID.jpg",
+      "box": [
+       72,
+       587,
+       404,
+       640
+      ]
+     },
+     {
+      "film": "CR01446169579381325825",
+      "cut": "CUT_COWAN.jpg",
+      "paid": "CUT_COWAN_PAID.jpg",
+      "box": [
+       162,
+       593,
+       498,
+       647
+      ]
+     }
+    ]
+   },
+   {
+    "head": "And on immigration",
+    "films": [
+     {
+      "film": "CR06657623247841918977",
+      "cut": "CUT_ALLRED.jpg",
+      "paid": "CUT_ALLRED_PAID.jpg",
+      "box": [
+       115,
+       582,
+       487,
+       641
+      ]
+     },
+     {
+      "film": "CR16451648622740635649",
+      "cut": "CUT_MEALER.jpg",
+      "paid": "CUT_MEALER_PAID.jpg",
+      "box": [
+       205,
+       609,
+       461,
+       650
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

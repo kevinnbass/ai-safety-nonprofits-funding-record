@@ -1,0 +1,320 @@
+{
+ "card": {
+  "apart": 10,
+  "columns": [
+   [
+    "Jobs and Democracy PAC",
+    "for Democrats",
+    "77 percent of its gifts from Public First Action"
+   ],
+   [
+    "Defending Our Values PAC",
+    "for Republicans",
+    "94 percent of its gifts from Public First Action"
+   ]
+  ],
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. It says its gifts can’t be used for elections.",
+   "The nonprofit hasn’t said whose money it gave to the super PACs."
+  ],
+  "high": 3680,
+  "kind": "frames",
+  "rows": [
+   {
+    "films": [
+     {
+      "big": "",
+      "box": [
+       72,
+       587,
+       404,
+       640
+      ],
+      "cut": "CUT_BORES.jpg",
+      "label": "June, for Alex Bores, New York",
+      "paid": "CUT_BORES_PAID.jpg",
+      "payer": "Jobs and Democracy PAC",
+      "says": "ALEX BORES STAND UP TO TRUMP"
+     },
+     {
+      "big": "",
+      "box": [
+       162,
+       593,
+       498,
+       647
+      ],
+      "cut": "CUT_COWAN.jpg",
+      "label": "June, for John Cowan, Georgia",
+      "paid": "CUT_COWAN_PAID.jpg",
+      "payer": "Defending Our Values PAC",
+      "says": "STAND WITH PRESIDENT TRUMP"
+     }
+    ],
+    "head": ""
+   },
+   {
+    "films": [
+     {
+      "big": "",
+      "box": [
+       115,
+       582,
+       487,
+       641
+      ],
+      "cut": "CUT_ALLRED.jpg",
+      "label": "May, for Colin Allred, Texas",
+      "paid": "CUT_ALLRED_PAID.jpg",
+      "payer": "Jobs and Democracy PAC",
+      "says": "ABOLISH ICE"
+     },
+     {
+      "big": "",
+      "box": [
+       205,
+       609,
+       461,
+       650
+      ],
+      "cut": "CUT_MEALER.jpg",
+      "label": "February, for Alex Mealer, Texas",
+      "paid": "CUT_MEALER_PAID.jpg",
+      "payer": "Defending Our Values PAC",
+      "says": "ALEX MEALER REMOVE ILLEGALS"
+     }
+    ],
+    "head": "And on immigration"
+   }
+  ],
+  "space": 44,
+  "title": [
+   "Same political group.",
+   "Same two weeks of June."
+  ],
+  "under": "",
+  "wide": 1340
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1489,
+    258
+   ],
+   "text": "Same political group."
+  },
+  {
+   "box": [
+    130,
+    292,
+    1779,
+    397
+   ],
+   "text": "Same two weeks of June."
+  },
+  {
+   "box": [
+    130,
+    3497,
+    2173,
+    3565
+   ],
+   "text": "The nonprofit hasn’t said whose money it gave to the super PACs."
+  },
+  {
+   "box": [
+    130,
+    3396,
+    2519,
+    3471
+   ],
+   "text": "and another $20 million on July 21. It says its gifts can’t be used for elections."
+  },
+  {
+   "box": [
+    130,
+    3295,
+    2397,
+    3370
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,"
+  },
+  {
+   "box": [
+    130,
+    485,
+    1175,
+    569
+   ],
+   "text": "Jobs and Democracy PAC"
+  },
+  {
+   "box": [
+    130,
+    590,
+    672,
+    656
+   ],
+   "text": "for Democrats"
+  },
+  {
+   "box": [
+    130,
+    701,
+    1330,
+    760
+   ],
+   "text": "77 percent of its gifts from Public First Action"
+  },
+  {
+   "box": [
+    1530,
+    485,
+    2603,
+    570
+   ],
+   "text": "Defending Our Values PAC"
+  },
+  {
+   "box": [
+    1530,
+    590,
+    2122,
+    673
+   ],
+   "text": "for Republicans"
+  },
+  {
+   "box": [
+    1530,
+    700,
+    2740,
+    760
+   ],
+   "text": "94 percent of its gifts from Public First Action"
+  },
+  {
+   "box": [
+    130,
+    811,
+    1035,
+    870
+   ],
+   "text": "June, for Alex Bores, New York"
+  },
+  {
+   "box": [
+    1530,
+    811,
+    2443,
+    875
+   ],
+   "text": "June, for John Cowan, Georgia"
+  },
+  {
+   "box": [
+    130,
+    1944,
+    1035,
+    2039
+   ],
+   "text": "And on immigration"
+  },
+  {
+   "box": [
+    130,
+    2077,
+    919,
+    2141
+   ],
+   "text": "May, for Colin Allred, Texas"
+  },
+  {
+   "box": [
+    1530,
+    2077,
+    2462,
+    2141
+   ],
+   "text": "February, for Alex Mealer, Texas"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    891,
+    1470,
+    1645
+   ],
+   "name": "CUT_BORES.jpg"
+  },
+  {
+   "box": [
+    130,
+    1655,
+    1470,
+    1869
+   ],
+   "name": "CUT_BORES_PAID.jpg"
+  },
+  {
+   "box": [
+    1530,
+    891,
+    2870,
+    1645
+   ],
+   "name": "CUT_COWAN.jpg"
+  },
+  {
+   "box": [
+    1530,
+    1655,
+    2870,
+    1870
+   ],
+   "name": "CUT_COWAN_PAID.jpg"
+  },
+  {
+   "box": [
+    130,
+    2157,
+    1470,
+    2911
+   ],
+   "name": "CUT_ALLRED.jpg"
+  },
+  {
+   "box": [
+    130,
+    2921,
+    1470,
+    3134
+   ],
+   "name": "CUT_ALLRED_PAID.jpg"
+  },
+  {
+   "box": [
+    1530,
+    2157,
+    2870,
+    2911
+   ],
+   "name": "CUT_MEALER.jpg"
+  },
+  {
+   "box": [
+    1530,
+    2921,
+    2870,
+    3136
+   ],
+   "name": "CUT_MEALER_PAID.jpg"
+  }
+ ],
+ "size": 1
+}
