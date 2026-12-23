@@ -1,0 +1,409 @@
+{
+ "card": {
+  "air": 44,
+  "beside": [
+   "of what it was given came from",
+   "the political group that Anthropic funds"
+  ],
+  "big": "98%",
+  "day": {
+   "sides": [
+    {
+     "pac": "Jobs and Democracy PAC",
+     "side": "for Democrats",
+     "usd": "100000.00"
+    },
+    {
+     "pac": "Defending Our Values PAC",
+     "side": "for Republicans",
+     "usd": "100000.00"
+    }
+   ],
+   "what": "researcher at Anthropic",
+   "who": "Jan Leike"
+  },
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. It says its gifts can’t be used for elections.",
+   "A gift by a person at Anthropic is that person’s own money."
+  ],
+  "head": "One day: February 23, 2026",
+  "high": 3180,
+  "kind": "pot",
+  "names": [],
+  "parts": [
+   {
+    "kind": "nonprofit",
+    "usd": "7935067.63",
+    "words": "Public First Action, the group’s nonprofit"
+   },
+   {
+    "kind": "sister",
+    "usd": "360000.00",
+    "words": "Public First, another super PAC of the group"
+   },
+   {
+    "kind": "lab",
+    "usd": "105000.00",
+    "words": "Two people at Anthropic"
+   },
+   {
+    "kind": "others",
+    "usd": "66000.00",
+    "words": "Three other people and one other group"
+   }
+  ],
+  "story": "day",
+  "tiny": "A researcher at Meta did the same on May 13, $50,000 to each.",
+  "title": [
+   "Defending Our Values PAC.",
+   "Whose values?"
+  ],
+  "under": "",
+  "whole": "8466067.63"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1871,
+    259
+   ],
+   "text": "Defending Our Values PAC."
+  },
+  {
+   "box": [
+    130,
+    293,
+    1114,
+    399
+   ],
+   "text": "Whose values?"
+  },
+  {
+   "box": [
+    130,
+    2998,
+    1947,
+    3065
+   ],
+   "text": "A gift by a person at Anthropic is that person’s own money."
+  },
+  {
+   "box": [
+    130,
+    2897,
+    2519,
+    2972
+   ],
+   "text": "and another $20 million on July 21. It says its gifts can’t be used for elections."
+  },
+  {
+   "box": [
+    130,
+    2796,
+    2397,
+    2871
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,"
+  },
+  {
+   "box": [
+    130,
+    493,
+    833,
+    744
+   ],
+   "text": "98%"
+  },
+  {
+   "box": [
+    893,
+    576,
+    1975,
+    651
+   ],
+   "text": "of what it was given came from"
+  },
+  {
+   "box": [
+    893,
+    676,
+    2239,
+    751
+   ],
+   "text": "the political group that Anthropic funds"
+  },
+  {
+   "box": [
+    222,
+    859,
+    1562,
+    932
+   ],
+   "text": "Public First Action, the group’s nonprofit"
+  },
+  {
+   "box": [
+    2425,
+    850,
+    2870,
+    928
+   ],
+   "text": "$7,935,068"
+  },
+  {
+   "box": [
+    222,
+    959,
+    1700,
+    1032
+   ],
+   "text": "Public First, another super PAC of the group"
+  },
+  {
+   "box": [
+    2496,
+    950,
+    2870,
+    1028
+   ],
+   "text": "$360,000"
+  },
+  {
+   "box": [
+    222,
+    1059,
+    1044,
+    1132
+   ],
+   "text": "Two people at Anthropic"
+  },
+  {
+   "box": [
+    2496,
+    1050,
+    2870,
+    1128
+   ],
+   "text": "$105,000"
+  },
+  {
+   "box": [
+    222,
+    1159,
+    1574,
+    1232
+   ],
+   "text": "Three other people and one other group"
+  },
+  {
+   "box": [
+    2547,
+    1150,
+    2870,
+    1228
+   ],
+   "text": "$66,000"
+  },
+  {
+   "box": [
+    862,
+    1611,
+    2137,
+    1707
+   ],
+   "text": "One day: February 23, 2026"
+  },
+  {
+   "box": [
+    1316,
+    2222,
+    1683,
+    2285
+   ],
+   "text": "Jan Leike"
+  },
+  {
+   "box": [
+    1144,
+    2325,
+    1856,
+    2390
+   ],
+   "text": "researcher at Anthropic"
+  },
+  {
+   "box": [
+    173,
+    1868,
+    947,
+    2048
+   ],
+   "text": "$100,000"
+  },
+  {
+   "box": [
+    156,
+    2140,
+    964,
+    2204
+   ],
+   "text": "Jobs and Democracy PAC"
+  },
+  {
+   "box": [
+    350,
+    2230,
+    769,
+    2281
+   ],
+   "text": "for Democrats"
+  },
+  {
+   "box": [
+    2053,
+    1868,
+    2827,
+    2048
+   ],
+   "text": "$100,000"
+  },
+  {
+   "box": [
+    2026,
+    2140,
+    2855,
+    2204
+   ],
+   "text": "Defending Our Values PAC"
+  },
+  {
+   "box": [
+    2212,
+    2230,
+    2669,
+    2294
+   ],
+   "text": "for Republicans"
+  },
+  {
+   "box": [
+    473,
+    2492,
+    2527,
+    2567
+   ],
+   "text": "A researcher at Meta did the same on May 13, $50,000 to each."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    860,
+    188,
+    918
+   ],
+   "name": "the color of nonprofit"
+  },
+  {
+   "box": [
+    130,
+    960,
+    188,
+    1018
+   ],
+   "name": "the color of sister"
+  },
+  {
+   "box": [
+    130,
+    1060,
+    188,
+    1118
+   ],
+   "name": "the color of lab"
+  },
+  {
+   "box": [
+    130,
+    1160,
+    188,
+    1218
+   ],
+   "name": "the color of others"
+  },
+  {
+   "box": [
+    130,
+    1292,
+    2698,
+    1492
+   ],
+   "name": "the bar: nonprofit",
+   "usd": "7935067.63"
+  },
+  {
+   "box": [
+    2698,
+    1292,
+    2815,
+    1492
+   ],
+   "name": "the bar: sister",
+   "usd": "360000.00"
+  },
+  {
+   "box": [
+    2815,
+    1292,
+    2849,
+    1492
+   ],
+   "name": "the bar: lab",
+   "usd": "105000.00"
+  },
+  {
+   "box": [
+    2849,
+    1292,
+    2870,
+    1492
+   ],
+   "name": "the bar: others",
+   "usd": "66000.00"
+  },
+  {
+   "box": [
+    1428,
+    1768,
+    1572,
+    2188
+   ],
+   "name": "the person"
+  },
+  {
+   "box": [
+    130,
+    1798,
+    990,
+    2098
+   ],
+   "name": "to Jobs and Democracy PAC",
+   "usd": "100000.00"
+  },
+  {
+   "box": [
+    2010,
+    1798,
+    2870,
+    2098
+   ],
+   "name": "to Defending Our Values PAC",
+   "usd": "100000.00"
+  }
+ ],
+ "size": 1
+}

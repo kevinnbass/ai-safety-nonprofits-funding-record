@@ -1,0 +1,62 @@
+{
+ "card": {
+  "title": [
+   "Defending Our Values PAC.",
+   "Whose values?"
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. It says its gifts can't be used for elections.",
+   "A gift by a person at Anthropic is that person's own money."
+  ]
+ },
+ "picture": {
+  "kind": "pot",
+  "table": "where_from",
+  "air": 44,
+  "tables": [
+   "where_from",
+   "people",
+   "both_sides_on_one_day"
+  ],
+  "high": 3180,
+  "big": [
+   "nonprofit",
+   "sister"
+  ],
+  "beside": [
+   "of what it was given came from",
+   "the political group that Anthropic funds"
+  ],
+  "parts": [
+   [
+    "nonprofit",
+    "Public First Action, the group's nonprofit"
+   ],
+   [
+    "sister",
+    "Public First, another super PAC of the group"
+   ],
+   [
+    "lab",
+    "Two people at Anthropic"
+   ],
+   [
+    "others",
+    "Three other people and one other group"
+   ]
+  ],
+  "story": "day",
+  "days": "both_sides_on_one_day",
+  "day": "2026-02-23",
+  "head": "One day: February 23, 2026",
+  "what": "researcher at Anthropic",
+  "sides": {
+   "Jobs and Democracy PAC": "for Democrats",
+   "Defending Our Values PAC": "for Republicans"
+  },
+  "tiny": "A researcher at Meta did the same on May 13, $50,000 to each."
+ }
+}
