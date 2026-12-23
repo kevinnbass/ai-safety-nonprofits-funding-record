@@ -1,0 +1,34 @@
+{
+ "card": {
+  "title": [
+   "December 31, 2025: $48,947 in the bank.",
+   "February 24: $5.5 million sent to super PACs."
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. It says its gifts can't be used for elections.",
+   "Brad Carson, who runs the group, says others gave $30 million. By the Washington",
+   "Post that was before Anthropic gave. No page says whose money the $5.5 million was."
+  ]
+ },
+ "picture": {
+  "kind": "newyear",
+  "table": "eight_weeks",
+  "tables": [
+   "eight_weeks"
+  ],
+  "high": 3400,
+  "who": [
+   "Public First Action, the political group that Anthropic funds,",
+   "by its own tax return and the reports of its super PACs"
+  ],
+  "cash": "in the bank",
+  "given": "given to super PACs in one week",
+  "news": [
+   "Feb. 12: Anthropic announces",
+   "$20 million for the group"
+  ]
+ }
+}

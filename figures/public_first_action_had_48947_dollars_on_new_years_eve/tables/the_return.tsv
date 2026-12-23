@@ -1,0 +1,9 @@
+place_on_the_form	what	field_in_the_file	dollars
+Part I, line 9	all the money it took in during 2025	TotalRevenueAmt	150000
+Part I, line 10	given to other groups	GrantsAndSimilarAmountsPaidAmt	50000
+Part I, line 13	paid to contractors	FeesAndOtherPymtToIndCntrctAmt	81053
+Part I, line 17	all it spent	TotalExpensesAmt	131053
+Part II, line 22	cash on December 31, 2025	CashSavingsAndInvestmentsGrp EOYAmt	48947
+Part II, line 26	bills not yet paid on December 31, 2025	SumOfTotalLiabilitiesGrp EOYAmt	30000
+Part II, line 27	what is left after the bills	NetAssetsOrFundBalancesEOYAmt	18947
+Schedule C	to Defending Our Values PAC	PaidInternalFundsAmt	50000

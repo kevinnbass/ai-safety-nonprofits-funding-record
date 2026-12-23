@@ -1,0 +1,464 @@
+{
+ "card": {
+  "cash": {
+   "day": "Dec. 31",
+   "exact": "48947.00",
+   "under": "in the bank",
+   "usd": "$48,947"
+  },
+  "days": 55,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. It says its gifts can’t be used for elections.",
+   "Brad Carson, who runs the group, says others gave $30 million. By the Washington",
+   "Post that was before Anthropic gave. No page says whose money the $5.5 million was."
+  ],
+  "foot_size": 66,
+  "gifts": [
+   {
+    "day": "Feb. 17",
+    "to": "Defending Our Values PAC",
+    "usd": "350000.00"
+   },
+   {
+    "day": "Feb. 17",
+    "to": "Jobs and Democracy PAC",
+    "usd": "650000.00"
+   },
+   {
+    "day": "Feb. 23",
+    "to": "Jobs and Democracy PAC",
+    "usd": "1500000.00"
+   },
+   {
+    "day": "Feb. 24",
+    "to": "Defending Our Values PAC",
+    "usd": "1500000.00"
+   },
+   {
+    "day": "Feb. 24",
+    "to": "Jobs and Democracy PAC",
+    "usd": "500000.00"
+   },
+   {
+    "day": "Feb. 24",
+    "to": "Public First",
+    "usd": "1000000.00"
+   }
+  ],
+  "given": "given to super PACs in one week",
+  "high": 3400,
+  "kind": "newyear",
+  "last": "Feb. 24",
+  "news": {
+   "at": 43,
+   "lines": [
+    "Feb. 12: Anthropic announces",
+    "$20 million for the group"
+   ]
+  },
+  "sum": "$5.5 million",
+  "title": [
+   "December 31, 2025: $48,947 in the bank.",
+   "February 24: $5.5 million sent to super PACs."
+  ],
+  "under": "",
+  "who": [
+   "Public First Action, the political group that Anthropic funds,",
+   "by its own tax return and the reports of its super PACs"
+  ],
+  "whole": "5500000.00"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2611,
+    256
+   ],
+   "text": "December 31, 2025: $48,947 in the bank."
+  },
+  {
+   "box": [
+    130,
+    290,
+    2850,
+    428
+   ],
+   "text": "February 24: $5.5 million sent to super PACs."
+  },
+  {
+   "box": [
+    130,
+    3215,
+    2601,
+    3285
+   ],
+   "text": "Post that was before Anthropic gave. No page says whose money the $5.5 million was."
+  },
+  {
+   "box": [
+    130,
+    3119,
+    2492,
+    3189
+   ],
+   "text": "Brad Carson, who runs the group, says others gave $30 million. By the Washington"
+  },
+  {
+   "box": [
+    130,
+    3023,
+    2319,
+    3093
+   ],
+   "text": "and another $20 million on July 21. It says its gifts can’t be used for elections."
+  },
+  {
+   "box": [
+    130,
+    2927,
+    2208,
+    2997
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,"
+  },
+  {
+   "box": [
+    130,
+    492,
+    2359,
+    576
+   ],
+   "text": "Public First Action, the political group that Anthropic funds,"
+  },
+  {
+   "box": [
+    130,
+    602,
+    2181,
+    686
+   ],
+   "text": "by its own tax return and the reports of its super PACs"
+  },
+  {
+   "box": [
+    130,
+    2426,
+    514,
+    2485
+   ],
+   "text": "in the bank"
+  },
+  {
+   "box": [
+    130,
+    2176,
+    1070,
+    2398
+   ],
+   "text": "$48,947"
+  },
+  {
+   "box": [
+    2522,
+    2471,
+    2830,
+    2523
+   ],
+   "text": "$350,000"
+  },
+  {
+   "box": [
+    1420,
+    2472,
+    2186,
+    2535
+   ],
+   "text": "Defending Our Values PAC"
+  },
+  {
+   "box": [
+    1187,
+    2473,
+    1392,
+    2522
+   ],
+   "text": "Feb. 17"
+  },
+  {
+   "box": [
+    2523,
+    2336,
+    2830,
+    2388
+   ],
+   "text": "$650,000"
+  },
+  {
+   "box": [
+    1436,
+    2337,
+    2186,
+    2400
+   ],
+   "text": "Jobs and Democracy PAC"
+  },
+  {
+   "box": [
+    1203,
+    2338,
+    1408,
+    2387
+   ],
+   "text": "Feb. 17"
+  },
+  {
+   "box": [
+    2479,
+    2047,
+    2830,
+    2099
+   ],
+   "text": "$1,500,000"
+  },
+  {
+   "box": [
+    1436,
+    2048,
+    2186,
+    2111
+   ],
+   "text": "Jobs and Democracy PAC"
+  },
+  {
+   "box": [
+    1185,
+    2049,
+    1408,
+    2099
+   ],
+   "text": "Feb. 23"
+  },
+  {
+   "box": [
+    2479,
+    1644,
+    2830,
+    1696
+   ],
+   "text": "$1,500,000"
+  },
+  {
+   "box": [
+    1420,
+    1645,
+    2186,
+    1708
+   ],
+   "text": "Defending Our Values PAC"
+  },
+  {
+   "box": [
+    1167,
+    1646,
+    1392,
+    1695
+   ],
+   "text": "Feb. 24"
+  },
+  {
+   "box": [
+    2520,
+    1375,
+    2830,
+    1427
+   ],
+   "text": "$500,000"
+  },
+  {
+   "box": [
+    1436,
+    1376,
+    2186,
+    1439
+   ],
+   "text": "Jobs and Democracy PAC"
+  },
+  {
+   "box": [
+    1183,
+    1377,
+    1408,
+    1426
+   ],
+   "text": "Feb. 24"
+  },
+  {
+   "box": [
+    2477,
+    1173,
+    2830,
+    1225
+   ],
+   "text": "$1,000,000"
+  },
+  {
+   "box": [
+    1870,
+    1175,
+    2186,
+    1224
+   ],
+   "text": "Public First"
+  },
+  {
+   "box": [
+    1617,
+    1175,
+    1842,
+    1224
+   ],
+   "text": "Feb. 24"
+  },
+  {
+   "box": [
+    1349,
+    786,
+    2870,
+    1027
+   ],
+   "text": "$5.5 million"
+  },
+  {
+   "box": [
+    320,
+    2594,
+    580,
+    2655
+   ],
+   "text": "Dec. 31"
+  },
+  {
+   "box": [
+    2414,
+    2594,
+    2686,
+    2654
+   ],
+   "text": "Feb. 24"
+  },
+  {
+   "box": [
+    1139,
+    2594,
+    2058,
+    2662
+   ],
+   "text": "Feb. 12: Anthropic announces"
+  },
+  {
+   "box": [
+    1278,
+    2677,
+    2058,
+    2752
+   ],
+   "text": "$20 million for the group"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2528,
+    770,
+    2541
+   ],
+   "name": "the cash",
+   "usd": "48947.00"
+  },
+  {
+   "box": [
+    2230,
+    2447,
+    2870,
+    2541
+   ],
+   "name": "Feb. 17 Defending Our Values PAC",
+   "usd": "350000.00"
+  },
+  {
+   "box": [
+    2230,
+    2272,
+    2870,
+    2447
+   ],
+   "name": "Feb. 17 Jobs and Democracy PAC",
+   "usd": "650000.00"
+  },
+  {
+   "box": [
+    2230,
+    1869,
+    2870,
+    2272
+   ],
+   "name": "Feb. 23 Jobs and Democracy PAC",
+   "usd": "1500000.00"
+  },
+  {
+   "box": [
+    2230,
+    1465,
+    2870,
+    1869
+   ],
+   "name": "Feb. 24 Defending Our Values PAC",
+   "usd": "1500000.00"
+  },
+  {
+   "box": [
+    2230,
+    1331,
+    2870,
+    1465
+   ],
+   "name": "Feb. 24 Jobs and Democracy PAC",
+   "usd": "500000.00"
+  },
+  {
+   "box": [
+    2230,
+    1062,
+    2870,
+    1331
+   ],
+   "name": "Feb. 24 Public First",
+   "usd": "1000000.00"
+  },
+  {
+   "box": [
+    450,
+    2541,
+    2550,
+    2547
+   ],
+   "count": 55,
+   "name": "the days"
+  },
+  {
+   "at": 43,
+   "box": [
+    2088,
+    2547,
+    2097,
+    2762
+   ],
+   "name": "the mark"
+  }
+ ],
+ "size": 1
+}
