@@ -1,0 +1,17 @@
+step	what	dollars
+A	Public First, balance before the gift, May 3	402722.10
+B	Dario Amodei gives to Public First, May 4	1000000.00
+C	Public First sends to Jobs and Democracy PAC, May 22 to June 3	1300000.00
+D	Public First pays its own bills, May 4 to June 3	14020.32
+E	Public First, balance on June 3, A + B - C - D	88701.78
+F	Jobs and Democracy PAC, balance before that money came, May 21	32106.18
+G	Jobs and Democracy PAC pays for ads for Alex Bores, May 29 and June 5	973162.97
+H	the least that can be from Dario Amodei, G - F - A	538334.69
+I	small gifts that the reports do not list one by one, both PACs, to June 30	660.00
+J	the least with those taken off, H - I	537674.69
+K	four people at Anthropic give to Public First, June 8 to 11	2149900.00
+L	one more person gives to Public First, June 10	250000.00
+M	Public First, balance on June 7	88701.78
+N	Public First sends to Jobs and Democracy PAC, June 12	2000000.00
+O	the least of N that can be from the four, N - M - L	1661298.22
+P	the least of step J by a second count, with another program and method, maximum flow	537868.91

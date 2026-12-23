@@ -1,0 +1,362 @@
+{
+ "card": {
+  "bars": [
+   [
+    "402722.10",
+    "1000000.00"
+   ],
+   [
+    "434828.28",
+    "897277.90"
+   ],
+   [
+    "435488.28",
+    "537674.69"
+   ]
+  ],
+  "beneath": [
+   "Every other dollar in both PACs is counted as spent on Bores first."
+  ],
+  "foot": [
+   "By the PACs’ own reports and the days on which they paid.",
+   "No page says that Amodei chose these ads or knew of them.",
+   "Anthropic says the money it gave as a company can’t be used for elections."
+  ],
+  "heads": [
+   [
+    "May 4: the gift to Public First, a super PAC"
+   ],
+   [
+    "May 22 to June 3: it sends $1.3 million on",
+    "to Jobs and Democracy PAC, which had $32,106 left"
+   ],
+   [
+    "May 29 and June 5: that PAC pays for ads"
+   ]
+  ],
+  "high": 3180,
+  "kind": "trail",
+  "numbers": [
+   "$402,722",
+   "$1,000,000",
+   "$435,488",
+   "$537,675",
+   "$973,163"
+  ],
+  "title": [
+   "Anthropic’s CEO gave a PAC $1 million.",
+   "At least half of it became ads for one man."
+  ],
+  "under": "Dario Amodei’s own money, with the name on it, and legal",
+  "words": {
+   "ads": [
+    "Ads for Alex Bores",
+    "running for Congress",
+    "in New York"
+   ],
+   "before": [
+    "it had before"
+   ],
+   "gift": [
+    "from Dario Amodei"
+   ],
+   "least": [
+    "at least"
+   ],
+   "other": [
+    "at most",
+    "from everybody else"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2604,
+    272
+   ],
+   "text": "Anthropic’s CEO gave a PAC $1 million."
+  },
+  {
+   "box": [
+    130,
+    306,
+    2827,
+    411
+   ],
+   "text": "At least half of it became ads for one man."
+  },
+  {
+   "box": [
+    130,
+    459,
+    2713,
+    557
+   ],
+   "text": "Dario Amodei’s own money, with the name on it, and legal"
+  },
+  {
+   "box": [
+    130,
+    2998,
+    2470,
+    3065
+   ],
+   "text": "Anthropic says the money it gave as a company can’t be used for elections."
+  },
+  {
+   "box": [
+    130,
+    2905,
+    2022,
+    2972
+   ],
+   "text": "No page says that Amodei chose these ads or knew of them."
+  },
+  {
+   "box": [
+    130,
+    2811,
+    1962,
+    2879
+   ],
+   "text": "By the PACs’ own reports and the days on which they paid."
+  },
+  {
+   "box": [
+    130,
+    637,
+    1736,
+    717
+   ],
+   "text": "May 4: the gift to Public First, a super PAC"
+  },
+  {
+   "box": [
+    130,
+    1274,
+    1701,
+    1362
+   ],
+   "text": "May 22 to June 3: it sends $1.3 million on"
+  },
+  {
+   "box": [
+    130,
+    1374,
+    2129,
+    1462
+   ],
+   "text": "to Jobs and Democracy PAC, which had $32,106 left"
+  },
+  {
+   "box": [
+    130,
+    1789,
+    1727,
+    1868
+   ],
+   "text": "May 29 and June 5: that PAC pays for ads"
+  },
+  {
+   "box": [
+    170,
+    874,
+    731,
+    984
+   ],
+   "text": "$402,722"
+  },
+  {
+   "box": [
+    170,
+    997,
+    573,
+    1068
+   ],
+   "text": "it had before"
+  },
+  {
+   "box": [
+    965,
+    873,
+    1827,
+    1015
+   ],
+   "text": "$1,000,000"
+  },
+  {
+   "box": [
+    965,
+    1026,
+    1694,
+    1106
+   ],
+   "text": "from Dario Amodei"
+  },
+  {
+   "box": [
+    170,
+    2052,
+    464,
+    2132
+   ],
+   "text": "at most"
+  },
+  {
+   "box": [
+    170,
+    2189,
+    895,
+    2331
+   ],
+   "text": "$435,488"
+  },
+  {
+   "box": [
+    170,
+    2341,
+    945,
+    2419
+   ],
+   "text": "from everybody else"
+  },
+  {
+   "box": [
+    1029,
+    1976,
+    1315,
+    2056
+   ],
+   "text": "at least"
+  },
+  {
+   "box": [
+    1029,
+    2137,
+    1996,
+    2327
+   ],
+   "text": "$537,675"
+  },
+  {
+   "box": [
+    1029,
+    2328,
+    1758,
+    2408
+   ],
+   "text": "from Dario Amodei"
+  },
+  {
+   "box": [
+    2081,
+    1978,
+    2827,
+    2062
+   ],
+   "text": "Ads for Alex Bores"
+  },
+  {
+   "box": [
+    2081,
+    2083,
+    2793,
+    2157
+   ],
+   "text": "running for Congress"
+  },
+  {
+   "box": [
+    2081,
+    2180,
+    2482,
+    2254
+   ],
+   "text": "in New York"
+  },
+  {
+   "box": [
+    2081,
+    2316,
+    2854,
+    2468
+   ],
+   "text": "$973,163"
+  },
+  {
+   "box": [
+    130,
+    2509,
+    2649,
+    2588
+   ],
+   "text": "Every other dollar in both PACs is counted as spent on Bores first."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    743,
+    917,
+    1133
+   ],
+   "name": "other money, bar 1",
+   "usd": "402722.10"
+  },
+  {
+   "box": [
+    917,
+    743,
+    2870,
+    1133
+   ],
+   "name": "the gift, bar 1",
+   "usd": "1000000.00"
+  },
+  {
+   "box": [
+    130,
+    1489,
+    979,
+    1639
+   ],
+   "name": "other money, bar 2",
+   "usd": "434828.28"
+  },
+  {
+   "box": [
+    979,
+    1489,
+    2732,
+    1639
+   ],
+   "name": "the gift, bar 2",
+   "usd": "897277.90"
+  },
+  {
+   "box": [
+    130,
+    1895,
+    981,
+    2455
+   ],
+   "name": "other money, bar 3",
+   "usd": "435488.28"
+  },
+  {
+   "box": [
+    981,
+    1895,
+    2031,
+    2455
+   ],
+   "name": "the gift, bar 3",
+   "usd": "537674.69"
+  }
+ ],
+ "size": 1
+}

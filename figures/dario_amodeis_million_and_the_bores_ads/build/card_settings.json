@@ -1,0 +1,58 @@
+{
+ "card": {
+  "title": [
+   "Anthropic's CEO gave a PAC $1 million.",
+   "At least half of it became ads for one man."
+  ],
+  "under": "Dario Amodei's own money, with the name on it, and legal",
+  "foot_size": 70,
+  "foot": [
+   "By the PACs' own reports and the days on which they paid.",
+   "No page says that Amodei chose these ads or knew of them.",
+   "Anthropic says the money it gave as a company can't be used for elections."
+  ]
+ },
+ "picture": {
+  "kind": "trail",
+  "table": "the_least",
+  "tables": [
+   "the_least"
+  ],
+  "high": 3180,
+  "heads": [
+   [
+    "May 4: the gift to Public First, a super PAC"
+   ],
+   [
+    "May 22 to June 3: it sends $1.3 million on",
+    "to Jobs and Democracy PAC, which had $32,106 left"
+   ],
+   [
+    "May 29 and June 5: that PAC pays for ads"
+   ]
+  ],
+  "words": {
+   "before": [
+    "it had before"
+   ],
+   "gift": [
+    "from Dario Amodei"
+   ],
+   "other": [
+    "at most",
+    "from everybody else"
+   ],
+   "least": [
+    "at least"
+   ],
+   "ads": [
+    "Ads for Alex Bores",
+    "running for Congress",
+    "in New York"
+   ]
+  },
+  "beneath": [
+   "Every other dollar in both PACs is counted as spent on Bores first."
+  ]
+ }
+}

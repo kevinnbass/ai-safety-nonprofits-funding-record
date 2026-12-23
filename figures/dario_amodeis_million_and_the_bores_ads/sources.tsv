@@ -1,0 +1,5 @@
+source_id	what	address	saved	sha256_of_the_saved_file
+S1	Anthropic, Donating another $20 million to Public First Action, July 21, 2026	https://www.anthropic.com/news/donation-public-first-action	Dec. 22, 2026	81642db84aec9f17367488dd59f2b1b4f7b62a795950719405f1240c92f1254f
+S2	New York State Assembly, bill A06453B of 2025, the RAISE Act, summary and actions	https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A06453&term=2025&Summary=Y&Actions=Y	Dec. 23, 2026	e676185ba46d60b41c776cb07dcf4c41c14cb01e5dc3ebff40bcefc4b86d2999
+S3	New York City Board of Elections, certified return, Democratic primary of June 23, 2026, Representative in Congress, 12th district	https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary%20Election/01101600012New%20York%20Democratic%20Representative%20in%20Congress%2012th%20Congressional%20District%20Recap.pdf	Dec. 23, 2026	3f0922a3a6db53a362478e75ccd60b929c625a14d429ea058d256dae61751cc1
+S4	Federal Election Commission, the five reports of the two PACs	tables/reports.tsv	Dec. 23, 2026	one hash a report, in the table
