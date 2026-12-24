@@ -1,0 +1,50 @@
+{
+ "card": {
+  "title": [
+   "Eight people decide on what could be the",
+   "strictest AI law in America. People at",
+   "Anthropic gave money to six of them."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "The gifts are in the state's record from Aug. 12 to Nov. 16, 2026. It's legal, $1,000",
+   "a year is the limit for one candidate. No document says who wrote the list. Anthropic",
+   "told The Boston Globe: \"Employees' donations are personal and not company-directed.\"",
+   "Fiola's four gifts came in November and weren't on the list. Source: Massachusetts",
+   "Office of Campaign and Political Finance."
+  ]
+ },
+ "picture": {
+  "kind": "payslip",
+  "table": "the_eight",
+  "list": "the_list",
+  "tables": [
+   "the_eight",
+   "the_list"
+  ],
+  "high": 3290,
+  "title_size": 132,
+  "line": "What people at Anthropic gave to the eight since the talks began:",
+  "order": [
+   "Karen Spilka",
+   "Ronald Mariano",
+   "Aaron Michlewitz",
+   "Barry Finegold",
+   "Michael Rodrigues",
+   "Carole Fiola",
+   "Michael Soter",
+   "Peter Durant"
+  ],
+  "none": "nothing",
+  "names": 16,
+  "total": 10000.0,
+  "all": 150000.0,
+  "over": "There's a list, too. One giver's money, gift by gift:",
+  "total_says": "Together, to the cent",
+  "strip": [
+   "That's 15 people and one list with 16 names.",
+   "Each of them gave exactly $5,000, $10,000 or $15,000."
+  ]
+ }
+}

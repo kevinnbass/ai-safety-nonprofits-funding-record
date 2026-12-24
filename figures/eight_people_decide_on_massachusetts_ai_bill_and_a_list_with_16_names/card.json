@@ -1,0 +1,1041 @@
+{
+ "card": {
+  "boxes": [
+   {
+    "dollars": 13241,
+    "name": "Karen Spilka",
+    "party": "D",
+    "role": "Senate president"
+   },
+   {
+    "dollars": 13241,
+    "name": "Ronald Mariano",
+    "party": "D",
+    "role": "speaker"
+   },
+   {
+    "dollars": 13241,
+    "name": "Aaron Michlewitz",
+    "party": "D",
+    "role": "negotiator"
+   },
+   {
+    "dollars": 13241,
+    "name": "Barry Finegold",
+    "party": "D",
+    "role": "negotiator"
+   },
+   {
+    "dollars": 9241,
+    "name": "Michael Rodrigues",
+    "party": "D",
+    "role": "negotiator"
+   },
+   {
+    "dollars": 4000,
+    "name": "Carole Fiola",
+    "party": "D",
+    "role": "negotiator"
+   },
+   {
+    "dollars": 0,
+    "name": "Michael Soter",
+    "party": "R",
+    "role": "negotiator"
+   },
+   {
+    "dollars": 0,
+    "name": "Peter Durant",
+    "party": "R",
+    "role": "negotiator"
+   }
+  ],
+  "foot": [
+   "The gifts are in the state’s record from Aug. 12 to Nov. 16, 2026. It’s legal, $1,000",
+   "a year is the limit for one candidate. No document says who wrote the list. Anthropic",
+   "told The Boston Globe: “Employees’ donations are personal and not company-directed.”",
+   "Fiola’s four gifts came in November and weren’t on the list. Source: Massachusetts",
+   "Office of Campaign and Political Finance."
+  ],
+  "high": 3290,
+  "kind": "payslip",
+  "line": "What people at Anthropic gave to the eight since the talks began:",
+  "none": "nothing",
+  "over": "There’s a list, too. One giver’s money, gift by gift:",
+  "slip": [
+   {
+    "name": "Karen Spilka",
+    "shown": "$642.86"
+   },
+   {
+    "name": "Ronald Mariano",
+    "shown": "$642.86"
+   },
+   {
+    "name": "Aaron Michlewitz",
+    "shown": "$642.86"
+   },
+   {
+    "name": "Barry Finegold",
+    "shown": "$642.86"
+   },
+   {
+    "name": "Senate Democrats’ fund",
+    "shown": "$500.00"
+   },
+   {
+    "name": "House Democrats’ fund",
+    "shown": "$500.00"
+   },
+   {
+    "name": "Michael Rodrigues",
+    "shown": "$642.86"
+   },
+   {
+    "name": "Michael Rush",
+    "shown": "$642.85"
+   },
+   {
+    "name": "Mark Cusack",
+    "shown": "$642.85"
+   },
+   {
+    "name": "William Brownsberger",
+    "shown": "$642.85"
+   },
+   {
+    "name": "Michael Finn",
+    "shown": "$642.86"
+   },
+   {
+    "name": "John Lawn",
+    "shown": "$642.86"
+   },
+   {
+    "name": "Michael Moore",
+    "shown": "$642.86"
+   },
+   {
+    "name": "Tricia Farley-Bouvier",
+    "shown": "$642.86"
+   },
+   {
+    "name": "Nick Collins",
+    "shown": "$642.85"
+   },
+   {
+    "name": "James O’Day",
+    "shown": "$642.86"
+   }
+  ],
+  "strip": [
+   "$150,000.00",
+   "That’s 15 people and one list with 16 names.",
+   "Each of them gave exactly $5,000, $10,000 or $15,000."
+  ],
+  "title": [
+   "Eight people decide on what could be the",
+   "strictest AI law in America. People at",
+   "Anthropic gave money to six of them."
+  ],
+  "title_size": 132,
+  "total": "$10,000.00",
+  "total_says": "Together, to the cent",
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2625,
+    250
+   ],
+   "text": "Eight people decide on what could be the"
+  },
+  {
+   "box": [
+    130,
+    284,
+    2346,
+    408
+   ],
+   "text": "strictest AI law in America. People at"
+  },
+  {
+   "box": [
+    130,
+    443,
+    2387,
+    568
+   ],
+   "text": "Anthropic gave money to six of them."
+  },
+  {
+   "box": [
+    130,
+    3107,
+    1411,
+    3175
+   ],
+   "text": "Office of Campaign and Political Finance."
+  },
+  {
+   "box": [
+    130,
+    3013,
+    2674,
+    3081
+   ],
+   "text": "Fiola’s four gifts came in November and weren’t on the list. Source: Massachusetts"
+  },
+  {
+   "box": [
+    130,
+    2919,
+    2857,
+    2987
+   ],
+   "text": "told The Boston Globe: “Employees’ donations are personal and not company-directed.”"
+  },
+  {
+   "box": [
+    130,
+    2826,
+    2740,
+    2893
+   ],
+   "text": "a year is the limit for one candidate. No document says who wrote the list. Anthropic"
+  },
+  {
+   "box": [
+    130,
+    2725,
+    2601,
+    2800
+   ],
+   "text": "The gifts are in the state’s record from Aug. 12 to Nov. 16, 2026. It’s legal, $1,000"
+  },
+  {
+   "box": [
+    130,
+    646,
+    1994,
+    708
+   ],
+   "text": "What people at Anthropic gave to the eight since the talks began:"
+  },
+  {
+   "box": [
+    164,
+    771,
+    571,
+    836
+   ],
+   "text": "Karen Spilka"
+  },
+  {
+   "box": [
+    164,
+    849,
+    547,
+    899
+   ],
+   "text": "Senate president"
+  },
+  {
+   "box": [
+    579,
+    849,
+    615,
+    888
+   ],
+   "text": "D"
+  },
+  {
+   "box": [
+    160,
+    920,
+    703,
+    1048
+   ],
+   "text": "$13,241"
+  },
+  {
+   "box": [
+    854,
+    771,
+    1357,
+    823
+   ],
+   "text": "Ronald Mariano"
+  },
+  {
+   "box": [
+    854,
+    849,
+    1033,
+    899
+   ],
+   "text": "speaker"
+  },
+  {
+   "box": [
+    1065,
+    849,
+    1101,
+    888
+   ],
+   "text": "D"
+  },
+  {
+   "box": [
+    850,
+    920,
+    1393,
+    1048
+   ],
+   "text": "$13,241"
+  },
+  {
+   "box": [
+    1544,
+    771,
+    2108,
+    823
+   ],
+   "text": "Aaron Michlewitz"
+  },
+  {
+   "box": [
+    1544,
+    849,
+    1773,
+    899
+   ],
+   "text": "negotiator"
+  },
+  {
+   "box": [
+    1805,
+    849,
+    1841,
+    888
+   ],
+   "text": "D"
+  },
+  {
+   "box": [
+    1540,
+    920,
+    2083,
+    1048
+   ],
+   "text": "$13,241"
+  },
+  {
+   "box": [
+    2234,
+    771,
+    2705,
+    836
+   ],
+   "text": "Barry Finegold"
+  },
+  {
+   "box": [
+    2234,
+    849,
+    2463,
+    899
+   ],
+   "text": "negotiator"
+  },
+  {
+   "box": [
+    2495,
+    849,
+    2531,
+    888
+   ],
+   "text": "D"
+  },
+  {
+   "box": [
+    2230,
+    920,
+    2773,
+    1048
+   ],
+   "text": "$13,241"
+  },
+  {
+   "box": [
+    164,
+    1121,
+    762,
+    1186
+   ],
+   "text": "Michael Rodrigues"
+  },
+  {
+   "box": [
+    164,
+    1199,
+    393,
+    1249
+   ],
+   "text": "negotiator"
+  },
+  {
+   "box": [
+    425,
+    1199,
+    461,
+    1238
+   ],
+   "text": "D"
+  },
+  {
+   "box": [
+    160,
+    1270,
+    618,
+    1398
+   ],
+   "text": "$9,241"
+  },
+  {
+   "box": [
+    854,
+    1121,
+    1236,
+    1173
+   ],
+   "text": "Carole Fiola"
+  },
+  {
+   "box": [
+    854,
+    1199,
+    1083,
+    1249
+   ],
+   "text": "negotiator"
+  },
+  {
+   "box": [
+    1115,
+    1199,
+    1151,
+    1238
+   ],
+   "text": "D"
+  },
+  {
+   "box": [
+    850,
+    1270,
+    1308,
+    1398
+   ],
+   "text": "$4,000"
+  },
+  {
+   "box": [
+    1544,
+    1121,
+    1991,
+    1173
+   ],
+   "text": "Michael Soter"
+  },
+  {
+   "box": [
+    1544,
+    1199,
+    1773,
+    1249
+   ],
+   "text": "negotiator"
+  },
+  {
+   "box": [
+    1806,
+    1199,
+    1840,
+    1238
+   ],
+   "text": "R"
+  },
+  {
+   "box": [
+    1540,
+    1279,
+    2035,
+    1406
+   ],
+   "text": "nothing"
+  },
+  {
+   "box": [
+    2234,
+    1121,
+    2643,
+    1173
+   ],
+   "text": "Peter Durant"
+  },
+  {
+   "box": [
+    2234,
+    1199,
+    2463,
+    1249
+   ],
+   "text": "negotiator"
+  },
+  {
+   "box": [
+    2496,
+    1199,
+    2530,
+    1238
+   ],
+   "text": "R"
+  },
+  {
+   "box": [
+    2230,
+    1279,
+    2725,
+    1406
+   ],
+   "text": "nothing"
+  },
+  {
+   "box": [
+    130,
+    1486,
+    1572,
+    1548
+   ],
+   "text": "There’s a list, too. One giver’s money, gift by gift:"
+  },
+  {
+   "box": [
+    174,
+    1612,
+    488,
+    1668
+   ],
+   "text": "Karen Spilka"
+  },
+  {
+   "box": [
+    1136,
+    1606,
+    1354,
+    1662
+   ],
+   "text": "$642.86"
+  },
+  {
+   "box": [
+    174,
+    1687,
+    566,
+    1731
+   ],
+   "text": "Ronald Mariano"
+  },
+  {
+   "box": [
+    1136,
+    1680,
+    1354,
+    1736
+   ],
+   "text": "$642.86"
+  },
+  {
+   "box": [
+    174,
+    1761,
+    606,
+    1805
+   ],
+   "text": "Aaron Michlewitz"
+  },
+  {
+   "box": [
+    1136,
+    1754,
+    1354,
+    1810
+   ],
+   "text": "$642.86"
+  },
+  {
+   "box": [
+    174,
+    1835,
+    539,
+    1890
+   ],
+   "text": "Barry Finegold"
+  },
+  {
+   "box": [
+    1136,
+    1828,
+    1354,
+    1884
+   ],
+   "text": "$642.86"
+  },
+  {
+   "box": [
+    174,
+    1908,
+    780,
+    1953
+   ],
+   "text": "Senate Democrats’ fund"
+  },
+  {
+   "box": [
+    1133,
+    1902,
+    1354,
+    1958
+   ],
+   "text": "$500.00"
+  },
+  {
+   "box": [
+    174,
+    1983,
+    766,
+    2027
+   ],
+   "text": "House Democrats’ fund"
+  },
+  {
+   "box": [
+    1133,
+    1976,
+    1354,
+    2032
+   ],
+   "text": "$500.00"
+  },
+  {
+   "box": [
+    174,
+    2057,
+    639,
+    2112
+   ],
+   "text": "Michael Rodrigues"
+  },
+  {
+   "box": [
+    1136,
+    2050,
+    1354,
+    2106
+   ],
+   "text": "$642.86"
+  },
+  {
+   "box": [
+    174,
+    2131,
+    513,
+    2175
+   ],
+   "text": "Michael Rush"
+  },
+  {
+   "box": [
+    1137,
+    2124,
+    1354,
+    2180
+   ],
+   "text": "$642.85"
+  },
+  {
+   "box": [
+    1534,
+    1612,
+    1868,
+    1657
+   ],
+   "text": "Mark Cusack"
+  },
+  {
+   "box": [
+    2607,
+    1606,
+    2824,
+    1662
+   ],
+   "text": "$642.85"
+  },
+  {
+   "box": [
+    1534,
+    1687,
+    2083,
+    1742
+   ],
+   "text": "William Brownsberger"
+  },
+  {
+   "box": [
+    2607,
+    1680,
+    2824,
+    1736
+   ],
+   "text": "$642.85"
+  },
+  {
+   "box": [
+    1534,
+    1761,
+    1853,
+    1805
+   ],
+   "text": "Michael Finn"
+  },
+  {
+   "box": [
+    2606,
+    1754,
+    2824,
+    1810
+   ],
+   "text": "$642.86"
+  },
+  {
+   "box": [
+    1534,
+    1835,
+    1811,
+    1879
+   ],
+   "text": "John Lawn"
+  },
+  {
+   "box": [
+    2606,
+    1828,
+    2824,
+    1884
+   ],
+   "text": "$642.86"
+  },
+  {
+   "box": [
+    1534,
+    1909,
+    1908,
+    1953
+   ],
+   "text": "Michael Moore"
+  },
+  {
+   "box": [
+    2606,
+    1902,
+    2824,
+    1958
+   ],
+   "text": "$642.86"
+  },
+  {
+   "box": [
+    1534,
+    1983,
+    2049,
+    2038
+   ],
+   "text": "Tricia Farley-Bouvier"
+  },
+  {
+   "box": [
+    2606,
+    1976,
+    2824,
+    2032
+   ],
+   "text": "$642.86"
+  },
+  {
+   "box": [
+    1534,
+    2056,
+    1830,
+    2101
+   ],
+   "text": "Nick Collins"
+  },
+  {
+   "box": [
+    2607,
+    2050,
+    2824,
+    2106
+   ],
+   "text": "$642.85"
+  },
+  {
+   "box": [
+    1534,
+    2130,
+    1870,
+    2186
+   ],
+   "text": "James O’Day"
+  },
+  {
+   "box": [
+    2606,
+    2124,
+    2824,
+    2180
+   ],
+   "text": "$642.86"
+  },
+  {
+   "box": [
+    174,
+    2250,
+    799,
+    2312
+   ],
+   "text": "Together, to the cent"
+  },
+  {
+   "box": [
+    2192,
+    2217,
+    2824,
+    2327
+   ],
+   "text": "$10,000.00"
+  },
+  {
+   "box": [
+    174,
+    2409,
+    1198,
+    2568
+   ],
+   "text": "$150,000.00"
+  },
+  {
+   "box": [
+    1248,
+    2425,
+    2381,
+    2482
+   ],
+   "text": "That’s 15 people and one list with 16 names."
+  },
+  {
+   "box": [
+    1248,
+    2499,
+    2690,
+    2562
+   ],
+   "text": "Each of them gave exactly $5,000, $10,000 or $15,000."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    736,
+    800,
+    1066
+   ],
+   "holds": [
+    "Karen Spilka",
+    "D",
+    "Senate president",
+    "$13,241"
+   ],
+   "name": "the box Karen Spilka"
+  },
+  {
+   "box": [
+    820,
+    736,
+    1490,
+    1066
+   ],
+   "holds": [
+    "Ronald Mariano",
+    "D",
+    "speaker",
+    "$13,241"
+   ],
+   "name": "the box Ronald Mariano"
+  },
+  {
+   "box": [
+    1510,
+    736,
+    2180,
+    1066
+   ],
+   "holds": [
+    "Aaron Michlewitz",
+    "D",
+    "negotiator",
+    "$13,241"
+   ],
+   "name": "the box Aaron Michlewitz"
+  },
+  {
+   "box": [
+    2200,
+    736,
+    2870,
+    1066
+   ],
+   "holds": [
+    "Barry Finegold",
+    "D",
+    "negotiator",
+    "$13,241"
+   ],
+   "name": "the box Barry Finegold"
+  },
+  {
+   "box": [
+    130,
+    1086,
+    800,
+    1416
+   ],
+   "holds": [
+    "Michael Rodrigues",
+    "D",
+    "negotiator",
+    "$9,241"
+   ],
+   "name": "the box Michael Rodrigues"
+  },
+  {
+   "box": [
+    820,
+    1086,
+    1490,
+    1416
+   ],
+   "holds": [
+    "Carole Fiola",
+    "D",
+    "negotiator",
+    "$4,000"
+   ],
+   "name": "the box Carole Fiola"
+  },
+  {
+   "box": [
+    1510,
+    1086,
+    2180,
+    1416
+   ],
+   "holds": [
+    "Michael Soter",
+    "R",
+    "negotiator",
+    "nothing"
+   ],
+   "name": "the box Michael Soter"
+  },
+  {
+   "box": [
+    2200,
+    1086,
+    2870,
+    1416
+   ],
+   "holds": [
+    "Peter Durant",
+    "R",
+    "negotiator",
+    "nothing"
+   ],
+   "name": "the box Peter Durant"
+  },
+  {
+   "box": [
+    130,
+    1562,
+    2870,
+    2338
+   ],
+   "holds": [
+    "Together, to the cent",
+    "$10,000.00",
+    "Karen Spilka",
+    "$642.86",
+    "Ronald Mariano",
+    "$642.86",
+    "Aaron Michlewitz",
+    "$642.86",
+    "Barry Finegold",
+    "$642.86",
+    "Senate Democrats’ fund",
+    "$500.00",
+    "House Democrats’ fund",
+    "$500.00",
+    "Michael Rodrigues",
+    "$642.86",
+    "Michael Rush",
+    "$642.85",
+    "Mark Cusack",
+    "$642.85",
+    "William Brownsberger",
+    "$642.85",
+    "Michael Finn",
+    "$642.86",
+    "John Lawn",
+    "$642.86",
+    "Michael Moore",
+    "$642.86",
+    "Tricia Farley-Bouvier",
+    "$642.86",
+    "Nick Collins",
+    "$642.85",
+    "James O’Day",
+    "$642.86"
+   ],
+   "name": "the slip"
+  },
+  {
+   "box": [
+    130,
+    2378,
+    2870,
+    2598
+   ],
+   "holds": [
+    "$150,000.00",
+    "That’s 15 people and one list with 16 names.",
+    "Each of them gave exactly $5,000, $10,000 or $15,000."
+   ],
+   "name": "the strip"
+  }
+ ],
+ "size": 1
+}

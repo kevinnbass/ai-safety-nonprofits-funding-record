@@ -1,0 +1,17 @@
+id	source_id	who	words
+Q1	S20	LessWrong on who decides, December 6, 2026	The ultimate decision sits with the six conferees and, in practice, the House Speaker and the Senate President.
+Q2	S10	Joint Rule 11, on the report of the six	may be either accepted or rejected, but no other action shall be had
+Q3	S11	The constitution, on the end of the session	the general court shall be dissolved on the next day preceding the first Wednesday of January
+Q4	S9	Senate bill 3228, new chapter 93M, section 3A(b)	shall conduct an independent evaluation not less than once every 120 days.
+Q5	S9	Senate bill 3228, on the companies that it's for	a frontier developer that together with its affiliates collectively has annual gross revenues greater than $500,000,000.
+Q6	S19	Cesar Fernandez of Anthropic	We're endorsing this bill because it would give Massachusetts the strongest AI safeguards in the country
+Q7	S19	Cesar Fernandez of Anthropic	Real credit goes to the Joint Committee on Economic Development and Emerging Technologies, especially Co-Chairs Finegold and (Rep. Carole) Fiola
+Q8	S17	The Boston Globe on OpenAI, July 23, 2026	the company is pushing state senators to align their bill with legislation recently passed in Illinois
+Q9	S19	MassLive on both companies	both support independent evaluations of their AI tech
+Q10	S20	LessWrong on OpenAI	It has also pushed for states to copy Illinois' audit-only law
+Q11	S16	Danielle Cohen, a spokesperson of Anthropic, to the Boston Globe	Employees' donations are personal and not company-directed
+Q12	S16	The Boston Globe, August 28, 2026	many of whom donated the same amounts on the same days to the same candidates
+Q13	S12	Chapter 55, section 7A	shall not exceed the sum of $1,000 in a calendar year
+Q14	S13	970 CMR 1.09, on the day of a gift by card	is deemed to take place on the day the funds are received into the committee's account
+Q15	S19	The headline of MassLive's report in Government Technology	Massachusetts May Pass Country's Strictest AI Safety Law
+Q16	S20	A spokesperson of OpenAI to MassLive, on LessWrong	We support independent evaluations, including embedded evaluators

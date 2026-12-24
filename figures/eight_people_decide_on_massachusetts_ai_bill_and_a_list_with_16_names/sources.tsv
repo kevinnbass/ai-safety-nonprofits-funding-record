@@ -1,0 +1,21 @@
+source_id	what	address	saved	sha256_of_the_saved_file
+S1	Massachusetts Office of Campaign and Political Finance, all reports of 2026 (file of December 12, 2026)	https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2026-reports.zip	2026-12-12	c8beefe59b8f2d604d349080778166f3b7a8203977232257488d1966982b1ea4
+S2	The same office, all reports of 2025	https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2025-reports.zip	2026-12-12	c11a8806285f78ca045124d3a73745afe0c369a427586ca12e3791c87095d6f3
+S3	The same office, all reports of 2024	https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2024-reports.zip	2026-12-12	585a7a3ecd838d23f6ea4f1a3216baec26c916d8af10203b5edacb99df75d667
+S4	The same office, all reports of 2023	https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2023-reports.zip	2026-12-12	a3e13b771d111330aaaeef0a7df62c719761c87d347b34f831e0f472e547d956
+S5	The same office, all reports of 2022	https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2022-reports.zip	2026-12-12	1caf156a19f25a4cd21317efa26f58d07b5c32f8814c0e7131e6b057f8cdfee5
+S6	The same office, all reports of 2021	https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2021-reports.zip	2026-12-12	7822191708bacef879dd57c1709fb45111f5076b3ee23bd62306967575ae64b3
+S7	The legislature's record of House bill 5576	https://malegislature.gov/Bills/194/H5576/BillHistory	2026-12-24	25c6eb05bc8dbc6bda8416c4f35729759ece3a4d88333c9e8b7c0b3b53f0f267
+S8	House bill 5576, the House's version	https://malegislature.gov/Bills/194/H5576.pdf	2026-12-24	d6f376e1f44365b5b15cf02688fce1402ef8a4cd79ea832f1f075eb5c044742b
+S9	Senate bill 3228, the Senate's version	https://malegislature.gov/Bills/194/S3228.pdf	2026-12-24	4f918b61f8aa541b4ce033e85ae8ad8d3abfa09dc1c6a695fc3ed186b3f78b52
+S10	The Joint Rules of the Senate and House	https://malegislature.gov/Laws/Rules/Joint	2026-12-24	6ef856212637a5244028989223251da8b1c98e310315748cc3d06f6d5c6e489c
+S11	The constitution of Massachusetts	https://malegislature.gov/Laws/Constitution	2026-12-24	a8213aaadef48dcaf4ef73f0ae9c5845cc1996d78e6e54466f701b37e79ee6d7
+S12	The limit for gifts to candidates, General Laws, chapter 55, section 7A	https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter55/Section7A	2026-12-24	ec1fd71507cff31ca2a891316dfa9ce1fbccbbc993309837009d0ad8518f6e87
+S13	The state's rule on gifts by credit card, 970 CMR 1.09	https://www.law.cornell.edu/regulations/massachusetts/970-CMR-1-09	2026-12-24	985ed7141d90aecb31cade2e01e7d64887c757267bf1772e9300bcdb7e039bd4
+S14	The members of the House	https://malegislature.gov/Legislators/Members/House	2026-12-24	90b2e8d669d12477e33c996d535225871c4b92851fd1f7a836cb1c93ff3201ba
+S15	The members of the Senate	https://malegislature.gov/Legislators/Members/Senate	2026-12-24	ea620663bba1e437d0c8fe4ff46ff88d1e72e50923bd800ee688222ddf1c6541
+S16	The Boston Globe, August 28, 2026	https://www.bostonglobe.com/2026/08/28/newsletters/anthropic-campaign-donations-legislature-the-scrum/	2026-12-24	ed7442cd330f8b0e6ddaa628ab075a88a1e0dc42899afb8a285f4740261d263b
+S17	The Boston Globe, July 23, 2026	https://www.bostonglobe.com/2026/07/23/newsletters/massachusetts-senate-ai-openai-anthropic-the-scrum/	2026-12-24	d901899e0cd279de5b10a48354d8977c8d276fa1046cd7010e51d95b0c8ae134
+S18	The Boston Globe, June 26, 2026	https://www.bostonglobe.com/2026/06/26/business/anthropic-massachusetts-ai-regulations-bill/	2026-12-24	6fb2d98ef0372458a5464d8600d3aefeb379d316a536a296cb093ac34ccf4018
+S19	MassLive in Government Technology, October 13, 2026	https://www.govtech.com/artificial-intelligence/massachusetts-may-pass-countrys-strictest-ai-safety-law	2026-12-10	4182afa540007c24240a7afc1b96def59e3388820487d25b3e6241b50f2bfe18
+S20	Simon Mendelsohn on LessWrong, December 6, 2026	https://www.lesswrong.com/posts/fjoDczdRdCNfgdD7j/massachusetts-might-become-the-first-us-state-to-require	2026-12-24	54a6cc91e5b87b69945a1b6b4f34bfcd3be23bcb311eaba90c740306216f748e
