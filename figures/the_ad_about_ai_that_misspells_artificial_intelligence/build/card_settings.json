@@ -1,0 +1,34 @@
+{
+ "card": {
+  "title": [
+   "The political group that",
+   "Anthropic funds misspelled",
+   "\"Artificial Intelligence\"."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "The frame is from second 1.8 of \"Budzinski Fights for Central IL\", an unlisted video",
+   "on YouTube with 938,657 views, seen there on Dec. 24, 2026. The ring is ours.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. No filing says whose money paid for the ad."
+  ]
+ },
+ "picture": {
+  "kind": "spelled",
+  "table": "the_screen",
+  "quotations": "quotations",
+  "tables": [
+   "the_screen",
+   "quotations"
+  ],
+  "second": "1.8",
+  "high": 3750,
+  "title_size": 180,
+  "film": "CUT_screen",
+  "film_line": "Public First Action's ad on AI, the first words on the screen:",
+  "print": "CUT_teach",
+  "print_line": "Anthropic on the group, July 21, 2026:",
+  "size": 0.66
+ }
+}

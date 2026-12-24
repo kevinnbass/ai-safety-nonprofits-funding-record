@@ -1,0 +1,148 @@
+{
+ "card": {
+  "film": {
+   "cut": "CUT_screen",
+   "line": "Public First Action’s ad on AI, the first words on the screen:",
+   "ring": [
+    572,
+    274,
+    922,
+    360
+   ],
+   "words": "Artificial Intellegence is changing Central Illinois ."
+  },
+  "foot": [
+   "The frame is from second 1.8 of “Budzinski Fights for Central IL”, an unlisted video",
+   "on YouTube with 938,657 views, seen there on Dec. 24, 2026. The ring is ours.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. No filing says whose money paid for the ad."
+  ],
+  "high": 3750,
+  "kind": "spelled",
+  "said": {
+   "cut": "CUT_teach",
+   "line": "Anthropic on the group, July 21, 2026:",
+   "marks": [
+    [
+     5,
+     202,
+     1732,
+     348
+    ]
+   ],
+   "words": "Public First Action is a nonpartisan organization that educates the public about AI and works with Republicans, Democrats, and Independents who are serious about putting sensible AI safeguards in place."
+  },
+  "size": 0.66,
+  "title": [
+   "The political group that",
+   "Anthropic funds misspelled",
+   "“Artificial Intelligence”."
+  ],
+  "title_size": 180,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2053,
+    295
+   ],
+   "text": "The political group that"
+  },
+  {
+   "box": [
+    130,
+    329,
+    2410,
+    498
+   ],
+   "text": "Anthropic funds misspelled"
+  },
+  {
+   "box": [
+    130,
+    532,
+    1997,
+    702
+   ],
+   "text": "“Artificial Intelligence”."
+  },
+  {
+   "box": [
+    130,
+    3560,
+    2449,
+    3635
+   ],
+   "text": "another $20 million on July 21. No filing says whose money paid for the ad."
+  },
+  {
+   "box": [
+    130,
+    3459,
+    2532,
+    3534
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and"
+  },
+  {
+   "box": [
+    130,
+    3365,
+    2568,
+    3433
+   ],
+   "text": "on YouTube with 938,657 views, seen there on Dec. 24, 2026. The ring is ours."
+  },
+  {
+   "box": [
+    130,
+    3271,
+    2656,
+    3339
+   ],
+   "text": "The frame is from second 1.8 of “Budzinski Fights for Central IL”, an unlisted video"
+  },
+  {
+   "box": [
+    130,
+    792,
+    2170,
+    860
+   ],
+   "text": "Public First Action’s ad on AI, the first words on the screen:"
+  },
+  {
+   "box": [
+    130,
+    2510,
+    1451,
+    2581
+   ],
+   "text": "Anthropic on the group, July 21, 2026:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    888,
+    2870,
+    2429
+   ],
+   "name": "the frame"
+  },
+  {
+   "box": [
+    130,
+    2605,
+    2870,
+    3181
+   ],
+   "name": "the print"
+  }
+ ],
+ "size": 1
+}

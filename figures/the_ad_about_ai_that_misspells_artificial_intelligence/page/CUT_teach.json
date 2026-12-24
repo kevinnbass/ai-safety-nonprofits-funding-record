@@ -1,0 +1,83 @@
+{
+ "sha256": "29468c16471a66b39234dcd15f15a8905ea9fc97e2cb19f27991c62827ae33e0",
+ "box": null,
+ "document": "Anthropic, July 21, 2026, on its second gift to Public First Action",
+ "words": "Public First Action is a nonpartisan organization that educates the public about AI and works with Republicans, Democrats, and Independents who are serious about putting sensible AI safeguards in place.",
+ "marked_words": "educates the public about AI",
+ "marks": [
+  [
+   5,
+   202,
+   1732,
+   348
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3198,
+   146
+  ],
+  [
+   0,
+   202,
+   2695,
+   348
+  ],
+  [
+   0,
+   404,
+   3150,
+   550
+  ],
+  [
+   0,
+   606,
+   3218,
+   752
+  ]
+ ],
+ "row_words": [
+  "Public First Action is a nonpartisan organization that",
+  "educates the public about AI and works with",
+  "Republicans, Democrats, and Independents who are",
+  "serious about putting sensible AI safeguards in place."
+ ],
+ "places": [
+  [
+   66,
+   471,
+   3264,
+   617
+  ],
+  [
+   66,
+   667,
+   2761,
+   813
+  ],
+  [
+   66,
+   864,
+   3216,
+   1010
+  ],
+  [
+   66,
+   1061,
+   3284,
+   1207
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.anthropic.com/news/donation-public-first-action",
+ "page_sha256": "bdfc2da1d49084851ad8287b9e144c3b15edfe30f79ff11ede9d480741ebfa67",
+ "how": "one whole sentence, whole lines as the page shows them in a narrow window, nothing set anew",
+ "seen": "2026-12-24T13:03:32Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}
