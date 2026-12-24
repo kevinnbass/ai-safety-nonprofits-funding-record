@@ -3,7 +3,7 @@
 - **That anybody did something wrong.** Private money for scientists in public offices is legal, and the council says openly where it comes from.
 - **That the donors chose the experts or asked for something.** We found nothing that says so.
 - **That Anthropic pays for them.** It doesn't stand on any list of the council's donors that we read. Omidyar Network is a donor, and it had bought shares of Anthropic.
-- **That Omidyar Network still has the shares.** We only have its release of 2024.
+- **That Omidyar Network still has the shares.** The two papers that this page has on them are of 2024, and we don't know if it has sold any since.
 - **How much each donor gave,** and whether there are more donors. The council writes "including".
 - **Who is behind the Ralston Family Fund.** We found no page and no tax return with that exact name.
 - **What the agreement says.** The memorandum between the council and the office isn't public. So it could have a payment by the state in it, or rules on who reads what.

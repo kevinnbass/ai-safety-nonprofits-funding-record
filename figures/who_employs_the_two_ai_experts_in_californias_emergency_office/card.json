@@ -40,12 +40,12 @@
   "foot": [
    "The two experts advise and don’t decide, and the council says openly who employs",
    "them and who the donors are. It doesn’t say how much each donor gave. The council",
-   "gets public money for its work, too. We found none for the two, but the agreement",
-   "isn’t public. Omidyar Network was one of three buyers of just under 50,000 shares,",
-   "and nobody has said if it still has its part. It was also on the list of supporters",
-   "of the law that makes the companies report. No paper says that a donor chose",
-   "anybody. METR is a group that tests AI models, Anthropic’s among them. Sources: the",
-   "council (ccst.us), omidyar.com, metr.org, California Legislature."
+   "gets public money for its work, too. We found none for the two, but the agreement isn’t",
+   "public. Omidyar Network bought just under 50,000 shares for $1.5 million, and we don’t",
+   "know if it still has them. It was also on the list of supporters of the law that makes the",
+   "companies report. No paper says that a donor chose anybody. METR is a group that",
+   "tests AI models, Anthropic’s among them. Sources: the council (ccst.us), omidyar.com,",
+   "FTX’s bankruptcy court, metr.org, California Legislature."
   ],
   "high": 3750,
   "kind": "fourcorners",
@@ -142,72 +142,72 @@
   {
    "box": [
     130,
-    3564,
-    2067,
+    3567,
+    1851,
     3635
    ],
-   "text": "council (ccst.us), omidyar.com, metr.org, California Legislature."
+   "text": "FTX’s bankruptcy court, metr.org, California Legislature."
   },
   {
    "box": [
     130,
     3470,
-    2799,
-    3538
+    2800,
+    3541
    ],
-   "text": "anybody. METR is a group that tests AI models, Anthropic’s among them. Sources: the"
+   "text": "tests AI models, Anthropic’s among them. Sources: the council (ccst.us), omidyar.com,"
   },
   {
    "box": [
     130,
     3377,
-    2566,
+    2736,
     3444
    ],
-   "text": "of the law that makes the companies report. No paper says that a donor chose"
+   "text": "companies report. No paper says that a donor chose anybody. METR is a group that"
   },
   {
    "box": [
     130,
     3284,
-    2483,
+    2754,
     3351
    ],
-   "text": "and nobody has said if it still has its part. It was also on the list of supporters"
+   "text": "know if it still has them. It was also on the list of supporters of the law that makes the"
   },
   {
    "box": [
     130,
-    3190,
-    2706,
+    3183,
+    2839,
     3258
    ],
-   "text": "isn’t public. Omidyar Network was one of three buyers of just under 50,000 shares,"
+   "text": "public. Omidyar Network bought just under 50,000 shares for $1.5 million, and we don’t"
   },
   {
    "box": [
     130,
-    3097,
-    2675,
-    3164
+    3090,
+    2815,
+    3157
    ],
-   "text": "gets public money for its work, too. We found none for the two, but the agreement"
+   "text": "gets public money for its work, too. We found none for the two, but the agreement isn’t"
   },
   {
    "box": [
     130,
-    3004,
+    2997,
     2770,
-    3071
+    3064
    ],
    "text": "them and who the donors are. It doesn’t say how much each donor gave. The council"
   },
   {
    "box": [
     130,
-    2911,
+    2904,
     2723,
-    2978
+    2971
    ],
    "text": "The two experts advise and don’t decide, and the council says openly who employs"
   },
