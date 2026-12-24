@@ -1,0 +1,108 @@
+{
+ "sha256": "9df9683c36f88f2009f2fbb9250d187c21859a1d8dfc99b364c71d319d250542",
+ "box": null,
+ "document": "AI 2040: Plan A, the PDF, page 37, the epilogue",
+ "words": "So every human gets a ticket representing a one-ten-billionth chance of owning each star in the Milky Way and each distant galaxy. Somewhat uncomfortably, this leads to the wealthy having disproportionate control over cosmic resources.",
+ "marked_words": "ticket the wealthy having disproportionate control",
+ "marks": [
+  [
+   1706,
+   281,
+   2182,
+   492
+  ],
+  [
+   4819,
+   1053,
+   6403,
+   1264
+  ],
+  [
+   2,
+   1334,
+   1948,
+   1545
+  ]
+ ],
+ "rows": [
+  [
+   6174,
+   0,
+   6405,
+   211
+  ],
+  [
+   0,
+   281,
+   6405,
+   492
+  ],
+  [
+   0,
+   562,
+   4084,
+   773
+  ],
+  [
+   1578,
+   1053,
+   6406,
+   1264
+  ],
+  [
+   0,
+   1334,
+   3774,
+   1545
+  ]
+ ],
+ "row_words": [
+  "So",
+  "every human gets a ticket representing a one-ten-billionth chance of owning",
+  "each star in the Milky Way and each distant galaxy.",
+  "Somewhat uncomfortably, this leads to the wealthy having",
+  "disproportionate control over cosmic resources."
+ ],
+ "places": [
+  [
+   6927,
+   2589,
+   7158,
+   2800
+  ],
+  [
+   753,
+   2845,
+   7158,
+   3056
+  ],
+  [
+   753,
+   3127,
+   4837,
+   3338
+  ],
+  [
+   2331,
+   4884,
+   7159,
+   5095
+  ],
+  [
+   753,
+   5140,
+   4527,
+   5351
+  ]
+ ],
+ "address": "https://ai-2040.com/AI-2040.pdf",
+ "page_sha256": "1f88c4d9847e4481118982400f25a5ced67a173dcfd049e914aefca6c2058924",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 37,
+ "left_out_after": 2,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

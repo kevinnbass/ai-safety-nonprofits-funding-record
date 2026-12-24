@@ -1,0 +1,490 @@
+{
+ "card": {
+  "foot": [
+   "It’s a scenario, and the authors call this part speculation. Everybody ends up",
+   "with at least “a galaxy’s worth”. “Virtuous people” is Larsen’s own view, he says",
+   "that not everybody has to follow his morals, and he hopes for better voting",
+   "systems. The dashed lines stand for sentences that are left out, the page has",
+   "them. Sources: AI 2040, pages 36 to 40 of the PDF, and its Space Governance Plan."
+  ],
+  "high": 3750,
+  "kind": "stars",
+  "over": "The epilogue of AI 2040, a plan by the people behind AI 2027:",
+  "prints": [
+   {
+    "cut": "CUT_ticket",
+    "left_out_after": 2,
+    "line": "In the plan, page 37:",
+    "marks": [
+     [
+      1706,
+      281,
+      2182,
+      492
+     ],
+     [
+      4819,
+      1053,
+      6403,
+      1264
+     ],
+     [
+      2,
+      1334,
+      1948,
+      1545
+     ]
+    ],
+    "rows": [
+     [
+      6174,
+      0,
+      6405,
+      211
+     ],
+     [
+      0,
+      281,
+      6405,
+      492
+     ],
+     [
+      0,
+      562,
+      4084,
+      773
+     ],
+     [
+      1578,
+      1053,
+      6406,
+      1264
+     ],
+     [
+      0,
+      1334,
+      3774,
+      1545
+     ]
+    ],
+    "size": 0.365,
+    "words": [
+     "So every human gets a ticket representing a one-ten-billionth chance of owning each star in the Milky Way and each distant galaxy.",
+     "Somewhat uncomfortably, this leads to the wealthy having disproportionate control over cosmic resources."
+    ]
+   },
+   {
+    "cut": "CUT_power",
+    "left_out_after": 0,
+    "line": "The plan’s lead author, Thomas Larsen, on who should have power:",
+    "marks": [
+     [
+      1045,
+      0,
+      3755,
+      171
+     ],
+     [
+      2201,
+      437,
+      3429,
+      608
+     ],
+     [
+      5,
+      664,
+      1739,
+      835
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      3772,
+      171
+     ],
+     [
+      0,
+      437,
+      3446,
+      608
+     ],
+     [
+      0,
+      664,
+      3781,
+      835
+     ],
+     [
+      0,
+      891,
+      3855,
+      1062
+     ],
+     [
+      0,
+      1118,
+      3636,
+      1289
+     ],
+     [
+      0,
+      1345,
+      2523,
+      1516
+     ]
+    ],
+    "size": 0.61,
+    "words": [
+     "I care a lot about power in the future going to virtuous people.",
+     "But I do think that it’s reasonable to exclude people with sufficiently bad moral views, as agreed on from the perspective of the rest of society, from having a large amount of power over the future, for example, to exclude sociopaths from many of the preference aggregation systems above."
+    ]
+   }
+  ],
+  "tickets": [
+   {
+    "crossed": true,
+    "head": "A vote",
+    "under": [
+     "the AIs",
+     "turn it down"
+    ]
+   },
+   {
+    "crossed": false,
+    "head": "A ticket",
+    "under": [
+     "one for",
+     "every human"
+    ]
+   },
+   {
+    "crossed": false,
+    "head": "A sale",
+    "under": [
+     "whoever wants",
+     "can sell it"
+    ]
+   },
+   {
+    "crossed": false,
+    "head": "The wealthy",
+    "under": [
+     "end up with",
+     "more"
+    ]
+   }
+  ],
+  "title": [
+   "Their plan for the galaxies:",
+   "no vote, a lottery ticket."
+  ],
+  "title_size": 188,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2410,
+    303
+   ],
+   "text": "Their plan for the galaxies:"
+  },
+  {
+   "box": [
+    130,
+    337,
+    2145,
+    513
+   ],
+   "text": "no vote, a lottery ticket."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    2754,
+    3635
+   ],
+   "text": "them. Sources: AI 2040, pages 36 to 40 of the PDF, and its Space Governance Plan."
+  },
+  {
+   "box": [
+    130,
+    3474,
+    2517,
+    3541
+   ],
+   "text": "systems. The dashed lines stand for sentences that are left out, the page has"
+  },
+  {
+   "box": [
+    130,
+    3381,
+    2431,
+    3448
+   ],
+   "text": "that not everybody has to follow his morals, and he hopes for better voting"
+  },
+  {
+   "box": [
+    130,
+    3288,
+    2547,
+    3355
+   ],
+   "text": "with at least “a galaxy’s worth”. “Virtuous people” is Larsen’s own view, he says"
+  },
+  {
+   "box": [
+    130,
+    3195,
+    2484,
+    3262
+   ],
+   "text": "It’s a scenario, and the authors call this part speculation. Everybody ends up"
+  },
+  {
+   "box": [
+    130,
+    582,
+    2113,
+    653
+   ],
+   "text": "The epilogue of AI 2040, a plan by the people behind AI 2027:"
+  },
+  {
+   "box": [
+    310,
+    764,
+    559,
+    826
+   ],
+   "text": "A vote"
+  },
+  {
+   "box": [
+    345,
+    867,
+    525,
+    912
+   ],
+   "text": "the AIs"
+  },
+  {
+   "box": [
+    281,
+    941,
+    590,
+    986
+   ],
+   "text": "turn it down"
+  },
+  {
+   "box": [
+    996,
+    763,
+    1295,
+    826
+   ],
+   "text": "A ticket"
+  },
+  {
+   "box": [
+    1053,
+    867,
+    1236,
+    912
+   ],
+   "text": "one for"
+  },
+  {
+   "box": [
+    976,
+    941,
+    1314,
+    997
+   ],
+   "text": "every human"
+  },
+  {
+   "box": [
+    1737,
+    764,
+    1973,
+    826
+   ],
+   "text": "A sale"
+  },
+  {
+   "box": [
+    1658,
+    867,
+    2051,
+    912
+   ],
+   "text": "whoever wants"
+  },
+  {
+   "box": [
+    1734,
+    941,
+    1977,
+    986
+   ],
+   "text": "can sell it"
+  },
+  {
+   "box": [
+    2327,
+    764,
+    2802,
+    842
+   ],
+   "text": "The wealthy"
+  },
+  {
+   "box": [
+    2412,
+    867,
+    2717,
+    923
+   ],
+   "text": "end up with"
+  },
+  {
+   "box": [
+    2498,
+    953,
+    2632,
+    986
+   ],
+   "text": "more"
+  },
+  {
+   "box": [
+    130,
+    1128,
+    822,
+    1199
+   ],
+   "text": "In the plan, page 37:"
+  },
+  {
+   "box": [
+    130,
+    1967,
+    2446,
+    2038
+   ],
+   "text": "The plan’s lead author, Thomas Larsen, on who should have power:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    697,
+    740,
+    1047
+   ],
+   "holds": [
+    "A vote",
+    "the AIs",
+    "turn it down"
+   ],
+   "name": "the ticket A vote"
+  },
+  {
+   "box": [
+    840,
+    697,
+    1450,
+    1047
+   ],
+   "holds": [
+    "A ticket",
+    "one for",
+    "every human"
+   ],
+   "name": "the ticket A ticket"
+  },
+  {
+   "box": [
+    766,
+    842,
+    815,
+    903
+   ],
+   "name": "the arrow 1"
+  },
+  {
+   "box": [
+    1550,
+    697,
+    2160,
+    1047
+   ],
+   "holds": [
+    "A sale",
+    "whoever wants",
+    "can sell it"
+   ],
+   "name": "the ticket A sale"
+  },
+  {
+   "box": [
+    1476,
+    842,
+    1525,
+    903
+   ],
+   "name": "the arrow 2"
+  },
+  {
+   "box": [
+    2260,
+    697,
+    2870,
+    1047
+   ],
+   "holds": [
+    "The wealthy",
+    "end up with",
+    "more"
+   ],
+   "name": "the ticket The wealthy"
+  },
+  {
+   "box": [
+    2186,
+    842,
+    2235,
+    903
+   ],
+   "name": "the arrow 3"
+  },
+  {
+   "box": [
+    130,
+    1223,
+    2870,
+    1883
+   ],
+   "name": "the print CUT_ticket"
+  },
+  {
+   "box": [
+    130,
+    2063,
+    2870,
+    3084
+   ],
+   "name": "the print CUT_power"
+  }
+ ],
+ "size": 1
+}

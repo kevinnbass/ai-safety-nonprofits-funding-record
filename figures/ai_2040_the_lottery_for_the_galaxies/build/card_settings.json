@@ -1,0 +1,80 @@
+{
+ "card": {
+  "title": [
+   "Their plan for the galaxies:",
+   "no vote, a lottery ticket."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "It's a scenario, and the authors call this part speculation. Everybody ends up",
+   "with at least \"a galaxy's worth\". \"Virtuous people\" is Larsen's own view, he says",
+   "that not everybody has to follow his morals, and he hopes for better voting",
+   "systems. The dashed lines stand for sentences that are left out, the page has",
+   "them. Sources: AI 2040, pages 36 to 40 of the PDF, and its Space Governance Plan."
+  ]
+ },
+ "picture": {
+  "kind": "stars",
+  "table": "the_steps",
+  "tables": [
+   "the_steps"
+  ],
+  "high": 3750,
+  "title_size": 188,
+  "step": "step",
+  "what": "what",
+  "over": "The epilogue of AI 2040, a plan by the people behind AI 2027:",
+  "tickets": [
+   {
+    "step": "1",
+    "what": "a vote is turned down",
+    "head": "A vote",
+    "under": [
+     "the AIs",
+     "turn it down"
+    ],
+    "crossed": true
+   },
+   {
+    "step": "2",
+    "what": "everybody gets a ticket",
+    "head": "A ticket",
+    "under": [
+     "one for",
+     "every human"
+    ]
+   },
+   {
+    "step": "4",
+    "what": "tickets are sold",
+    "head": "A sale",
+    "under": [
+     "whoever wants",
+     "can sell it"
+    ]
+   },
+   {
+    "step": "5",
+    "what": "the wealthy end up with more",
+    "head": "The wealthy",
+    "under": [
+     "end up with",
+     "more"
+    ]
+   }
+  ],
+  "prints": [
+   {
+    "cut": "CUT_ticket",
+    "size": 0.365,
+    "line": "In the plan, page 37:"
+   },
+   {
+    "cut": "CUT_power",
+    "size": 0.61,
+    "line": "The plan's lead author, Thomas Larsen, on who should have power:"
+   }
+  ]
+ }
+}
