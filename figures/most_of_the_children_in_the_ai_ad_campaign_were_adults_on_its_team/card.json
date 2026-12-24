@@ -1,0 +1,198 @@
+{
+ "card": {
+  "film": {
+   "line": "The ads, on the screen at the end:",
+   "words": [
+    "“A parent would never say this to a child.",
+    "But A.I. has. Every word of it.”"
+   ]
+  },
+  "foot": [
+   "The chatbots did say it, and they got signs that a child was asking. The rest comes",
+   "from court papers and news reports, the release says. The campaign’s site tells of the",
+   "adults, too. Sources: the ads, PR Newswire, Dec. 10, 2026, MM+M, Salt Lake Tribune."
+  ],
+  "high": 3230,
+  "kind": "whosaid",
+  "prints": [
+   {
+    "cut": "CUT_ceo",
+    "dark": false,
+    "line": "The CEO of the foundation that paid for the ads:",
+    "marks": [
+     [
+      0,
+      158,
+      1219,
+      290
+     ]
+    ],
+    "size": 0.78,
+    "words": "“By confronting parents with the actual words AI chatbots have said to children, we’re turning an abstract policy issue into something deeply personal, urgent and impossible to look away from.”"
+   },
+   {
+    "cut": "CUT_release",
+    "dark": true,
+    "line": "The campaign’s own press release:",
+    "marks": [
+     [
+      1656,
+      159,
+      2389,
+      292
+     ],
+     [
+      5,
+      477,
+      2483,
+      610
+     ]
+    ],
+    "size": 1.0,
+    "words": "The conversations were either drawn from court documents and news reports or, in most cases, generated in October and November 2026 by adults on the campaign team posing as children."
+   }
+  ],
+  "title": [
+   "The campaign shows what chatbots",
+   "told children. In most cases, the",
+   "children were adults on its team."
+  ],
+  "title_size": 158,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2766,
+    273
+   ],
+   "text": "The campaign shows what chatbots"
+  },
+  {
+   "box": [
+    130,
+    307,
+    2416,
+    446
+   ],
+   "text": "told children. In most cases, the"
+  },
+  {
+   "box": [
+    130,
+    489,
+    2483,
+    606
+   ],
+   "text": "children were adults on its team."
+  },
+  {
+   "box": [
+    130,
+    3052,
+    2768,
+    3115
+   ],
+   "text": "adults, too. Sources: the ads, PR Newswire, Dec. 10, 2026, MM+M, Salt Lake Tribune."
+  },
+  {
+   "box": [
+    130,
+    2959,
+    2772,
+    3026
+   ],
+   "text": "from court papers and news reports, the release says. The campaign’s site tells of the"
+  },
+  {
+   "box": [
+    130,
+    2866,
+    2689,
+    2933
+   ],
+   "text": "The chatbots did say it, and they got signs that a child was asking. The rest comes"
+  },
+  {
+   "box": [
+    130,
+    717,
+    1241,
+    780
+   ],
+   "text": "The ads, on the screen at the end:"
+  },
+  {
+   "box": [
+    180,
+    864,
+    1883,
+    952
+   ],
+   "text": "“A parent would never say this to a child."
+  },
+  {
+   "box": [
+    180,
+    980,
+    1407,
+    1068
+   ],
+   "text": "But A.I. has. Every word of it.”"
+  },
+  {
+   "box": [
+    130,
+    1173,
+    1709,
+    1240
+   ],
+   "text": "The CEO of the foundation that paid for the ads:"
+  },
+  {
+   "box": [
+    130,
+    1872,
+    1285,
+    1939
+   ],
+   "text": "The campaign’s own press release:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    799,
+    2870,
+    1101
+   ],
+   "holds": [
+    "“A parent would never say this to a child.",
+    "But A.I. has. Every word of it.”"
+   ],
+   "name": "the film"
+  },
+  {
+   "box": [
+    130,
+    1255,
+    2870,
+    1800
+   ],
+   "name": "the print CUT_ceo"
+  },
+  {
+   "box": [
+    130,
+    1954,
+    2870,
+    2636
+   ],
+   "name": "the print CUT_release"
+  }
+ ],
+ "size": 1
+}

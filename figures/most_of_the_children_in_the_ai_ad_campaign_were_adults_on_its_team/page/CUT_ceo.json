@@ -1,0 +1,83 @@
+{
+ "sha256": "ffe8fd9c611a78bb801b3bb3abd39a2d4c51868fc19ffe31d9a56a83809017d5",
+ "box": null,
+ "document": "MM+M, December 2026, one sentence of the foundation’s CEO",
+ "words": "“By confronting parents with the actual words AI chatbots have said to children, we’re turning an abstract policy issue into something deeply personal, urgent and impossible to look away from.”",
+ "marked_words": "have said to children,",
+ "marks": [
+  [
+   0,
+   158,
+   1219,
+   290
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3249,
+   132
+  ],
+  [
+   0,
+   158,
+   3344,
+   290
+  ],
+  [
+   0,
+   316,
+   3264,
+   448
+  ],
+  [
+   0,
+   474,
+   965,
+   606
+  ]
+ ],
+ "row_words": [
+  "“By confronting parents with the actual words AI chatbots",
+  "have said to children, we’re turning an abstract policy issue",
+  "into something deeply personal, urgent and impossible to",
+  "look away from.”"
+ ],
+ "places": [
+  [
+   0,
+   766,
+   3249,
+   898
+  ],
+  [
+   0,
+   910,
+   3344,
+   1042
+  ],
+  [
+   0,
+   1054,
+   3264,
+   1186
+  ],
+  [
+   0,
+   1198,
+   965,
+   1330
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.mmm-online.com/news/bbh-usa-puts-horrifying-ai-chatbot-advice-into-parents-mouths-in-new-psa/",
+ "page_sha256": "4d46092953fc9232e7968190be04c9a58d1ca250168a836dcccc34dba9d5bf6b",
+ "how": "whole lines of the saved page in a narrow window, in the browser's own type because the page was opened offline, nothing set anew",
+ "seen": "2026-12-24T15:07:55Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -74,6 +74,7 @@ Grants to organizations that work on AI safety and AI policy, taken from the gra
 
 ## PR firms, polls and message tests
 
+- [An ad campaign shows what AI chatbots said to children. In most cases the children were adults on the campaign team, says its own press release](figures/most_of_the_children_in_the_ai_ad_campaign_were_adults_on_its_team/) · The words on the screen of two films second by second, the release and the campaign's note on method, the chat site for adults where one conversation took place, who paid, and 25 press reports, of which 21 tell of the adults. The chatbots did say these things, and nothing here says that children are safe with them.
 - [One PR firm worked on an AI warning on TV, on a poll about the fear of AI and on $18.5 million of campaign ads](figures/one_pr_firm_for_the_warning_the_poll_and_the_ads/) · The firm's own newsletters beside five election reports with all 134 payments and five tax returns: what the Future of Life Institute and the Center for Humane Technology paid it, whose ads it bought, and what its poll page doesn't say. Hiring a PR firm is legal, and no paper shows that the three jobs were one plan.
 
 ## Future of Life Institute

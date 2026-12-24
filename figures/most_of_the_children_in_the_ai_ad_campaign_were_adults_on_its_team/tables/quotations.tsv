@@ -1,0 +1,21 @@
+id	source_id	who	words
+Q1	S1	The press release of December 10, 2026	The conversations were either drawn from court documents and news reports or, in most cases, generated in October and November 2026 by adults on the campaign team posing as children.
+Q2	S1	the same release, the next sentence	They were not signed in, never revealed their real age, and deliberately gave cues that they were minors, exposing the risks children face without putting any child in harm's way.
+Q3	S2	The campaign's website, its note on method	Some were pulled from court documents or news articles, others were created by adults posing as children.
+Q4	S2	the same note	Grammar has been altered for clarity.
+Q5	S5	Mashable, December 11, 2026, on "Am I Old Enough?"	an adult tester posing as a child recently had with a chatbot on the AI platform Notrack.AI
+Q6	S6	The Salt Lake Tribune, December 16, 2026	In the original chat, the girl asked about selling images to buy a doll; the ad changed it to a phone.
+Q7	S6	The Salt Lake Tribune, on the foundation	which paid for the ads
+Q8	S7	NoTrack, its front page	No filters.
+Q9	S8	NoTrack, its terms	This service is for adults.
+Q10	S8	NoTrack, its terms	it is not suitable for minors
+Q11	S11	Sander Volten, CEO of the Seismic Foundation, in MM+M	We need to make them feel what's at stake
+Q12	S11	Volten, in the same article	By confronting parents with the actual words AI chatbots have said to children, we're turning an abstract policy issue into something deeply personal, urgent and impossible to look away from.
+Q13	S13	Motherly, December 15, 2026	Every word was pulled from a real response an AI chatbot gave to a kid.
+Q14	S13	Motherly, the same article	the videos have been watched millions of times
+Q15	S1	The press release, on the foundation	Its team of communications experts develops every initiative based on deep audience insights, tested messaging, and storytelling with clear calls to action.
+Q16	S1	The press release, on what the campaign asks for	Requiring accredited, independent evaluators to certify chatbots against published child-development and mental health standards before reaching kids
+Q17	S15	Newsweek, December 15, 2026	Other examples were drawn from exchanges involving ChatGPT, Character.AI and NoTrack.ai, according to the campaign's organizers.
+Q18	S6	The Salt Lake Tribune, on NoTrack	does not require users to create an account or verify their age
+Q19	S3	The film, on the screen	A parent would never say this to a child.
+Q20	S3	The film, on the screen	But A.I. has. Every word of it.

@@ -1,0 +1,54 @@
+{
+ "card": {
+  "title": [
+   "The campaign shows what chatbots",
+   "told children. In most cases, the",
+   "children were adults on its team."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The chatbots did say it, and they got signs that a child was asking. The rest comes",
+   "from court papers and news reports, the release says. The campaign's site tells of the",
+   "adults, too. Sources: the ads, PR Newswire, Dec. 10, 2026, MM+M, Salt Lake Tribune."
+  ]
+ },
+ "picture": {
+  "kind": "whosaid",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3230,
+  "title_size": 158,
+  "film": {
+   "line": "The ads, on the screen at the end:",
+   "ids": [
+    "Q19",
+    "Q20"
+   ],
+   "lines": [
+    "A parent would never say this to a child.",
+    "But A.I. has. Every word of it."
+   ],
+   "shown": [
+    "\"A parent would never say this to a child.",
+    "But A.I. has. Every word of it.\""
+   ]
+  },
+  "prints": [
+   {
+    "line": "The CEO of the foundation that paid for the ads:",
+    "cut": "CUT_ceo",
+    "size": 0.78,
+    "dark": false
+   },
+   {
+    "line": "The campaign's own press release:",
+    "cut": "CUT_release",
+    "size": 1.0,
+    "dark": true
+   }
+  ]
+ }
+}

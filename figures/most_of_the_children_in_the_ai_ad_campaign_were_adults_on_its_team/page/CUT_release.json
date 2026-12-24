@@ -1,0 +1,89 @@
+{
+ "sha256": "85dba5361ea60b1d59041cf2598a8c79659c341ecb5cf0c3c350f7ce0b4b213f",
+ "box": null,
+ "document": "Child First Policy Center and Seismic Foundation, press release of December 10, 2026, one sentence",
+ "words": "The conversations were either drawn from court documents and news reports or, in most cases, generated in October and November 2026 by adults on the campaign team posing as children.",
+ "marked_words": "in most cases, adults on the campaign team posing as children.",
+ "marks": [
+  [
+   1656,
+   159,
+   2389,
+   292
+  ],
+  [
+   5,
+   477,
+   2483,
+   610
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2507,
+   133
+  ],
+  [
+   0,
+   159,
+   2406,
+   292
+  ],
+  [
+   0,
+   318,
+   2350,
+   451
+  ],
+  [
+   0,
+   477,
+   2500,
+   610
+  ]
+ ],
+ "row_words": [
+  "The conversations were either drawn from court",
+  "documents and news reports or, in most cases,",
+  "generated in October and November 2026 by",
+  "adults on the campaign team posing as children."
+ ],
+ "places": [
+  [
+   50,
+   73,
+   2557,
+   206
+  ],
+  [
+   50,
+   272,
+   2456,
+   405
+  ],
+  [
+   50,
+   471,
+   2400,
+   604
+  ],
+  [
+   50,
+   670,
+   2550,
+   803
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://finance.yahoo.com/technology/ai/articles/whos-parenting-kids-utah-campaign-150000423.html",
+ "page_sha256": "c57191efa9e04390366ca20f1374f9e0df1548de9450ff91a3dd5de797cd6bb3",
+ "how": "whole lines of the saved page in a narrow window, in the browser's own type because the page was opened offline, nothing set anew",
+ "seen": "2026-12-24T15:04:26Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
