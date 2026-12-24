@@ -1,0 +1,18 @@
+id	source_id	who	day	place	words
+Q1	S1	Fox	2025-11-30	minute 3:11	Former Utah Congressman Chris Stewart leads the America First Policy Institute's new $10 million AI and Emerging Technology Initiative.
+Q2	S2	Chris Stewart	2025-11-30	about minute 11	This is what I know. I think it's uncertain right now. And it's really too early to know really in a lot of detail how that's going to impact the American worker. But I do know this, if you want to have good jobs for American workers, then build the data centers here. Build the power generation here.
+Q3	S1	Chris Stewart	2025-11-30	about minute 6:20	when we talk about being in a race with China, that's literally true. I mean, this is just incredibly important that we not lose our technological edge to China.
+Q4	S4	Brad Carson	2025-11-20	from second 536	We have to put in 100, maybe 200 GW of new capacity. That's not easy to do in a world of NIMBYs, permitting which takes years.
+Q5	S6	Ian Masters	2026-01-28	about minute 26:45	you will help Democratic candidates, and he will help Republican candidates against the Silicon Valley money?
+Q6	S6	Brad Carson	2026-01-28	the answer	that's exactly right. The overall effort we're doing is very bipartisan. Chris and I work on it together. He's a Republican. I'm a Democratic office holder, and so our goal is to support candidates in either party who are good on the AI issue.
+Q7	S7	Brad Carson	2026-11-03	the post	all area reporting data (about 12) have datacenter moratoria passing big.
+Q8	S8	Brad Carson	2026-11-03	the post	So the 41 datacenter moratoria across the country are, I predict, going to go 41-0. In nearly every case it's about 67-80% opposing datacenters. True in California, Ohio, everywhere. Read all the results here:
+Q9	S9	Brad Carson	2026-11-04	the post	So the results are all in. Data center moratoria (various flavors) went 43-1. All hyperscalers must now converge on Harwood, North Dakota, the one outlier. Find out what's in the water or in the air. There is only one precinct and 400 voters, but they alone sided with you!
+Q10	S10	Deseret News	2026-06-09	on the debate in Utah	Defending Our Values is neutral on AI data centers.
+Q11	S12	Public First Action	2026-07-17	the last paragraph	Public First Action was founded by former Rep. Brad Carson (D-OK) and former Rep. Chris Stewart (R-UT)
+Q12	S13	Public First Action	2026-11-04	near the end	Chris Stewart, co-founder of Public First Action
+Q13	S14	Inside Political Money	2026-10-09	on the super PACs	Carson leads the Democratic arm, Jobs and Democracy PAC, while Chris Stewart heads up Defending Our Values PAC
+Q14	S15	Anthropic	2026-02-12	the text	Anthropic is contributing $20 million to Public First Action, a new bipartisan 501(c)(4)
+Q15	S16	Anthropic	2026-07-21	the text	Both of our donations were made exclusively to support Public First Action's public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office.
+Q16	S17	Brad Carson	2026-08-02	the second sentence	Yes, data centers are going to have to be built if America is going to retain its leadership in the AI race, but not every community will want a data center, and that should be its right.
+Q17	S18	Americans for Responsible Innovation	2026-07-28	the post	A majority of voters support more rules and guardrails on data centers over a moratorium, 57% to 23%.

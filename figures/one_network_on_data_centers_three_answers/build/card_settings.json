@@ -1,0 +1,59 @@
+{
+ "card": {
+  "title": [
+   "Which one is it?"
+  ],
+  "under": "One political network on data centers, three answers",
+  "foot_size": 66,
+  "foot": [
+   "On Fox Stewart was introduced as the head of another AI project.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. It says the money can't be used for elections."
+  ]
+ },
+ "picture": {
+  "kind": "onquestion",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3750,
+  "title_size": 236,
+  "parts": [
+   {
+    "row": "Q2",
+    "form": "said",
+    "tone": "Republicans",
+    "who": "Chris Stewart, Republican, on the Fox News Rundown, November 30, 2025:",
+    "lines": [
+     "If you want to have good jobs",
+     "for American workers, then",
+     "build the data centers here."
+    ],
+    "big": 170,
+    "hot": [
+     "build the data centers here."
+    ]
+   },
+   {
+    "row": "Q10",
+    "form": "print",
+    "tone": "Republicans",
+    "who": "The Deseret News on Stewart's super PAC, June 9, 2026:",
+    "cut": "CUT_deseret"
+   },
+   {
+    "row": "Q8",
+    "form": "post",
+    "tone": "Democrats",
+    "who": "Brad Carson, Democrat, on the votes to stop them, November 3, 2026:",
+    "cut": "CUT_post"
+   }
+  ],
+  "tie": {
+   "row": "Q6",
+   "words": "Chris and I work on it together.",
+   "who": "Brad Carson, January 28, 2026, on Public First Action and its super PACs"
+  }
+ }
+}

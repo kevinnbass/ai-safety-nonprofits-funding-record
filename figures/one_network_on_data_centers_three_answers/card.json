@@ -1,0 +1,234 @@
+{
+ "card": {
+  "foot": [
+   "On Fox Stewart was introduced as the head of another AI project.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. It says the money can’t be used for elections."
+  ],
+  "foot_size": 66,
+  "high": 3750,
+  "kind": "onquestion",
+  "parts": [
+   {
+    "big": 170,
+    "cut": null,
+    "day": "2025-11-30",
+    "form": "said",
+    "hot": [
+     "build the data centers here."
+    ],
+    "lines": [
+     "If you want to have good jobs",
+     "for American workers, then",
+     "build the data centers here."
+    ],
+    "tone": "Republicans",
+    "who": "Chris Stewart, Republican, on the Fox News Rundown, November 30, 2025:",
+    "words": "If you want to have good jobs for American workers, then build the data centers here."
+   },
+   {
+    "cut": "CUT_deseret",
+    "day": "2026-06-09",
+    "form": "print",
+    "marks": [
+     [
+      7,
+      235,
+      1762,
+      342
+     ]
+    ],
+    "rows": [
+     [
+      1152,
+      0,
+      2817,
+      142
+     ],
+     [
+      0,
+      233,
+      1806,
+      345
+     ]
+    ],
+    "tone": "Republicans",
+    "who": "The Deseret News on Stewart’s super PAC, June 9, 2026:",
+    "words": "Defending Our Values is neutral on AI data centers."
+   },
+   {
+    "cut": "CUT_post",
+    "day": "2026-11-03",
+    "form": "post",
+    "marks": [
+     [
+      958,
+      490,
+      1201,
+      610
+     ]
+    ],
+    "rows": [
+     [
+      62,
+      8,
+      2688,
+      1133
+     ]
+    ],
+    "tone": "Democrats",
+    "who": "Brad Carson, Democrat, on the votes to stop them, November 3, 2026:",
+    "words": "So the 41 datacenter moratoria across the country are, I predict, going to go 41-0. In nearly every case it’s about 67-80% opposing datacenters. True in California, Ohio, everywhere. Read all the results here:"
+   }
+  ],
+  "tie": {
+   "who": "Brad Carson, January 28, 2026, on Public First Action and its super PACs",
+   "words": "Chris and I work on it together."
+  },
+  "title": [
+   "Which one is it?"
+  ],
+  "title_size": 236,
+  "under": "One political network on data centers, three answers"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1851,
+    303
+   ],
+   "text": "Which one is it?"
+  },
+  {
+   "box": [
+    130,
+    351,
+    2495,
+    450
+   ],
+   "text": "One political network on data centers, three answers"
+  },
+  {
+   "box": [
+    130,
+    3565,
+    2297,
+    3635
+   ],
+   "text": "another $20 million on July 21. It says the money can’t be used for elections."
+  },
+  {
+   "box": [
+    130,
+    3469,
+    2332,
+    3539
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and"
+  },
+  {
+   "box": [
+    130,
+    3380,
+    1992,
+    3443
+   ],
+   "text": "On Fox Stewart was introduced as the head of another AI project."
+  },
+  {
+   "box": [
+    204,
+    530,
+    2851,
+    604
+   ],
+   "text": "Chris Stewart, Republican, on the Fox News Rundown, November 30, 2025:"
+  },
+  {
+   "box": [
+    204,
+    638,
+    2639,
+    805
+   ],
+   "text": "“If you want to have good jobs"
+  },
+  {
+   "box": [
+    204,
+    842,
+    2435,
+    998
+   ],
+   "text": "for American workers, then"
+  },
+  {
+   "box": [
+    204,
+    1046,
+    2476,
+    1177
+   ],
+   "text": "build the data centers here.”"
+  },
+  {
+   "box": [
+    204,
+    1314,
+    2294,
+    1389
+   ],
+   "text": "The Deseret News on Stewart’s super PAC, June 9, 2026:"
+  },
+  {
+   "box": [
+    204,
+    1934,
+    2768,
+    2009
+   ],
+   "text": "Brad Carson, Democrat, on the votes to stop them, November 3, 2026:"
+  },
+  {
+   "box": [
+    130,
+    3051,
+    1887,
+    3163
+   ],
+   "text": "“Chris and I work on it together.”"
+  },
+  {
+   "box": [
+    130,
+    3189,
+    2340,
+    3255
+   ],
+   "text": "Brad Carson, January 28, 2026, on Public First Action and its super PACs"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    204,
+    1423,
+    2224,
+    1834
+   ],
+   "name": "the print CUT_deseret"
+  },
+  {
+   "box": [
+    204,
+    2043,
+    2404,
+    2951
+   ],
+   "name": "the post CUT_post"
+  }
+ ],
+ "size": 1
+}

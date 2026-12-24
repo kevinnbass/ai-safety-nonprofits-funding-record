@@ -1,0 +1,42 @@
+{
+ "sha256": "601d402357f7dbe9931f58e0f3432353f57016cfd3c7334dba4d845a66aece86",
+ "document": "Deseret News, June 9, 2026",
+ "box": [
+  62,
+  778,
+  2879,
+  1123
+ ],
+ "words": "Defending Our Values is neutral on AI data centers.",
+ "marked_words": "neutral on AI data centers.",
+ "marks": [
+  [
+   7,
+   235,
+   1762,
+   342
+  ]
+ ],
+ "rows": [
+  [
+   1152,
+   0,
+   2817,
+   142
+  ],
+  [
+   0,
+   233,
+   1806,
+   345
+  ]
+ ],
+ "row_words": [
+  "Defending Our Values is",
+  "neutral on AI data centers."
+ ],
+ "address": "https://www.deseret.com/politics/2026/06/09/anthropic-pac-public-first-and-openai-pac-leading-the-future-are-pouring-money-into-utah-congressional-primaries/",
+ "page_sha256": "f83bcbee8523d4308af81b8f9c53b72bc98dc230a3aa1403027022d868453cb8",
+ "seen": "2026-12-24T04:59:06Z",
+ "how": "the page's own letters, one sentence in two lines, nothing set anew"
+}
