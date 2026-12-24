@@ -1,0 +1,440 @@
+{
+ "card": {
+  "days": [
+   {
+    "cut": "CUT_nov2",
+    "over": "On its team page:",
+    "same": false,
+    "shown": "Nov. 2",
+    "side": 0,
+    "size": 0.92,
+    "under": [],
+    "words": "Digital Director"
+   },
+   {
+    "cut": "CUT_rel",
+    "over": "Its launch goes online:",
+    "same": true,
+    "shown": "Nov. 25",
+    "side": 1,
+    "size": 0.39,
+    "under": [
+     "The web account has the same name."
+    ],
+    "words": "Chris Stewart, Brad Carson Announce New Organization and Bipartisan Super PACs to Support AI Safeguards"
+   },
+   {
+    "cut": null,
+    "over": "One day later:",
+    "same": false,
+    "shown": "Nov. 26",
+    "side": 1,
+    "size": null,
+    "under": [
+     "Only now Delaware has the group on paper."
+    ],
+    "words": ""
+   },
+   {
+    "cut": "CUT_nov28",
+    "over": "On its team page:",
+    "same": false,
+    "shown": "Nov. 28",
+    "side": 0,
+    "size": 0.92,
+    "under": [],
+    "words": "Digital Director"
+   }
+  ],
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. You don’t see the name on the release, it stands in",
+   "the page’s code. No paper that we found says who paid for the work. Groups may share",
+   "staff, it’s legal, and the release said the new group was still a plan. Sources:",
+   "publicfirstaction.us, ari.us in the Internet Archive, Delaware’s register."
+  ],
+  "groups": [
+   {
+    "name": "The lobbying group",
+    "what": "Americans for Responsible Innovation"
+   },
+   {
+    "name": "The political group that Anthropic funds",
+    "what": "Public First Action"
+   }
+  ],
+  "high": 3440,
+  "kind": "crossing",
+  "person": [
+   "The same name.",
+   "We left it out."
+  ],
+  "strip": [
+   "“legally distinct and operationally different”",
+   "Brad Carson, who runs both groups, on the podcast Tangle, recorded March 4, 2026"
+  ],
+  "title": [
+   "He calls his two AI groups “operationally",
+   "different”. One went online from the web",
+   "account of the other one’s digital director."
+  ],
+  "title_size": 128,
+  "under": "",
+  "year": "2025"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2495,
+    247
+   ],
+   "text": "He calls his two AI groups “operationally"
+  },
+  {
+   "box": [
+    130,
+    281,
+    2497,
+    378
+   ],
+   "text": "different”. One went online from the web"
+  },
+  {
+   "box": [
+    130,
+    436,
+    2573,
+    558
+   ],
+   "text": "account of the other one’s digital director."
+  },
+  {
+   "box": [
+    130,
+    3258,
+    2249,
+    3325
+   ],
+   "text": "publicfirstaction.us, ari.us in the Internet Archive, Delaware’s register."
+  },
+  {
+   "box": [
+    130,
+    3164,
+    2444,
+    3232
+   ],
+   "text": "staff, it’s legal, and the release said the new group was still a plan. Sources:"
+  },
+  {
+   "box": [
+    130,
+    3070,
+    2846,
+    3138
+   ],
+   "text": "the page’s code. No paper that we found says who paid for the work. Groups may share"
+  },
+  {
+   "box": [
+    130,
+    2969,
+    2658,
+    3044
+   ],
+   "text": "another $20 million on July 21. You don’t see the name on the release, it stands in"
+  },
+  {
+   "box": [
+    130,
+    2868,
+    2532,
+    2943
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and"
+  },
+  {
+   "box": [
+    540,
+    664,
+    1094,
+    723
+   ],
+   "text": "The lobbying group"
+  },
+  {
+   "box": [
+    540,
+    742,
+    1420,
+    793
+   ],
+   "text": "Americans for Responsible Innovation"
+  },
+  {
+   "box": [
+    1540,
+    664,
+    2679,
+    723
+   ],
+   "text": "The political group that Anthropic funds"
+  },
+  {
+   "box": [
+    1540,
+    742,
+    1962,
+    783
+   ],
+   "text": "Public First Action"
+  },
+  {
+   "box": [
+    130,
+    684,
+    391,
+    762
+   ],
+   "text": "2025"
+  },
+  {
+   "box": [
+    640,
+    1340,
+    1139,
+    1389
+   ],
+   "text": "The same name."
+  },
+  {
+   "box": [
+    640,
+    1424,
+    1039,
+    1473
+   ],
+   "text": "We left it out."
+  },
+  {
+   "box": [
+    130,
+    894,
+    427,
+    970
+   ],
+   "text": "Nov. 2"
+  },
+  {
+   "box": [
+    544,
+    919,
+    957,
+    971
+   ],
+   "text": "On its team page:"
+  },
+  {
+   "box": [
+    130,
+    1216,
+    492,
+    1294
+   ],
+   "text": "Nov. 25"
+  },
+  {
+   "box": [
+    1544,
+    1244,
+    2062,
+    1295
+   ],
+   "text": "Its launch goes online:"
+  },
+  {
+   "box": [
+    1544,
+    1784,
+    2584,
+    1829
+   ],
+   "text": "The web account has the same name."
+  },
+  {
+   "box": [
+    130,
+    1938,
+    492,
+    2016
+   ],
+   "text": "Nov. 26"
+  },
+  {
+   "box": [
+    1544,
+    1965,
+    1868,
+    2017
+   ],
+   "text": "One day later:"
+  },
+  {
+   "box": [
+    1544,
+    2036,
+    2738,
+    2092
+   ],
+   "text": "Only now Delaware has the group on paper."
+  },
+  {
+   "box": [
+    130,
+    2192,
+    492,
+    2268
+   ],
+   "text": "Nov. 28"
+  },
+  {
+   "box": [
+    544,
+    2217,
+    957,
+    2269
+   ],
+   "text": "On its team page:"
+  },
+  {
+   "box": [
+    174,
+    2553,
+    2498,
+    2663
+   ],
+   "text": "“legally distinct and operationally different”"
+  },
+  {
+   "box": [
+    174,
+    2674,
+    2216,
+    2728
+   ],
+   "text": "Brad Carson, who runs both groups, on the podcast Tangle, recorded March 4, 2026"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    510,
+    626,
+    1450,
+    826
+   ],
+   "holds": [
+    "The lobbying group",
+    "Americans for Responsible Innovation"
+   ],
+   "name": "the head The lobbying group"
+  },
+  {
+   "box": [
+    1510,
+    626,
+    2870,
+    826
+   ],
+   "holds": [
+    "The political group that Anthropic funds",
+    "Public First Action"
+   ],
+   "name": "the head The political group that Anthropic funds"
+  },
+  {
+   "box": [
+    570,
+    1160,
+    594,
+    2174
+   ],
+   "name": "the line"
+  },
+  {
+   "box": [
+    594,
+    1246,
+    1510,
+    1270
+   ],
+   "name": "the crossing"
+  },
+  {
+   "box": [
+    510,
+    876,
+    1450,
+    1160
+   ],
+   "holds": [
+    "On its team page:"
+   ],
+   "name": "the day Nov. 2"
+  },
+  {
+   "box": [
+    1510,
+    1200,
+    2870,
+    1882
+   ],
+   "holds": [
+    "Its launch goes online:",
+    "The web account has the same name."
+   ],
+   "name": "the day Nov. 25"
+  },
+  {
+   "box": [
+    1510,
+    1922,
+    2870,
+    2134
+   ],
+   "holds": [
+    "One day later:",
+    "Only now Delaware has the group on paper."
+   ],
+   "name": "the day Nov. 26"
+  },
+  {
+   "box": [
+    510,
+    2174,
+    1450,
+    2458
+   ],
+   "holds": [
+    "On its team page:"
+   ],
+   "name": "the day Nov. 28"
+  },
+  {
+   "box": [
+    130,
+    2508,
+    2870,
+    2758
+   ],
+   "holds": [
+    "“legally distinct and operationally different”",
+    "Brad Carson, who runs both groups, on the podcast Tangle, recorded March 4, 2026"
+   ],
+   "name": "the strip"
+  }
+ ],
+ "size": 1
+}

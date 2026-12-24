@@ -1,0 +1,87 @@
+{
+ "card": {
+  "title": [
+   "He calls his two AI groups \"operationally",
+   "different\". One went online from the web",
+   "account of the other one's digital director."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. You don't see the name on the release, it stands in",
+   "the page's code. No paper that we found says who paid for the work. Groups may share",
+   "staff, it's legal, and the release said the new group was still a plan. Sources:",
+   "publicfirstaction.us, ari.us in the Internet Archive, Delaware's register."
+  ]
+ },
+ "picture": {
+  "kind": "crossing",
+  "table": "the_days",
+  "tables": [
+   "the_days"
+  ],
+  "high": 3440,
+  "title_size": 128,
+  "year": "2025",
+  "person": [
+   "The same name.",
+   "We left it out."
+  ],
+  "groups": [
+   {
+    "name": "The lobbying group",
+    "what": "Americans for Responsible Innovation",
+    "table_name": "the lobbying group"
+   },
+   {
+    "name": "The political group that Anthropic funds",
+    "what": "Public First Action",
+    "table_name": "the political group"
+   }
+  ],
+  "days": [
+   {
+    "day": "2025-11-02",
+    "shown": "Nov. 2",
+    "side": 0,
+    "over": "On its team page:",
+    "cut": "CUT_nov2",
+    "size": 0.92
+   },
+   {
+    "day": "2025-11-25",
+    "shown": "Nov. 25",
+    "side": 1,
+    "over": "Its launch goes online:",
+    "cut": "CUT_rel",
+    "size": 0.39,
+    "under": [
+     "The web account has the same name."
+    ],
+    "same": true
+   },
+   {
+    "day": "2025-11-26",
+    "shown": "Nov. 26",
+    "side": 1,
+    "over": "One day later:",
+    "under": [
+     "Only now Delaware has the group on paper."
+    ]
+   },
+   {
+    "day": "2025-11-28",
+    "shown": "Nov. 28",
+    "side": 0,
+    "over": "On its team page:",
+    "cut": "CUT_nov28",
+    "size": 0.92
+   }
+  ],
+  "strip": [
+   "\"legally distinct and operationally different\"",
+   "Brad Carson, who runs both groups, on the podcast Tangle, recorded March 4, 2026"
+  ]
+ }
+}

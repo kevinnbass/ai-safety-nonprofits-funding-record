@@ -1,0 +1,37 @@
+{
+ "sha256": "de2d1c29b954b768c7e490d86fdb8d73651d0f912d6d99fd87ddce92c1476dd8",
+ "box": null,
+ "document": "Americans for Responsible Innovation, Team, the Internet Archive's copy of November 2, 2025",
+ "words": "Digital Director",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   831,
+   117
+  ]
+ ],
+ "row_words": [
+  "Digital Director"
+ ],
+ "places": [
+  [
+   65,
+   58,
+   896,
+   175
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://web.archive.org/web/20251102021902/https://ari.us/team/",
+ "page_sha256": "2851f5145d7f31d42a20dbacbe652c0ddfa1f5ded45277480da547199a87174b",
+ "how": "whole lines of the saved page in a narrow window, in the browser's own type because the page was opened offline, nothing set anew",
+ "seen": "2026-12-24T16:29:35Z",
+ "paper": [
+  247,
+  247,
+  247
+ ]
+}

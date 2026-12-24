@@ -1,0 +1,76 @@
+{
+ "sha256": "ce38d9d944fbae7c3c6dae61cd477c4434d42bdd9b0f178144e66dbc513fc361",
+ "box": null,
+ "document": "Public First Action, news of November 25, 2025, the headline",
+ "words": "Chris Stewart, Brad Carson Announce New Organization and Bipartisan Super PACs to Support AI Safeguards",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   3100,
+   250
+  ],
+  [
+   0,
+   276,
+   3200,
+   526
+  ],
+  [
+   0,
+   552,
+   3319,
+   802
+  ],
+  [
+   0,
+   828,
+   2546,
+   1078
+  ]
+ ],
+ "row_words": [
+  "Chris Stewart, Brad Carson",
+  "Announce New Organization",
+  "and Bipartisan Super PACs to",
+  "Support AI Safeguards"
+ ],
+ "places": [
+  [
+   50,
+   81,
+   3150,
+   331
+  ],
+  [
+   50,
+   377,
+   3250,
+   627
+  ],
+  [
+   50,
+   673,
+   3369,
+   923
+  ],
+  [
+   50,
+   969,
+   2596,
+   1219
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://publicfirstaction.us/news/chris-stewart-brad-carson-announce-new-organization-and-bipartisan-super-pacs-to-support-ai-safeguards",
+ "page_sha256": "abf1a92881ff73d7b12a0046a615d6797e8f5a4715ca91e653c2944407feaab7",
+ "how": "whole lines of the saved page in a narrow window, in the browser's own type because the page was opened offline, nothing set anew",
+ "seen": "2026-12-24T16:29:35Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
