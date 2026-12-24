@@ -1,0 +1,318 @@
+{
+ "card": {
+  "foot": [
+   "A square is a candidate for Congress in 2026 for whom one side’s super PACs",
+   "reported ads, filled if the candidate won the seat. One of the 50 died before the",
+   "election. Most of the 43 were in safe seats. Carson’s side also ran ads against",
+   "three people, and all three lost. Anthropic announced $20 million for Public First",
+   "Action on Feb. 12, 2026, and another $20 million on July 21. It says that its",
+   "money can’t be used to influence elections. No filing says whose money paid for",
+   "the ads. Sources: FEC, House Clerk, state election offices, publicfirstaction.us."
+  ],
+  "head": "Kevin Hern, the new senator from Oklahoma, is in both.",
+  "high": 3750,
+  "kind": "wonseats",
+  "prints": [
+   {
+    "cut": "CUT_failed",
+    "marks": [
+     [
+      5,
+      308,
+      435,
+      436
+     ]
+    ],
+    "over": "Brad Carson’s group, the day after the midterms:",
+    "size": 0.745,
+    "words": "Big Tech spent this cycle trying to buy a Congress that would leave artificial intelligence companies to regulate themselves. It failed."
+   },
+   {
+    "cut": "CUT_hern",
+    "marks": [
+     [
+      719,
+      0,
+      1925,
+      128
+     ]
+    ],
+    "over": "Carson’s group has Hern on its list of winners:",
+    "size": 0.745,
+    "words": "In Oklahoma, Rep. Kevin Hern won the U.S. Senate seat formerly held by Homeland Security Secretary Markwayne Mullin. Defending Our Values PAC supported Hern in the June primary ."
+   }
+  ],
+  "sides": [
+   {
+    "all": 50,
+    "dollars": 473518,
+    "from_": "of ads for Hern from Big Tech’s side",
+    "under": "ran ads for 50 candidates. 43 won their seats.",
+    "who": "Big Tech’s side, Leading the Future,",
+    "won": 43
+   },
+   {
+    "all": 13,
+    "dollars": 808341,
+    "from_": "of ads for Hern from Carson’s side",
+    "under": "ran ads for 13 candidates. Eight won their seats.",
+    "who": "Brad Carson’s side, Public First Action,",
+    "won": 8
+   }
+  ],
+  "title": [
+   "Big Tech’s side won 43 of 50. “It failed,”",
+   "wrote the group whose side won 8 of 13."
+  ],
+  "title_size": 140,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2625,
+    259
+   ],
+   "text": "Big Tech’s side won 43 of 50. “It failed,”"
+  },
+  {
+   "box": [
+    130,
+    293,
+    2708,
+    427
+   ],
+   "text": "wrote the group whose side won 8 of 13."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    2552,
+    3635
+   ],
+   "text": "the ads. Sources: FEC, House Clerk, state election offices, publicfirstaction.us."
+  },
+  {
+   "box": [
+    130,
+    3474,
+    2615,
+    3541
+   ],
+   "text": "money can’t be used to influence elections. No filing says whose money paid for"
+  },
+  {
+   "box": [
+    130,
+    3373,
+    2424,
+    3448
+   ],
+   "text": "Action on Feb. 12, 2026, and another $20 million on July 21. It says that its"
+  },
+  {
+   "box": [
+    130,
+    3272,
+    2603,
+    3347
+   ],
+   "text": "three people, and all three lost. Anthropic announced $20 million for Public First"
+  },
+  {
+   "box": [
+    130,
+    3178,
+    2529,
+    3246
+   ],
+   "text": "election. Most of the 43 were in safe seats. Carson’s side also ran ads against"
+  },
+  {
+   "box": [
+    130,
+    3084,
+    2583,
+    3152
+   ],
+   "text": "reported ads, filled if the candidate won the seat. One of the 50 died before the"
+  },
+  {
+   "box": [
+    130,
+    2990,
+    2553,
+    3058
+   ],
+   "text": "A square is a candidate for Congress in 2026 for whom one side’s super PACs"
+  },
+  {
+   "box": [
+    130,
+    493,
+    1593,
+    555
+   ],
+   "text": "Brad Carson’s group, the day after the midterms:"
+  },
+  {
+   "box": [
+    130,
+    1062,
+    902,
+    1206
+   ],
+   "text": "43 of 50"
+  },
+  {
+   "box": [
+    960,
+    1060,
+    2211,
+    1134
+   ],
+   "text": "Big Tech’s side, Leading the Future,"
+  },
+  {
+   "box": [
+    960,
+    1151,
+    2422,
+    1207
+   ],
+   "text": "ran ads for 50 candidates. 43 won their seats."
+  },
+  {
+   "box": [
+    130,
+    1546,
+    778,
+    1690
+   ],
+   "text": "8 of 13"
+  },
+  {
+   "box": [
+    960,
+    1544,
+    2332,
+    1614
+   ],
+   "text": "Brad Carson’s side, Public First Action,"
+  },
+  {
+   "box": [
+    960,
+    1635,
+    2479,
+    1706
+   ],
+   "text": "ran ads for 13 candidates. Eight won their seats."
+  },
+  {
+   "box": [
+    258,
+    1972,
+    2212,
+    2042
+   ],
+   "text": "Kevin Hern, the new senator from Oklahoma, is in both."
+  },
+  {
+   "box": [
+    346,
+    2084,
+    658,
+    2157
+   ],
+   "text": "$473,518"
+  },
+  {
+   "box": [
+    698,
+    2092,
+    1829,
+    2162
+   ],
+   "text": "of ads for Hern from Big Tech’s side"
+  },
+  {
+   "box": [
+    335,
+    2182,
+    658,
+    2255
+   ],
+   "text": "$808,341"
+  },
+  {
+   "box": [
+    698,
+    2190,
+    1783,
+    2245
+   ],
+   "text": "of ads for Hern from Carson’s side"
+  },
+  {
+   "box": [
+    130,
+    2328,
+    1510,
+    2390
+   ],
+   "text": "Carson’s group has Hern on its list of winners:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    577,
+    2870,
+    974
+   ],
+   "name": "the print CUT_failed"
+  },
+  {
+   "box": [
+    130,
+    1258,
+    2852,
+    1460
+   ],
+   "name": "the squares of Big Tech’s side, Leading the Future,"
+  },
+  {
+   "box": [
+    130,
+    1742,
+    1537,
+    1834
+   ],
+   "name": "the squares of Brad Carson’s side, Public First Action,"
+  },
+  {
+   "box": [
+    130,
+    1956,
+    222,
+    2048
+   ],
+   "name": "the square of the one on both sides"
+  },
+  {
+   "box": [
+    130,
+    2412,
+    2870,
+    2809
+   ],
+   "name": "the print CUT_hern"
+  }
+ ],
+ "size": 1
+}

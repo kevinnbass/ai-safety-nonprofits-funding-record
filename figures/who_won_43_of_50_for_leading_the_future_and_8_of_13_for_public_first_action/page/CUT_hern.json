@@ -1,0 +1,70 @@
+{
+ "sha256": "797e6efd1c7777d898a5a8ea6b0d8d5bf9bc482d44fe83ede5371588ec2d4913",
+ "box": null,
+ "document": "Public First Action, release of November 4, 2026",
+ "words": "In Oklahoma, Rep. Kevin Hern won the U.S. Senate seat formerly held by Homeland Security Secretary Markwayne Mullin. Defending Our Values PAC supported Hern in the June primary .",
+ "marked_words": "Rep. Kevin Hern won",
+ "marks": [
+  [
+   719,
+   0,
+   1925,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3476,
+   128
+  ],
+  [
+   0,
+   154,
+   3560,
+   282
+  ],
+  [
+   0,
+   308,
+   2808,
+   436
+  ]
+ ],
+ "row_words": [
+  "In Oklahoma, Rep. Kevin Hern won the U.S. Senate seat formerly",
+  "held by Homeland Security Secretary Markwayne Mullin. Defending",
+  "Our Values PAC supported Hern in the June primary ."
+ ],
+ "places": [
+  [
+   65,
+   99,
+   3541,
+   227
+  ],
+  [
+   65,
+   291,
+   3625,
+   419
+  ],
+  [
+   65,
+   483,
+   2873,
+   611
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://publicfirstaction.us/news/pro-safeguards-candidates-win-in-both-parties-as-voters-reject-big-techs-bid-to-buy-congress",
+ "page_sha256": "a242939b189fb13b0e297a8935cdcba937a9421d622df78aea7dfda864f9fda3",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T21:20:11Z",
+ "paper": [
+  246,
+  247,
+  249
+ ]
+}

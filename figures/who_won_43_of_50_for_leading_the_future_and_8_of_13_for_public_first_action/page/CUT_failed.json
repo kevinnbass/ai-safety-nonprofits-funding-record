@@ -1,0 +1,70 @@
+{
+ "sha256": "99518f1ffd078aa7604397b1cd1f84f16bea53015f8a087418fb3859eb368bec",
+ "box": null,
+ "document": "Public First Action, release of November 4, 2026",
+ "words": "Big Tech spent this cycle trying to buy a Congress that would leave artificial intelligence companies to regulate themselves. It failed.",
+ "marked_words": "It failed.",
+ "marks": [
+  [
+   5,
+   308,
+   435,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3218,
+   128
+  ],
+  [
+   0,
+   154,
+   3237,
+   282
+  ],
+  [
+   0,
+   308,
+   440,
+   436
+  ]
+ ],
+ "row_words": [
+  "Big Tech spent this cycle trying to buy a Congress that would",
+  "leave artificial intelligence companies to regulate themselves.",
+  "It failed."
+ ],
+ "places": [
+  [
+   65,
+   99,
+   3283,
+   227
+  ],
+  [
+   65,
+   291,
+   3302,
+   419
+  ],
+  [
+   65,
+   483,
+   505,
+   611
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://publicfirstaction.us/news/pro-safeguards-candidates-win-in-both-parties-as-voters-reject-big-techs-bid-to-buy-congress",
+ "page_sha256": "a242939b189fb13b0e297a8935cdcba937a9421d622df78aea7dfda864f9fda3",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T21:19:18Z",
+ "paper": [
+  246,
+  247,
+  249
+ ]
+}
