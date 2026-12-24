@@ -1,0 +1,101 @@
+{
+ "sha256": "6210ed8b63f90f0b718b15ad65030182527db9ba5fdd8ba276813fb6ac062f51",
+ "box": null,
+ "document": "Zach Stein-Perlman on LessWrong, July 6, 2026",
+ "words": "Shareholders should probably sell most of their stake as soon as they can: AI safety philanthropists are massively overexposed to Anthropic and you can get similar returns elsewhere, not to mention that money may be more valuable in worlds where Anthropic fails.",
+ "marked_words": "AI safety philanthropists are massively overexposed to Anthropic",
+ "marks": [
+  [
+   1228,
+   208,
+   2958,
+   360
+  ],
+  [
+   5,
+   416,
+   2215,
+   568
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3221,
+   152
+  ],
+  [
+   0,
+   208,
+   2963,
+   360
+  ],
+  [
+   0,
+   416,
+   3204,
+   568
+  ],
+  [
+   0,
+   624,
+   3259,
+   776
+  ],
+  [
+   0,
+   832,
+   3322,
+   984
+  ]
+ ],
+ "row_words": [
+  "Shareholders should probably sell most of their stake",
+  "as soon as they can: AI safety philanthropists are",
+  "massively overexposed to Anthropic and you can get",
+  "similar returns elsewhere, not to mention that money",
+  "may be more valuable in worlds where Anthropic fails."
+ ],
+ "places": [
+  [
+   58,
+   690,
+   3279,
+   842
+  ],
+  [
+   58,
+   898,
+   3021,
+   1050
+  ],
+  [
+   58,
+   1106,
+   3262,
+   1258
+  ],
+  [
+   58,
+   1314,
+   3317,
+   1466
+  ],
+  [
+   58,
+   1522,
+   3380,
+   1674
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/Qm7M943R9cgWNqdwP/current-views-on-large-scale-longtermist-philanthropy",
+ "page_sha256": "f86730740e3161b5c51436c8cd76e355f4ee074d175b63a230c4a69cdfdeddbe",
+ "how": "one whole sentence, whole lines as the page shows them in a narrow window, nothing set anew",
+ "seen": "2026-12-24T11:56:07Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

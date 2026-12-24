@@ -1,0 +1,9 @@
+A former grader of AI companies guesses: $100 billion for AI safety will come out of Anthropic’s stock.
+Zach Stein-Perlman, who ran AI Lab Watch, wrote in July 2026: “Shareholders should probably sell most of their stake as soon as they can: AI safety philanthropists are massively overexposed to Anthropic and you can get similar returns elsewhere, not to mention that money may be more valuable in worlds where Anthropic fails.”
+The money for AI safety, by the same post’s guess: $100 billion out of Anthropic’s stock, $40 billion what these donors have outside of Anthropic.
+The grades for safety at AI Lab Watch, September 2025: Anthropic 28%, DeepMind 20%, OpenAI 18%, Meta 5%, xAI 4%, Microsoft 3%, DeepSeek 1%.
+The footnote on the $100 billion begins “Quick guesses, don’t defer”. It’s about 7
+percent of what the company was worth in July 2026. New givers would come on top,
+the post has no number for them. The reasons it gives for selling are about
+returns. No page we found says that a grade was changed for money. Sources:
+LessWrong, July 6, 2026, and ailabwatch.org.

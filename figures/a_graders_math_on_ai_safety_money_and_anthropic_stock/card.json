@@ -1,0 +1,385 @@
+{
+ "card": {
+  "bars": [
+   {
+    "color": "#c96442",
+    "dollars": 100000000000,
+    "name": "out of Anthropic’s stock"
+   },
+   {
+    "color": "#a9b2bf",
+    "dollars": 40000000000,
+    "name": "what these donors have outside of Anthropic"
+   }
+  ],
+  "bars_line": "The money for AI safety, by the same post’s guess:",
+  "foot": [
+   "The footnote on the $100 billion begins “Quick guesses, don’t defer”. It’s about 7",
+   "percent of what the company was worth in July 2026. New givers would come on top,",
+   "the post has no number for them. The reasons it gives for selling are about",
+   "returns. No page we found says that a grade was changed for money. Sources:",
+   "LessWrong, July 6, 2026, and ailabwatch.org."
+  ],
+  "grades": [
+   {
+    "grade": 28,
+    "lit": true,
+    "name": "Anthropic"
+   },
+   {
+    "grade": 20,
+    "lit": false,
+    "name": "DeepMind"
+   },
+   {
+    "grade": 18,
+    "lit": false,
+    "name": "OpenAI"
+   },
+   {
+    "grade": 5,
+    "lit": false,
+    "name": "Meta"
+   },
+   {
+    "grade": 4,
+    "lit": false,
+    "name": "xAI"
+   },
+   {
+    "grade": 3,
+    "lit": false,
+    "name": "Microsoft"
+   },
+   {
+    "grade": 1,
+    "lit": false,
+    "name": "DeepSeek"
+   }
+  ],
+  "grades_line": "The grades for safety at AI Lab Watch, September 2025:",
+  "high": 3600,
+  "kind": "guess",
+  "over": "Zach Stein-Perlman, who ran AI Lab Watch, wrote in July 2026:",
+  "said": {
+   "cut": "CUT_post",
+   "marks": [
+    [
+     1228,
+     208,
+     2958,
+     360
+    ],
+    [
+     5,
+     416,
+     2215,
+     568
+    ]
+   ],
+   "words": "Shareholders should probably sell most of their stake as soon as they can: AI safety philanthropists are massively overexposed to Anthropic and you can get similar returns elsewhere, not to mention that money may be more valuable in worlds where Anthropic fails."
+  },
+  "size": 0.68,
+  "title": [
+   "A former grader of AI companies",
+   "guesses: $100 billion for AI safety",
+   "will come out of Anthropic’s stock."
+  ],
+  "title_size": 168,
+  "under": "",
+  "wide": 1700
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2648,
+    285
+   ],
+   "text": "A former grader of AI companies"
+  },
+  {
+   "box": [
+    130,
+    319,
+    2734,
+    496
+   ],
+   "text": "guesses: $100 billion for AI safety"
+  },
+  {
+   "box": [
+    130,
+    530,
+    2780,
+    688
+   ],
+   "text": "will come out of Anthropic’s stock."
+  },
+  {
+   "box": [
+    130,
+    3417,
+    1540,
+    3485
+   ],
+   "text": "LessWrong, July 6, 2026, and ailabwatch.org."
+  },
+  {
+   "box": [
+    130,
+    3323,
+    2577,
+    3391
+   ],
+   "text": "returns. No page we found says that a grade was changed for money. Sources:"
+  },
+  {
+   "box": [
+    130,
+    3230,
+    2441,
+    3297
+   ],
+   "text": "the post has no number for them. The reasons it gives for selling are about"
+  },
+  {
+   "box": [
+    130,
+    3136,
+    2804,
+    3204
+   ],
+   "text": "percent of what the company was worth in July 2026. New givers would come on top,"
+  },
+  {
+   "box": [
+    130,
+    3035,
+    2607,
+    3110
+   ],
+   "text": "The footnote on the $100 billion begins “Quick guesses, don’t defer”. It’s about 7"
+  },
+  {
+   "box": [
+    130,
+    773,
+    2327,
+    843
+   ],
+   "text": "Zach Stein-Perlman, who ran AI Lab Watch, wrote in July 2026:"
+  },
+  {
+   "box": [
+    130,
+    1719,
+    1894,
+    1791
+   ],
+   "text": "The money for AI safety, by the same post’s guess:"
+  },
+  {
+   "box": [
+    1874,
+    1823,
+    2763,
+    1963
+   ],
+   "text": "$100 billion"
+  },
+  {
+   "box": [
+    130,
+    2004,
+    842,
+    2069
+   ],
+   "text": "out of Anthropic’s stock"
+  },
+  {
+   "box": [
+    854,
+    2113,
+    1645,
+    2253
+   ],
+   "text": "$40 billion"
+  },
+  {
+   "box": [
+    130,
+    2294,
+    1485,
+    2359
+   ],
+   "text": "what these donors have outside of Anthropic"
+  },
+  {
+   "box": [
+    130,
+    2450,
+    2092,
+    2521
+   ],
+   "text": "The grades for safety at AI Lab Watch, September 2025:"
+  },
+  {
+   "box": [
+    130,
+    2560,
+    407,
+    2658
+   ],
+   "text": "28%"
+  },
+  {
+   "box": [
+    130,
+    2689,
+    406,
+    2745
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    521,
+    2560,
+    798,
+    2658
+   ],
+   "text": "20%"
+  },
+  {
+   "box": [
+    521,
+    2689,
+    791,
+    2745
+   ],
+   "text": "DeepMind"
+  },
+  {
+   "box": [
+    912,
+    2560,
+    1189,
+    2657
+   ],
+   "text": "18%"
+  },
+  {
+   "box": [
+    912,
+    2688,
+    1109,
+    2745
+   ],
+   "text": "OpenAI"
+  },
+  {
+   "box": [
+    1303,
+    2560,
+    1495,
+    2657
+   ],
+   "text": "5%"
+  },
+  {
+   "box": [
+    1303,
+    2689,
+    1437,
+    2734
+   ],
+   "text": "Meta"
+  },
+  {
+   "box": [
+    1694,
+    2560,
+    1886,
+    2656
+   ],
+   "text": "4%"
+  },
+  {
+   "box": [
+    1694,
+    2689,
+    1778,
+    2733
+   ],
+   "text": "xAI"
+  },
+  {
+   "box": [
+    2085,
+    2560,
+    2277,
+    2657
+   ],
+   "text": "3%"
+  },
+  {
+   "box": [
+    2085,
+    2689,
+    2328,
+    2734
+   ],
+   "text": "Microsoft"
+  },
+  {
+   "box": [
+    2476,
+    2560,
+    2668,
+    2656
+   ],
+   "text": "1%"
+  },
+  {
+   "box": [
+    2476,
+    2688,
+    2748,
+    2745
+   ],
+   "text": "DeepSeek"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    872,
+    2870,
+    1625
+   ],
+   "name": "the print CUT_post"
+  },
+  {
+   "box": [
+    130,
+    1819,
+    1830,
+    1979
+   ],
+   "name": "the bar out of Anthropic’s stock"
+  },
+  {
+   "box": [
+    130,
+    2109,
+    810,
+    2269
+   ],
+   "name": "the bar what these donors have outside of Anthropic"
+  }
+ ],
+ "size": 1
+}

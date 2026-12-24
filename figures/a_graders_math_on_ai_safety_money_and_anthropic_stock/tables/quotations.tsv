@@ -1,0 +1,19 @@
+id	source_id	who	words
+Q1	S1	Zach Stein-Perlman on LessWrong, July 6, 2026	AI safety philanthropists have some $40B outside of Anthropic equity
+Q2	S1	Zach Stein-Perlman on LessWrong, July 6, 2026, without the numbers of two footnotes	Anthropic is currently worth $1.5T and around 7% of it will be donated to good AI safety stuff, so that's present value $100B
+Q3	S1	Zach Stein-Perlman on LessWrong, July 6, 2026	Shareholders should probably sell most of their stake as soon as they can: AI safety philanthropists are massively overexposed to Anthropic and you can get similar returns elsewhere, not to mention that money may be more valuable in worlds where Anthropic fails.
+Q4	S1	Zach Stein-Perlman on LessWrong, July 6, 2026, the footnote on the 7 percent	Quick guesses, don't defer: after series H, Anthropic's ownership is like 10% founder (of which 17% will be spent on good AI safety stuff), 24% staff (of which 65% is pledged for donation and 14% will be donated well), 66% investors (of which 5% are AI safety philanthropists, of which 70% will donate well) for a total of 10%*17% + 25%*14% + 65%*5%*70% = 7.5% AI safety, fudge down to 7%.
+Q5	S2	Zach Stein-Perlman on LessWrong, September 7, 2026	The philanthropic portfolio is overexposed to Anthropic. A large fraction of the philanthropic portfolio is in Anthropic (and will be even after lockup ends).
+Q6	S3	AI Lab Watch, its first page	I stopped maintaining this website in September 2025. Work on what AI companies should do in terms of safety and what they are doing is now being done by METR, Guidelight, Midas, and others.
+Q7	S4	AI Lab Watch, "About"	AI Lab Watch is funded by SFF and me.
+Q8	S7	Anthropic, May 28, 2021	The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype.
+Q9	S8	METR, conflict of interest policy 1.1, on gifts, without the numbers of the footnotes	We decline donations made by or at the direction of frontier AI companies or their employees.
+Q10	S8	METR, conflict of interest policy 1.1, on its board	Employees of frontier AI companies, or individuals with a substantial fraction of their net worth invested in a frontier AI company, are not eligible to serve on METR's board.
+Q11	S8	METR, conflict of interest policy 1.1, footnote 17	For example, we have declined grants offered by the founders of multiple AI companies.
+Q12	S8	METR, conflict of interest policy 1.1, footnote 16	It does not prohibit funding from a public grantmaking organization that itself has received funding from frontier AI company employee(s), so long as such employee(s) are uninvolved in grantmaking decisions.
+Q13	S9	METR, "About"	METR has not accepted funding from AI companies, though we make use of significant free tokens
+Q14	S5	Survival and Flourishing Fund, its list for 2025	Some of the recommendations below might not be finalized as grants if they are logistically difficult or time-consuming for the Funder (Jaan Tallinn) to finalize for some reason.
+Q15	S10	Zach Stein-Perlman, profile on LessWrong	Prioritization research for longtermist philanthropy. Previously ailabwatch.org. Posts in personal capacity.
+Q16	S2	Zach Stein-Perlman on LessWrong, September 7, 2026	if we were allocating the philanthropic endowment without anchoring on the fact that it's currently mostly in Anthropic, we'd only invest a small fraction in Anthropic
+Q17	S2	Zach Stein-Perlman on LessWrong, September 7, 2026, without the number of a footnote	In terms of AI safety, Anthropic being the leading AI company is good, but that doesn't mean it increases the value of marginal money.
+Q18	S1	Zach Stein-Perlman on LessWrong, July 6, 2026	Some new people will become AI safety philanthropists in the future

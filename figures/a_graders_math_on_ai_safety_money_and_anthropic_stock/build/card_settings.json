@@ -1,0 +1,52 @@
+{
+ "card": {
+  "title": [
+   "A former grader of AI companies",
+   "guesses: $100 billion for AI safety",
+   "will come out of Anthropic's stock."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "The footnote on the $100 billion begins \"Quick guesses, don't defer\". It's about 7",
+   "percent of what the company was worth in July 2026. New givers would come on top,",
+   "the post has no number for them. The reasons it gives for selling are about",
+   "returns. No page we found says that a grade was changed for money. Sources:",
+   "LessWrong, July 6, 2026, and ailabwatch.org."
+  ]
+ },
+ "picture": {
+  "kind": "guess",
+  "table": "the_math",
+  "grades": "the_scores",
+  "tables": [
+   "the_math",
+   "the_scores"
+  ],
+  "high": 3600,
+  "title_size": 168,
+  "over": "Zach Stein-Perlman, who ran AI Lab Watch, wrote in July 2026:",
+  "cut": "CUT_post",
+  "size": 0.68,
+  "what": "what",
+  "result": "result",
+  "wide": 1700,
+  "bars_line": "The money for AI safety, by the same post's guess:",
+  "bars": [
+   {
+    "row": "out of Anthropic's stock",
+    "name": "out of Anthropic's stock",
+    "color": "#c96442"
+   },
+   {
+    "row": "outside of Anthropic",
+    "name": "what these donors have outside of Anthropic",
+    "color": "#a9b2bf"
+   }
+  ],
+  "grades_line": "The grades for safety at AI Lab Watch, September 2025:",
+  "who": "company",
+  "grade": "overall_score_percent",
+  "lit": "Anthropic"
+ }
+}

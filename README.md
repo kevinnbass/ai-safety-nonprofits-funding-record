@@ -61,6 +61,7 @@ Grants to organizations that work on AI safety and AI policy, taken from the gra
 
 ## Donors of the AI safety movement
 
+- [Somebody who used to grade AI companies on safety did the math on the movement's money. Its donors have $40 billion elsewhere, and $100 billion comes out of Anthropic's stock, by a guess that says it's a guess](figures/a_graders_math_on_ai_safety_money_and_anthropic_stock/) · Zach Stein-Perlman's two posts of July and September 2026 in their own words, the math behind the $100 billion step by step, the seven scores of AI Lab Watch, what the Survival and Flourishing Fund picked for the website and for METR, and METR's rule on gifts. No page that we found says that a score was changed for money, or that Anthropic paid for one.
 - [A club that advises AI safety donors on politicians asks for a Signal or phone number, a budget and a reference. One of its founders gave Delaware's attorney general the legal maximum, and four days later 13 more such checks began](figures/the_club_that_advises_ai_safety_donors_on_politicians/) · The seven questions of the form of Citizens for Safe AI, 13 checks of $1,200 from the San Francisco Bay Area to Kathy Jennings within twelve days of March 2026, every month since 2021 beside them, and a donor who says how such a check comes about. No paper that we found says who asked the 13 to give, and the club started months later.
 
 ## Future of Life Institute
