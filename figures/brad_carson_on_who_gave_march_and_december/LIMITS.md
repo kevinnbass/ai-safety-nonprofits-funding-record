@@ -1,6 +1,6 @@
 # Limits
 
-- **Why.** Nothing here says why he named the company in March and not in December. He was asked different things: in March who funds his organization, in December how people can trust him. He may not have thought of it.
+- **Why.** Nothing here says why he named the company on March 19 and not on December 7. He was asked different things: on March 19 who funds his organization, on December 7 how people can trust him. He may not have thought of it. In a talk on another show, out on December 3, he named it.
 - **Chuck Todd said the name first.** In March Todd spoke of a super PAC that Anthropic is supporting, and Brad Carson answered. He had also said a little earlier that some people who give to his other group might work for OpenAI or Anthropic.
 - **What he said for himself.** In December he went on that the givers "had no role in the governance", and that his ads were "highly critical of AI". Both are above, in his whole answer.
 - **His words of March may be loose.** He called Anthropic a contributor of the super PAC network. By Anthropic its money went to the nonprofit and cannot be used for elections, and the reports of the super PACs do not have a gift of the company.

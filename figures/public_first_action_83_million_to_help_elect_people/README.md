@@ -4,6 +4,8 @@
 
 Brad Carson leads Public First Action, a nonprofit that wants rules for AI companies, and its super PACs. Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. This page puts three statements side by side.
 
+Corrected on Dec. 24, 2026: this page had said that in December he does not name Anthropic as one who gave. That holds for the show of December 7. On [Lever Time with David Sirota](https://www.levernews.com/he-wants-to-slow-down-ai-why-did-anthropic-give-him-money/), out on December 3, 2026, four days before, he was asked about Anthropic's money and named the company himself. (A machine wrote the text of that talk, nobody has checked it by ear.)
+
 | Day | Who | What | Dollars |
 | --- | --- | --- | ---: |
 | 2026-07-21 | Anthropic | given to Public First Action by then, not for elections | $40,000,000 |
@@ -53,7 +55,7 @@ Brad Carson had been on [the same show on March 19, 2026](https://omny.fm/shows/
 - **6:53, Brad Carson:** "Although you should know that that super pac network, of which Anthropic is a contributor, I actually run that as well."
 - **7:07, Brad Carson:** "we raised a lot of money for it, and then we convinced Anthropic to contribute to it"
 
-At minute 5:41 he had answered for Americans for Responsible Innovation, which he leads as well: family foundations and charities, no money from the tech sector. The super PAC network is the second thing he names, and there he names Anthropic. In December he does not.
+At minute 5:41 he had answered for Americans for Responsible Innovation, which he leads as well: family foundations and charities, no money from the tech sector. The super PAC network is the second thing he names, and there he names Anthropic. On December 7 he does not.
 
 ## What the federal reports show
 

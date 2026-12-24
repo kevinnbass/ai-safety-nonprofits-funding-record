@@ -1,8 +1,10 @@
-# Brad Carson on who gave to the super PACs: in March he named Anthropic, in December it was some people from industry
+# Brad Carson on who gave to the super PACs, twice on one show: on March 19 he named Anthropic, on December 7 it was some people from industry
 
 ![Two answers of Brad Carson on the same show. March 19, 2026, that super PAC network, of which Anthropic is a contributor. December 7, 2026, some people from industry. Below them one bar for the money of the three super PACs, $24.3 million from Public First Action, the nonprofit he runs, and $4.4 million from 16 people](CARD.png)
 
 Brad Carson runs Public First Action, a nonprofit that wants rules for AI companies. It has three super PACs, Jobs and Democracy PAC, Defending Our Values PAC and Public First, and he says of the network that he runs it. By Inside Political Money he leads the first one himself and Chris Stewart the second ([October 9](https://insidepoliticalmoney.com/news/the-death-star-is-overrated-inside-public-firsts-ai-counteroffensive/)). Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. He was on the Chuck ToddCast twice, on [March 19](https://omny.fm/shows/the-chuck-toddcast/interview-only-w-brad-carson-ai-needs-serious-regulation-serious-regulators) and on [December 7, 2026](https://omny.fm/shows/the-chuck-toddcast/interview-only-w-brad-carson-regulate-ai-now-or-face-a-bleak-future).
+
+Corrected on Dec. 24, 2026: the title had said that in December it was some people from industry. That was on December 7, on the Chuck ToddCast. On [Lever Time with David Sirota](https://www.levernews.com/he-wants-to-slow-down-ai-why-did-anthropic-give-him-money/), out on December 3, 2026, four days before, he was asked about Anthropic's money and named the company himself. So the two answers below are those of one show, and not all that he said in December. (A machine wrote the text of that talk, nobody has checked it by ear.)
 
 | | March 19, 2026 | December 7, 2026 |
 | --- | --- | --- |
