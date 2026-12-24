@@ -1,0 +1,29 @@
+{
+ "sha256": "a92ad5283c9d50e333c84e1f144333016744e7f1e0dd386433be946763be8aac",
+ "document": "Transformer, April 13, 2026",
+ "box": [
+  6,
+  6,
+  3050,
+  938
+ ],
+ "words": "But that is not the case, Transformer has learned. “Anthropic restricted its donation from being used to influence federal elections,” an Anthropic spokesperson told Transformer .",
+ "marked_words": "“Anthropic restricted its donation from being used to influence federal elections,”",
+ "marks": [
+  [
+   70,
+   258,
+   2816,
+   454
+  ],
+  [
+   70,
+   475,
+   2211,
+   671
+  ]
+ ],
+ "address": "https://www.transformernews.ai/p/anthropic-super-pac-donations-public-first-leading-the-future-brad-carson",
+ "page_sha256": "f7f7bf1e98324a9db79fe63233e719e307f293de8dddabec20634e0c32cb48b0",
+ "how": "The saved page in its own type, the browser's window 394 dots wide, 8 times as large. Nothing set anew."
+}

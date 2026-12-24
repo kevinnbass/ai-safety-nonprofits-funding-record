@@ -1,0 +1,260 @@
+{
+ "card": {
+  "beside": "Anthropic’s own announcement names no limit.",
+  "days": 60,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. It says that both gifts were made exclusively",
+   "for public education and policy. With that limit the gift is probably legal.",
+   "Nobody has ruled on one like it, and no paper links it to the contract talks."
+  ],
+  "high": 3600,
+  "kind": "sixty",
+  "lower": {
+   "cut": "CUT_RESTRICTED",
+   "label": "Transformer, April 13, after asking about the law on contractors",
+   "marks": [
+    [
+     70,
+     258,
+     2816,
+     454
+    ],
+    [
+     70,
+     475,
+     2211,
+     671
+    ]
+   ],
+   "says": "But that is not the case, Transformer has learned. “Anthropic restricted its donation from being used to influence federal elections,” an Anthropic spokesperson told Transformer.",
+   "wide": 2640
+  },
+  "named": [
+   {
+    "at": 0,
+    "day": "February 12",
+    "lines": [
+     "The Pentagon emails Anthropic’s CEO",
+     "about the terms of a contract"
+    ]
+   },
+   {
+    "at": 35,
+    "day": "March 19",
+    "lines": [
+     "Brad Carson, on a podcast:",
+     "“that super PAC network, of",
+     "which Anthropic is a contributor”"
+    ]
+   }
+  ],
+  "over": "60 days",
+  "title": [
+   "First we heard it was for candidates.",
+   "60 days later we heard it couldn’t be."
+  ],
+  "under": "",
+  "upper": {
+   "cut": "CUT_CANDIDATES",
+   "label": "Los Angeles Times, February 12, 2026",
+   "marks": [
+    [
+     70,
+     280,
+     2668,
+     604
+    ]
+   ],
+   "says": "Anthropic pledges $20 million to candidates who favor AI safety",
+   "wide": 2640
+  }
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2457,
+    230
+   ],
+   "text": "First we heard it was for candidates."
+  },
+  {
+   "box": [
+    130,
+    264,
+    2489,
+    397
+   ],
+   "text": "60 days later we heard it couldn’t be."
+  },
+  {
+   "box": [
+    130,
+    3418,
+    2407,
+    3485
+   ],
+   "text": "Nobody has ruled on one like it, and no paper links it to the contract talks."
+  },
+  {
+   "box": [
+    130,
+    3325,
+    2318,
+    3392
+   ],
+   "text": "for public education and policy. With that limit the gift is probably legal."
+  },
+  {
+   "box": [
+    130,
+    3224,
+    2599,
+    3299
+   ],
+   "text": "and another $20 million on July 21. It says that both gifts were made exclusively"
+  },
+  {
+   "box": [
+    130,
+    3123,
+    2397,
+    3198
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,"
+  },
+  {
+   "box": [
+    130,
+    501,
+    1594,
+    581
+   ],
+   "text": "Los Angeles Times, February 12, 2026"
+  },
+  {
+   "box": [
+    130,
+    1261,
+    758,
+    1427
+   ],
+   "text": "60 days"
+  },
+  {
+   "box": [
+    818,
+    1327,
+    2533,
+    1405
+   ],
+   "text": "Anthropic’s own announcement names no limit."
+  },
+  {
+   "box": [
+    164,
+    1553,
+    541,
+    1618
+   ],
+   "text": "February 12"
+  },
+  {
+   "box": [
+    164,
+    1642,
+    1317,
+    1708
+   ],
+   "text": "The Pentagon emails Anthropic’s CEO"
+  },
+  {
+   "box": [
+    164,
+    1733,
+    1044,
+    1785
+   ],
+   "text": "about the terms of a contract"
+  },
+  {
+   "box": [
+    1762,
+    1553,
+    2054,
+    1606
+   ],
+   "text": "March 19"
+  },
+  {
+   "box": [
+    1762,
+    1642,
+    2583,
+    1708
+   ],
+   "text": "Brad Carson, on a podcast:"
+  },
+  {
+   "box": [
+    1762,
+    1732,
+    2599,
+    1798
+   ],
+   "text": "“that super PAC network, of"
+  },
+  {
+   "box": [
+    1762,
+    1823,
+    2748,
+    1888
+   ],
+   "text": "which Anthropic is a contributor”"
+  },
+  {
+   "box": [
+    130,
+    1980,
+    2550,
+    2060
+   ],
+   "text": "Transformer, April 13, after asking about the law on contractors"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    611,
+    2857,
+    1165
+   ],
+   "name": "CUT_CANDIDATES"
+  },
+  {
+   "box": [
+    130,
+    1475,
+    2861,
+    1512
+   ],
+   "count": 60,
+   "name": "the days",
+   "side": 37
+  },
+  {
+   "box": [
+    130,
+    2090,
+    2857,
+    2945
+   ],
+   "name": "CUT_RESTRICTED"
+  }
+ ],
+ "size": 1
+}

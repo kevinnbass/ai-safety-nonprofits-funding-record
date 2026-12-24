@@ -1,0 +1,23 @@
+{
+ "sha256": "8d504fca8bf049b90f68990b969a3fb304f2d19c7463ebd2ce28c6dc0c20dc53",
+ "document": "the Los Angeles Times, February 12, 2026, the headline",
+ "box": [
+  6,
+  6,
+  3194,
+  618
+ ],
+ "words": "Anthropic pledges $20 million to candidates who favor AI safety",
+ "marked_words": "candidates who favor AI safety",
+ "marks": [
+  [
+   70,
+   280,
+   2668,
+   604
+  ]
+ ],
+ "address": "https://www.latimes.com/business/story/2026-02-12/anthropic-pledges-20-million-to-candidates-who-favor-ai-safety",
+ "page_sha256": "2aa69bbbeff5d6e037d98c79b12ce26f5ffa92b4c1817d8b61cd1844b9d37adb",
+ "how": "The saved page in its own type, the browser's window 420 dots wide, 8 times as large. Nothing set anew."
+}
