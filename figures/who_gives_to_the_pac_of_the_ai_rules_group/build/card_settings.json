@@ -1,0 +1,48 @@
+{
+ "card": {
+  "title": [
+   "“They might work for",
+   "OpenAI or Anthropic.”"
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "The employer is what each giver wrote. It's their own money, not Anthropic's.",
+   "All ten reports of ARI PAC to the FEC, December 2024 to November 2026."
+  ]
+ },
+ "picture": {
+  "kind": "givers",
+  "table": "by_employer",
+  "tables": [
+   "by_employer",
+   "quotations"
+  ],
+  "title_size": 196,
+  "across": 13,
+  "groups": [
+   {
+    "employer": "Anthropic",
+    "says": "Anthropic",
+    "tone": "people"
+   },
+   {
+    "employer": "OpenAI",
+    "says": "OpenAI",
+    "tone": "ink"
+   },
+   {
+    "employer": "Google DeepMind",
+    "says": "Google DeepMind",
+    "tone": "slate"
+   }
+  ],
+  "rest": "others",
+  "who": [
+   "Brad Carson on March 19, 2026, on people who give",
+   "to Americans for Responsible Innovation, Carson's AI group"
+  ],
+  "over": "{all} people gave to its PAC. The employer that each one wrote:",
+  "high": 3120
+ }
+}

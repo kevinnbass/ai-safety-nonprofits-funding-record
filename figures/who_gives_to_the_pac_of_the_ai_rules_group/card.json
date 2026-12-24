@@ -1,0 +1,835 @@
+{
+ "card": {
+  "across": 13,
+  "foot": [
+   "The employer is what each giver wrote. It’s their own money, not Anthropic’s.",
+   "All ten reports of ARI PAC to the FEC, December 2024 to November 2026."
+  ],
+  "groups": [
+   {
+    "n": 17,
+    "says": "Anthropic",
+    "tone": "people"
+   },
+   {
+    "n": 2,
+    "says": "OpenAI",
+    "tone": "ink"
+   },
+   {
+    "n": 1,
+    "says": "Google DeepMind",
+    "tone": "slate"
+   },
+   {
+    "n": 45,
+    "says": "others",
+    "tone": "rest"
+   }
+  ],
+  "high": 3120,
+  "kind": "givers",
+  "over": "65 people gave to its PAC. The employer that each one wrote:",
+  "title": [
+   "“They might work for",
+   "OpenAI or Anthropic.”"
+  ],
+  "title_size": 196,
+  "total": 65,
+  "under": "",
+  "who": [
+   "Brad Carson on March 19, 2026, on people who give",
+   "to Americans for Responsible Innovation, Carson’s AI group"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2031,
+    309
+   ],
+   "text": "“They might work for"
+  },
+  {
+   "box": [
+    130,
+    343,
+    2095,
+    528
+   ],
+   "text": "OpenAI or Anthropic.”"
+  },
+  {
+   "box": [
+    130,
+    2937,
+    2444,
+    3005
+   ],
+   "text": "All ten reports of ARI PAC to the FEC, December 2024 to November 2026."
+  },
+  {
+   "box": [
+    130,
+    2844,
+    2499,
+    2911
+   ],
+   "text": "The employer is what each giver wrote. It’s their own money, not Anthropic’s."
+  },
+  {
+   "box": [
+    130,
+    602,
+    2121,
+    687
+   ],
+   "text": "Brad Carson on March 19, 2026, on people who give"
+  },
+  {
+   "box": [
+    130,
+    713,
+    2372,
+    798
+   ],
+   "text": "to Americans for Responsible Innovation, Carson’s AI group"
+  },
+  {
+   "box": [
+    130,
+    878,
+    2826,
+    970
+   ],
+   "text": "65 people gave to its PAC. The employer that each one wrote:"
+  },
+  {
+   "box": [
+    130,
+    2144,
+    483,
+    2349
+   ],
+   "text": "17"
+  },
+  {
+   "box": [
+    130,
+    2413,
+    484,
+    2491
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    829,
+    2144,
+    1005,
+    2347
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    829,
+    2412,
+    1105,
+    2491
+   ],
+   "text": "OpenAI"
+  },
+  {
+   "box": [
+    1450,
+    2144,
+    1626,
+    2339
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    1450,
+    2412,
+    2113,
+    2492
+   ],
+   "text": "Google DeepMind"
+  },
+  {
+   "box": [
+    2457,
+    2144,
+    2810,
+    2347
+   ],
+   "text": "45"
+  },
+  {
+   "box": [
+    2457,
+    2413,
+    2687,
+    2475
+   ],
+   "text": "others"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1024,
+    280,
+    1202
+   ],
+   "name": "person 1",
+   "tone": "people"
+  },
+  {
+   "box": [
+    346,
+    1024,
+    496,
+    1202
+   ],
+   "name": "person 2",
+   "tone": "people"
+  },
+  {
+   "box": [
+    562,
+    1024,
+    712,
+    1202
+   ],
+   "name": "person 3",
+   "tone": "people"
+  },
+  {
+   "box": [
+    778,
+    1024,
+    928,
+    1202
+   ],
+   "name": "person 4",
+   "tone": "people"
+  },
+  {
+   "box": [
+    993,
+    1024,
+    1143,
+    1202
+   ],
+   "name": "person 5",
+   "tone": "people"
+  },
+  {
+   "box": [
+    1209,
+    1024,
+    1359,
+    1202
+   ],
+   "name": "person 6",
+   "tone": "people"
+  },
+  {
+   "box": [
+    1425,
+    1024,
+    1575,
+    1202
+   ],
+   "name": "person 7",
+   "tone": "people"
+  },
+  {
+   "box": [
+    1641,
+    1024,
+    1791,
+    1202
+   ],
+   "name": "person 8",
+   "tone": "people"
+  },
+  {
+   "box": [
+    1857,
+    1024,
+    2007,
+    1202
+   ],
+   "name": "person 9",
+   "tone": "people"
+  },
+  {
+   "box": [
+    2072,
+    1024,
+    2222,
+    1202
+   ],
+   "name": "person 10",
+   "tone": "people"
+  },
+  {
+   "box": [
+    2288,
+    1024,
+    2438,
+    1202
+   ],
+   "name": "person 11",
+   "tone": "people"
+  },
+  {
+   "box": [
+    2504,
+    1024,
+    2654,
+    1202
+   ],
+   "name": "person 12",
+   "tone": "people"
+  },
+  {
+   "box": [
+    2720,
+    1024,
+    2870,
+    1202
+   ],
+   "name": "person 13",
+   "tone": "people"
+  },
+  {
+   "box": [
+    130,
+    1238,
+    280,
+    1416
+   ],
+   "name": "person 14",
+   "tone": "people"
+  },
+  {
+   "box": [
+    346,
+    1238,
+    496,
+    1416
+   ],
+   "name": "person 15",
+   "tone": "people"
+  },
+  {
+   "box": [
+    562,
+    1238,
+    712,
+    1416
+   ],
+   "name": "person 16",
+   "tone": "people"
+  },
+  {
+   "box": [
+    778,
+    1238,
+    928,
+    1416
+   ],
+   "name": "person 17",
+   "tone": "people"
+  },
+  {
+   "box": [
+    993,
+    1238,
+    1143,
+    1416
+   ],
+   "name": "person 18",
+   "tone": "ink"
+  },
+  {
+   "box": [
+    1209,
+    1238,
+    1359,
+    1416
+   ],
+   "name": "person 19",
+   "tone": "ink"
+  },
+  {
+   "box": [
+    1425,
+    1238,
+    1575,
+    1416
+   ],
+   "name": "person 20",
+   "tone": "slate"
+  },
+  {
+   "box": [
+    1641,
+    1238,
+    1791,
+    1416
+   ],
+   "name": "person 21",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    1857,
+    1238,
+    2007,
+    1416
+   ],
+   "name": "person 22",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2072,
+    1238,
+    2222,
+    1416
+   ],
+   "name": "person 23",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2288,
+    1238,
+    2438,
+    1416
+   ],
+   "name": "person 24",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2504,
+    1238,
+    2654,
+    1416
+   ],
+   "name": "person 25",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2720,
+    1238,
+    2870,
+    1416
+   ],
+   "name": "person 26",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    130,
+    1452,
+    280,
+    1630
+   ],
+   "name": "person 27",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    346,
+    1452,
+    496,
+    1630
+   ],
+   "name": "person 28",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    562,
+    1452,
+    712,
+    1630
+   ],
+   "name": "person 29",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    778,
+    1452,
+    928,
+    1630
+   ],
+   "name": "person 30",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    993,
+    1452,
+    1143,
+    1630
+   ],
+   "name": "person 31",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    1209,
+    1452,
+    1359,
+    1630
+   ],
+   "name": "person 32",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    1425,
+    1452,
+    1575,
+    1630
+   ],
+   "name": "person 33",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    1641,
+    1452,
+    1791,
+    1630
+   ],
+   "name": "person 34",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    1857,
+    1452,
+    2007,
+    1630
+   ],
+   "name": "person 35",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2072,
+    1452,
+    2222,
+    1630
+   ],
+   "name": "person 36",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2288,
+    1452,
+    2438,
+    1630
+   ],
+   "name": "person 37",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2504,
+    1452,
+    2654,
+    1630
+   ],
+   "name": "person 38",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2720,
+    1452,
+    2870,
+    1630
+   ],
+   "name": "person 39",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    130,
+    1666,
+    280,
+    1844
+   ],
+   "name": "person 40",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    346,
+    1666,
+    496,
+    1844
+   ],
+   "name": "person 41",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    562,
+    1666,
+    712,
+    1844
+   ],
+   "name": "person 42",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    778,
+    1666,
+    928,
+    1844
+   ],
+   "name": "person 43",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    993,
+    1666,
+    1143,
+    1844
+   ],
+   "name": "person 44",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    1209,
+    1666,
+    1359,
+    1844
+   ],
+   "name": "person 45",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    1425,
+    1666,
+    1575,
+    1844
+   ],
+   "name": "person 46",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    1641,
+    1666,
+    1791,
+    1844
+   ],
+   "name": "person 47",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    1857,
+    1666,
+    2007,
+    1844
+   ],
+   "name": "person 48",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2072,
+    1666,
+    2222,
+    1844
+   ],
+   "name": "person 49",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2288,
+    1666,
+    2438,
+    1844
+   ],
+   "name": "person 50",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2504,
+    1666,
+    2654,
+    1844
+   ],
+   "name": "person 51",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2720,
+    1666,
+    2870,
+    1844
+   ],
+   "name": "person 52",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    130,
+    1880,
+    280,
+    2058
+   ],
+   "name": "person 53",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    346,
+    1880,
+    496,
+    2058
+   ],
+   "name": "person 54",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    562,
+    1880,
+    712,
+    2058
+   ],
+   "name": "person 55",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    778,
+    1880,
+    928,
+    2058
+   ],
+   "name": "person 56",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    993,
+    1880,
+    1143,
+    2058
+   ],
+   "name": "person 57",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    1209,
+    1880,
+    1359,
+    2058
+   ],
+   "name": "person 58",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    1425,
+    1880,
+    1575,
+    2058
+   ],
+   "name": "person 59",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    1641,
+    1880,
+    1791,
+    2058
+   ],
+   "name": "person 60",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    1857,
+    1880,
+    2007,
+    2058
+   ],
+   "name": "person 61",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2072,
+    1880,
+    2222,
+    2058
+   ],
+   "name": "person 62",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2288,
+    1880,
+    2438,
+    2058
+   ],
+   "name": "person 63",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2504,
+    1880,
+    2654,
+    2058
+   ],
+   "name": "person 64",
+   "tone": "rest"
+  },
+  {
+   "box": [
+    2720,
+    1880,
+    2870,
+    2058
+   ],
+   "name": "person 65",
+   "tone": "rest"
+  }
+ ],
+ "size": 1
+}
