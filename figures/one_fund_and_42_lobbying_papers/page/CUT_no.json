@@ -1,0 +1,35 @@
+{
+ "sha256": "98cbd8c4121c76a699027ebbdebdfafc8060aba14baee9ac287e100e8c21b5b0",
+ "document": "Registration of Neil Hill Global Strategies LLC for Americans for Responsible Innovation, filed March 11, 2026, line 13",
+ "box": [
+  111,
+  121,
+  1083,
+  243
+ ],
+ "words": "No --> Go to line 14.",
+ "marked_words": "No",
+ "marks": [
+  [
+   0,
+   2,
+   285,
+   120
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   972,
+   122
+  ]
+ ],
+ "row_words": [
+  "No --> Go to line 14."
+ ],
+ "address": "https://lda.gov/filings/public/filing/2bf31fb4-7449-43cd-8fc4-3762c4859902/print/",
+ "page_sha256": "e6733041b802207602302286fe345a643bba400f8383de435ba46a9d8ace73b2",
+ "seen": "2026-12-24T07:49:19Z",
+ "how": "the ticked box and its line of the form as the register prints it, in a narrow window, nothing set anew"
+}

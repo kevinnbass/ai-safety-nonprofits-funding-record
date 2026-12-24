@@ -1,0 +1,47 @@
+{
+ "card": {
+  "title": [
+   "One fund gave 83 cents",
+   "of every dollar. It's on",
+   "none of the 42 forms."
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "That's legal as long as the fund doesn't help to steer. We found no paper that",
+   "shows that it does. The group names Coefficient Giving on its own website.",
+   "Forms: lda.gov, April 2024 to November 2026. Money: tax returns of group and fund."
+  ]
+ },
+ "picture": {
+  "kind": "blanks",
+  "table": "papers",
+  "tables": [
+   "papers",
+   "money"
+  ],
+  "money": [
+   "fund_to_group",
+   "gifts_to_group"
+  ],
+  "first": "2024-08-20",
+  "high": 3750,
+  "title_size": 190,
+  "across": 14,
+  "print": 0.9,
+  "over": [
+   "What Brad Carson's AI lobbying group was given in 2024 and 2025:"
+  ],
+  "fund": "One fund, Coefficient Giving's action fund",
+  "others": "All others",
+  "says": [
+   "The {n} lobbying forms on that group. Each has a place for",
+   "a backer who helps to steer. It's empty on every one."
+  ],
+  "key": [
+   "{n} from before the fund's first listed grant, August 2024",
+   "{n} from after it"
+  ],
+  "asks": "What the newest registration asks, March 11, 2026:"
+ }
+}

@@ -1,0 +1,24 @@
+# What speaks against a big reading, and what this page does not show
+
+- **Naming nobody is right if the fund only gives.** The law asks for a name only if the giver also takes part in planning, supervising or controlling the lobbying. The official guidance calls "[merely donating](https://lobbyingdisclosure.house.gov/ldaguidance.pdf)" passive.
+- **No paper we found shows that the fund does more than give.** We don't say that it does. We found no proposal for the grant and no grant agreement in public. Such papers might say something about it, or nothing.
+- **Four of the six answers are older than the first award.** They were filed from April 17 to May 14, 2024. The first award on Coefficient Giving's list is of August 20, 2024. Five of the six are older than the grant of $446,500. Only the one of March 11, 2026 is newer.
+- **The White House order came first.** It is of May 5, 2025, 22 days before the grant, and one part of it is on gene synthesis. A group that lobbies on AI could take up the subject without any grant.
+- **The subject is gone from the group's newest report,** the one for the third quarter of 2026. A firm that works for the group still has biosecurity on its report for that quarter.
+- **The group names the giver in public.** Its website says: "[ARI is supported by organizations including Inclusive Abundance Action, Omidyar Network, and Coefficient Giving](https://ari.us/about-us/)". ARI is short for Americans for Responsible Innovation. The website has the name Coefficient Giving, and not the name of the action fund.
+- **The group says that donors don't run it:** "[our organization is run fully independently of our donors](https://ari.us/about-us/)".
+- **Nobody is an officer or a director of both.** That is so by the returns of the fund and of the group for 2024 and for 2025.
+- **The fund knows the word lobbying and doesn't use it here.** On the same return a grant of $2,500,000 to another group, Blueprint Biosecurity Action, is for "[LOBBYING AND ADVOCACY FOR PPE FOR PANDEMICS](https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11A.zip)". PPE is short for personal protective equipment. The lines for Americans for Responsible Innovation say general support and policy advocacy work.
+- **A large share of the gifts is not control.** 82.9 percent of the money does not mean 82.9 percent of the say, or any of it.
+- **The gifts are not all for lobbying.** The group does other work, too. Its own quarterly reports put the cost of its lobbying at $700,000 for 2024 and $1,510,000 for 2025. The gifts of the two years are $15,347,083. The law counts only what pays for the lobbying.
+- **It is the same with most groups.** Of 5,313 new registrations of 2026, 266 name an affiliated organization, by the register's own count. That is 5.0 percent. In a copy of the register for 2022 to 2025 it is 1,127 of 21,513 registrations, 5.2 percent, amended ones included. So an empty line is the usual case.
+- **Giver and group may book a grant in different years.** Each return stands for itself. That is why the two years are added up here.
+- **There may have been money before August 2024.** We read Coefficient Giving's lists for 2024 and 2025, and not the one for 2023. The $9,283,100 of 2025 is on neither list under the group's name, so the lists are not complete. The group's first return, for September 1 to December 31, 2023, has $500,100 in gifts. The givers are not public.
+- **The fund's own givers are not public either.** No paper was found that shows Anthropic's money in it. That is all we can say about it.
+- **Half-yearly contribution reports are not among the 42.** They list what a lobbyist or a lobbying group gives, not what it gets. The register had 24 of them for the group and its lobbyists on December 24, 2026. None names the fund.
+- **The register had 42 papers on December 24, 2026.** Papers that came later are not counted. The search was for clients with the words "americans for responsible innovation" in the name.
+- **One report was filed twice.** Kountoupes Denham Carr & Reid sent the one for the first quarter of 2025 two times, eight seconds apart. Both are among the 42.
+- **One report says that there was no lobbying,** the one of Mindset Advocacy for the third quarter of 2026. It is among the 42, too.
+- **The date of the grant is from Coefficient Giving's list.** The tax return has no date. We don't know when the talks about the grant began.
+- **The guidance is not the law,** and says so. The court decision is of 2009, and we have not looked through all courts for others.
+- **Curly quotation marks** are written as straight ones here, and line breaks in the originals are left out.

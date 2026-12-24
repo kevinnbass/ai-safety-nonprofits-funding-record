@@ -1,0 +1,756 @@
+{
+ "card": {
+  "across": 14,
+  "ask": {
+   "cut": "CUT_ask",
+   "marks": [
+    [
+     1346,
+     242,
+     2146,
+     327
+    ],
+    [
+     0,
+     362,
+     2096,
+     447
+    ]
+   ],
+   "rows": [
+    [
+     0,
+     0,
+     2195,
+     89
+    ],
+    [
+     0,
+     117,
+     1897,
+     209
+    ],
+    [
+     0,
+     240,
+     2139,
+     329
+    ],
+    [
+     0,
+     360,
+     2230,
+     449
+    ],
+    [
+     0,
+     480,
+     1206,
+     569
+    ]
+   ],
+   "words": "13. Is there an entity other than the client that contributes more than $5,000 to the lobbying activities of the registrant in a quarterly period and either participates in and/or in whole or in major part supervises or controls the registrant’s lobbying activities?"
+  },
+  "asks": "What the newest registration asks, March 11, 2026:",
+  "cents": 83,
+  "foot": [
+   "That’s legal as long as the fund doesn’t help to steer. We found no paper that",
+   "shows that it does. The group names Coefficient Giving on its own website.",
+   "Forms: lda.gov, April 2024 to November 2026. Money: tax returns of group and fund."
+  ],
+  "forms": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "fund": "One fund, Coefficient Giving’s action fund",
+  "gave": "$12,729,600",
+  "high": 3750,
+  "key": [
+   "10 from before the fund’s first listed grant, August 2024",
+   "32 from after it"
+  ],
+  "kind": "blanks",
+  "no": {
+   "cut": "CUT_no",
+   "marks": [
+    [
+     0,
+     2,
+     285,
+     120
+    ]
+   ],
+   "rows": [
+    [
+     0,
+     0,
+     972,
+     122
+    ]
+   ],
+   "words": "No --> Go to line 14."
+  },
+  "others": "All others",
+  "over": [
+   "What Brad Carson’s AI lobbying group was given in 2024 and 2025:"
+  ],
+  "rest": "$2,617,483",
+  "says": [
+   "The 42 lobbying forms on that group. Each has a place for",
+   "a backer who helps to steer. It’s empty on every one."
+  ],
+  "share": 0.8294475243275872,
+  "size": 0.9,
+  "title": [
+   "One fund gave 83 cents",
+   "of every dollar. It’s on",
+   "none of the 42 forms."
+  ],
+  "title_size": 190,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2208,
+    307
+   ],
+   "text": "One fund gave 83 cents"
+  },
+  {
+   "box": [
+    130,
+    341,
+    1961,
+    518
+   ],
+   "text": "of every dollar. It’s on"
+  },
+  {
+   "box": [
+    130,
+    552,
+    2004,
+    694
+   ],
+   "text": "none of the 42 forms."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    2756,
+    3635
+   ],
+   "text": "Forms: lda.gov, April 2024 to November 2026. Money: tax returns of group and fund."
+  },
+  {
+   "box": [
+    130,
+    3473,
+    2468,
+    3541
+   ],
+   "text": "shows that it does. The group names Coefficient Giving on its own website."
+  },
+  {
+   "box": [
+    130,
+    3380,
+    2507,
+    3447
+   ],
+   "text": "That’s legal as long as the fund doesn’t help to steer. We found no paper that"
+  },
+  {
+   "box": [
+    130,
+    776,
+    2704,
+    861
+   ],
+   "text": "What Brad Carson’s AI lobbying group was given in 2024 and 2025:"
+  },
+  {
+   "box": [
+    174,
+    939,
+    1779,
+    1019
+   ],
+   "text": "One fund, Coefficient Giving’s action fund"
+  },
+  {
+   "box": [
+    174,
+    1021,
+    626,
+    1102
+   ],
+   "text": "$12,729,600"
+  },
+  {
+   "box": [
+    2431,
+    949,
+    2748,
+    1002
+   ],
+   "text": "All others"
+  },
+  {
+   "box": [
+    2431,
+    1031,
+    2771,
+    1101
+   ],
+   "text": "$2,617,483"
+  },
+  {
+   "box": [
+    130,
+    1215,
+    2668,
+    1307
+   ],
+   "text": "The 42 lobbying forms on that group. Each has a place for"
+  },
+  {
+   "box": [
+    130,
+    1329,
+    2424,
+    1419
+   ],
+   "text": "a backer who helps to steer. It’s empty on every one."
+  },
+  {
+   "box": [
+    234,
+    2186,
+    1949,
+    2254
+   ],
+   "text": "10 from before the fund’s first listed grant, August 2024"
+  },
+  {
+   "box": [
+    2143,
+    2186,
+    2603,
+    2240
+   ],
+   "text": "32 from after it"
+  },
+  {
+   "box": [
+    130,
+    2323,
+    2367,
+    2415
+   ],
+   "text": "What the newest registration asks, March 11, 2026:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    905,
+    2403,
+    1125
+   ],
+   "holds": [
+    "One fund, Coefficient Giving’s action fund",
+    "$12,729,600"
+   ],
+   "name": "the fund's part"
+  },
+  {
+   "box": [
+    2403,
+    905,
+    2870,
+    1125
+   ],
+   "holds": [
+    "All others",
+    "$2,617,483"
+   ],
+   "name": "the rest"
+  },
+  {
+   "box": [
+    130,
+    1475,
+    280,
+    1671
+   ],
+   "name": "form 1",
+   "older": true
+  },
+  {
+   "box": [
+    329,
+    1475,
+    479,
+    1671
+   ],
+   "name": "form 2",
+   "older": true
+  },
+  {
+   "box": [
+    528,
+    1475,
+    678,
+    1671
+   ],
+   "name": "form 3",
+   "older": true
+  },
+  {
+   "box": [
+    728,
+    1475,
+    878,
+    1671
+   ],
+   "name": "form 4",
+   "older": true
+  },
+  {
+   "box": [
+    927,
+    1475,
+    1077,
+    1671
+   ],
+   "name": "form 5",
+   "older": true
+  },
+  {
+   "box": [
+    1126,
+    1475,
+    1276,
+    1671
+   ],
+   "name": "form 6",
+   "older": true
+  },
+  {
+   "box": [
+    1325,
+    1475,
+    1475,
+    1671
+   ],
+   "name": "form 7",
+   "older": true
+  },
+  {
+   "box": [
+    1525,
+    1475,
+    1675,
+    1671
+   ],
+   "name": "form 8",
+   "older": true
+  },
+  {
+   "box": [
+    1724,
+    1475,
+    1874,
+    1671
+   ],
+   "name": "form 9",
+   "older": true
+  },
+  {
+   "box": [
+    1923,
+    1475,
+    2073,
+    1671
+   ],
+   "name": "form 10",
+   "older": true
+  },
+  {
+   "box": [
+    2122,
+    1475,
+    2272,
+    1671
+   ],
+   "name": "form 11",
+   "older": false
+  },
+  {
+   "box": [
+    2322,
+    1475,
+    2472,
+    1671
+   ],
+   "name": "form 12",
+   "older": false
+  },
+  {
+   "box": [
+    2521,
+    1475,
+    2671,
+    1671
+   ],
+   "name": "form 13",
+   "older": false
+  },
+  {
+   "box": [
+    2720,
+    1475,
+    2870,
+    1671
+   ],
+   "name": "form 14",
+   "older": false
+  },
+  {
+   "box": [
+    130,
+    1707,
+    280,
+    1903
+   ],
+   "name": "form 15",
+   "older": false
+  },
+  {
+   "box": [
+    329,
+    1707,
+    479,
+    1903
+   ],
+   "name": "form 16",
+   "older": false
+  },
+  {
+   "box": [
+    528,
+    1707,
+    678,
+    1903
+   ],
+   "name": "form 17",
+   "older": false
+  },
+  {
+   "box": [
+    728,
+    1707,
+    878,
+    1903
+   ],
+   "name": "form 18",
+   "older": false
+  },
+  {
+   "box": [
+    927,
+    1707,
+    1077,
+    1903
+   ],
+   "name": "form 19",
+   "older": false
+  },
+  {
+   "box": [
+    1126,
+    1707,
+    1276,
+    1903
+   ],
+   "name": "form 20",
+   "older": false
+  },
+  {
+   "box": [
+    1325,
+    1707,
+    1475,
+    1903
+   ],
+   "name": "form 21",
+   "older": false
+  },
+  {
+   "box": [
+    1525,
+    1707,
+    1675,
+    1903
+   ],
+   "name": "form 22",
+   "older": false
+  },
+  {
+   "box": [
+    1724,
+    1707,
+    1874,
+    1903
+   ],
+   "name": "form 23",
+   "older": false
+  },
+  {
+   "box": [
+    1923,
+    1707,
+    2073,
+    1903
+   ],
+   "name": "form 24",
+   "older": false
+  },
+  {
+   "box": [
+    2122,
+    1707,
+    2272,
+    1903
+   ],
+   "name": "form 25",
+   "older": false
+  },
+  {
+   "box": [
+    2322,
+    1707,
+    2472,
+    1903
+   ],
+   "name": "form 26",
+   "older": false
+  },
+  {
+   "box": [
+    2521,
+    1707,
+    2671,
+    1903
+   ],
+   "name": "form 27",
+   "older": false
+  },
+  {
+   "box": [
+    2720,
+    1707,
+    2870,
+    1903
+   ],
+   "name": "form 28",
+   "older": false
+  },
+  {
+   "box": [
+    130,
+    1939,
+    280,
+    2135
+   ],
+   "name": "form 29",
+   "older": false
+  },
+  {
+   "box": [
+    329,
+    1939,
+    479,
+    2135
+   ],
+   "name": "form 30",
+   "older": false
+  },
+  {
+   "box": [
+    528,
+    1939,
+    678,
+    2135
+   ],
+   "name": "form 31",
+   "older": false
+  },
+  {
+   "box": [
+    728,
+    1939,
+    878,
+    2135
+   ],
+   "name": "form 32",
+   "older": false
+  },
+  {
+   "box": [
+    927,
+    1939,
+    1077,
+    2135
+   ],
+   "name": "form 33",
+   "older": false
+  },
+  {
+   "box": [
+    1126,
+    1939,
+    1276,
+    2135
+   ],
+   "name": "form 34",
+   "older": false
+  },
+  {
+   "box": [
+    1325,
+    1939,
+    1475,
+    2135
+   ],
+   "name": "form 35",
+   "older": false
+  },
+  {
+   "box": [
+    1525,
+    1939,
+    1675,
+    2135
+   ],
+   "name": "form 36",
+   "older": false
+  },
+  {
+   "box": [
+    1724,
+    1939,
+    1874,
+    2135
+   ],
+   "name": "form 37",
+   "older": false
+  },
+  {
+   "box": [
+    1923,
+    1939,
+    2073,
+    2135
+   ],
+   "name": "form 38",
+   "older": false
+  },
+  {
+   "box": [
+    2122,
+    1939,
+    2272,
+    2135
+   ],
+   "name": "form 39",
+   "older": false
+  },
+  {
+   "box": [
+    2322,
+    1939,
+    2472,
+    2135
+   ],
+   "name": "form 40",
+   "older": false
+  },
+  {
+   "box": [
+    2521,
+    1939,
+    2671,
+    2135
+   ],
+   "name": "form 41",
+   "older": false
+  },
+  {
+   "box": [
+    2720,
+    1939,
+    2870,
+    2135
+   ],
+   "name": "form 42",
+   "older": false
+  },
+  {
+   "box": [
+    130,
+    2451,
+    2870,
+    3255
+   ],
+   "name": "the print"
+  }
+ ],
+ "size": 1
+}

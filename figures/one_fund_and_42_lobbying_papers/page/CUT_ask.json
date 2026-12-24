@@ -1,0 +1,69 @@
+{
+ "sha256": "e35f59727fdebf72812bb5cfb028391e5996e98ab7ad7d80fe91d1de7376efe8",
+ "document": "Registration of Neil Hill Global Strategies LLC for Americans for Responsible Innovation, filed March 11, 2026, line 13",
+ "box": [
+  64,
+  62,
+  2294,
+  631
+ ],
+ "words": "13. Is there an entity other than the client that contributes more than $5,000 to the lobbying activities of the registrant in a quarterly period and either participates in and/or in whole or in major part supervises or controls the registrant’s lobbying activities?",
+ "marked_words": "either participates in and/or in whole or in major part supervises or controls",
+ "marks": [
+  [
+   1346,
+   242,
+   2146,
+   327
+  ],
+  [
+   0,
+   362,
+   2096,
+   447
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2195,
+   89
+  ],
+  [
+   0,
+   117,
+   1897,
+   209
+  ],
+  [
+   0,
+   240,
+   2139,
+   329
+  ],
+  [
+   0,
+   360,
+   2230,
+   449
+  ],
+  [
+   0,
+   480,
+   1206,
+   569
+  ]
+ ],
+ "row_words": [
+  "13. Is there an entity other than the client that contributes",
+  "more than $5,000 to the lobbying activities of the",
+  "registrant in a quarterly period and either participates in",
+  "and/or in whole or in major part supervises or controls the",
+  "registrant’s lobbying activities?"
+ ],
+ "address": "https://lda.gov/filings/public/filing/2bf31fb4-7449-43cd-8fc4-3762c4859902/print/",
+ "page_sha256": "e6733041b802207602302286fe345a643bba400f8383de435ba46a9d8ace73b2",
+ "seen": "2026-12-24T07:49:20Z",
+ "how": "whole lines of the form as the register prints it, in a narrow window, nothing set anew"
+}
