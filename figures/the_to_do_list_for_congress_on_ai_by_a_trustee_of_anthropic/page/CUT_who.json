@@ -1,0 +1,50 @@
+{
+ "sha256": "6dbe7db6d7c9e1fbd68edac7b866ba603c6aa60b59eaa7db8c281b51371e1929",
+ "box": null,
+ "document": "Center for a New American Security, National Security Agenda in the New Congress, November 6, 2026, the last line",
+ "words": "Richard Fontaine is the chief executive officer of the Center for a New American Security.",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   2611,
+   132
+  ],
+  [
+   0,
+   158,
+   2447,
+   290
+  ]
+ ],
+ "row_words": [
+  "Richard Fontaine is the chief executive officer",
+  "of the Center for a New American Security."
+ ],
+ "places": [
+  [
+   55,
+   46,
+   2666,
+   178
+  ],
+  [
+   55,
+   190,
+   2502,
+   322
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.cnas.org/publications/cnas-insights/cnas-insights-national-security-agenda-in-the-new-congress-a-10-item-to-do-list",
+ "page_sha256": "7ca4a496eb58197904e4b87eb7c6ba424d10ab742e4e33f496979e6efd6d5840",
+ "how": "whole sentences, whole lines of the saved page in a narrow window, in the browser's own type because the page was opened offline, nothing set anew",
+ "seen": "2026-12-24T16:20:32Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

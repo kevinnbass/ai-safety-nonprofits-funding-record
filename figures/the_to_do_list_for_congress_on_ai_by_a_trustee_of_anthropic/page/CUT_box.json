@@ -1,0 +1,70 @@
+{
+ "sha256": "3372a60d42d4d379bffccb5485153f7325548382b81b91f43a12e90280bd3b83",
+ "box": null,
+ "document": "Center for a New American Security, Democracy in Africa and U.S. Policy, November 5, 2025, the box on the author",
+ "words": "Richard Fontaine is chief executive officer of the Center for a New American Security (CNAS). He serves concurrently as a member of Anthropic’s Long-Term Benefit Trust and as ...",
+ "marked_words": "a member of Anthropic’s Long-Term Benefit Trust",
+ "marks": [
+  [
+   5,
+   316,
+   2802,
+   448
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3462,
+   132
+  ],
+  [
+   0,
+   158,
+   3378,
+   290
+  ],
+  [
+   0,
+   316,
+   3370,
+   448
+  ]
+ ],
+ "row_words": [
+  "Richard Fontaine is chief executive officer of the Center for a",
+  "New American Security (CNAS). He serves concurrently as",
+  "a member of Anthropic’s Long-Term Benefit Trust and as ..."
+ ],
+ "places": [
+  [
+   58,
+   45,
+   3520,
+   177
+  ],
+  [
+   58,
+   189,
+   3436,
+   321
+  ],
+  [
+   58,
+   333,
+   3428,
+   465
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.cnas.org/publications/reports/democracy-in-africa-and-u-s-policy-the-cases-of-mozambique-and-tanzania",
+ "page_sha256": "e8de834b9aaf31217fe1a714a887e5f046f6e4556756e7a496382caa6151d531",
+ "how": "whole sentences, whole lines of the saved page in a narrow window, in the browser's own type because the page was opened offline, nothing set anew",
+ "seen": "2026-12-24T16:20:35Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

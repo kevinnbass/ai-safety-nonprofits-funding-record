@@ -1,0 +1,114 @@
+{
+ "sha256": "e76654c3da7eb3cd491e4598e68188f2c0612e8f1a21f5f5a78c3f5da0cb2984",
+ "box": null,
+ "document": "Center for a New American Security, National Security Agenda in the New Congress, November 6, 2026, point ten",
+ "words": "Harnessing those advantages while mitigating AI risk will require multiple actions: U.S. government and third parties testing and evaluating frontier models, restricting the sale of advanced chips to adversaries like China, working with international partners to diffuse the benefits of AI, and much more.",
+ "marked_words": "third parties testing and evaluating frontier models, restricting the sale of advanced chips to adversaries like China,",
+ "marks": [
+  [
+   2203,
+   158,
+   3552,
+   290
+  ],
+  [
+   5,
+   316,
+   1524,
+   448
+  ],
+  [
+   1542,
+   316,
+   3808,
+   448
+  ],
+  [
+   5,
+   474,
+   1318,
+   606
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3664,
+   132
+  ],
+  [
+   0,
+   158,
+   3557,
+   290
+  ],
+  [
+   0,
+   316,
+   3813,
+   448
+  ],
+  [
+   0,
+   474,
+   3443,
+   606
+  ],
+  [
+   0,
+   632,
+   2388,
+   764
+  ]
+ ],
+ "row_words": [
+  "Harnessing those advantages while mitigating AI risk will require",
+  "multiple actions: U.S. government and third parties testing and",
+  "evaluating frontier models, restricting the sale of advanced chips to",
+  "adversaries like China, working with international partners to",
+  "diffuse the benefits of AI, and much more."
+ ],
+ "places": [
+  [
+   58,
+   766,
+   3722,
+   898
+  ],
+  [
+   58,
+   910,
+   3615,
+   1042
+  ],
+  [
+   58,
+   1054,
+   3871,
+   1186
+  ],
+  [
+   58,
+   1198,
+   3501,
+   1330
+  ],
+  [
+   58,
+   1342,
+   2446,
+   1474
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.cnas.org/publications/cnas-insights/cnas-insights-national-security-agenda-in-the-new-congress-a-10-item-to-do-list",
+ "page_sha256": "7ca4a496eb58197904e4b87eb7c6ba424d10ab742e4e33f496979e6efd6d5840",
+ "how": "whole sentences, whole lines of the saved page in a narrow window, in the browser's own type because the page was opened offline, nothing set anew",
+ "seen": "2026-12-24T16:21:15Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "card": {
+  "title": [
+   "He told Congress what to do about AI. The",
+   "page doesn't say he gets $400,000 a year",
+   "as a trustee of Anthropic."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "His name on the list links to his biography, and the biography has the seat at",
+   "Anthropic. The think tank asked for more checks against chip smuggling in 2023, long",
+   "before he had it. No paper says that Anthropic asked for the list. Sources: the",
+   "website of the Center for a New American Security (CNAS) and Anthropic's prospectus",
+   "of Nov. 18, 2026, pages 254 and 255."
+  ]
+ },
+ "picture": {
+  "kind": "twoplaces",
+  "table": "where_the_seat_is_told",
+  "tables": [
+   "where_the_seat_is_told"
+  ],
+  "high": 3390,
+  "title_size": 132,
+  "size": 0.68,
+  "rows": [
+   [
+    "The to-do list for the new Congress",
+    "no"
+   ],
+   [
+    "The report \"Democracy in Africa",
+    "yes"
+   ],
+   [
+    "The report \"Global Swing States: Brazil",
+    "yes"
+   ]
+  ],
+  "prints": [
+   {
+    "cut": "CUT_ten",
+    "line": "Richard Fontaine's to-do list for Congress, Nov. 6, 2026, point ten:"
+   },
+   {
+    "cut": "CUT_who",
+    "line": "The page ends with this line on him, and that's all:",
+    "beside": [
+     "Not a word on",
+     "Anthropic."
+    ]
+   },
+   {
+    "cut": "CUT_box",
+    "line": "The box under his report on Mozambique and Tanzania:",
+    "note": "The site puts that box under his reports today, even under one from 2012."
+   }
+  ],
+  "strip": [
+   "$400,000",
+   "a year in cash for every trustee, says Anthropic's prospectus.",
+   "In August Anthropic gave his think tank $450,000, too."
+  ]
+ }
+}
