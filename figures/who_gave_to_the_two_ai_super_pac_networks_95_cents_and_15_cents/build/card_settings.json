@@ -1,0 +1,98 @@
+{
+ "card": {
+  "title": [
+   "The side that asks for AI transparency shows",
+   "you who gave 15 cents of every dollar."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "Every gift to these super PACs up to November 23, 2026, without what they gave each",
+   "other, $79.9 million and $28.8 million. The thin green line is three more givers,",
+   "$850,000. Who gave to Leading the Future's nonprofit isn't public either. Anthropic",
+   "announced $20 million for Public First Action on Feb. 12, 2026, and another $20",
+   "million on July 21. It says that its money can't be used to influence elections. No",
+   "filing says whose money the group passed on. Sources: FEC, ABC News."
+  ]
+ },
+ "picture": {
+  "kind": "twodollars",
+  "table": "the_givers",
+  "tables": [
+   "the_givers"
+  ],
+  "high": 3500,
+  "title_size": 124,
+  "column": 1500,
+  "over": "Of every dollar that came in from outside these super PACs:",
+  "halves": [
+   {
+    "group": "Leading the Future",
+    "name": "Leading the Future's super PACs",
+    "says": "the group opposes policies that \"stifle innovation\"",
+    "number": "95 cents",
+    "reads": "come from a giver with a name",
+    "parts": [
+     {
+      "givers": [
+       "A16Z CAPITAL MANAGEMENT, LLC"
+      ],
+      "words": [
+       "Andreessen Horowitz",
+       "$50 million"
+      ]
+     },
+     {
+      "givers": [
+       "BROCKMAN, GREG",
+       "BROCKMAN, ANNA"
+      ],
+      "words": [
+       "OpenAI's president and his wife",
+       "$25 million"
+      ]
+     },
+     {
+      "kind": "with a name",
+      "words": []
+     },
+     {
+      "kind": "own nonprofit",
+      "words": [
+       "its own nonprofit, $4 million"
+      ]
+     }
+    ]
+   },
+   {
+    "group": "Public First Action",
+    "name": "Public First Action's super PACs",
+    "says": "the group said it would \"encourage AI transparency\"",
+    "number": "15 cents",
+    "reads": "come from a giver with a name",
+    "parts": [
+     {
+      "kind": "with a name",
+      "words": [
+       "16 people and two small PACs",
+       "$4.4 million"
+      ]
+     },
+     {
+      "kind": "own nonprofit",
+      "words": [
+       "The nonprofit on top of them",
+       "$24.3 million"
+      ],
+      "quote": [
+       "\"Public First Action",
+       "doesn't disclose",
+       "its donors.\""
+      ],
+      "by": "its spokesperson, April 2, 2026"
+     }
+    ]
+   }
+  ]
+ }
+}

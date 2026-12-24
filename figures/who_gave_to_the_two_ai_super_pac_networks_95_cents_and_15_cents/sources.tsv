@@ -1,0 +1,64 @@
+source_id	what	address	saved	sha256_of_the_saved_file
+S1	ABC News, April 2, 2026, on the page of Good Morning America	https://www.goodmorningamerica.com/news/story/ai-industry-2026-midterms-government-regulations-looming-131610305	2026-12-23	e385df2caccd65efecdb55dae58a1e5d537ec065e4c112b3587b6f636d9d2923
+S2	Public First Action, release of November 25, 2025	https://publicfirstaction.us/news/chris-stewart-brad-carson-announce-new-organization-and-bipartisan-super-pacs-to-support-ai-safeguards	2026-12-23	51704a638dd573839a14a2affd2c7112124a89984517b23272723746820bde91
+S3	NPR, June 22, 2026	https://www.npr.org/2026/06/22/nx-s1-5856359/ai-anthropic-congress-spending-openai-midterms-election	2026-12-23	db2d92b22214024d0a7644aca7e7b32c0ac0f5fc2ab6fc1353e0ecc7a0f41379
+S4	The Intercept, May 18, 2026	https://theintercept.com/2026/05/18/super-pac-election-spending-midterms-aipac-ai-crypto/	2026-12-23	7981fe5f4817b2483186f56404707748c39c0652bcfd97ab16eda587f3c3aa7b
+S5	Inside Political Money, October 9, 2026	https://insidepoliticalmoney.com/news/the-death-star-is-overrated-inside-public-firsts-ai-counteroffensive/	2026-12-23	36f811f61c91d8daa3d3916ee9230ac2c07a2aedf7bdfdc8144f5b904c168d35
+S6	Anthropic, July 21, 2026	https://www.anthropic.com/news/donation-public-first-action	2026-11-29	81642db84aec9f17367488dd59f2b1b4f7b62a795950719405f1240c92f1254f
+S7	Anthropic, February 12, 2026	https://www.anthropic.com/news/donate-public-first-action	2026-12-24	5621cb02ca5325e936b18f4780db7313e0760b5f2f90b853f94e5ccc467f3a2e
+S8	Federal Election Commission, contributions to super PACs	https://www.fec.gov/help-candidates-and-committees/taking-receipts-pac/contributions-to-super-pacs-and-hybrid-pacs/	2026-12-24	bc9cfb4ad968f2bd1411472c26b2a3e015ba580a247a898a307da669fedc4ac9
+S9	Transformer, April 23, 2026	https://www.transformernews.ai/p/ai-safety-pacs-should-be-more-transparent-public-first-action	2026-12-24	0fb9f6a40a4a1c8eea6b41ea1d4489d5fc150670339a746217bd9006ae7a2bfa
+S10	Federal Election Commission, summary file of all PACs, 2025-2026	https://www.fec.gov/files/bulk-downloads/2026/webk26.zip	2026-12-24	02779a91a1d3dda831cf5aa7ed39215eacb4a9dcca08acbaad99d3ad23233a69
+S11	IRS, return of Build American AI for 2025 (EIN 39-2980215), in the IRS's bulk file, member 202633139349306618_public.xml	https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11A.zip	2026-12-24	c008da28982e5d71acf0f4d89211d159d566ac20efc795f3547fac88b35b2299
+S12	U.S. Court of Appeals for the D.C. Circuit, CREW v. FEC, No. 18-5261, August 21, 2020, 29 pages	https://www.fec.gov/resources/cms-content/documents/cgps_185261_ac_opinion.pdf	2026-12-24	6b6fc8f438ca727a70ca7cb85d806020de697f6ccd044740eda23267f91cefc4
+S13	52 U.S.C. 30119, contributions by government contractors	https://www.law.cornell.edu/uscode/text/52/30119	2026-12-24	f6ce4ef27d8b33074ae8ec727c5d9d8aa6247ac09875dd12eee1d99e7349dab4
+R01	Leading the Future, report to the FEC, 2025-08-15 to 2025-12-31	https://docquery.fec.gov/dcdev/posted/1939734.fec	2026-12-23	fe90c2e3deef6947ae2209ca5575b70633f917ba33f7af66914db87526e9fbd1
+R02	Leading the Future, report to the FEC, 2026-01-01 to 2026-03-31	https://docquery.fec.gov/dcdev/posted/1963186.fec	2026-12-23	e50d1d5b39cfbb7ad8dccf84b383892a487587b2acdd447daa6e351e0b76f470
+R03	Leading the Future, report to the FEC, 2026-04-01 to 2026-06-30	https://docquery.fec.gov/dcdev/posted/1993396.fec	2026-12-23	80ba185b67de4b34cc04815b407a87106eba886a414f91edb412bee231545500
+R04	Leading the Future, report to the FEC, 2026-07-01 to 2026-09-30	https://docquery.fec.gov/dcdev/posted/2022785.fec	2026-12-23	48509975f785bb2836baaf7e84adaf4324e79df3111bc0e350bf0e1427e4afc6
+R05	Leading the Future, report to the FEC, 2026-10-01 to 2026-10-14	https://docquery.fec.gov/dcdev/posted/2035844.fec	2026-12-23	eb3b5e16182ebc2c04650449e6a6b7d5e33b312092da1c0c7a1bbcb8027de10c
+R06	Leading the Future, report to the FEC, 2026-10-15 to 2026-11-23	https://docquery.fec.gov/dcdev/posted/2057215.fec	2026-12-23	3910ab3eba83b8ec6bdf6a50b65b18ca64fdfda5fa50a7f89afbd92c92e581a0
+R07	Think Big, report to the FEC, 2025-10-15 to 2025-12-31	https://docquery.fec.gov/dcdev/posted/1939862.fec	2026-12-23	4293dea25540ff5d2407cbbbaabb5616b100a8e26389f78c5ab96fb150b13828
+R08	Think Big, report to the FEC, 2026-01-01 to 2026-02-28	https://docquery.fec.gov/dcdev/posted/1970692.fec	2026-12-23	60f3e7f1bed63569d9ee55394ef6bc4ca4166e50c2b298abb1f372bc7ef4251a
+R09	Think Big, report to the FEC, 2026-03-01 to 2026-03-31	https://docquery.fec.gov/dcdev/posted/1977886.fec	2026-12-23	21db1c31bf03e51fc38892cb36cb8dcb729fd94bd52ea73f749303a9f93283e7
+R10	Think Big, report to the FEC, 2026-04-01 to 2026-04-30	https://docquery.fec.gov/dcdev/posted/1977907.fec	2026-12-23	f63166818f10d69b3dc09c550b0f363e94ad34b31664205b0542934c18a0a9a5
+R11	Think Big, report to the FEC, 2026-05-01 to 2026-05-31	https://docquery.fec.gov/dcdev/posted/1986310.fec	2026-12-23	773a03cdb4c51a453d37c0f1789ee105574e39d45bcbb0202a1cbeec12f275e6
+R12	Think Big, report to the FEC, 2026-06-01 to 2026-06-30	https://docquery.fec.gov/dcdev/posted/2047623.fec	2026-12-23	83c321258feafb7c6878cedbf922150b29c427b952f5c97eb51e2bdc44133a5c
+R13	Think Big, report to the FEC, 2026-07-01 to 2026-07-31	https://docquery.fec.gov/dcdev/posted/2014388.fec	2026-12-23	6f93a93ea25ed1751a7c585ea071d8521307f13c3e6908936b4c47bc4b34d3b6
+R14	Think Big, report to the FEC, 2026-08-01 to 2026-08-31	https://docquery.fec.gov/dcdev/posted/2014935.fec	2026-12-23	baedce7183b3f1c025ca1e5f40f5e658a9999d38a12760404587a2b0728a5347
+R15	Think Big, report to the FEC, 2026-09-01 to 2026-09-30	https://docquery.fec.gov/dcdev/posted/2033002.fec	2026-12-23	26b6ea77a76c99ee821ea7653157234e5ab8c3afd466601647328eacedcab4eb
+R16	Think Big, report to the FEC, 2026-10-01 to 2026-10-14	https://docquery.fec.gov/dcdev/posted/2054669.fec	2026-12-23	0ba9ec8f055a36d195e310b91403699948fd6a805321f9b8021afb2b3c7a07b4
+R17	Think Big, report to the FEC, 2026-10-15 to 2026-11-23	https://docquery.fec.gov/dcdev/posted/2054694.fec	2026-12-23	905758eb6c8f56d5e2d8241511879572764586f3f365fde5ab9f619937f3d4b4
+R18	American Mission, report to the FEC, 2025-08-20 to 2025-12-31	https://docquery.fec.gov/dcdev/posted/1939888.fec	2026-12-23	8329c669ce20ab43df3148eaf725f60656adf9199604262e65c3c943c9e2cbf5
+R19	American Mission, report to the FEC, 2026-01-01 to 2026-02-11	https://docquery.fec.gov/dcdev/posted/1947777.fec	2026-12-23	061d5bc427c325cb34144cf2e65c0b4ff04a86ba2da7283e4a1b1a54dbb087bd
+R20	American Mission, report to the FEC, 2026-02-12 to 2026-02-28	https://docquery.fec.gov/dcdev/posted/1954867.fec	2026-12-23	e19734335ec46aa5daf4c0c5bc4e9fdb11ef01f8c95619ea9f4943652c530eb5
+R21	American Mission, report to the FEC, 2026-03-01 to 2026-03-31	https://docquery.fec.gov/dcdev/posted/1969690.fec	2026-12-23	bf8ce19f2d0370f403dd7e9b2a27defd32f3edbdb4e8e57b9763150f628773cb
+R22	American Mission, report to the FEC, 2026-04-01 to 2026-04-30	https://docquery.fec.gov/dcdev/posted/1976950.fec	2026-12-23	c08c7ec2da1bab3df18cb160c479a981a9fc25faa89682155033e0b9e7a6e9f9
+R23	American Mission, report to the FEC, 2026-05-01 to 2026-05-31	https://docquery.fec.gov/dcdev/posted/1985777.fec	2026-12-23	737276efb3ccc2bf0269799c6f4c81b3c13b4bebd11c5c70404e06a0c0ad6ce4
+R24	American Mission, report to the FEC, 2026-06-01 to 2026-06-30	https://docquery.fec.gov/dcdev/posted/2000718.fec	2026-12-23	93ea169167e6eba6f7eb141aebcd77e4cb3223cb27a10e83738bc1c38f20dbe6
+R25	American Mission, report to the FEC, 2026-07-01 to 2026-07-31	https://docquery.fec.gov/dcdev/posted/2007859.fec	2026-12-23	3e71e48590130079f46ca7da6ba091808aecbfbd6ff03cf3a55d0ec178834772
+R26	American Mission, report to the FEC, 2026-08-01 to 2026-08-31	https://docquery.fec.gov/dcdev/posted/2014406.fec	2026-12-23	ea640d61c98560253f9b3f1e8aa6f743b470efccc16e979256e8ca07e6db042a
+R27	American Mission, report to the FEC, 2026-09-01 to 2026-09-30	https://docquery.fec.gov/dcdev/posted/2031854.fec	2026-12-23	ae03c05faa17ffaefd2dbb669d2fc699d26cade02383147f5557782d52b80e61
+R28	American Mission, report to the FEC, 2026-10-01 to 2026-10-14	https://docquery.fec.gov/dcdev/posted/2053672.fec	2026-12-23	40225f7ac87536e045b2bae80a19c4d44787d1a991069f46738e50fce06ca3bb
+R29	American Mission, report to the FEC, 2026-10-15 to 2026-11-23	https://docquery.fec.gov/dcdev/posted/2057223.fec	2026-12-23	b80ad89f36719015ec3433cabe63bb907b6fb193463308baec3798814ce96cc1
+R30	Building the Future, report to the FEC, 2026-08-30 to 2026-09-30	https://docquery.fec.gov/dcdev/posted/2022888.fec	2026-12-23	0a2723da272b0a7825d52b717c94124f4c22293452135f25697af69dc6c9dca6
+R31	Building the Future, report to the FEC, 2026-10-01 to 2026-11-23	https://docquery.fec.gov/dcdev/posted/2057217.fec	2026-12-23	72b164cb45f62155ea00a4270eff4677a2a21df7d6d678f1ad365fd349fc941f
+R32	Public First PAC, report to the FEC, 2026-01-01 to 2026-03-31	https://docquery.fec.gov/dcdev/posted/2020829.fec	2026-12-23	2e2e9c1d5d7c7f54c8f3acb171732ac10fe70fb25165d3d3ac3bc47d82a4cd87
+R33	Public First PAC, report to the FEC, 2026-04-01 to 2026-06-30	https://docquery.fec.gov/dcdev/posted/2020830.fec	2026-12-23	0f9c605ff513cc41fc133c8cfbab8d10381efeba0a6f7b4b93bc5d49eb07e46d
+R34	Public First PAC, report to the FEC, 2026-07-01 to 2026-09-30	https://docquery.fec.gov/dcdev/posted/2027572.fec	2026-12-23	303582d64d64b788d3d94822256a9fcc858d2460243144d169aeab00d061b7f0
+R35	Public First PAC, report to the FEC, 2026-10-01 to 2026-11-23	https://docquery.fec.gov/dcdev/posted/2056871.fec	2026-12-23	6316fefb4f54b20620a073ea3525ddd3fc425c1dfa5a19cda9a7fd1a92e03ccd
+R36	Jobs and Democracy PAC, report to the FEC, 2026-01-01 to 2026-03-31	https://docquery.fec.gov/dcdev/posted/2020738.fec	2026-12-23	3b667ec62ab1d90d68a302c2fc6dcaad8982718eb471b76107e58c4f5806393a
+R37	Jobs and Democracy PAC, report to the FEC, 2026-04-01 to 2026-06-03	https://docquery.fec.gov/dcdev/posted/2056808.fec	2026-12-23	4f9598ee7a59bf0b700cc857efb4a66d3f407f55bfbdcc427328a88b55b99574
+R38	Jobs and Democracy PAC, report to the FEC, 2026-06-04 to 2026-06-30	https://docquery.fec.gov/dcdev/posted/2056821.fec	2026-12-23	ecf75fa49e66289769c1412b84e2d14418d05adf117a21d7034724ced0b46a34
+R39	Jobs and Democracy PAC, report to the FEC, 2026-07-01 to 2026-09-30	https://docquery.fec.gov/dcdev/posted/2027566.fec	2026-12-23	54acd5f9f2c3a940c8cc97421fabca0bcc68a78a2746ee3c9a61c4d231fa0cf6
+R40	Jobs and Democracy PAC, report to the FEC, 2026-10-01 to 2026-11-23	https://docquery.fec.gov/dcdev/posted/2056692.fec	2026-12-23	d5fe2091ec7fea5d21881537a291c299495fa86b72da1eb5b44bcb71aea7880b
+R41	Defending Our Values PAC, report to the FEC, 2025-07-01 to 2025-12-31	https://docquery.fec.gov/dcdev/posted/1942380.fec	2026-12-23	c940c0c81b050958c6c91751226eaf394aaf48fac1511b325cfeb14f6c063ef3
+R42	Defending Our Values PAC, report to the FEC, 2026-01-01 to 2026-03-31	https://docquery.fec.gov/dcdev/posted/2007298.fec	2026-12-23	57a7c0a5c997ab2f55d391093adaed80a1839c526272577d99bcba7b39cb18e3
+R43	Defending Our Values PAC, report to the FEC, 2026-04-01 to 2026-05-06	https://docquery.fec.gov/dcdev/posted/1975047.fec	2026-12-23	dfcd64376941668e4161e599865cb5c948cc4b06e8e7483091976add87f8aea1
+R44	Defending Our Values PAC, report to the FEC, 2026-05-07 to 2026-05-27	https://docquery.fec.gov/dcdev/posted/1981393.fec	2026-12-23	2c98fe3892151767db57365bd885369974ddad0d1e7b8cfa935f3484c1669598
+R45	Defending Our Values PAC, report to the FEC, 2026-05-28 to 2026-06-03	https://docquery.fec.gov/dcdev/posted/1982724.fec	2026-12-23	685f5d7e2cebb326fda8b2cd26e7c4ad485db79df4589e6566e2518e77a458be
+R46	Defending Our Values PAC, report to the FEC, 2026-06-04 to 2026-06-30	https://docquery.fec.gov/dcdev/posted/1997889.fec	2026-12-23	395b4902cbe78d704bbe71d58b4bc93a37d02bf1498bdafb5622c6f94cab6e6b
+R47	Defending Our Values PAC, report to the FEC, 2026-07-01 to 2026-07-22	https://docquery.fec.gov/dcdev/posted/2004796.fec	2026-12-23	34aa5db636978a71567acfd1b5384ee27ed23e473d31cdbc4a95fb04c94d56f4
+R48	Defending Our Values PAC, report to the FEC, 2026-07-23 to 2026-07-29	https://docquery.fec.gov/dcdev/posted/2004797.fec	2026-12-23	f7594e338539b81b2460252d11e098a5db58e138c28b6f613f530b26f7cc3aba
+R49	Defending Our Values PAC, report to the FEC, 2026-07-30 to 2026-09-30	https://docquery.fec.gov/dcdev/posted/2027592.fec	2026-12-23	79237420c689e95c83bce45c7288f75afeaa3dc58a0992242480a0cdf9243933
+R50	Defending Our Values PAC, report to the FEC, 2026-10-01 to 2026-11-23	https://docquery.fec.gov/dcdev/posted/2056666.fec	2026-12-23	88efb941f70ccdfef7d542f9ea6d59cd427fa77fe7546c68a9aaa63f0bd392bf

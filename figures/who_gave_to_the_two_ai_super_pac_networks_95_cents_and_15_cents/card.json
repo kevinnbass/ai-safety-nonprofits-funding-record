@@ -1,0 +1,453 @@
+{
+ "card": {
+  "column": 1500,
+  "foot": [
+   "Every gift to these super PACs up to November 23, 2026, without what they gave each",
+   "other, $79.9 million and $28.8 million. The thin green line is three more givers,",
+   "$850,000. Who gave to Leading the Future’s nonprofit isn’t public either. Anthropic",
+   "announced $20 million for Public First Action on Feb. 12, 2026, and another $20",
+   "million on July 21. It says that its money can’t be used to influence elections. No",
+   "filing says whose money the group passed on. Sources: FEC, ABC News."
+  ],
+  "halves": [
+   {
+    "name": "Leading the Future’s super PACs",
+    "number": "95 cents",
+    "parts": [
+     {
+      "by": "",
+      "dollars": 50000000,
+      "named": true,
+      "quote": [],
+      "words": [
+       "Andreessen Horowitz",
+       "$50 million"
+      ]
+     },
+     {
+      "by": "",
+      "dollars": 25000000,
+      "named": true,
+      "quote": [],
+      "words": [
+       "OpenAI’s president and his wife",
+       "$25 million"
+      ]
+     },
+     {
+      "by": "",
+      "dollars": 850000,
+      "named": true,
+      "quote": [],
+      "words": []
+     },
+     {
+      "by": "",
+      "dollars": 4000000,
+      "named": false,
+      "quote": [],
+      "words": [
+       "its own nonprofit, $4 million"
+      ]
+     }
+    ],
+    "reads": "come from a giver with a name",
+    "says": "the group opposes policies that “stifle innovation”"
+   },
+   {
+    "name": "Public First Action’s super PACs",
+    "number": "15 cents",
+    "parts": [
+     {
+      "by": "",
+      "dollars": 4431600,
+      "named": true,
+      "quote": [],
+      "words": [
+       "16 people and two small PACs",
+       "$4.4 million"
+      ]
+     },
+     {
+      "by": "its spokesperson, April 2, 2026",
+      "dollars": 24334053,
+      "named": false,
+      "quote": [
+       "“Public First Action",
+       "doesn’t disclose",
+       "its donors.”"
+      ],
+      "words": [
+       "The nonprofit on top of them",
+       "$24.3 million"
+      ]
+     }
+    ],
+    "reads": "come from a giver with a name",
+    "says": "the group said it would “encourage AI transparency”"
+   }
+  ],
+  "high": 3500,
+  "kind": "twodollars",
+  "over": "Of every dollar that came in from outside these super PACs:",
+  "title": [
+   "The side that asks for AI transparency shows",
+   "you who gave 15 cents of every dollar."
+  ],
+  "title_size": 124,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2694,
+    243
+   ],
+   "text": "The side that asks for AI transparency shows"
+  },
+  {
+   "box": [
+    130,
+    277,
+    2275,
+    394
+   ],
+   "text": "you who gave 15 cents of every dollar."
+  },
+  {
+   "box": [
+    130,
+    3317,
+    2397,
+    3385
+   ],
+   "text": "filing says whose money the group passed on. Sources: FEC, ABC News."
+  },
+  {
+   "box": [
+    130,
+    3223,
+    2589,
+    3291
+   ],
+   "text": "million on July 21. It says that its money can’t be used to influence elections. No"
+  },
+  {
+   "box": [
+    130,
+    3127,
+    2615,
+    3197
+   ],
+   "text": "announced $20 million for Public First Action on Feb. 12, 2026, and another $20"
+  },
+  {
+   "box": [
+    130,
+    3026,
+    2693,
+    3101
+   ],
+   "text": "$850,000. Who gave to Leading the Future’s nonprofit isn’t public either. Anthropic"
+  },
+  {
+   "box": [
+    130,
+    2925,
+    2529,
+    3000
+   ],
+   "text": "other, $79.9 million and $28.8 million. The thin green line is three more givers,"
+  },
+  {
+   "box": [
+    130,
+    2831,
+    2826,
+    2899
+   ],
+   "text": "Every gift to these super PACs up to November 23, 2026, without what they gave each"
+  },
+  {
+   "box": [
+    130,
+    441,
+    1832,
+    504
+   ],
+   "text": "Of every dollar that came in from outside these super PACs:"
+  },
+  {
+   "box": [
+    130,
+    574,
+    1230,
+    644
+   ],
+   "text": "Leading the Future’s super PACs"
+  },
+  {
+   "box": [
+    130,
+    662,
+    1318,
+    716
+   ],
+   "text": "the group opposes policies that “stifle innovation”"
+  },
+  {
+   "box": [
+    126,
+    759,
+    1223,
+    966
+   ],
+   "text": "95 cents"
+  },
+  {
+   "box": [
+    130,
+    1004,
+    1004,
+    1063
+   ],
+   "text": "come from a giver with a name"
+  },
+  {
+   "box": [
+    170,
+    1499,
+    829,
+    1548
+   ],
+   "text": "Andreessen Horowitz"
+  },
+  {
+   "box": [
+    170,
+    1573,
+    488,
+    1637
+   ],
+   "text": "$50 million"
+  },
+  {
+   "box": [
+    170,
+    2204,
+    1126,
+    2266
+   ],
+   "text": "OpenAI’s president and his wife"
+  },
+  {
+   "box": [
+    170,
+    2278,
+    484,
+    2342
+   ],
+   "text": "$25 million"
+  },
+  {
+   "box": [
+    170,
+    2535,
+    810,
+    2588
+   ],
+   "text": "its own nonprofit, $4 million"
+  },
+  {
+   "box": [
+    1540,
+    574,
+    2620,
+    643
+   ],
+   "text": "Public First Action’s super PACs"
+  },
+  {
+   "box": [
+    1540,
+    662,
+    2795,
+    716
+   ],
+   "text": "the group said it would “encourage AI transparency”"
+  },
+  {
+   "box": [
+    1536,
+    759,
+    2633,
+    962
+   ],
+   "text": "15 cents"
+  },
+  {
+   "box": [
+    1540,
+    1004,
+    2414,
+    1063
+   ],
+   "text": "come from a giver with a name"
+  },
+  {
+   "box": [
+    1580,
+    1145,
+    2481,
+    1207
+   ],
+   "text": "16 people and two small PACs"
+  },
+  {
+   "box": [
+    1580,
+    1219,
+    1913,
+    1283
+   ],
+   "text": "$4.4 million"
+  },
+  {
+   "box": [
+    1580,
+    1642,
+    2451,
+    1704
+   ],
+   "text": "The nonprofit on top of them"
+  },
+  {
+   "box": [
+    1580,
+    1716,
+    1947,
+    1780
+   ],
+   "text": "$24.3 million"
+  },
+  {
+   "box": [
+    1580,
+    1872,
+    2528,
+    1951
+   ],
+   "text": "“Public First Action"
+  },
+  {
+   "box": [
+    1580,
+    1990,
+    2326,
+    2069
+   ],
+   "text": "doesn’t disclose"
+  },
+  {
+   "box": [
+    1580,
+    2109,
+    2118,
+    2187
+   ],
+   "text": "its donors.”"
+  },
+  {
+   "box": [
+    1580,
+    2242,
+    2327,
+    2296
+   ],
+   "text": "its spokesperson, April 2, 2026"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1098,
+    1460,
+    2031
+   ],
+   "holds": [
+    "Andreessen Horowitz",
+    "$50 million"
+   ],
+   "name": "part 1 of Leading the Future’s super PACs"
+  },
+  {
+   "box": [
+    130,
+    2037,
+    1460,
+    2501
+   ],
+   "holds": [
+    "OpenAI’s president and his wife",
+    "$25 million"
+   ],
+   "name": "part 2 of Leading the Future’s super PACs"
+  },
+  {
+   "box": [
+    130,
+    2507,
+    1460,
+    2517
+   ],
+   "holds": [],
+   "name": "part 3 of Leading the Future’s super PACs"
+  },
+  {
+   "box": [
+    130,
+    2523,
+    1460,
+    2598
+   ],
+   "holds": [
+    "its own nonprofit, $4 million"
+   ],
+   "name": "part 4 of Leading the Future’s super PACs"
+  },
+  {
+   "box": [
+    1540,
+    1098,
+    2870,
+    1323
+   ],
+   "holds": [
+    "16 people and two small PACs",
+    "$4.4 million"
+   ],
+   "name": "part 1 of Public First Action’s super PACs"
+  },
+  {
+   "box": [
+    1540,
+    1329,
+    2870,
+    2598
+   ],
+   "holds": [
+    "The nonprofit on top of them",
+    "$24.3 million",
+    "“Public First Action",
+    "doesn’t disclose",
+    "its donors.”",
+    "its spokesperson, April 2, 2026"
+   ],
+   "name": "part 2 of Public First Action’s super PACs"
+  }
+ ],
+ "size": 1
+}
