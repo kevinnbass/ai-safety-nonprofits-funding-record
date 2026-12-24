@@ -73,7 +73,7 @@ if (O/'SHA256SUMS').exists():
         if sha(O/f)!=SUM[f]: bad('SHA256SUMS: '+f)
 for p in O.rglob('*'):
     if p.is_file() and p.suffix not in ('.png','.pdf','.mp4') and re.search('/(home|mnt|tmp)/',p.read_text(errors='ignore')): bad('a path of a computer in '+p.relative_to(O).as_posix())
-for z in 'sources.tsv=c3f3b66a3ea0 tables/quotations.tsv=eec0676b39c6 tables/gifts.tsv=aa6feb8ea33f tables/ads.tsv=d0e7ee8bcfc6 tables/entries_of_the_five_stations.tsv=0d0429928d04 tables/markets.tsv=38e6ccc14c1a tables/the_irs_list.tsv=c07334b12d6a tables/what_it_would_take.tsv=deb6208475dd data/irs_rr_2004_6.pdf=334bf1ea8a43 data/irs_letter_5228.pdf=a9a5c6dda09c'.split():
+for z in 'sources.tsv=d9f3f18fe764 tables/quotations.tsv=3b23bf7dd4c8 tables/gifts.tsv=aa6feb8ea33f tables/ads.tsv=d0e7ee8bcfc6 tables/entries_of_the_five_stations.tsv=0d0429928d04 tables/markets.tsv=38e6ccc14c1a tables/the_irs_list.tsv=c07334b12d6a tables/what_it_would_take.tsv=deb6208475dd data/irs_rr_2004_6.pdf=334bf1ea8a43 data/irs_letter_5228.pdf=a9a5c6dda09c'.split():
     f,h=z.split('=')
     if sha(O/f)[:12]!=h: bad('another content than when this page was made: '+f)
 for z in Q:
@@ -94,6 +94,7 @@ say(min(r['first_day'] for r in d)=='2026-07-11' and {r['last_day'] for r in d}=
 say(abs(250000000-sum(c(r['dollars_high']) for r in d)-20000000)<3000000,'$0.2 million more by the tracker')
 say(sum('public first' in ' '.join(r.values()).lower() for r in P)==0 and len({r['document_id'] for r in P})==len(P),'no entry of the group at the five stations')
 say(all(r['buyer_or_candidate_in_the_index'] for r in P),'an entry without a name')
+say([z['source_id'] for z in Q[23:]]==['S22','S22','S22','S22','S23','S24','S25','S26'] and W['Q31']=='los US$43 millones en financiación no revelada proceden de 1.000 personas diferentes' and '$43 million came from 1,000 people' in R and '[16 people by name](../public_first_action_43_million_without_names/tables/people_in_the_super_pacs.tsv), with $4,408,100.' in R and all(z['day']=='2026-03-04' for z in Q[23:28]) and W['Q27'].startswith('The super PAC, which is called Public First Action, is a (c)(4). ') and W['Q25'].endswith('support candidates who believe in reasonable guardrails on AI.'),'the words of Brad Carson on March 4')
 say(round(100*50000/131053)==38,'38 percent of the return for 2025')
 r=R.split('\n')
 if len(r[0])>234: bad('the first line is too long')
@@ -105,7 +106,7 @@ for n,got,w in (('README',r,fill((O/'build/README.template').read_text()).split(
     if len(got)!=len(w): bad(f'{n}: {len(got)} lines and not {len(w)}')
     for i,(x,y) in enumerate(zip(got,w),1):
         if x!=y: bad(f'{n} line {i}: {x[:160]}')
-OWN={'educational','vote','Congressman','directly','new federal laws','Congressman Byron Donalds agrees','PAID FOR BY PUBLIC FIRST ACTION','Byron Donalds Protecting Kids from AI','Media buy','exempt function','six-figure','beginning shortly before an election in which Senator D is a candidate for re-election'}
+OWN={'educational','PAC','Educating','The super PAC','The super PAC, which is called Public First Action','has a couple','It has a couple','vote','Congressman','directly','new federal laws','Congressman Byron Donalds agrees','PAID FOR BY PUBLIC FIRST ACTION','Byron Donalds Protecting Kids from AI','Media buy','exempt function','six-figure','beginning shortly before an election in which Senator D is a candidate for re-election'}
 whole=list(W.values())+[r['words_of_the_irs'] for r in IL]+[s['what'] for s in S]
 for t in (R,X):
     for l in t.split('\n'):

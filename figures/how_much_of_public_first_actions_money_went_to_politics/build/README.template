@@ -1,4 +1,4 @@
-# The political nonprofit that Anthropic funds gave {#g1} million to political committees in 2026. By its own word it spent $30 million since July on polls and "educational" ads. What it spent in all, nobody outside knows
+# The man who runs the political nonprofit that Anthropic funds called it "The super PAC". It gave {#g1} million to political committees in 2026, and by its own word it spent $30 million since July on polls and "educational" ads
 
 PICTURE_LINE_HERE
 
@@ -15,6 +15,27 @@ Public First Action is a 501(c)(4) nonprofit that wants rules for AI companies. 
 - **The IRS's papers, whole:** [Revenue Ruling 2004-6](data/irs_rr_2004_6.pdf) and [Letter 5228 of 2013](data/irs_letter_5228.pdf).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What speaks against it, and what this page does not show:** [LIMITS.md](LIMITS.md). **It does not show that a rule was broken.**
+
+## "The super PAC, which is called Public First Action"
+
+Brad Carson runs Public First Action. He also runs a second group, Americans for Responsible Innovation, which lobbies Congress on AI. On the podcast [Tangle](S22), recorded on March 4, 2026 ("{Q28}") and out on March 21, the host asked:
+
+> {Q24}
+
+> {Q25}
+
+That second line is Carson's answer. Then the host asked how the work for the two groups differs. About the lobbying group Carson said "{Q26}". And about Public First Action:
+
+> {Q27}
+
+On paper it is a (c)(4) nonprofit, and he says that in the same sentence. Why the word matters:
+
+| | A super PAC | A (c)(4) nonprofit |
+|---|---|---|
+| **Who gave the money?** | It has to name everybody who gave more than $200 in a year, in [its public reports](S24) | It mostly doesn't have to. Of the nonprofits under section 501(c), only the charities of the (c)(3) kind have to give the IRS [the names of large givers](S25) |
+| **Money for elections** | May be all of it | May not be [its primary activity](../public_first_action_and_the_irs_rule_on_politics/) |
+
+You can see the difference in this group. Brad Carson told [Bloomberg](S26) that $43 million came from 1,000 people, and [he didn't say who they are](../public_first_action_43_million_without_names/). In the reports of its three super PACs stand [16 people by name](../public_first_action_43_million_without_names/tables/people_in_the_super_pacs.tsv), with $4,408,100. They gave straight to a super PAC. Whether they are among the 1,000 isn't known.
 
 ## The eight committees
 

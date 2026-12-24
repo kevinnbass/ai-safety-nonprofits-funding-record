@@ -1,142 +1,62 @@
 {
  "card": {
-  "bar_high": 120,
-  "bar_words": 62,
   "bars": [
    {
-    "color": "#31736b",
-    "high": 30.9,
-    "light": null,
-    "low": 30.9,
+    "millions": "30.9",
     "number": "$30.9 million",
     "words": "Public First Action gave political committees in 2026, by the reports to the government"
    },
    {
-    "color": "#3b4a5e",
-    "high": 30.0,
-    "light": null,
-    "low": 30.0,
+    "millions": "30",
     "number": "$30 million",
-    "words": "It spent on polls and “educational” ads since July, by its own word"
+    "words": "It spent on polls and “educational” ads from July to October, by its own word"
+   }
+  ],
+  "columns": [
+   {
+    "answers": [
+     [
+      "It has to say."
+     ],
+     [
+      "May be all of it."
+     ]
+    ],
+    "marked": "super PAC",
+    "name": "A super PAC"
+   },
+   {
+    "answers": [
+     [
+      "It mostly doesn’t",
+      "have to."
+     ],
+     [
+      "Can’t be",
+      "the main thing."
+     ]
+    ],
+    "marked": "(c)(4)",
+    "name": "A (c)(4) nonprofit"
    }
   ],
   "foot": [
-   "Public First Action is a nonprofit. Politics can’t be its main activity. What it",
-   "spent on staff and offices isn’t public. One difference from the example: this ad",
-   "was one of many like it. Anthropic announced $20 million for Public First Action",
-   "on Feb. 12, 2026, and another $20 million on July 21. No filing says whose money",
-   "paid for the ads. Sources: FEC, IRS, San Francisco Standard, Oct. 31, 2026."
+   "Said on the podcast Tangle, recorded March 4, 2026. The host had said PAC first, and",
+   "one word settles no tax question. What the group spent on staff and everything else",
+   "isn’t public. Anthropic announced $20 million for Public First Action on Feb. 12,",
+   "2026, and another $20 million on July 21. No filing says whose money paid for the",
+   "ads. Sources: Tangle, FEC, IRS, San Francisco Standard, Oct. 31, 2026."
   ],
-  "high": 3070,
-  "kind": "scale",
-  "papers": [
-   {
-    "after": [],
-    "label": [],
-    "pair": [
-     {
-      "after": [
-       "It ran on TV while Byron Donalds was",
-       "running for governor of Florida."
-      ],
-      "cuts": [
-       {
-        "cut": "CUT_ad",
-        "marks": [],
-        "rows": [
-         [
-          0,
-          0,
-          1280,
-          720
-         ]
-        ],
-        "size": 0.97,
-        "words": "Call Congressman Donalds: (202) 225-2536 Tell Him to Keep Standing Against Washington Overreach PAID FOR BY PUBLIC FIRST ACTION. WWW.PUBLICFIRSTACTION.US"
-       }
-      ],
-      "label": [
-       "One of the group’s ads, July 2026:"
-      ],
-      "label_size": 70,
-      "middle": true
-     },
-     {
-      "after": [
-       "The IRS counts that as politics. The senator",
-       "is made up. It’s no ruling on this ad."
-      ],
-      "cuts": [
-       {
-        "cut": "CUT_irs",
-        "marks": [
-         [
-          3,
-          492,
-          1869,
-          698
-         ],
-         [
-          3,
-          738,
-          874,
-          944
-         ]
-        ],
-        "rows": [
-         [
-          0,
-          0,
-          1634,
-          206
-         ],
-         [
-          0,
-          246,
-          2494,
-          452
-         ],
-         [
-          0,
-          492,
-          1872,
-          698
-         ],
-         [
-          0,
-          738,
-          1729,
-          944
-         ],
-         [
-          0,
-          984,
-          2125,
-          1190
-         ],
-         [
-          0,
-          1230,
-          1256,
-          1436
-         ]
-        ],
-        "size": 0.5,
-        "words": "The advertisement then ends with the statement “Let Senator D know you agree about the need for federal funding for hospitals.”"
-       }
-      ],
-      "label": [
-       "The IRS’s example, 2004:"
-      ],
-      "label_size": 70,
-      "middle": false
-     }
-    ]
-   }
+  "high": 2700,
+  "kind": "called",
+  "over": "Brad Carson on the political group that he runs and Anthropic funds:",
+  "questions": [
+   "Who gave the money?",
+   "Money for elections"
   ],
   "title": [
-   "$30.9 million for politics.",
-   "$30 million for “education”."
+   "“The super PAC, which is called",
+   "Public First Action, is a (c)(4).”"
   ],
   "title_size": 172,
   "under": ""
@@ -145,199 +65,250 @@
   {
    "box": [
     130,
-    125,
-    2081,
-    304
+    268,
+    2608,
+    431
    ],
-   "text": "$30.9 million for politics."
+   "text": "“The super PAC, which is called"
   },
   {
    "box": [
     130,
-    338,
-    2271,
-    501
+    465,
+    2484,
+    623
    ],
-   "text": "$30 million for “education”."
+   "text": "Public First Action, is a (c)(4).”"
   },
   {
    "box": [
     130,
-    2887,
-    2456,
-    2955
+    2517,
+    2324,
+    2585
    ],
-   "text": "paid for the ads. Sources: FEC, IRS, San Francisco Standard, Oct. 31, 2026."
+   "text": "ads. Sources: Tangle, FEC, IRS, San Francisco Standard, Oct. 31, 2026."
   },
   {
    "box": [
     130,
-    2786,
-    2649,
-    2861
+    2416,
+    2672,
+    2491
    ],
-   "text": "on Feb. 12, 2026, and another $20 million on July 21. No filing says whose money"
+   "text": "2026, and another $20 million on July 21. No filing says whose money paid for the"
   },
   {
    "box": [
     130,
-    2685,
-    2590,
-    2760
+    2315,
+    2561,
+    2390
    ],
-   "text": "was one of many like it. Anthropic announced $20 million for Public First Action"
+   "text": "isn’t public. Anthropic announced $20 million for Public First Action on Feb. 12,"
   },
   {
    "box": [
     130,
-    2591,
-    2564,
-    2659
+    2222,
+    2735,
+    2289
    ],
-   "text": "spent on staff and offices isn’t public. One difference from the example: this ad"
+   "text": "one word settles no tax question. What the group spent on staff and everything else"
   },
   {
    "box": [
     130,
-    2498,
-    2388,
-    2565
+    2128,
+    2799,
+    2196
    ],
-   "text": "Public First Action is a nonprofit. Politics can’t be its main activity. What it"
+   "text": "Said on the podcast Tangle, recorded March 4, 2026. The host had said PAC first, and"
   },
   {
    "box": [
     130,
-    605,
-    2594,
-    664
+    144,
+    2365,
+    216
+   ],
+   "text": "Brad Carson on the political group that he runs and Anthropic funds:"
+  },
+  {
+   "box": [
+    964,
+    745,
+    1445,
+    824
+   ],
+   "text": "A super PAC"
+  },
+  {
+   "box": [
+    1954,
+    743,
+    2622,
+    824
+   ],
+   "text": "A (c)(4) nonprofit"
+  },
+  {
+   "box": [
+    130,
+    911,
+    869,
+    978
+   ],
+   "text": "Who gave the money?"
+  },
+  {
+   "box": [
+    964,
+    898,
+    1452,
+    981
+   ],
+   "text": "It has to say."
+  },
+  {
+   "box": [
+    1954,
+    898,
+    2612,
+    981
+   ],
+   "text": "It mostly doesn’t"
+  },
+  {
+   "box": [
+    1954,
+    996,
+    2266,
+    1062
+   ],
+   "text": "have to."
+  },
+  {
+   "box": [
+    130,
+    1183,
+    787,
+    1250
+   ],
+   "text": "Money for elections"
+  },
+  {
+   "box": [
+    964,
+    1170,
+    1557,
+    1253
+   ],
+   "text": "May be all of it."
+  },
+  {
+   "box": [
+    1954,
+    1169,
+    2284,
+    1236
+   ],
+   "text": "Can’t be"
+  },
+  {
+   "box": [
+    1954,
+    1268,
+    2543,
+    1352
+   ],
+   "text": "the main thing."
+  },
+  {
+   "box": [
+    130,
+    1461,
+    2543,
+    1520
    ],
    "text": "Public First Action gave political committees in 2026, by the reports to the government"
   },
   {
    "box": [
     174,
-    711,
-    746,
-    790
+    1551,
+    824,
+    1644
    ],
    "text": "$30.9 million"
   },
   {
    "box": [
     130,
-    848,
-    1990,
-    907
+    1709,
+    2251,
+    1768
    ],
-   "text": "It spent on polls and “educational” ads since July, by its own word"
+   "text": "It spent on polls and “educational” ads from July to October, by its own word"
   },
   {
    "box": [
     174,
-    954,
-    666,
-    1033
+    1799,
+    733,
+    1892
    ],
    "text": "$30 million"
-  },
-  {
-   "box": [
-    130,
-    1141,
-    1221,
-    1206
-   ],
-   "text": "One of the group’s ads, July 2026:"
-  },
-  {
-   "box": [
-    1530,
-    1141,
-    2341,
-    1206
-   ],
-   "text": "The IRS’s example, 2004:"
-  },
-  {
-   "box": [
-    130,
-    2052,
-    1097,
-    2108
-   ],
-   "text": "It ran on TV while Byron Donalds was"
-  },
-  {
-   "box": [
-    130,
-    2122,
-    929,
-    2178
-   ],
-   "text": "running for governor of Florida."
-  },
-  {
-   "box": [
-    1530,
-    2052,
-    2655,
-    2109
-   ],
-   "text": "The IRS counts that as politics. The senator"
-  },
-  {
-   "box": [
-    1530,
-    2123,
-    2434,
-    2179
-   ],
-   "text": "is made up. It’s no ruling on this ad."
   }
  ],
  "marks": [
   {
    "box": [
-    130,
-    684,
+    930,
+    707,
+    1880,
+    847
+   ],
+   "holds": [
+    "A super PAC"
+   ],
+   "name": "the head A super PAC"
+  },
+  {
+   "box": [
+    1920,
+    707,
     2870,
-    804
+    847
+   ],
+   "holds": [
+    "A (c)(4) nonprofit"
+   ],
+   "name": "the head A (c)(4) nonprofit"
+  },
+  {
+   "box": [
+    130,
+    1537,
+    2870,
+    1657
    ],
    "holds": [
     "$30.9 million"
    ],
-   "name": "the bar Public First Action gave political committees in 2026, by the reports to the government"
+   "name": "the bar $30.9 million"
   },
   {
    "box": [
     130,
-    927,
+    1785,
     2790,
-    1047
+    1905
    ],
    "holds": [
     "$30 million"
    ],
-   "name": "the bar It spent on polls and “educational” ads since July, by its own word"
-  },
-  {
-   "box": [
-    130,
-    1236,
-    1470,
-    2022
-   ],
-   "name": "the print CUT_ad"
-  },
-  {
-   "box": [
-    1530,
-    1236,
-    2870,
-    2022
-   ],
-   "name": "the print CUT_irs"
+   "name": "the bar $30 million"
   }
  ],
  "size": 1

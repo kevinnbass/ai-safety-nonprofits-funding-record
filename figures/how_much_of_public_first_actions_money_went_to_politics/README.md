@@ -1,6 +1,6 @@
-# The political nonprofit that Anthropic funds gave $30.9 million to political committees in 2026. By its own word it spent $30 million since July on polls and "educational" ads. What it spent in all, nobody outside knows
+# The man who runs the political nonprofit that Anthropic funds called it "The super PAC". It gave $30.9 million to political committees in 2026, and by its own word it spent $30 million since July on polls and "educational" ads
 
-![Two bars on one scale, $30.9 million that Public First Action gave to political committees and $30 million that it says it spent on polls and educational ads, and under them side by side the last picture of its ad with Byron Donalds at a rally, Call Congressman Donalds, and a sentence of the IRS's example of 2004, Let Senator D know you agree](CARD.png)
+![Brad Carson's sentence, The super PAC, which is called Public First Action, is a (c)(4), with the words super PAC and (c)(4) marked in yellow. Under it are two columns. Who gave the money? A super PAC has to say, a (c)(4) nonprofit mostly doesn't have to. Money for elections may be all of it for a super PAC, and can't be the main thing for a (c)(4) nonprofit. Two bars: Public First Action gave political committees $30.9 million in 2026, and by its own word it spent $30 million from July to October on polls and educational ads](CARD.png)
 
 Public First Action is a 501(c)(4) nonprofit that wants rules for AI companies. Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. A nonprofit of this kind may take part in politics, but by the IRS politics may not be [its primary activity](../public_first_action_and_the_irs_rule_on_politics/). This page puts together every sum that we could find.
 
@@ -15,6 +15,27 @@ Public First Action is a 501(c)(4) nonprofit that wants rules for AI companies. 
 - **The IRS's papers, whole:** [Revenue Ruling 2004-6](data/irs_rr_2004_6.pdf) and [Letter 5228 of 2013](data/irs_letter_5228.pdf).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What speaks against it, and what this page does not show:** [LIMITS.md](LIMITS.md). **It does not show that a rule was broken.**
+
+## "The super PAC, which is called Public First Action"
+
+Brad Carson runs Public First Action. He also runs a second group, Americans for Responsible Innovation, which lobbies Congress on AI. On the podcast [Tangle](https://podcasts.apple.com/us/podcast/preview-special-edition-will-kaback-interviews-former/id1538788132?i=1000756523176), recorded on March 4, 2026 ("we're talking here on March 4th and just last night we had the first primary elections of the 2026 midterms") and out on March 21, the host asked:
+
+> And you also, in addition to the Americans for Responsible Innovation, you're also involved with the Public First Action PAC, is that right?
+
+> That's right. That's a network of super PACs that support candidates who believe in reasonable guardrails on AI.
+
+That second line is Carson's answer. Then the host asked how the work for the two groups differs. About the lobbying group Carson said "we focus really on educating members of Congress about artificial intelligence, advocating for or against various policies that are there". And about Public First Action:
+
+> The super PAC, which is called Public First Action, is a (c)(4). It has a couple of super PACs underneath it, one supporting Democratic candidates, one supporting Republican candidates.
+
+On paper it is a (c)(4) nonprofit, and he says that in the same sentence. Why the word matters:
+
+| | A super PAC | A (c)(4) nonprofit |
+|---|---|---|
+| **Who gave the money?** | It has to name everybody who gave more than $200 in a year, in [its public reports](https://www.law.cornell.edu/uscode/text/52/30104) | It mostly doesn't have to. Of the nonprofits under section 501(c), only the charities of the (c)(3) kind have to give the IRS [the names of large givers](https://www.law.cornell.edu/cfr/text/26/1.6033-2) |
+| **Money for elections** | May be all of it | May not be [its primary activity](../public_first_action_and_the_irs_rule_on_politics/) |
+
+You can see the difference in this group. Brad Carson told [Bloomberg](https://www.bloomberglinea.com/negocios/la-salida-a-bolsa-de-anthropic-podria-desatar-una-ola-millonaria-de-donaciones-para-regular-la-ia/) that $43 million came from 1,000 people, and [he didn't say who they are](../public_first_action_43_million_without_names/). In the reports of its three super PACs stand [16 people by name](../public_first_action_43_million_without_names/tables/people_in_the_super_pacs.tsv), with $4,408,100. They gave straight to a super PAC. Whether they are among the 1,000 isn't known.
 
 ## The eight committees
 
@@ -167,4 +188,4 @@ python3 -m pip install -r build/requirements.txt
 python3 -IB build/draw_card.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The card has two bars and two prints, their numbers and words are in [a table of their own](tables/the_prints_on_the_card.tsv). The bars are on one scale, $30.9 million are the whole width. The left print is one picture of [the group's film](https://www.youtube.com/watch?v=twHM9DlQaDg), whole, picture 705 of its 720, at second 29.4, and the words in it were read off the picture by Claude. The right one is from page 6 of [the IRS's ruling of 2004](data/irs_rr_2004_6.pdf): whole words of three lines, set on six. The yellow is ours. Address and hash are in the `.json` beside each cut.
+It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. His sentence is the first sentence of Q27 in [quotations.tsv](tables/quotations.tsv), whole and with every word. Two words of it are marked in yellow, and each has a column of its own under it. The first bar is the sum of [gifts.tsv](tables/gifts.tsv), the second one the sum in Q6. Both bars stand on one scale from zero. The program refuses if the title isn't his sentence word for word, or if the second sum isn't in Q6. The cuts in the folder `page` and [the_prints_on_the_card.tsv](tables/the_prints_on_the_card.tsv) belong to the picture that stood here until December 24, 2026.

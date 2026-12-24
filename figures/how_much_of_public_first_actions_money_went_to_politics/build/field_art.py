@@ -39,7 +39,7 @@
 "world": one sentence cut from a page, as wide as the card, two later sentences set in type, each whole and with who and when, and a passage of another page that names the same body.
 "newhouse": one square for every new member of two parties, filled by the day of the first gift, over a line cut from a filed report.
 "roll": every row of a table as a name under its state, with district and dollars, in columns, a small square in the color of the day of the first gift.
-"scale": bars on one scale, under them papers with our words over each.
+"called": a sentence that somebody said, large, two words of it marked, a column for each of the two with the same rows, and two sums as bars on one scale.
 "pipe": stations on one pipe with a number at each, over a cut from the page where it ends.
 Every count, date and word of a step comes from the tables."""
 from datetime import date
@@ -73,7 +73,7 @@ WIDTHS = {5: (455, 520, 520, 560, 685)}
 
 def spec(settings, tables, pictures):
     c, p = settings["card"], settings["picture"]
-    need(bool(pictures) == ("cut" in c or bool(p["kind"] == "newhouse" and p["print"]["cuts"]) or p["kind"] in ("switches", "halves", "pairs", "seats", "papers", "heard", "frames", "sixty", "promise", "answer", "access", "dozen", "form", "world", "scale")), "this card has no cut" if pictures else "the cut is missing")
+    need(p["kind"] == "called" or bool(pictures) == ("cut" in c or bool(p["kind"] == "newhouse" and p["print"]["cuts"]) or p["kind"] in ("switches", "halves", "pairs", "seats", "papers", "heard", "frames", "sixty", "promise", "answer", "access", "dozen", "form", "world")), "this card has no cut" if pictures else "the cut is missing")
     table = rows(tables[p["table"]])
     out = dict(kind=p["kind"], title=[curl(x) for x in c["title"]], under=curl(c.get("under", "")), foot=[curl(x) for x in c["foot"]])
     if p["kind"] == "fields":
@@ -759,22 +759,17 @@ def spec(settings, tables, pictures):
             by.setdefault(p["states"][r["state"]], []).append(dict(name=curl(r["name"]), district=str(int(r["district"])), dollars=f"${float(r['net_usd']):,.0f}", late=r["first_gift"] == p["day"])); need((r["state"], r["district"]) not in seen, "a district twice"); seen.add((r["state"], r["district"]))
         need(len(table) == p["many"] and p["key"][0]["words"].startswith(f"{sum(not q['late'] for x in by.values() for q in x)} ") and p["key"][1]["words"].startswith(f"{sum(q['late'] for x in by.values() for q in x)} "), "another number than the table")
         out.update(high=p["high"], title_size=p["title_size"], foot_size=c.get("foot_size", 72), said=[curl(x) for x in p["said"]], states=[dict(state=k, rows=sorted(v, key=lambda q: int(q["district"]))) for k, v in sorted(by.items())], breaks=p["breaks"], key=[dict(words=curl(q["words"]), color=q["color"]) for q in p["key"]])
-    elif p["kind"] == "scale":
-        out.update(high=p["high"], title_size=p["title_size"], papers=[], bars=[], bar_high=p.get("bar_high", 170), bar_words=p.get("bar_words", 66))
-        for b in p["bars"]:
-            row = next(r for r in table if r["id"] == b["row"])
-            low, high = (float(row[c].replace(",", "")) for c in (p["low"], p["highest"]))
-            need(0 < low <= high, "a bar without a length")
-            out["bars"].append(dict(words=curl(b["words"]), low=low, high=high, number=b["number"].format(low=low, high=high), color=b["color"], light=b.get("light")))
-        flat = lambda x: " ".join(x.replace("’", "'").split())
-        said = {r["id"]: flat(r[p["words"]]) for r in table}
-        def paper(q):
-            js = [json.loads(pictures[n + ".json"]) for n in q["cuts"]]
-            for n, j in zip(q["cuts"], js):
-                need(p["row_of"].get(n) in said and flat(" ".join(j["row_words"])) == said[p["row_of"][n]], "a print has other words than its row")
-            return dict(label=[curl(x) for x in q["label"]], cuts=[dict(cut=n, rows=j["rows"], marks=j["marks"], words=curl(" ".join(j["row_words"])), size=k) for n, j, k in zip(q["cuts"], js, q["sizes"])], middle=q.get("middle", False), label_size=q.get("label_size", 92), after=[curl(x) for x in q.get("after", [])])
-        for q in p["papers"]:
-            out["papers"].append(dict(pair=[paper(x) for x in q["pair"]], label=[], after=[]) if "pair" in q else paper(q))
+    elif p["kind"] == "called":
+        need(set(p["tables"]) == {"gifts", "quotations"} == set(tables), "the gifts and the words")
+        said_ = {r["id"]: r for r in rows(tables["quotations"])}
+        plain = lambda s: " ".join(s.replace("\u201c", '"').replace("\u201d", '"').replace("\u2019", "'").split())
+        need(plain(" ".join(c["title"])) == '"' + said_[p["said"]]["words"].split(". ")[0] + '."', "the title isn't the first sentence of what was said")
+        need(all(" ".join(c["title"]).count(q["marked"]) == 1 for q in p["columns"]), "a marked word stands once in the sentence")
+        filed = sum(Decimal(r["dollars"].replace("$", "").replace(",", "")) for r in rows(tables["gifts"])) / 1000000
+        need(plain(p["bars"][1]["held"]) in plain(said_[p["bars"][1]["said"]]["words"]), "the second sum isn't in the words")
+        word = Decimal(re.fullmatch(r"\$([\d.]+) million since July", p["bars"][1]["held"])[1])
+        sums = [filed.quantize(Decimal("0.1"), ROUND_HALF_UP), word]
+        out.update(high=p["high"], title_size=p["title_size"], over=curl(p["over"]), columns=[dict(marked=c["marked"], name=curl(c["name"]), answers=[[curl(x) for x in a] for a in c["answers"]]) for c in p["columns"]], questions=[curl(x) for x in p["questions"]], bars=[dict(words=curl(b["words"]), millions=str(m), number=f"${m.normalize():f} million") for b, m in zip(p["bars"], sums)])
     else:
         need(False, "unknown picture")
     if "cut" in c:
@@ -884,9 +879,8 @@ def alt(card):
         out += [f"{card['groups'][0]['name']}: {card['groups'][0]['big']}. " + " ".join(f"{q['head']}, {' '.join(q['under'])}." for q in card["parts"]) + f" {card['groups'][1]['name']}: {card['groups'][1]['big']}, {card['empty']}."] + ([f"{card['label']}. {card['beneath']}: " + "; ".join(q["says"] for q in card["cuts"]) + "."] if card["cuts"] else [])
     elif card["kind"] == "roll":
         out += [" ".join(card["said"])] + [f"{s['state']}: " + "; ".join(f"district {q['district']}, {q['name']}, {q['dollars']}" for q in s["rows"]) + "." for s in card["states"]] + [f"{card['key'][0]['words']} (light squares), {card['key'][1]['words']} (dark squares)."]
-    elif card["kind"] == "scale":
-        out += [f"{b['words']}: {b['number']}." for b in card["bars"]]
-        out += [" ".join([*q["label"], *(f"\u201c{x['words']}\u201d" for x in q["cuts"]), *q["after"]]) for z in card["papers"] for q in z.get("pair", [z])]
+    elif card["kind"] == "called":
+        out = [card["over"]] + out + [f"{c['name']}. " + " ".join(f"{q} {' '.join(a)}" for q, a in zip(card["questions"], c["answers"])) for c in card["columns"]] + [f"{b['words']}: {b['number']}." for b in card["bars"]]
     elif card["kind"] == "ledger":
         out += [f"{a}: {b}." for a, b in card["rows"]] + [card["cut"]["caption"] + ": “" + card["cut"]["reads"] + "”"]
     elif card["kind"] == "papers":
@@ -1010,7 +1004,7 @@ def draw(card, fonts, pictures):
         t.paint(pen, lines, left, top, color)
         return top + t.height
 
-    y, size = 125, card.get("title_size", 140)
+    y, size = 125 if card["kind"] != "called" else 268, card.get("title_size", 140)
     while size > 130 and any(sans(size, "bold").getlength(x) > SPAN - 4 for x in card["title"]):      # a title a few letters too long gets a slightly smaller letter
         size -= 1
     if card["kind"] == "papers" and card.get("number"):
@@ -2520,80 +2514,50 @@ def draw(card, fonts, pictures):
             ends.append(z)
         if max(ends) > low + 20:
             raise _DoesNotFit(f"the names have no room, {ends} of {low}")
-    elif card["kind"] == "scale":
-        y = top + 70
-
-        def sheet(q, left, wide, y, deep=0):
-            """One paper with its cuts at LEFT, WIDE dots wide; without a DEEP it only says how deep it has to be."""
-            pieces = []
-            for n in q["cuts"]:
-                whole = Image.open(BytesIO(pictures[n["cut"] + ".png"])).convert("RGB")
-                for m in n["marks"]:
-                    whole.paste(ImageChops.multiply(whole.crop(tuple(m)), Image.new("RGB", (m[2] - m[0], m[3] - m[1]), (255, 226, 122))), (m[0], m[1]))
-                got = [whole.crop(tuple(r)) for r in n["rows"]]
-                pieces.append([x.resize((round(x.width * n["size"]), round(x.height * n["size"])), Image.Resampling.LANCZOS) for x in got])
-            need = sum(x.height + 12 for g in pieces for x in g) - 12 * len(pieces) + 30 * (len(pieces) - 1) + 88
-            if not deep:
-                return need
-            box = [left, y, left + wide, y + deep]
-            pen.rectangle((box[0], box[1], box[2] - 1, box[3] - 1), fill=STYLE["line"])
-            pen.rectangle((box[0] + 4, box[1] + 4, box[2] - 5, box[3] - 5), fill="white")
-            at = y + 44 + (deep - need) // 2
-            for g in pieces:
-                for x in g:
-                    if 50 + x.width > wide - 40:
-                        raise _DoesNotFit(f"a print is wider than its sheet, {50 + x.width} of {wide - 40}")
-                    image.paste(x, (left + (wide - x.width) // 2 if q.get("middle") else left + 50, at))
-                    at += x.height + 12
-                at += 18
-            marks.append(dict(name="the print " + q["cuts"][0]["cut"], box=box))
-            return need
-        whole, deep = max(b["high"] for b in card["bars"]), card["bar_high"]
-        for b in card["bars"]:
-            y = put(b["words"], sans(card["bar_words"], "bold"), MARGIN, y) + 20
-            solid, end = (round(SPAN * v / whole) for v in (b["low"], b["high"]))
-            if b["light"]:
-                pen.rectangle((MARGIN, y, MARGIN + end - 1, y + deep - 1), fill=b["light"])
-            pen.rectangle((MARGIN, y, MARGIN + solid - 1, y + deep - 1), fill=b["color"])
-            face = serif(round(deep * .73))
-            inside = face.getlength(b["number"]) + 90 < solid
-            left = MARGIN + 44 if inside else MARGIN + end + 40
-            pen.text((left, y + round(deep * .7412)), b["number"], font=face, fill="white" if inside else STYLE["ink"], anchor="ls")
-            lines.append(dict(text=b["number"], box=[left, y + round(deep * .2236), left + round(face.getlength(b["number"])), y + round(deep * .8824)]))
-            marks.append(dict(name="the bar " + b["words"], box=[MARGIN, y, MARGIN + end, y + deep], holds=[b["number"]] * inside))
-            y += deep + 44
-        y += 50
-        for q in card["papers"]:
-            if "pair" in q:
-                wide = (SPAN - 60) // 2
-                spots = [(k, MARGIN + i * (wide + 60)) for i, k in enumerate(q["pair"])]
-                below = y
-                for k, left in spots:
-                    at = y
-                    for s in k["label"]:
-                        at = put(s, sans(k["label_size"], "bold"), left, at) + 18
-                    below = max(below, at + 12)
-                tall = max(sheet(k, left, wide, below) for k, left in spots)
-                y = below + tall + 30
-                for k, left in spots:
-                    sheet(k, left, wide, below, tall)
-                    at = below + tall + 30
-                    for s in k["after"]:
-                        at = put(s, sans(60), left, at) + 14
-                    y = max(y, at)
-                y += 74
-                continue
-            for s in q["label"]:
-                y = put(s, sans(q.get("label_size", 92), "bold"), MARGIN, y) + 22
-            y += 14
-            tall = sheet(q, MARGIN, SPAN, y)
-            sheet(q, MARGIN, SPAN, y, tall)
-            y += tall + 30 * bool(q["after"])
-            for s in q["after"]:
-                y = put(s, sans(66), MARGIN, y) + 14
-            y += 88 - 14 * bool(q["after"])
-        if y - 88 > low + 20:
-            raise _DoesNotFit(f"the papers have no room, {y - 88} of {low}")
+    elif card["kind"] == "called":
+        def say(words, face, left, base, color="ink", right=MARGIN + SPAN):
+            """One line with its letters standing on BASE."""
+            box = pen.textbbox((left, base), words, font=face, anchor="ls")
+            if box[2] > right + 2:
+                raise _DoesNotFit(f"a line is too long, {box[2]} of {right}: " + words)
+            pen.text((left, base), words, font=face, fill=STYLE.get(color, color), anchor="ls")
+            lines.append(dict(text=words, box=list(box)))
+        yellow = (255, 226, 122)
+        say(card["over"], sans(76), MARGIN, 200, "body")
+        for c in card["columns"]:                                                              # the two words of the sentence, marked like a line in a paper
+            [k] = [k for k, x in enumerate(card["title"]) if c["marked"] in x]
+            before = card["title"][k][:card["title"][k].index(c["marked"])]
+            box = next(q["box"] for q in lines if q["text"] == card["title"][k])
+            bearing = sans(size, "bold").getbbox(card["title"][k], anchor="ls")[0]
+            a = MARGIN + round(sans(size, "bold").getlength(before) - bearing)
+            b = MARGIN + round(sans(size, "bold").getlength(before + c["marked"]) - bearing)
+            place = (a - 8, round(box[1]) - 16, b + 6, round(box[3]) + 8)
+            image.paste(ImageChops.darker(image.crop(place), Image.new("RGB", (place[2] - place[0], place[3] - place[1]), yellow)), place[:2])
+        left, wide = (MARGIN + 800, MARGIN + 1790), 950
+        y = top + 50
+        for x, c in zip(left, card["columns"]):
+            pen.rectangle((x, y, x + wide - 1, y + 139), fill=yellow)
+            say(c["name"], sans(84, "bold"), x + 34, y + 100, right=x + wide - 14)
+            marks.append(dict(name="the head " + c["name"], box=[x, y, x + wide, y + 140], holds=[c["name"]]))
+        y += 140
+        for k, q in enumerate(card["questions"]):
+            pen.rectangle((MARGIN, y + 268, MARGIN + SPAN - 1, y + 271), fill="#cfc9ba")
+            say(q, sans(72, "bold"), MARGIN, y + 116, right=left[0] - 20)
+            for x, c in zip(left, card["columns"]):
+                for j, words in enumerate(c["answers"][k]):
+                    say(words, sans(88, "medium"), x + 34, y + 116 + 98 * j, right=x + wide - 14)
+            y += 272
+        y += 66
+        full = max(Decimal(b["millions"]) for b in card["bars"])
+        for b, color in zip(card["bars"], ("#31736b", "#3b4a5e")):
+            say(b["words"], sans(62, "medium"), MARGIN, y + 50)
+            w = round(SPAN * Decimal(b["millions"]) / full)
+            pen.rectangle((MARGIN, y + 80, MARGIN + w - 1, y + 199), fill=color)
+            say(b["number"], serif(100), MARGIN + 44, y + 177, "#ffffff")
+            marks.append(dict(name="the bar " + b["number"], box=[MARGIN, y + 80, MARGIN + w, y + 200], holds=[b["number"]]))
+            y += 248
+        if y - 48 > low + 40:
+            raise _DoesNotFit(f"the bars have no room, {y - 48} of {low}")
     elif card["kind"] == "ledger":
         half = MARGIN + 1520
         px = 250
