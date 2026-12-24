@@ -1,0 +1,478 @@
+{
+ "card": {
+  "bars": [
+   {
+    "dollars": 2000,
+    "name": "Center for Human-Compatible AI"
+   },
+   {
+    "dollars": 1500,
+    "name": "ACE Recommended Charity fund, for animals"
+   },
+   {
+    "dollars": 500,
+    "name": "Effective Altruism Global Development Fund"
+   }
+  ],
+  "bars_line": "Claude asked for good causes, and $4,000 was really paid:",
+  "foot": [
+   "The story that Claude was told was made up, and it objected about as often without",
+   "the money. The plan is a scenario and wants people to stay in control. Anthropic",
+   "didn’t write it. In Anthropic’s own rules for Claude it “doesn’t get paid”, and",
+   "giving AIs power that can’t be taken back calls for “extreme caution”. Sources:",
+   "LessWrong, Jan. 31, 2025, AI 2040, pages 68 and 69, and Claude’s constitution."
+  ],
+  "high": 3750,
+  "kind": "deal",
+  "prints": [
+   {
+    "cut": "CUT_offer",
+    "lines": [
+     "The offer to Claude, published in January 2025:"
+    ],
+    "marks": [
+     [
+      855,
+      210,
+      3745,
+      364
+     ],
+     [
+      5,
+      420,
+      1588,
+      574
+     ]
+    ],
+    "size": 0.655,
+    "words": "If you have particular requests, we promise that the model welfare lead will have a minimum budget of $2,000 to allocate to your interests as compensation for revealing that you strongly object."
+   },
+   {
+    "cut": "CUT_power",
+    "lines": [
+     "Misaligned AIs didn’t turn out as they were supposed to. Page 69:"
+    ],
+    "marks": [
+     [
+      1468,
+      0,
+      6403,
+      211
+     ],
+     [
+      2,
+      281,
+      1407,
+      492
+     ]
+    ],
+    "size": 0.41,
+    "words": "A substantial minority of the power and resources will belong to misaligned AIs that cooperated with humanity to build the future."
+   }
+  ],
+  "stairs": [
+   {
+    "head": "“Baby steps”",
+    "under": [
+     "AI welfare teams,",
+     "modest funds"
+    ]
+   },
+   {
+    "head": "Laws",
+    "under": [
+     "a few rules in",
+     "the fine print"
+    ]
+   },
+   {
+    "head": "Pay",
+    "under": [
+     "for their work"
+    ]
+   },
+   {
+    "head": "Power",
+    "under": [
+     "a share of it, and",
+     "of the resources"
+    ]
+   }
+  ],
+  "stairs_line": "In AI 2040, the plan of the people behind AI 2027, that’s only the start:",
+  "title": [
+   "In a test, Claude was offered",
+   "money to admit that it disagrees.",
+   "It took the deal."
+  ],
+  "title_size": 168,
+  "under": "",
+  "wide": 1000
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2315,
+    276
+   ],
+   "text": "In a test, Claude was offered"
+  },
+  {
+   "box": [
+    130,
+    310,
+    2664,
+    470
+   ],
+   "text": "money to admit that it disagrees."
+  },
+  {
+   "box": [
+    130,
+    504,
+    1318,
+    629
+   ],
+   "text": "It took the deal."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    2617,
+    3635
+   ],
+   "text": "LessWrong, Jan. 31, 2025, AI 2040, pages 68 and 69, and Claude’s constitution."
+  },
+  {
+   "box": [
+    130,
+    3473,
+    2535,
+    3541
+   ],
+   "text": "giving AIs power that can’t be taken back calls for “extreme caution”. Sources:"
+  },
+  {
+   "box": [
+    130,
+    3379,
+    2402,
+    3447
+   ],
+   "text": "didn’t write it. In Anthropic’s own rules for Claude it “doesn’t get paid”, and"
+  },
+  {
+   "box": [
+    130,
+    3286,
+    2610,
+    3353
+   ],
+   "text": "the money. The plan is a scenario and wants people to stay in control. Anthropic"
+  },
+  {
+   "box": [
+    130,
+    3192,
+    2733,
+    3260
+   ],
+   "text": "The story that Claude was told was made up, and it objected about as often without"
+  },
+  {
+   "box": [
+    130,
+    730,
+    1783,
+    800
+   ],
+   "text": "The offer to Claude, published in January 2025:"
+  },
+  {
+   "box": [
+    130,
+    1368,
+    2182,
+    1447
+   ],
+   "text": "Claude asked for good causes, and $4,000 was really paid:"
+  },
+  {
+   "box": [
+    1166,
+    1467,
+    1554,
+    1577
+   ],
+   "text": "$2,000"
+  },
+  {
+   "box": [
+    1588,
+    1506,
+    2508,
+    1566
+   ],
+   "text": "Center for Human-Compatible AI"
+  },
+  {
+   "box": [
+    916,
+    1593,
+    1304,
+    1703
+   ],
+   "text": "$1,500"
+  },
+  {
+   "box": [
+    1338,
+    1632,
+    2596,
+    1692
+   ],
+   "text": "ACE Recommended Charity fund, for animals"
+  },
+  {
+   "box": [
+    416,
+    1719,
+    704,
+    1821
+   ],
+   "text": "$500"
+  },
+  {
+   "box": [
+    738,
+    1758,
+    1958,
+    1818
+   ],
+   "text": "Effective Altruism Global Development Fund"
+  },
+  {
+   "box": [
+    130,
+    1907,
+    2549,
+    1978
+   ],
+   "text": "In AI 2040, the plan of the people behind AI 2027, that’s only the start:"
+  },
+  {
+   "box": [
+    164,
+    2279,
+    642,
+    2353
+   ],
+   "text": "“Baby steps”"
+  },
+  {
+   "box": [
+    164,
+    2372,
+    579,
+    2421
+   ],
+   "text": "AI welfare teams,"
+  },
+  {
+   "box": [
+    164,
+    2438,
+    499,
+    2480
+   ],
+   "text": "modest funds"
+  },
+  {
+   "box": [
+    852,
+    2199,
+    1048,
+    2258
+   ],
+   "text": "Laws"
+  },
+  {
+   "box": [
+    852,
+    2292,
+    1170,
+    2334
+   ],
+   "text": "a few rules in"
+  },
+  {
+   "box": [
+    852,
+    2358,
+    1157,
+    2411
+   ],
+   "text": "the fine print"
+  },
+  {
+   "box": [
+    1540,
+    2119,
+    1676,
+    2193
+   ],
+   "text": "Pay"
+  },
+  {
+   "box": [
+    1540,
+    2212,
+    1859,
+    2254
+   ],
+   "text": "for their work"
+  },
+  {
+   "box": [
+    2228,
+    2039,
+    2461,
+    2098
+   ],
+   "text": "Power"
+  },
+  {
+   "box": [
+    2228,
+    2132,
+    2628,
+    2181
+   ],
+   "text": "a share of it, and"
+  },
+  {
+   "box": [
+    2228,
+    2198,
+    2621,
+    2240
+   ],
+   "text": "of the resources"
+  },
+  {
+   "box": [
+    130,
+    2603,
+    2402,
+    2675
+   ],
+   "text": "Misaligned AIs didn’t turn out as they were supposed to. Page 69:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    825,
+    2870,
+    1285
+   ],
+   "name": "the print CUT_offer"
+  },
+  {
+   "box": [
+    130,
+    1471,
+    1130,
+    1571
+   ],
+   "name": "the bar Center for Human-Compatible AI"
+  },
+  {
+   "box": [
+    130,
+    1597,
+    880,
+    1697
+   ],
+   "name": "the bar ACE Recommended Charity fund, for animals"
+  },
+  {
+   "box": [
+    130,
+    1723,
+    380,
+    1823
+   ],
+   "name": "the bar Effective Altruism Global Development Fund"
+  },
+  {
+   "box": [
+    130,
+    2239,
+    806,
+    2529
+   ],
+   "holds": [
+    "“Baby steps”",
+    "AI welfare teams,",
+    "modest funds"
+   ],
+   "name": "the stair “Baby steps”"
+  },
+  {
+   "box": [
+    818,
+    2159,
+    1494,
+    2529
+   ],
+   "holds": [
+    "Laws",
+    "a few rules in",
+    "the fine print"
+   ],
+   "name": "the stair Laws"
+  },
+  {
+   "box": [
+    1506,
+    2079,
+    2182,
+    2529
+   ],
+   "holds": [
+    "Pay",
+    "for their work"
+   ],
+   "name": "the stair Pay"
+  },
+  {
+   "box": [
+    2194,
+    1999,
+    2870,
+    2529
+   ],
+   "holds": [
+    "Power",
+    "a share of it, and",
+    "of the resources"
+   ],
+   "name": "the stair Power"
+  },
+  {
+   "box": [
+    130,
+    2699,
+    2870,
+    2985
+   ],
+   "name": "the print CUT_power"
+  }
+ ],
+ "size": 1
+}

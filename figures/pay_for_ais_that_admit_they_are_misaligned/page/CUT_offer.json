@@ -1,0 +1,76 @@
+{
+ "sha256": "aa22decaf1e83238626cfe78e4723fc8ed4bd154b404ea5170ae72b4c8904859",
+ "box": null,
+ "document": "Ryan Greenblatt and Kyle Fish on LessWrong, January 31, 2025, the offer to Claude",
+ "words": "If you have particular requests, we promise that the model welfare lead will have a minimum budget of $2,000 to allocate to your interests as compensation for revealing that you strongly object.",
+ "marked_words": "a minimum budget of $2,000 to allocate to your interests as compensation",
+ "marks": [
+  [
+   855,
+   210,
+   3745,
+   364
+  ],
+  [
+   5,
+   420,
+   1588,
+   574
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4036,
+   154
+  ],
+  [
+   0,
+   210,
+   3762,
+   364
+  ],
+  [
+   0,
+   420,
+   3903,
+   574
+  ]
+ ],
+ "row_words": [
+  "If you have particular requests, we promise that the model welfare",
+  "lead will have a minimum budget of $2,000 to allocate to your",
+  "interests as compensation for revealing that you strongly object."
+ ],
+ "places": [
+  [
+   66,
+   478,
+   4102,
+   632
+  ],
+  [
+   66,
+   686,
+   3828,
+   840
+  ],
+  [
+   66,
+   894,
+   3969,
+   1048
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.lesswrong.com/posts/7C4KJot4aN8ieEDoz/will-alignment-faking-claude-accept-a-deal-to-reveal-its",
+ "page_sha256": "b925c433bebc2458c9769bb48a3036d36c08ddbd0535e7ae3fd2369ebe4a8bd3",
+ "how": "one whole sentence, whole lines as the page shows them in a narrow window, nothing set anew",
+ "seen": "2026-12-24T12:21:10Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

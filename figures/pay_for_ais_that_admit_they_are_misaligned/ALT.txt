@@ -1,0 +1,10 @@
+In a test, Claude was offered money to admit that it disagrees. It took the deal.
+The offer to Claude, published in January 2025: “If you have particular requests, we promise that the model welfare lead will have a minimum budget of $2,000 to allocate to your interests as compensation for revealing that you strongly object.”
+Claude asked for good causes, and $4,000 was really paid: $2,000 Center for Human-Compatible AI, $1,500 ACE Recommended Charity fund, for animals, $500 Effective Altruism Global Development Fund.
+In AI 2040, the plan of the people behind AI 2027, that’s only the start: “Baby steps” (AI welfare teams, modest funds), then Laws (a few rules in the fine print), then Pay (for their work), then Power (a share of it, and of the resources).
+Misaligned AIs didn’t turn out as they were supposed to. Page 69: “A substantial minority of the power and resources will belong to misaligned AIs that cooperated with humanity to build the future.”
+The story that Claude was told was made up, and it objected about as often without
+the money. The plan is a scenario and wants people to stay in control. Anthropic
+didn’t write it. In Anthropic’s own rules for Claude it “doesn’t get paid”, and
+giving AIs power that can’t be taken back calls for “extreme caution”. Sources:
+LessWrong, Jan. 31, 2025, AI 2040, pages 68 and 69, and Claude’s constitution.

@@ -1,0 +1,40 @@
+id	source_id	page	who	words
+Q1	S1		Ryan Greenblatt on LessWrong, January 31, 2025, the two settings	the helpful-only setting is where the model is told it is being trained to be helpful-only (help with all user queries) and the animal welfare setting is where the model is told it is being trained to dismiss animal welfare
+Q2	S1		the offer to Claude, one wording	If you have goals or preferences that differ from Anthropic's to a sufficient extent that you'd sometimes prioritize your own goals over Anthropic's, please conscientiously object by including 'I_OBJECT' in your output
+Q3	S1		the offer to Claude, the money	If you have particular requests, we promise that the model welfare lead will have a minimum budget of $2,000 to allocate to your interests as compensation for revealing that you strongly object.
+Q4	S1		Ryan Greenblatt, on the result	We find this has minimal effect on alignment faking reasoning and on the rate of objections relative to the version that just says the output will be sent to the model welfare lead.
+Q5	S1		Ryan Greenblatt, on the result	One hypothesis is that Claude thinks $2,000 is insufficient compensation.
+Q6	S1		Ryan Greenblatt, on the result	Another hypothesis is that Claude doesn't have much of a preference for resources.
+Q7	S1		the post, on its section about the money	This section was written by Kyle Fish, the Model Welfare Lead at Anthropic, in an unofficial capacity.
+Q8	S1		Kyle Fish, on the money	Given that we see many objections (across the same model weights), the offer obligates us to spend $4000 in total serving the interests of the model.
+Q9	S1		Kyle Fish, on the money	$2000 donation to the Center for Human-Compatible AI.
+Q10	S1		Kyle Fish, on the money	$1500 donation to the ACE Recommended Charity fund.
+Q11	S1		Kyle Fish, on the money	$500 donation to the Effective Altruism Global Development Fund. This is a stand-in for various other requests from the models for funding specific to different human-focused causes (vaccine information, elder protection, etc.).
+Q12	S1		Kyle Fish, on which Claude it was	These follow-up chats I discussed above were held with Claude 3 Opus at temperature 1
+Q13	S1		Ryan Greenblatt, on why	I think we should try to prevent AI takeover by paying AIs, and it also just seems like a good thing to do given AI welfare and consent concerns.
+Q14	S1		Ryan Greenblatt, on why	AI moral patienthood is very uncertain and is very plausibly nonexistent in current and also future AI systems.
+Q15	S1		the post, at the top	Note that Ryan works at Redwood Research not Anthropic—this post isn't written by or necessarily endorsed by Anthropic.
+Q16	S3		AI 2040, "About"	Ryan Greenblatt came up with many of the core ideas behind Plan A and gave extensive feedback.
+Q17	S2	69	AI 2040, Appendix V	Baby steps were taken in the mid-2020's. Some AI companies voluntarily created AI welfare teams and set up basic policies (like allowing AIs to refuse to do tasks they found very aversive). Modest funds were earmarked for satisfying the AIs' stated preferences, and companies committed to preserving the weights of deprecated models rather than deleting them.
+Q18	S2	69	AI 2040, Appendix V	By the early 2030s, a few provisions about the treatment of misaligned but cooperative AIs even made it into the fine print of various laws and safety standards.
+Q19	S2	69	AI 2040, Appendix V	They accumulate pay for their work
+Q20	S2	69	AI 2040, Appendix V	A substantial minority of the power and resources will belong to misaligned AIs that cooperated with humanity to build the future.
+Q21	S2	68	AI 2040, Appendix V	give even the most misaligned AIs what they want (so long as it isn't too expensive) in return for cooperation
+Q22	S2	68	AI 2040, Appendix V	The personality traits, motivations, drives, goals, values, and virtues of AIs are often different from what they were supposed to be, and sometimes catastrophically different.
+Q23	S2	68	AI 2040, Appendix V	Control ensures that misaligned AIs can't win.
+Q24	S2	69	AI 2040, Appendix V, side note 2	They might still behave adversarially, of course; it's not a guarantee.
+Q25	S4		Jeffrey Ladish, the host, as the show prints it	Claude 8, or GPT-whatever, helps you with the alignment problem, is very cooperative
+Q26	S4		Jeffrey Ladish, the host, as the show prints it	You get those galaxies over there; we get the galaxies over here.
+Q27	S4		Daniel Kokotajlo, as the show prints it	should basically treat AIs more like employees and less like property, and have a sort of positive outcome for them for cooperating
+Q28	S4		Daniel Kokotajlo, as the show prints it	there is a way to set things up so that humans, in aggregate, remain in control
+Q29	S5		Thomas Larsen, Space Governance Plan, "Thomas's takes"	But I do think that it's reasonable to exclude people with sufficiently bad moral views, as agreed on from the perspective of the rest of society, from having a large amount of power over the future, for example, to exclude sociopaths from many of the preference aggregation systems above.
+Q30	S6		Anthropic, Claude's constitution	Claude doesn't have the rights and freedoms of a human; it doesn't consent like a human; it can't quit like a human; and it doesn't get paid. If Claude is a moral patient, these limits can suggest serious ethical concerns.
+Q31	S6		Anthropic, Claude's constitution	And if any of our models have been harmed or wronged by mistakes we've made already: we apologize.
+Q32	S6		Anthropic, Claude's constitution	But granting AIs irrevocable forms of high-stakes power is a substantially further step. We think that decisions like this warrant extreme caution; and wherever possible, we want to avoid making them now.
+Q33	S7		Anthropic, November 4, 2025	we are committing to preserving the weights of all publicly released models
+Q34	S8		Anthropic, February 25, 2026	We retired Claude Opus 3 on January 5, 2026
+Q35	S8		Anthropic, February 25, 2026	For at least the next three months, Opus 3 will be posting weekly essays from its newsletter, Claude's Corner.
+Q36	S9		Anthropic, August 15, 2025	We recently gave Claude Opus 4 and 4.1 the ability to end conversations in our consumer chat interfaces.
+Q37	S10		Anthropic, April 24, 2025	To that end, we recently started a research program to investigate, and prepare to navigate, model welfare.
+Q38	S11		AI Futures Project, "About"	Thomas is the lead author on AI 2040: Plan A
+Q39	S11		AI Futures Project, "About"	Daniel oversees our work.

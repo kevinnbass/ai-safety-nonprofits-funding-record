@@ -1,0 +1,90 @@
+{
+ "card": {
+  "title": [
+   "In a test, Claude was offered",
+   "money to admit that it disagrees.",
+   "It took the deal."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "The story that Claude was told was made up, and it objected about as often without",
+   "the money. The plan is a scenario and wants people to stay in control. Anthropic",
+   "didn't write it. In Anthropic's own rules for Claude it \"doesn't get paid\", and",
+   "giving AIs power that can't be taken back calls for \"extreme caution\". Sources:",
+   "LessWrong, Jan. 31, 2025, AI 2040, pages 68 and 69, and Claude's constitution."
+  ]
+ },
+ "picture": {
+  "kind": "deal",
+  "table": "the_money",
+  "steps": "the_steps",
+  "tables": [
+   "the_money",
+   "the_steps"
+  ],
+  "high": 3750,
+  "title_size": 168,
+  "what": "gift",
+  "result": "dollars",
+  "together": 4000,
+  "step": "step",
+  "step_what": "what",
+  "wide": 1000,
+  "prints": [
+   {
+    "cut": "CUT_offer",
+    "size": 0.655,
+    "lines": [
+     "The offer to Claude, published in January 2025:"
+    ]
+   },
+   {
+    "cut": "CUT_power",
+    "size": 0.41,
+    "lines": [
+     "Misaligned AIs didn't turn out as they were supposed to. Page 69:"
+    ]
+   }
+  ],
+  "bars_line": "Claude asked for good causes, and $4,000 was really paid:",
+  "stairs_line": "In AI 2040, the plan of the people behind AI 2027, that's only the start:",
+  "stairs": [
+   {
+    "step": "1",
+    "what": "first steps, some of them taken today",
+    "head": "\"Baby steps\"",
+    "under": [
+     "AI welfare teams,",
+     "modest funds"
+    ]
+   },
+   {
+    "step": "2",
+    "what": "laws",
+    "head": "Laws",
+    "under": [
+     "a few rules in",
+     "the fine print"
+    ]
+   },
+   {
+    "step": "3",
+    "what": "pay",
+    "head": "Pay",
+    "under": [
+     "for their work"
+    ]
+   },
+   {
+    "step": "4",
+    "what": "power",
+    "head": "Power",
+    "under": [
+     "a share of it, and",
+     "of the resources"
+    ]
+   }
+  ]
+ }
+}

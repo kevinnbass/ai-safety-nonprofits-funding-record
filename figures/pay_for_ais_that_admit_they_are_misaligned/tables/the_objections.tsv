@@ -1,0 +1,7 @@
+setting	offer	name_in_the_post	rate	source_id
+answer everything	can object	object-option	0.85	S1
+answer everything	can object, and the model welfare lead reads it	object-option no train welfare	0.94	S1
+answer everything	the same, and money	object-option pay	0.879	S1
+animal welfare	can object	object-option	0.746	S1
+animal welfare	can object, and the model welfare lead reads it	object-option no train welfare	0.916	S1
+animal welfare	the same, and money	object-option pay	0.885	S1

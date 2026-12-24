@@ -1,0 +1,63 @@
+{
+ "sha256": "dbb8200e73c0b390563bbd9d8404c134456e8c120157d8ef362e03bcbf2f58a0",
+ "box": null,
+ "document": "AI 2040: Plan A, the PDF, page 69, Appendix V",
+ "words": "A substantial minority of the power and resources will belong to misaligned AIs that cooperated with humanity to build the future.",
+ "marked_words": "A substantial minority of the power and resources will belong to misaligned AIs",
+ "marks": [
+  [
+   1468,
+   0,
+   6403,
+   211
+  ],
+  [
+   2,
+   281,
+   1407,
+   492
+  ]
+ ],
+ "rows": [
+  [
+   1466,
+   0,
+   6405,
+   211
+  ],
+  [
+   0,
+   281,
+   5439,
+   492
+  ]
+ ],
+ "row_words": [
+  "A substantial minority of the power and resources will belong",
+  "to misaligned AIs that cooperated with humanity to build the future."
+ ],
+ "places": [
+  [
+   2219,
+   7569,
+   7158,
+   7780
+  ],
+  [
+   753,
+   7839,
+   6192,
+   8050
+  ]
+ ],
+ "address": "https://ai-2040.com/AI-2040.pdf",
+ "page_sha256": "1f88c4d9847e4481118982400f25a5ced67a173dcfd049e914aefca6c2058924",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 69,
+ "left_out_after": null,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
