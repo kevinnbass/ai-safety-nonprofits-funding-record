@@ -1,0 +1,78 @@
+{
+ "sha256": "d0bda9f13141a32edd134b8fa894559ca15891273057bfcab0f0283b8a5c9e89",
+ "box": null,
+ "document": "Cash Attack 2010, panel 2, Washington, December 13, 2010, transcript by Federal News Service, page 21 of the file",
+ "words": "And I’m wondering what changed that precipitated formation of a (c)(4) doing many of the same types of things without disclosure?",
+ "marked_words": "wondering what changed that precipitated formation of a (c)(4)",
+ "marks": [
+  [
+   10,
+   274,
+   5497,
+   488
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   787,
+   214
+  ],
+  [
+   0,
+   274,
+   5507,
+   488
+  ],
+  [
+   0,
+   548,
+   2866,
+   762
+  ],
+  [
+   0,
+   822,
+   2315,
+   1036
+  ]
+ ],
+ "row_words": [
+  "And I’m",
+  "wondering what changed that precipitated formation of a (c)(4)",
+  "doing many of the same types of",
+  "things without disclosure?"
+ ],
+ "places": [
+  [
+   8310,
+   11021,
+   9097,
+   11235
+  ],
+  [
+   1272,
+   11270,
+   6779,
+   11484
+  ],
+  [
+   6784,
+   11270,
+   9650,
+   11484
+  ],
+  [
+   1272,
+   11518,
+   3587,
+   11732
+  ]
+ ],
+ "left_out_after": null,
+ "page": 21,
+ "page_sha256": "c4258a56044445c0ba7760a707f011219f66671e31591f75ce2a6fb396f910f0",
+ "address": "https://cdn.factcheck.org/UploadedFiles/2011/01/rep_panel.pdf",
+ "how": "pieces of the printed lines under each other, no word left out between the first and the last; the file names Times New Roman without carrying it, shown here with Liberation Serif, a free type of the same widths"
+}

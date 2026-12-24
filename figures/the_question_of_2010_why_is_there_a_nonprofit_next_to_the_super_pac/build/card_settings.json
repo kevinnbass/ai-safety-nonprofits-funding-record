@@ -1,0 +1,57 @@
+{
+ "card": {
+  "title": [
+   "Why does a super PAC need a nonprofit?",
+   "In 2010 a group said it in one sentence."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "That was another group and another time. It's legal, and there can be other reasons.",
+   "\"The 527\" is American Crossroads, the super PAC, and the (c)(4) is its nonprofit,",
+   "Crossroads GPS. Asked if that was the only reason, he said no and named the group's",
+   "other work. Anthropic announced $20 million for Public First Action on Feb. 12,",
+   "2026, and another $20 million on July 21. Sources: a panel in Washington on December",
+   "13, 2010, transcript by Federal News Service at FactCheck.org, and ABC News."
+  ]
+ },
+ "picture": {
+  "kind": "askedtwice",
+  "table": "the_talks",
+  "tables": [
+   "the_talks"
+  ],
+  "talks": 13,
+  "with_them": 6,
+  "high": 3640,
+  "title_size": 126,
+  "heads": [
+   "2010, American Crossroads, a super PAC with a nonprofit beside it",
+   "2026, three super PACs with Public First Action on top of them"
+  ],
+  "prints": [
+   {
+    "cut": "CUT_question",
+    "size": 0.48,
+    "label": "A reporter asks:"
+   },
+   {
+    "cut": "CUT_answer",
+    "size": 0.48,
+    "label": "Carl Forti, its political director, answers:"
+   }
+  ],
+  "below": {
+   "cut": "CUT_abc",
+   "size": 0.55,
+   "label": "Its spokesperson, April 2:"
+  },
+  "empty": {
+   "label": "And why is there a nonprofit?",
+   "words": [
+    "In thirteen talks of the two founders",
+    "we found no host who asks."
+   ]
+  }
+ }
+}

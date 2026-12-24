@@ -1,0 +1,300 @@
+{
+ "card": {
+  "below": {
+   "cut": "CUT_abc",
+   "label": "Its spokesperson, April 2:",
+   "marks": [
+    [
+     1246,
+     0,
+     2291,
+     151
+    ],
+    [
+     5,
+     177,
+     728,
+     328
+    ]
+   ],
+   "size": 0.55,
+   "words": "“Public First Action doesn’t disclose its donors,” Rivera-Rodriguez told ABC News."
+  },
+  "empty": {
+   "label": "And why is there a nonprofit?",
+   "words": [
+    "In thirteen talks of the two founders",
+    "we found no host who asks."
+   ]
+  },
+  "foot": [
+   "That was another group and another time. It’s legal, and there can be other reasons.",
+   "“The 527” is American Crossroads, the super PAC, and the (c)(4) is its nonprofit,",
+   "Crossroads GPS. Asked if that was the only reason, he said no and named the group’s",
+   "other work. Anthropic announced $20 million for Public First Action on Feb. 12,",
+   "2026, and another $20 million on July 21. Sources: a panel in Washington on December",
+   "13, 2010, transcript by Federal News Service at FactCheck.org, and ABC News."
+  ],
+  "heads": [
+   "2010, American Crossroads, a super PAC with a nonprofit beside it",
+   "2026, three super PACs with Public First Action on top of them"
+  ],
+  "high": 3640,
+  "kind": "askedtwice",
+  "prints": [
+   {
+    "cut": "CUT_question",
+    "label": "A reporter asks:",
+    "marks": [
+     [
+      10,
+      274,
+      5497,
+      488
+     ]
+    ],
+    "size": 0.48,
+    "words": "And I’m wondering what changed that precipitated formation of a (c)(4) doing many of the same types of things without disclosure?"
+   },
+   {
+    "cut": "CUT_answer",
+    "label": "Carl Forti, its political director, answers:",
+    "marks": [
+     [
+      10,
+      822,
+      3026,
+      1036
+     ],
+     [
+      10,
+      1096,
+      3965,
+      1310
+     ]
+    ],
+    "size": 0.48,
+    "words": "MR. FORTI: Well, the answer to the second question is that, you know, disclosure was very important for us, which is why the 527 was created. But some donors didn’t want to be disclosed, and therefore, a (c)(4) was created."
+   }
+  ],
+  "title": [
+   "Why does a super PAC need a nonprofit?",
+   "In 2010 a group said it in one sentence."
+  ],
+  "title_size": 126,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2490,
+    245
+   ],
+   "text": "Why does a super PAC need a nonprofit?"
+  },
+  {
+   "box": [
+    130,
+    279,
+    2368,
+    400
+   ],
+   "text": "In 2010 a group said it in one sentence."
+  },
+  {
+   "box": [
+    130,
+    3457,
+    2582,
+    3525
+   ],
+   "text": "13, 2010, transcript by Federal News Service at FactCheck.org, and ABC News."
+  },
+  {
+   "box": [
+    130,
+    3356,
+    2851,
+    3431
+   ],
+   "text": "2026, and another $20 million on July 21. Sources: a panel in Washington on December"
+  },
+  {
+   "box": [
+    130,
+    3255,
+    2564,
+    3330
+   ],
+   "text": "other work. Anthropic announced $20 million for Public First Action on Feb. 12,"
+  },
+  {
+   "box": [
+    130,
+    3161,
+    2793,
+    3229
+   ],
+   "text": "Crossroads GPS. Asked if that was the only reason, he said no and named the group’s"
+  },
+  {
+   "box": [
+    130,
+    3064,
+    2604,
+    3135
+   ],
+   "text": "“The 527” is American Crossroads, the super PAC, and the (c)(4) is its nonprofit,"
+  },
+  {
+   "box": [
+    130,
+    2971,
+    2726,
+    3038
+   ],
+   "text": "That was another group and another time. It’s legal, and there can be other reasons."
+  },
+  {
+   "box": [
+    166,
+    493,
+    2110,
+    553
+   ],
+   "text": "2010, American Crossroads, a super PAC with a nonprofit beside it"
+  },
+  {
+   "box": [
+    130,
+    620,
+    570,
+    676
+   ],
+   "text": "A reporter asks:"
+  },
+  {
+   "box": [
+    130,
+    1319,
+    1215,
+    1375
+   ],
+   "text": "Carl Forti, its political director, answers:"
+  },
+  {
+   "box": [
+    166,
+    2201,
+    1998,
+    2261
+   ],
+   "text": "2026, three super PACs with Public First Action on top of them"
+  },
+  {
+   "box": [
+    130,
+    2328,
+    823,
+    2384
+   ],
+   "text": "Its spokesperson, April 2:"
+  },
+  {
+   "box": [
+    1530,
+    2328,
+    2342,
+    2384
+   ],
+   "text": "And why is there a nonprofit?"
+  },
+  {
+   "box": [
+    1570,
+    2538,
+    2429,
+    2580
+   ],
+   "text": "In thirteen talks of the two founders"
+  },
+  {
+   "box": [
+    1570,
+    2612,
+    2245,
+    2654
+   ],
+   "text": "we found no host who asks."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    464,
+    2870,
+    572
+   ],
+   "holds": [
+    "2010, American Crossroads, a super PAC with a nonprofit beside it"
+   ],
+   "name": "the head 2010, American Crossroads, a super PAC with a nonprofit beside it"
+  },
+  {
+   "box": [
+    130,
+    694,
+    2870,
+    1271
+   ],
+   "name": "the print CUT_question"
+  },
+  {
+   "box": [
+    130,
+    1393,
+    2870,
+    2102
+   ],
+   "name": "the print CUT_answer"
+  },
+  {
+   "box": [
+    130,
+    2172,
+    2870,
+    2280
+   ],
+   "holds": [
+    "2026, three super PACs with Public First Action on top of them"
+   ],
+   "name": "the head 2026, three super PACs with Public First Action on top of them"
+  },
+  {
+   "box": [
+    130,
+    2402,
+    1470,
+    2790
+   ],
+   "name": "the print CUT_abc"
+  },
+  {
+   "box": [
+    1530,
+    2402,
+    2870,
+    2790
+   ],
+   "holds": [
+    "In thirteen talks of the two founders",
+    "we found no host who asks."
+   ],
+   "name": "the empty field"
+  }
+ ],
+ "size": 1
+}
