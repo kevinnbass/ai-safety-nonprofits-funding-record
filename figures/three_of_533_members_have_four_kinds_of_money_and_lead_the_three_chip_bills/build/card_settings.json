@@ -1,0 +1,89 @@
+{
+ "card": {
+  "title": [
+   "533 members of Congress, five kinds of money.",
+   "Only three have four. Each leads a chip bill."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "Money since January 2025, gifts from workers count from $1,000 on. Cotton's fourth",
+   "kind is $1,500 to a joint fund. The essay links to the House versions, two of them",
+   "are led by Bill Huizenga (three kinds) and Michael Baumgartner (one). OpenAI",
+   "supports the three bills, too, and Elizabeth Warren's name is on the package. We",
+   "found no paper that says anybody planned it together. Anthropic announced $20",
+   "million for Public First Action on Feb. 12, 2026, and another $20 million on July",
+   "21. It says that its money can't be used to influence elections. No filing says",
+   "whose money paid for the ads. Sources: FEC, govinfo.gov."
+  ]
+ },
+ "picture": {
+  "kind": "fourkinds",
+  "table": "members",
+  "tables": [
+   "members",
+   "the_three"
+  ],
+  "three": "the_three",
+  "all": 533,
+  "high": 3750,
+  "whose": "From people at Anthropic, its PAC, and Brad Carson's groups. A square is a member.",
+  "package": [
+   "A version of all three bills went",
+   "through Congress in one package."
+  ],
+  "title_size": 124,
+  "names": {
+   "Brian J. Mast": "Brian Mast"
+  },
+  "kinds": [
+   {
+    "column": "people_at_anthropic",
+    "words": [
+     "people at",
+     "Anthropic"
+    ]
+   },
+   {
+    "column": "anthropac",
+    "words": [
+     "Anthropic's",
+     "PAC"
+    ]
+   },
+   {
+    "column": "ari_pac",
+    "words": [
+     "PAC of Brad",
+     "Carson's group"
+    ]
+   },
+   {
+    "column": "nonprofit_ads",
+    "words": [
+     "ads of Public",
+     "First Action"
+    ]
+   },
+   {
+    "column": "super_pac_ads",
+    "words": [
+     "ads of its",
+     "super PACs"
+    ]
+   }
+  ],
+  "steps": [
+   "four kinds",
+   "three",
+   "two",
+   "one",
+   "none"
+  ],
+  "print": {
+   "cut": "CUT_essay",
+   "size": 0.6,
+   "over": "What the head of Anthropic asked Congress for, November 30:"
+  }
+ }
+}

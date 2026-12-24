@@ -1,0 +1,616 @@
+{
+ "card": {
+  "essay": {
+   "cut": "CUT_essay",
+   "marks": [
+    [
+     2408,
+     0,
+     3180,
+     156
+    ],
+    [
+     5,
+     182,
+     2434,
+     338
+    ]
+   ],
+   "size": 0.6,
+   "words": "I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act, which would strengthen chip and semiconductor equipment controls."
+  },
+  "foot": [
+   "Money since January 2025, gifts from workers count from $1,000 on. Cotton’s fourth",
+   "kind is $1,500 to a joint fund. The essay links to the House versions, two of them",
+   "are led by Bill Huizenga (three kinds) and Michael Baumgartner (one). OpenAI",
+   "supports the three bills, too, and Elizabeth Warren’s name is on the package. We",
+   "found no paper that says anybody planned it together. Anthropic announced $20",
+   "million for Public First Action on Feb. 12, 2026, and another $20 million on July",
+   "21. It says that its money can’t be used to influence elections. No filing says",
+   "whose money paid for the ads. Sources: FEC, govinfo.gov."
+  ],
+  "heads": [
+   [
+    "people at",
+    "Anthropic"
+   ],
+   [
+    "Anthropic’s",
+    "PAC"
+   ],
+   [
+    "PAC of Brad",
+    "Carson’s group"
+   ],
+   [
+    "ads of Public",
+    "First Action"
+   ],
+   [
+    "ads of its",
+    "super PACs"
+   ]
+  ],
+  "high": 3750,
+  "kind": "fourkinds",
+  "over": "What the head of Anthropic asked Congress for, November 30:",
+  "package": [
+   "A version of all three bills went",
+   "through Congress in one package."
+  ],
+  "rows": [
+   {
+    "carried": "brought the package into the Senate",
+    "has": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ],
+    "leads": "leads the Chip Security Act in the Senate",
+    "name": "Tom Cotton"
+   },
+   {
+    "carried": "the package’s first cosponsor",
+    "has": [
+     true,
+     true,
+     true,
+     false,
+     true
+    ],
+    "leads": "leads the MATCH Act in the Senate",
+    "name": "Pete Ricketts"
+   },
+   {
+    "carried": "moved the package in the House",
+    "has": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ],
+    "leads": "leads the AI OVERWATCH Act in the House",
+    "name": "Brian Mast"
+   }
+  ],
+  "steps": [
+   {
+    "kinds": 4,
+    "n": 3,
+    "words": "four kinds"
+   },
+   {
+    "kinds": 3,
+    "n": 43,
+    "words": "three"
+   },
+   {
+    "kinds": 2,
+    "n": 83,
+    "words": "two"
+   },
+   {
+    "kinds": 1,
+    "n": 147,
+    "words": "one"
+   },
+   {
+    "kinds": 0,
+    "n": 257,
+    "words": "none"
+   }
+  ],
+  "title": [
+   "533 members of Congress, five kinds of money.",
+   "Only three have four. Each leads a chip bill."
+  ],
+  "title_size": 124,
+  "under": "",
+  "whose": "From people at Anthropic, its PAC, and Brad Carson’s groups. A square is a member."
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2837,
+    244
+   ],
+   "text": "533 members of Congress, five kinds of money."
+  },
+  {
+   "box": [
+    130,
+    278,
+    2544,
+    397
+   ],
+   "text": "Only three have four. Each leads a chip bill."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    1934,
+    3635
+   ],
+   "text": "whose money paid for the ads. Sources: FEC, govinfo.gov."
+  },
+  {
+   "box": [
+    130,
+    3473,
+    2450,
+    3541
+   ],
+   "text": "21. It says that its money can’t be used to influence elections. No filing says"
+  },
+  {
+   "box": [
+    130,
+    3372,
+    2561,
+    3447
+   ],
+   "text": "million for Public First Action on Feb. 12, 2026, and another $20 million on July"
+  },
+  {
+   "box": [
+    130,
+    3271,
+    2648,
+    3346
+   ],
+   "text": "found no paper that says anybody planned it together. Anthropic announced $20"
+  },
+  {
+   "box": [
+    130,
+    3178,
+    2611,
+    3245
+   ],
+   "text": "supports the three bills, too, and Elizabeth Warren’s name is on the package. We"
+  },
+  {
+   "box": [
+    130,
+    3081,
+    2534,
+    3152
+   ],
+   "text": "are led by Bill Huizenga (three kinds) and Michael Baumgartner (one). OpenAI"
+  },
+  {
+   "box": [
+    130,
+    2980,
+    2620,
+    3055
+   ],
+   "text": "kind is $1,500 to a joint fund. The essay links to the House versions, two of them"
+  },
+  {
+   "box": [
+    130,
+    2879,
+    2752,
+    2954
+   ],
+   "text": "Money since January 2025, gifts from workers count from $1,000 on. Cotton’s fourth"
+  },
+  {
+   "box": [
+    130,
+    455,
+    2159,
+    509
+   ],
+   "text": "From people at Anthropic, its PAC, and Brad Carson’s groups. A square is a member."
+  },
+  {
+   "box": [
+    130,
+    543,
+    407,
+    588
+   ],
+   "text": "four kinds"
+  },
+  {
+   "box": [
+    640,
+    535,
+    690,
+    592
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    880,
+    543,
+    1487,
+    596
+   ],
+   "text": "Cotton, Ricketts, Mast"
+  },
+  {
+   "box": [
+    130,
+    637,
+    277,
+    682
+   ],
+   "text": "three"
+  },
+  {
+   "box": [
+    591,
+    629,
+    690,
+    686
+   ],
+   "text": "43"
+  },
+  {
+   "box": [
+    130,
+    735,
+    237,
+    776
+   ],
+   "text": "two"
+  },
+  {
+   "box": [
+    591,
+    723,
+    690,
+    780
+   ],
+   "text": "83"
+  },
+  {
+   "box": [
+    130,
+    861,
+    234,
+    894
+   ],
+   "text": "one"
+  },
+  {
+   "box": [
+    541,
+    838,
+    690,
+    897
+   ],
+   "text": "147"
+  },
+  {
+   "box": [
+    130,
+    1021,
+    269,
+    1054
+   ],
+   "text": "none"
+  },
+  {
+   "box": [
+    541,
+    998,
+    690,
+    1059
+   ],
+   "text": "257"
+  },
+  {
+   "box": [
+    1288,
+    1367,
+    1482,
+    1411
+   ],
+   "text": "people at"
+  },
+  {
+   "box": [
+    1284,
+    1425,
+    1486,
+    1469
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    1600,
+    1367,
+    1830,
+    1411
+   ],
+   "text": "Anthropic’s"
+  },
+  {
+   "box": [
+    1670,
+    1425,
+    1760,
+    1460
+   ],
+   "text": "PAC"
+  },
+  {
+   "box": [
+    1919,
+    1367,
+    2172,
+    1402
+   ],
+   "text": "PAC of Brad"
+  },
+  {
+   "box": [
+    1890,
+    1425,
+    2201,
+    1469
+   ],
+   "text": "Carson’s group"
+  },
+  {
+   "box": [
+    2241,
+    1367,
+    2508,
+    1402
+   ],
+   "text": "ads of Public"
+  },
+  {
+   "box": [
+    2257,
+    1425,
+    2492,
+    1460
+   ],
+   "text": "First Action"
+  },
+  {
+   "box": [
+    2611,
+    1367,
+    2798,
+    1402
+   ],
+   "text": "ads of its"
+  },
+  {
+   "box": [
+    2584,
+    1425,
+    2827,
+    1469
+   ],
+   "text": "super PACs"
+  },
+  {
+   "box": [
+    130,
+    1367,
+    759,
+    1402
+   ],
+   "text": "A version of all three bills went"
+  },
+  {
+   "box": [
+    130,
+    1425,
+    845,
+    1469
+   ],
+   "text": "through Congress in one package."
+  },
+  {
+   "box": [
+    130,
+    1511,
+    515,
+    1566
+   ],
+   "text": "Tom Cotton"
+  },
+  {
+   "box": [
+    130,
+    1590,
+    1054,
+    1640
+   ],
+   "text": "leads the Chip Security Act in the Senate"
+  },
+  {
+   "box": [
+    130,
+    1652,
+    953,
+    1702
+   ],
+   "text": "brought the package into the Senate"
+  },
+  {
+   "box": [
+    130,
+    1737,
+    566,
+    1790
+   ],
+   "text": "Pete Ricketts"
+  },
+  {
+   "box": [
+    130,
+    1816,
+    924,
+    1856
+   ],
+   "text": "leads the MATCH Act in the Senate"
+  },
+  {
+   "box": [
+    130,
+    1878,
+    787,
+    1928
+   ],
+   "text": "the package’s first cosponsor"
+  },
+  {
+   "box": [
+    130,
+    1963,
+    488,
+    2016
+   ],
+   "text": "Brian Mast"
+  },
+  {
+   "box": [
+    130,
+    2042,
+    1107,
+    2082
+   ],
+   "text": "leads the AI OVERWATCH Act in the House"
+  },
+  {
+   "box": [
+    130,
+    2104,
+    874,
+    2154
+   ],
+   "text": "moved the package in the House"
+  },
+  {
+   "box": [
+    130,
+    2237,
+    1858,
+    2293
+   ],
+   "text": "What the head of Anthropic asked Congress for, November 30:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    730,
+    551,
+    856,
+    593
+   ],
+   "name": "the block four kinds"
+  },
+  {
+   "box": [
+    730,
+    645,
+    2536,
+    687
+   ],
+   "name": "the block three"
+  },
+  {
+   "box": [
+    730,
+    739,
+    2830,
+    823
+   ],
+   "name": "the block two"
+  },
+  {
+   "box": [
+    730,
+    857,
+    2830,
+    983
+   ],
+   "name": "the block one"
+  },
+  {
+   "box": [
+    730,
+    1017,
+    2830,
+    1269
+   ],
+   "name": "the block none"
+  },
+  {
+   "box": [
+    1220,
+    1553,
+    2870,
+    1663
+   ],
+   "name": "the kinds of Tom Cotton"
+  },
+  {
+   "box": [
+    1220,
+    1779,
+    2870,
+    1889
+   ],
+   "name": "the kinds of Pete Ricketts"
+  },
+  {
+   "box": [
+    1220,
+    2005,
+    2870,
+    2115
+   ],
+   "name": "the kinds of Brian Mast"
+  },
+  {
+   "box": [
+    130,
+    2317,
+    2870,
+    2794
+   ],
+   "name": "the print CUT_essay"
+  }
+ ],
+ "size": 1
+}
