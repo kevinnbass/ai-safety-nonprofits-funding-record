@@ -1,0 +1,56 @@
+{
+ "card": {
+  "title": [
+   "Twelve people at one AI company gave",
+   "money to the governors of ten states."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "The twelve list Anthropic as their employer. In Maryland and Tennessee we don't have",
+   "every gift, so the bars show the other eight states. In most states it's a small",
+   "part of the candidate's money, and the executive chair of Ripple gave $1.8 million",
+   "to the governor of Pennsylvania. Four of the ten are governor already, one of the",
+   "ten is a Republican. No paper that we found shows that Anthropic asked for it.",
+   "Sources: the campaign files of the states, refunds taken off."
+  ]
+ },
+ "picture": {
+  "kind": "tilemap",
+  "table": "the_governors",
+  "tables": [
+   "the_governors",
+   "the_companies"
+  ],
+  "high": 3740,
+  "title_size": 132,
+  "count": "people_of_the_twelve",
+  "money": "dollars_of_the_twelve",
+  "states": 10,
+  "line": "How many of the twelve gave to each state's governor:",
+  "bars_table": "the_companies",
+  "bars_key": "company",
+  "bars_count": "dollars",
+  "together": "the eight others together",
+  "bars_line": "To these governors in eight states, from people who list as employer:",
+  "bars": [
+   {
+    "label": "Anthropic",
+    "row": "Anthropic",
+    "color": "#dd9474"
+   },
+   {
+    "label": "all of these together",
+    "row": "the eight others together",
+    "color": "#a9b2bf"
+   }
+  ],
+  "bars_note": "Google, Microsoft, OpenAI, Amazon, Nvidia, Meta, Apple and Musk's companies",
+  "grey": "Grey: no gift to a governor counted there.",
+  "strip": [
+   "$1,045,075",
+   "from twelve people at Anthropic",
+   "to the governors of ten states"
+  ]
+ }
+}

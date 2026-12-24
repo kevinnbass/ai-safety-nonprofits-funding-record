@@ -1,0 +1,1411 @@
+{
+ "card": {
+  "bars": [
+   {
+    "color": "#dd9474",
+    "label": "Anthropic",
+    "n": 1481075
+   },
+   {
+    "color": "#a9b2bf",
+    "label": "all of these together",
+    "n": 360378
+   }
+  ],
+  "bars_line": "To these governors in eight states, from people who list as employer:",
+  "bars_note": "Google, Microsoft, OpenAI, Amazon, Nvidia, Meta, Apple and Musk’s companies",
+  "foot": [
+   "The twelve list Anthropic as their employer. In Maryland and Tennessee we don’t have",
+   "every gift, so the bars show the other eight states. In most states it’s a small",
+   "part of the candidate’s money, and the executive chair of Ripple gave $1.8 million",
+   "to the governor of Pennsylvania. Four of the ten are governor already, one of the",
+   "ten is a Republican. No paper that we found shows that Anthropic asked for it.",
+   "Sources: the campaign files of the states, refunds taken off."
+  ],
+  "grey": "Grey: no gift to a governor counted there.",
+  "high": 3740,
+  "kind": "tilemap",
+  "line": "How many of the twelve gave to each state’s governor:",
+  "lit": {
+   "AK": 5,
+   "CA": 7,
+   "CO": 7,
+   "GA": 2,
+   "MA": 5,
+   "MD": 6,
+   "MI": 4,
+   "MN": 6,
+   "PA": 4,
+   "TN": 6
+  },
+  "strip": [
+   "$1,045,075",
+   "from twelve people at Anthropic",
+   "to the governors of ten states"
+  ],
+  "title": [
+   "Twelve people at one AI company gave",
+   "money to the governors of ten states."
+  ],
+  "title_size": 132,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2485,
+    250
+   ],
+   "text": "Twelve people at one AI company gave"
+  },
+  {
+   "box": [
+    130,
+    284,
+    2400,
+    409
+   ],
+   "text": "money to the governors of ten states."
+  },
+  {
+   "box": [
+    130,
+    3557,
+    1969,
+    3625
+   ],
+   "text": "Sources: the campaign files of the states, refunds taken off."
+  },
+  {
+   "box": [
+    130,
+    3464,
+    2545,
+    3531
+   ],
+   "text": "ten is a Republican. No paper that we found shows that Anthropic asked for it."
+  },
+  {
+   "box": [
+    130,
+    3371,
+    2607,
+    3438
+   ],
+   "text": "to the governor of Pennsylvania. Four of the ten are governor already, one of the"
+  },
+  {
+   "box": [
+    130,
+    3270,
+    2626,
+    3345
+   ],
+   "text": "part of the candidate’s money, and the executive chair of Ripple gave $1.8 million"
+  },
+  {
+   "box": [
+    130,
+    3177,
+    2471,
+    3244
+   ],
+   "text": "every gift, so the bars show the other eight states. In most states it’s a small"
+  },
+  {
+   "box": [
+    130,
+    3084,
+    2789,
+    3151
+   ],
+   "text": "The twelve list Anthropic as their employer. In Maryland and Tennessee we don’t have"
+  },
+  {
+   "box": [
+    130,
+    487,
+    1688,
+    549
+   ],
+   "text": "How many of the twelve gave to each state’s governor:"
+  },
+  {
+   "box": [
+    412,
+    604,
+    483,
+    641
+   ],
+   "text": "AK"
+  },
+  {
+   "box": [
+    452,
+    657,
+    528,
+    745
+   ],
+   "text": "5"
+  },
+  {
+   "box": [
+    2433,
+    604,
+    2505,
+    641
+   ],
+   "text": "ME"
+  },
+  {
+   "box": [
+    1423,
+    806,
+    1482,
+    843
+   ],
+   "text": "WI"
+  },
+  {
+   "box": [
+    2231,
+    806,
+    2294,
+    843
+   ],
+   "text": "VT"
+  },
+  {
+   "box": [
+    2433,
+    806,
+    2504,
+    843
+   ],
+   "text": "NH"
+  },
+  {
+   "box": [
+    413,
+    1008,
+    490,
+    1045
+   ],
+   "text": "WA"
+  },
+  {
+   "box": [
+    615,
+    1008,
+    661,
+    1045
+   ],
+   "text": "ID"
+  },
+  {
+   "box": [
+    817,
+    1008,
+    890,
+    1045
+   ],
+   "text": "MT"
+  },
+  {
+   "box": [
+    1019,
+    1008,
+    1089,
+    1045
+   ],
+   "text": "ND"
+  },
+  {
+   "box": [
+    1221,
+    1008,
+    1302,
+    1045
+   ],
+   "text": "MN"
+  },
+  {
+   "box": [
+    1260,
+    1060,
+    1336,
+    1148
+   ],
+   "text": "6"
+  },
+  {
+   "box": [
+    1423,
+    1008,
+    1461,
+    1045
+   ],
+   "text": "IL"
+  },
+  {
+   "box": [
+    1625,
+    1008,
+    1683,
+    1045
+   ],
+   "text": "MI"
+  },
+  {
+   "box": [
+    1664,
+    1063,
+    1740,
+    1147
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    2029,
+    1008,
+    2097,
+    1045
+   ],
+   "text": "NY"
+  },
+  {
+   "box": [
+    2231,
+    1008,
+    2312,
+    1045
+   ],
+   "text": "MA"
+  },
+  {
+   "box": [
+    2270,
+    1061,
+    2346,
+    1149
+   ],
+   "text": "5"
+  },
+  {
+   "box": [
+    413,
+    1209,
+    482,
+    1248
+   ],
+   "text": "OR"
+  },
+  {
+   "box": [
+    615,
+    1210,
+    684,
+    1247
+   ],
+   "text": "NV"
+  },
+  {
+   "box": [
+    817,
+    1210,
+    897,
+    1247
+   ],
+   "text": "WY"
+  },
+  {
+   "box": [
+    1019,
+    1209,
+    1084,
+    1248
+   ],
+   "text": "SD"
+  },
+  {
+   "box": [
+    1221,
+    1210,
+    1265,
+    1247
+   ],
+   "text": "IA"
+  },
+  {
+   "box": [
+    1423,
+    1210,
+    1470,
+    1247
+   ],
+   "text": "IN"
+  },
+  {
+   "box": [
+    1625,
+    1209,
+    1698,
+    1248
+   ],
+   "text": "OH"
+  },
+  {
+   "box": [
+    1827,
+    1210,
+    1890,
+    1247
+   ],
+   "text": "PA"
+  },
+  {
+   "box": [
+    1866,
+    1265,
+    1942,
+    1349
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    2029,
+    1210,
+    2091,
+    1248
+   ],
+   "text": "NJ"
+  },
+  {
+   "box": [
+    2231,
+    1209,
+    2298,
+    1248
+   ],
+   "text": "CT"
+  },
+  {
+   "box": [
+    2433,
+    1210,
+    2476,
+    1247
+   ],
+   "text": "RI"
+  },
+  {
+   "box": [
+    413,
+    1412,
+    484,
+    1450
+   ],
+   "text": "CA"
+  },
+  {
+   "box": [
+    452,
+    1463,
+    528,
+    1551
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    615,
+    1412,
+    681,
+    1450
+   ],
+   "text": "UT"
+  },
+  {
+   "box": [
+    817,
+    1412,
+    891,
+    1450
+   ],
+   "text": "CO"
+  },
+  {
+   "box": [
+    856,
+    1463,
+    932,
+    1551
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    1019,
+    1412,
+    1083,
+    1449
+   ],
+   "text": "NE"
+  },
+  {
+   "box": [
+    1221,
+    1411,
+    1301,
+    1450
+   ],
+   "text": "MO"
+  },
+  {
+   "box": [
+    1423,
+    1412,
+    1487,
+    1449
+   ],
+   "text": "KY"
+  },
+  {
+   "box": [
+    1625,
+    1412,
+    1705,
+    1449
+   ],
+   "text": "WV"
+  },
+  {
+   "box": [
+    1827,
+    1412,
+    1887,
+    1449
+   ],
+   "text": "VA"
+  },
+  {
+   "box": [
+    2029,
+    1412,
+    2109,
+    1449
+   ],
+   "text": "MD"
+  },
+  {
+   "box": [
+    2068,
+    1464,
+    2144,
+    1552
+   ],
+   "text": "6"
+  },
+  {
+   "box": [
+    2231,
+    1412,
+    2294,
+    1449
+   ],
+   "text": "DE"
+  },
+  {
+   "box": [
+    615,
+    1614,
+    678,
+    1651
+   ],
+   "text": "AZ"
+  },
+  {
+   "box": [
+    817,
+    1614,
+    895,
+    1651
+   ],
+   "text": "NM"
+  },
+  {
+   "box": [
+    1019,
+    1613,
+    1080,
+    1652
+   ],
+   "text": "KS"
+  },
+  {
+   "box": [
+    1221,
+    1614,
+    1285,
+    1651
+   ],
+   "text": "AR"
+  },
+  {
+   "box": [
+    1423,
+    1614,
+    1491,
+    1651
+   ],
+   "text": "TN"
+  },
+  {
+   "box": [
+    1462,
+    1666,
+    1538,
+    1754
+   ],
+   "text": "6"
+  },
+  {
+   "box": [
+    1625,
+    1613,
+    1697,
+    1652
+   ],
+   "text": "NC"
+  },
+  {
+   "box": [
+    1827,
+    1613,
+    1894,
+    1652
+   ],
+   "text": "SC"
+  },
+  {
+   "box": [
+    1019,
+    1815,
+    1088,
+    1854
+   ],
+   "text": "OK"
+  },
+  {
+   "box": [
+    1221,
+    1816,
+    1280,
+    1853
+   ],
+   "text": "LA"
+  },
+  {
+   "box": [
+    1423,
+    1815,
+    1497,
+    1854
+   ],
+   "text": "MS"
+  },
+  {
+   "box": [
+    1625,
+    1816,
+    1684,
+    1853
+   ],
+   "text": "AL"
+  },
+  {
+   "box": [
+    1827,
+    1816,
+    1898,
+    1854
+   ],
+   "text": "GA"
+  },
+  {
+   "box": [
+    1866,
+    1870,
+    1942,
+    1958
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    413,
+    2018,
+    460,
+    2055
+   ],
+   "text": "HI"
+  },
+  {
+   "box": [
+    1019,
+    2018,
+    1083,
+    2055
+   ],
+   "text": "TX"
+  },
+  {
+   "box": [
+    2029,
+    2018,
+    2083,
+    2055
+   ],
+   "text": "FL"
+  },
+  {
+   "box": [
+    130,
+    2214,
+    1089,
+    2266
+   ],
+   "text": "Grey: no gift to a governor counted there."
+  },
+  {
+   "box": [
+    130,
+    2315,
+    2203,
+    2377
+   ],
+   "text": "To these governors in eight states, from people who list as employer:"
+  },
+  {
+   "box": [
+    130,
+    2425,
+    383,
+    2481
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    2266,
+    2398,
+    2840,
+    2498
+   ],
+   "text": "$1,481,075"
+  },
+  {
+   "box": [
+    130,
+    2549,
+    646,
+    2605
+   ],
+   "text": "all of these together"
+  },
+  {
+   "box": [
+    1411,
+    2522,
+    1894,
+    2622
+   ],
+   "text": "$360,378"
+  },
+  {
+   "box": [
+    130,
+    2650,
+    1991,
+    2702
+   ],
+   "text": "Google, Microsoft, OpenAI, Amazon, Nvidia, Meta, Apple and Musk’s companies"
+  },
+  {
+   "box": [
+    174,
+    2770,
+    1093,
+    2929
+   ],
+   "text": "$1,045,075"
+  },
+  {
+   "box": [
+    1143,
+    2787,
+    1974,
+    2843
+   ],
+   "text": "from twelve people at Anthropic"
+  },
+  {
+   "box": [
+    1143,
+    2867,
+    1906,
+    2923
+   ],
+   "text": "to the governors of ten states"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    395,
+    579,
+    585,
+    769
+   ],
+   "holds": [
+    "AK",
+    "5"
+   ],
+   "name": "the state AK"
+  },
+  {
+   "box": [
+    2415,
+    579,
+    2605,
+    769
+   ],
+   "holds": [
+    "ME"
+   ],
+   "name": "the state ME"
+  },
+  {
+   "box": [
+    1405,
+    781,
+    1595,
+    971
+   ],
+   "holds": [
+    "WI"
+   ],
+   "name": "the state WI"
+  },
+  {
+   "box": [
+    2213,
+    781,
+    2403,
+    971
+   ],
+   "holds": [
+    "VT"
+   ],
+   "name": "the state VT"
+  },
+  {
+   "box": [
+    2415,
+    781,
+    2605,
+    971
+   ],
+   "holds": [
+    "NH"
+   ],
+   "name": "the state NH"
+  },
+  {
+   "box": [
+    395,
+    983,
+    585,
+    1173
+   ],
+   "holds": [
+    "WA"
+   ],
+   "name": "the state WA"
+  },
+  {
+   "box": [
+    597,
+    983,
+    787,
+    1173
+   ],
+   "holds": [
+    "ID"
+   ],
+   "name": "the state ID"
+  },
+  {
+   "box": [
+    799,
+    983,
+    989,
+    1173
+   ],
+   "holds": [
+    "MT"
+   ],
+   "name": "the state MT"
+  },
+  {
+   "box": [
+    1001,
+    983,
+    1191,
+    1173
+   ],
+   "holds": [
+    "ND"
+   ],
+   "name": "the state ND"
+  },
+  {
+   "box": [
+    1203,
+    983,
+    1393,
+    1173
+   ],
+   "holds": [
+    "MN",
+    "6"
+   ],
+   "name": "the state MN"
+  },
+  {
+   "box": [
+    1405,
+    983,
+    1595,
+    1173
+   ],
+   "holds": [
+    "IL"
+   ],
+   "name": "the state IL"
+  },
+  {
+   "box": [
+    1607,
+    983,
+    1797,
+    1173
+   ],
+   "holds": [
+    "MI",
+    "4"
+   ],
+   "name": "the state MI"
+  },
+  {
+   "box": [
+    2011,
+    983,
+    2201,
+    1173
+   ],
+   "holds": [
+    "NY"
+   ],
+   "name": "the state NY"
+  },
+  {
+   "box": [
+    2213,
+    983,
+    2403,
+    1173
+   ],
+   "holds": [
+    "MA",
+    "5"
+   ],
+   "name": "the state MA"
+  },
+  {
+   "box": [
+    395,
+    1185,
+    585,
+    1375
+   ],
+   "holds": [
+    "OR"
+   ],
+   "name": "the state OR"
+  },
+  {
+   "box": [
+    597,
+    1185,
+    787,
+    1375
+   ],
+   "holds": [
+    "NV"
+   ],
+   "name": "the state NV"
+  },
+  {
+   "box": [
+    799,
+    1185,
+    989,
+    1375
+   ],
+   "holds": [
+    "WY"
+   ],
+   "name": "the state WY"
+  },
+  {
+   "box": [
+    1001,
+    1185,
+    1191,
+    1375
+   ],
+   "holds": [
+    "SD"
+   ],
+   "name": "the state SD"
+  },
+  {
+   "box": [
+    1203,
+    1185,
+    1393,
+    1375
+   ],
+   "holds": [
+    "IA"
+   ],
+   "name": "the state IA"
+  },
+  {
+   "box": [
+    1405,
+    1185,
+    1595,
+    1375
+   ],
+   "holds": [
+    "IN"
+   ],
+   "name": "the state IN"
+  },
+  {
+   "box": [
+    1607,
+    1185,
+    1797,
+    1375
+   ],
+   "holds": [
+    "OH"
+   ],
+   "name": "the state OH"
+  },
+  {
+   "box": [
+    1809,
+    1185,
+    1999,
+    1375
+   ],
+   "holds": [
+    "PA",
+    "4"
+   ],
+   "name": "the state PA"
+  },
+  {
+   "box": [
+    2011,
+    1185,
+    2201,
+    1375
+   ],
+   "holds": [
+    "NJ"
+   ],
+   "name": "the state NJ"
+  },
+  {
+   "box": [
+    2213,
+    1185,
+    2403,
+    1375
+   ],
+   "holds": [
+    "CT"
+   ],
+   "name": "the state CT"
+  },
+  {
+   "box": [
+    2415,
+    1185,
+    2605,
+    1375
+   ],
+   "holds": [
+    "RI"
+   ],
+   "name": "the state RI"
+  },
+  {
+   "box": [
+    395,
+    1387,
+    585,
+    1577
+   ],
+   "holds": [
+    "CA",
+    "7"
+   ],
+   "name": "the state CA"
+  },
+  {
+   "box": [
+    597,
+    1387,
+    787,
+    1577
+   ],
+   "holds": [
+    "UT"
+   ],
+   "name": "the state UT"
+  },
+  {
+   "box": [
+    799,
+    1387,
+    989,
+    1577
+   ],
+   "holds": [
+    "CO",
+    "7"
+   ],
+   "name": "the state CO"
+  },
+  {
+   "box": [
+    1001,
+    1387,
+    1191,
+    1577
+   ],
+   "holds": [
+    "NE"
+   ],
+   "name": "the state NE"
+  },
+  {
+   "box": [
+    1203,
+    1387,
+    1393,
+    1577
+   ],
+   "holds": [
+    "MO"
+   ],
+   "name": "the state MO"
+  },
+  {
+   "box": [
+    1405,
+    1387,
+    1595,
+    1577
+   ],
+   "holds": [
+    "KY"
+   ],
+   "name": "the state KY"
+  },
+  {
+   "box": [
+    1607,
+    1387,
+    1797,
+    1577
+   ],
+   "holds": [
+    "WV"
+   ],
+   "name": "the state WV"
+  },
+  {
+   "box": [
+    1809,
+    1387,
+    1999,
+    1577
+   ],
+   "holds": [
+    "VA"
+   ],
+   "name": "the state VA"
+  },
+  {
+   "box": [
+    2011,
+    1387,
+    2201,
+    1577
+   ],
+   "holds": [
+    "MD",
+    "6"
+   ],
+   "name": "the state MD"
+  },
+  {
+   "box": [
+    2213,
+    1387,
+    2403,
+    1577
+   ],
+   "holds": [
+    "DE"
+   ],
+   "name": "the state DE"
+  },
+  {
+   "box": [
+    597,
+    1589,
+    787,
+    1779
+   ],
+   "holds": [
+    "AZ"
+   ],
+   "name": "the state AZ"
+  },
+  {
+   "box": [
+    799,
+    1589,
+    989,
+    1779
+   ],
+   "holds": [
+    "NM"
+   ],
+   "name": "the state NM"
+  },
+  {
+   "box": [
+    1001,
+    1589,
+    1191,
+    1779
+   ],
+   "holds": [
+    "KS"
+   ],
+   "name": "the state KS"
+  },
+  {
+   "box": [
+    1203,
+    1589,
+    1393,
+    1779
+   ],
+   "holds": [
+    "AR"
+   ],
+   "name": "the state AR"
+  },
+  {
+   "box": [
+    1405,
+    1589,
+    1595,
+    1779
+   ],
+   "holds": [
+    "TN",
+    "6"
+   ],
+   "name": "the state TN"
+  },
+  {
+   "box": [
+    1607,
+    1589,
+    1797,
+    1779
+   ],
+   "holds": [
+    "NC"
+   ],
+   "name": "the state NC"
+  },
+  {
+   "box": [
+    1809,
+    1589,
+    1999,
+    1779
+   ],
+   "holds": [
+    "SC"
+   ],
+   "name": "the state SC"
+  },
+  {
+   "box": [
+    1001,
+    1791,
+    1191,
+    1981
+   ],
+   "holds": [
+    "OK"
+   ],
+   "name": "the state OK"
+  },
+  {
+   "box": [
+    1203,
+    1791,
+    1393,
+    1981
+   ],
+   "holds": [
+    "LA"
+   ],
+   "name": "the state LA"
+  },
+  {
+   "box": [
+    1405,
+    1791,
+    1595,
+    1981
+   ],
+   "holds": [
+    "MS"
+   ],
+   "name": "the state MS"
+  },
+  {
+   "box": [
+    1607,
+    1791,
+    1797,
+    1981
+   ],
+   "holds": [
+    "AL"
+   ],
+   "name": "the state AL"
+  },
+  {
+   "box": [
+    1809,
+    1791,
+    1999,
+    1981
+   ],
+   "holds": [
+    "GA",
+    "2"
+   ],
+   "name": "the state GA"
+  },
+  {
+   "box": [
+    395,
+    1993,
+    585,
+    2183
+   ],
+   "holds": [
+    "HI"
+   ],
+   "name": "the state HI"
+  },
+  {
+   "box": [
+    1001,
+    1993,
+    1191,
+    2183
+   ],
+   "holds": [
+    "TX"
+   ],
+   "name": "the state TX"
+  },
+  {
+   "box": [
+    2011,
+    1993,
+    2201,
+    2183
+   ],
+   "holds": [
+    "FL"
+   ],
+   "name": "the state FL"
+  },
+  {
+   "box": [
+    1110,
+    2397,
+    2240,
+    2497
+   ],
+   "name": "the bar Anthropic"
+  },
+  {
+   "box": [
+    1110,
+    2521,
+    1385,
+    2621
+   ],
+   "name": "the bar all of these together"
+  },
+  {
+   "box": [
+    130,
+    2739,
+    2870,
+    2959
+   ],
+   "holds": [
+    "$1,045,075",
+    "from twelve people at Anthropic",
+    "to the governors of ten states"
+   ],
+   "name": "the strip"
+  }
+ ],
+ "size": 1
+}

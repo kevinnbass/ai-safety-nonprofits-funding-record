@@ -1,0 +1,16 @@
+# What this page does not show
+
+- **That Anthropic had anything to do with it.** These are gifts of people and not of the company. No paper that was found shows that Anthropic asked for them or knew of them before.
+- **That the twelve agreed on anything.** We asked nobody. The one word on their reasons that was found is the governor of Alaska's on the page, and that isn't their own word.
+- **That a gift changed what a governor does.** It's too early for that. Six of the ten aren't in office yet.
+- **That they picked the winners early.** In Michigan, Georgia, Maryland and Colorado all their gifts came after the primary. They also gave $39,200.00 to Katie Porter, who lost California's primary.
+- **That money for one party is what this is about.** Nine of the ten are Democrats, one is a Republican. After the elections of 2026 Democrats [have 30 governors and Republicans 20](https://www.multistate.us/elections/governors.html).
+- **What a grey state on the map means.** Only that no gift from one of the twelve to a governor was found there. [Fourteen states](https://www.multistate.us/elections/governors.html) had no election for governor. Some states don't print the employer. In Wisconsin a person with the name and address of one of the twelve gave $20,000 to the new governor on August 12, 2026. That line has no employer, so it isn't counted.
+- **All gifts in Maryland and Tennessee.** For these two there's no file with every gift here, only reports and a search for the employer. That's why the companies are compared in eight states.
+- **That everybody typed the employer.** The box holds what the giver wrote. People who left it empty or wrote something else are missing, at every company alike. The first word of the box decides. One line for Anthropic has the spelling "Anthopic", and it's a gift of $50,000 in Pennsylvania. One line in Illinois has the job and the employer the wrong way round.
+- **One exact number for the others.** The sum depends a little on which daughter companies count. This page takes the first word in the box, and the list of words stands in `build/lib.py`.
+- **A gift that stands on a quick notice only.** One person who isn't one of the twelve is on a notice for $39,200 to the governor of California, and no later report has that gift. It isn't counted.
+- **That it's one person in each case.** People were put together by last name and first name, and by the employer on every line. Some have two or three ZIP codes. One name is common, and 17 of its 20 lines have the same mailbox. Three of the 27 people with the whole limit in California stand in the reports with two addresses. If they were six people, it would be 24.
+- **Where they live.** The table has the ZIP code on each line. One of the eleven with an address around San Francisco gave one in Florida most of the time, and another a mountain town in California.
+- **That anybody gave too much.** In the eight states with a limit nobody among the twelve gave the governor more than that. Pennsylvania has no limit that was found, and Alaska had none for this election.
+- **Gifts after the last report.** The files are from November and December 2026. California's reports end on October 17, 2026. A gift that was sent back is taken off where the state's file says so.
