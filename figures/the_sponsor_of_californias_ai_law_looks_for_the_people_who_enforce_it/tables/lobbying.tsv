@@ -1,0 +1,8 @@
+state	from_day	to_day	report	who_reported	office	subject	source_id
+California	2025-10-01	2025-12-31	3111326	Secure AI Project	Governor's Office	SB 53 IMPLEMENTATION: GOVERNOR'S OFFICE	S8
+California	2026-01-01	2026-03-31	3147750	Secure AI Project	Legislature, Governor's Office	STATE BUDGET, SB 53 IMPLEMENTATION, AI SAFETY: LEGISLATURE, GOVERNOR'S OFFICE/ADMINISTRATION	S8
+California	2026-04-01	2026-06-30	3181248	Secure AI Project	Legislature, Governor's Office	SB 53 IMPLEMENTATION, AI SAFETY: LEGISLATURE, GOVERNOR'S OFFICE/ADMINISTRATION	S8
+New York	2026-05-01	2026-06-30	809078	a lobbying firm for the Secure AI Project	Department of Financial Services	DIGIT Standup	S5
+New York	2026-05-01	2026-06-30	813235	Secure AI Project	Department of Financial Services	Advocating for rulemaking on Article 44-B of the General Business Law	S6
+New York	2026-05-01	2026-06-30	813235	Secure AI Project	Attorney General	General discussions regarding RAISE Act Implementation	S6
+California	2026-07-01	2026-09-30	3228468	Secure AI Project	Legislature, Governor's Office, Department of Justice	SB 53 IMPLEMENTATION, AI SAFETY POLICY ISSUES: LEGISLATURE, GOVERNOR'S OFFICE/ADMINISTRATION, DEPARTMENT OF JUSTICE	S8

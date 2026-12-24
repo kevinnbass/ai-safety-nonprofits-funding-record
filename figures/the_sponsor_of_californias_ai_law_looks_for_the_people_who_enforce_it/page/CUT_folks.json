@@ -1,0 +1,70 @@
+{
+ "sha256": "21b2096b5a194554dab0ae5754faf7200825c5000c39196f2d08d42392506efe",
+ "box": null,
+ "document": "LessWrong, SB 53 and RAISE implementation roles, March 27, 2026",
+ "words": "Both states could also pass additional laws in the future to strengthen these requirements, making it even more important that good folks are already in government when that happens.",
+ "marked_words": "good folks are already in government",
+ "marks": [
+  [
+   280,
+   356,
+   2542,
+   508
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3524,
+   152
+  ],
+  [
+   0,
+   178,
+   3849,
+   330
+  ],
+  [
+   0,
+   356,
+   3764,
+   508
+  ]
+ ],
+ "row_words": [
+  "Both states could also pass additional laws in the future to",
+  "strengthen these requirements, making it even more important",
+  "that good folks are already in government when that happens."
+ ],
+ "places": [
+  [
+   442,
+   83,
+   3966,
+   235
+  ],
+  [
+   58,
+   291,
+   3907,
+   443
+  ],
+  [
+   58,
+   499,
+   3822,
+   651
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.lesswrong.com/posts/ysfD3HvxBuib7uudz/sb-53-and-raise-implementation-roles",
+ "page_sha256": "412ab930e4e9a90743ee63c3014953c948961b064af63b1dd80b9289168e1aeb",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T22:42:44Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

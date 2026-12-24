@@ -1,0 +1,78 @@
+{
+ "card": {
+  "title": [
+   "One of the groups that sponsored California's AI law",
+   "is now helping to find the people who enforce it."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "All of it is public. The ad isn't signed by the group, its author wanted to stay anonymous.",
+   "The group says that it's \"not affiliated with hiring for any of these jobs\", and its head",
+   "says that the state picks the best ones itself. We found nobody who got a job through it.",
+   "The law is SB 53, the Attorney General enforces it, and it's the office that the group",
+   "lobbied. The next bill is AB 1. Sources: California Legislature, LessWrong,",
+   "stateaisafetyjobs.org, lobbying report 3228468."
+  ]
+ },
+ "picture": {
+  "kind": "foursteps",
+  "table": "the_four_steps",
+  "tables": [
+   "the_four_steps"
+  ],
+  "high": 3190,
+  "title_size": 104,
+  "columns": {
+   "number": "step",
+   "when": "when",
+   "source": "source_id"
+  },
+  "steps": [
+   {
+    "words": [
+     "sponsored",
+     "California's AI law"
+    ],
+    "when": "2025",
+    "when_in_the_table": "2025"
+   },
+   {
+    "words": [
+     "helps to find the",
+     "people who enforce it"
+    ],
+    "when": "an ad in March 2026, now its own job board",
+    "when_in_the_table": "2026-03-27"
+   },
+   {
+    "words": [
+     "lobbies the office",
+     "where they'd work"
+    ],
+    "when": "July to September 2026",
+    "when_in_the_table": "2026-07-01 to 2026-09-30"
+   },
+   {
+    "words": [
+     "sponsors the next bill,",
+     "up to ten more such jobs"
+    ],
+    "when": "December 7, 2026",
+    "when_in_the_table": "2026-12-07"
+   }
+  ],
+  "prints": [
+   {
+    "cut": "CUT_folks",
+    "size": 0.6,
+    "over": "The help wanted ad, March 27, 2026, on why you should apply:"
+   },
+   {
+    "cut": "CUT_advocate",
+    "size": 0.6,
+    "over": "The same ad, on the people you should write to:"
+   }
+  ]
+ }
+}

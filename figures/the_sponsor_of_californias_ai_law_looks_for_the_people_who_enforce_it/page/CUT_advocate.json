@@ -1,0 +1,63 @@
+{
+ "sha256": "acb0915dab645b6ac07df1c51ded18bfa110667a3b9c563fe97c0feea736dbb7",
+ "box": null,
+ "document": "LessWrong, SB 53 and RAISE implementation roles, March 27, 2026",
+ "words": "The folks at Secure AI Project can give context and help advocate for promising candidates.",
+ "marked_words": "help advocate for promising candidates.",
+ "marks": [
+  [
+   3112,
+   0,
+   4171,
+   152
+  ],
+  [
+   5,
+   178,
+   1359,
+   330
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4176,
+   152
+  ],
+  [
+   0,
+   178,
+   1364,
+   330
+  ]
+ ],
+ "row_words": [
+  "The folks at Secure AI Project can give context and help advocate for",
+  "promising candidates."
+ ],
+ "places": [
+  [
+   58,
+   81,
+   4234,
+   233
+  ],
+  [
+   58,
+   289,
+   1422,
+   441
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.lesswrong.com/posts/ysfD3HvxBuib7uudz/sb-53-and-raise-implementation-roles",
+ "page_sha256": "412ab930e4e9a90743ee63c3014953c948961b064af63b1dd80b9289168e1aeb",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T22:44:34Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
