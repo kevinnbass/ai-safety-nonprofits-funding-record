@@ -1,0 +1,51 @@
+{
+ "card": {
+  "title": [
+   "The people behind AI 2027",
+   "want an agency for how much",
+   "AI may persuade you."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "The tax is meant to make AI persuasion cost about as much as hiring people. Only AI",
+   "would be taxed, and good arguments should stay free. It's a recommendation, not a",
+   "bill. The Constitution stands in a list of ideas that are less worked out than the",
+   "rest. Sources: AI 2040, pages 61 and 62, and its supplement \"AI for Epistemics\"."
+  ]
+ },
+ "picture": {
+  "kind": "meter",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3750,
+  "title_size": 158,
+  "times": 1000,
+  "times_row": "Q1",
+  "large_row": "Q2",
+  "prints": [
+   {
+    "cut": "CUT_tax",
+    "size": 0.435,
+    "line": "AI 2040, their plan, page 62:"
+   },
+   {
+    "cut": "CUT_note",
+    "size": 0.44,
+    "line": "And how would it measure that? Side note 5 ends:"
+   },
+   {
+    "cut": "CUT_law",
+    "size": 0.575,
+    "line": "And in a paper beside the plan, near the end:"
+   }
+  ],
+  "one": "one dollar of AI persuasion",
+  "many": "the tax on that dollar at 1,000 times",
+  "large_line": "An agency would move the tax to hit a target:",
+  "large": "\"some target level of persuasion activity\"",
+  "large_size": 132
+ }
+}

@@ -1,0 +1,10 @@
+The people behind AI 2027 want an agency for how much AI may persuade you.
+AI 2040, their plan, page 62: “Heavily tax AI persuasion.” (some words are left out here) “As AI labor gets cheaper, this requires increasingly high rates (perhaps well above 1000x).”
+One square: one dollar of AI persuasion. 1,000 squares: the tax on that dollar at 1,000 times.
+An agency would move the tax to hit a target: “some target level of persuasion activity”
+And how would it measure that? Side note 5 ends: “whereas the agency only needs a rough aggregate measure (and intuition/anecdotes might be acceptable) to adjust the rate over time.”
+And in a paper beside the plan, near the end: “Figure out how to overhaul the government for the age of superintelligence. Plausibly the Constitution should be radically amended.”
+The tax is meant to make AI persuasion cost about as much as hiring people. Only AI
+would be taxed, and good arguments should stay free. It’s a recommendation, not a
+bill. The Constitution stands in a list of ideas that are less worked out than the
+rest. Sources: AI 2040, pages 61 and 62, and its supplement “AI for Epistemics”.

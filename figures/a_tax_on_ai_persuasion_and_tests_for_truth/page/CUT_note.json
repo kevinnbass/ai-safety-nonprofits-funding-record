@@ -1,0 +1,89 @@
+{
+ "sha256": "e2633abc54be78deca5030bc174fb7438a52f7582e28e31a91b811ce7f07e003",
+ "box": null,
+ "document": "AI 2040: Plan A, the PDF, page 62, side note 5",
+ "words": "whereas the agency only needs a rough aggregate measure (and intuition/anecdotes might be acceptable) to adjust the rate over time.",
+ "marked_words": "intuition/anecdotes might be acceptable)",
+ "marks": [
+  [
+   1655,
+   235,
+   3032,
+   420
+  ],
+  [
+   3,
+   470,
+   1450,
+   655
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2699,
+   185
+  ],
+  [
+   0,
+   235,
+   3034,
+   420
+  ],
+  [
+   0,
+   470,
+   2645,
+   655
+  ],
+  [
+   0,
+   705,
+   730,
+   890
+  ]
+ ],
+ "row_words": [
+  "whereas the agency only needs a rough",
+  "aggregate measure (and intuition/anecdotes",
+  "might be acceptable) to adjust the rate",
+  "over time."
+ ],
+ "places": [
+  [
+   7636,
+   8264,
+   10335,
+   8449
+  ],
+  [
+   7636,
+   8453,
+   10670,
+   8638
+  ],
+  [
+   7636,
+   8642,
+   10281,
+   8827
+  ],
+  [
+   7636,
+   8845,
+   8366,
+   9030
+  ]
+ ],
+ "address": "https://ai-2040.com/AI-2040.pdf",
+ "page_sha256": "1f88c4d9847e4481118982400f25a5ced67a173dcfd049e914aefca6c2058924",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 62,
+ "left_out_after": null,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "card": {
+  "foot": [
+   "The tax is meant to make AI persuasion cost about as much as hiring people. Only AI",
+   "would be taxed, and good arguments should stay free. It’s a recommendation, not a",
+   "bill. The Constitution stands in a list of ideas that are less worked out than the",
+   "rest. Sources: AI 2040, pages 61 and 62, and its supplement “AI for Epistemics”."
+  ],
+  "high": 3750,
+  "kind": "meter",
+  "large": "“some target level of persuasion activity”",
+  "large_line": "An agency would move the tax to hit a target:",
+  "large_size": 132,
+  "many": "the tax on that dollar at 1,000 times",
+  "one": "one dollar of AI persuasion",
+  "prints": [
+   {
+    "cut": "CUT_tax",
+    "left_out_after": 0,
+    "line": "AI 2040, their plan, page 62:",
+    "marks": [
+     [
+      2,
+      0,
+      2143,
+      210
+     ],
+     [
+      4219,
+      770,
+      5732,
+      980
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2145,
+      210
+     ],
+     [
+      4550,
+      490,
+      5845,
+      700
+     ],
+     [
+      0,
+      770,
+      5734,
+      980
+     ]
+    ],
+    "size": 0.435,
+    "words": [
+     "Heavily tax AI persuasion.",
+     "As AI labor gets cheaper, this requires increasingly high rates (perhaps well above 1000x)."
+    ]
+   },
+   {
+    "cut": "CUT_note",
+    "left_out_after": null,
+    "line": "And how would it measure that? Side note 5 ends:",
+    "marks": [
+     [
+      1655,
+      235,
+      3032,
+      420
+     ],
+     [
+      3,
+      470,
+      1450,
+      655
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2699,
+      185
+     ],
+     [
+      0,
+      235,
+      3034,
+      420
+     ],
+     [
+      0,
+      470,
+      2645,
+      655
+     ],
+     [
+      0,
+      705,
+      730,
+      890
+     ]
+    ],
+    "size": 0.44,
+    "words": [
+     "whereas the agency only needs a rough aggregate measure (and intuition/anecdotes might be acceptable) to adjust the rate over time."
+    ]
+   },
+   {
+    "cut": "CUT_law",
+    "left_out_after": null,
+    "line": "And in a paper beside the plan, near the end:",
+    "marks": [
+     [
+      5,
+      223,
+      3357,
+      390
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      4586,
+      167
+     ],
+     [
+      0,
+      223,
+      3374,
+      390
+     ]
+    ],
+    "size": 0.575,
+    "words": [
+     "Figure out how to overhaul the government for the age of superintelligence. Plausibly the Constitution should be radically amended."
+    ]
+   }
+  ],
+  "times": 1000,
+  "title": [
+   "The people behind AI 2027",
+   "want an agency for how much",
+   "AI may persuade you."
+  ],
+  "title_size": 158,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2078,
+    273
+   ],
+   "text": "The people behind AI 2027"
+  },
+  {
+   "box": [
+    130,
+    307,
+    2312,
+    455
+   ],
+   "text": "want an agency for how much"
+  },
+  {
+   "box": [
+    130,
+    489,
+    1691,
+    636
+   ],
+   "text": "AI may persuade you."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    2593,
+    3635
+   ],
+   "text": "rest. Sources: AI 2040, pages 61 and 62, and its supplement “AI for Epistemics”."
+  },
+  {
+   "box": [
+    130,
+    3487,
+    2531,
+    3541
+   ],
+   "text": "bill. The Constitution stands in a list of ideas that are less worked out than the"
+  },
+  {
+   "box": [
+    130,
+    3394,
+    2716,
+    3461
+   ],
+   "text": "would be taxed, and good arguments should stay free. It’s a recommendation, not a"
+  },
+  {
+   "box": [
+    130,
+    3300,
+    2766,
+    3368
+   ],
+   "text": "The tax is meant to make AI persuasion cost about as much as hiring people. Only AI"
+  },
+  {
+   "box": [
+    130,
+    727,
+    1110,
+    798
+   ],
+   "text": "AI 2040, their plan, page 62:"
+  },
+  {
+   "box": [
+    184,
+    1375,
+    942,
+    1437
+   ],
+   "text": "one dollar of AI persuasion"
+  },
+  {
+   "box": [
+    130,
+    1740,
+    1135,
+    1798
+   ],
+   "text": "the tax on that dollar at 1,000 times"
+  },
+  {
+   "box": [
+    130,
+    1872,
+    1706,
+    1943
+   ],
+   "text": "An agency would move the tax to hit a target:"
+  },
+  {
+   "box": [
+    130,
+    1984,
+    2719,
+    2113
+   ],
+   "text": "“some target level of persuasion activity”"
+  },
+  {
+   "box": [
+    130,
+    2175,
+    1876,
+    2232
+   ],
+   "text": "And how would it measure that? Side note 5 ends:"
+  },
+  {
+   "box": [
+    130,
+    2813,
+    1671,
+    2883
+   ],
+   "text": "And in a paper beside the plan, near the end:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    820,
+    2870,
+    1326
+   ],
+   "name": "the print CUT_tax"
+  },
+  {
+   "box": [
+    130,
+    1388,
+    152,
+    1410
+   ],
+   "name": "one square"
+  },
+  {
+   "box": [
+    130,
+    1450,
+    2870,
+    1715
+   ],
+   "name": "the squares"
+  },
+  {
+   "box": [
+    130,
+    2268,
+    2870,
+    2740
+   ],
+   "name": "the print CUT_note"
+  },
+  {
+   "box": [
+    130,
+    2906,
+    2870,
+    3210
+   ],
+   "name": "the print CUT_law"
+  }
+ ],
+ "size": 1
+}

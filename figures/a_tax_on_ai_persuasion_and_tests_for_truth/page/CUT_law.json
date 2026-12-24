@@ -1,0 +1,57 @@
+{
+ "sha256": "57dd82fe0ab7773db7227e7b60f55add0a7e568ef50b1f9c281f4da5b0e9d553",
+ "box": null,
+ "document": "Eli Lifland, AI for Epistemics, a supplement of AI 2040, in the list of other ideas",
+ "words": "Figure out how to overhaul the government for the age of superintelligence. Plausibly the Constitution should be radically amended.",
+ "marked_words": "Plausibly the Constitution should be radically amended.",
+ "marks": [
+  [
+   5,
+   223,
+   3357,
+   390
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4586,
+   167
+  ],
+  [
+   0,
+   223,
+   3374,
+   390
+  ]
+ ],
+ "row_words": [
+  "Figure out how to overhaul the government for the age of superintelligence.",
+  "Plausibly the Constitution should be radically amended."
+ ],
+ "places": [
+  [
+   64,
+   73,
+   4650,
+   240
+  ],
+  [
+   64,
+   291,
+   3438,
+   458
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://ai-2040.com/supplements/ai-for-epistemics",
+ "page_sha256": "cfbfd6cda58f5cda0ed9132e25e717581aeff86beb3a4118e478af2432d745bd",
+ "how": "two whole sentences, whole lines as the page shows them in a narrow window, nothing set anew",
+ "seen": "2026-12-24T12:45:32Z",
+ "paper": [
+  255,
+  255,
+  248
+ ]
+}

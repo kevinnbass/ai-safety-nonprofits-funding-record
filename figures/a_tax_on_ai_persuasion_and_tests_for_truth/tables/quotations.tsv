@@ -1,0 +1,26 @@
+id	source_id	page	who	words
+Q1	S1	62	AI 2040, Appendix O	Heavily tax AI persuasion. When AI labor is applied to an objective that effectively reduces to "get this person (or these people) to believe or do X," tax it heavily—at rates that keep the total persuasion optimization pressure applied to individuals not that far above today's levels, i.e., that make AI persuasion cost about as much as hiring human professionals. As AI labor gets cheaper, this requires increasingly high rates (perhaps well above 1000x).
+Q2	S1	62	AI 2040, Appendix O, side note 5	Our current best guess is to delegate authority to an agency which adjusts the tax rate over time to roughly hit some target level of persuasion activity. While the agency also needs some measure of persuasion activity, cap-and-trade by default requires a precisely defined, fungible, tradeable unit of "persuasion," whereas the agency only needs a rough aggregate measure (and intuition/anecdotes might be acceptable) to adjust the rate over time.
+Q3	S1	62	AI 2040, Appendix O	It's unclear how to classify, for the purposes of the tax, whether AI labor is being applied to persuasion/manipulation.
+Q4	S1	61	AI 2040, Appendix O	It's fine for AIs to get better at using valid arguments and evidence to convince people of things for the right reasons. That kind of persuasion is asymmetric: it works much better when the argument pushes towards the truth. What's concerning is symmetric persuasion—e.g., charisma, rapport, and exploiting psychological weaknesses—which works about as well regardless of whether the conclusion is true.
+Q5	S1	61	AI 2040, Appendix O	Millions of AIs could be assigned to finding the best way to change one politician's mind on one issue.
+Q6	S1	61	AI 2040, Appendix O	Absent intervention, anyone could hire the equivalent of a large team of expert persuaders—tireless and coordinated—to work full-time on a single person.
+Q7	S1	63	AI 2040, Appendix Q	Create evaluations of AIs' epistemic virtue and incentivize AGI projects to make their AIs perform well on these evaluations.
+Q8	S2		Eli Lifland, "AI for Epistemics"	In Plan A, we recommend that the government pushes for AGI projects to do well on epistemic evaluations as part of decisions regarding whether they are able to scale their capabilities, similar to how they would use alignment and control evaluations.
+Q9	S2		Eli Lifland, "AI for Epistemics"	For example, one could measure to what extent AIs figure out what's true rather than giving answers users want to hear, or how calibrated AIs' quantitative forecasts are.
+Q10	S2		Eli Lifland, "AI for Epistemics"	AIs could also automatically generate counter-arguments to each post.
+Q11	S2		Eli Lifland, "AI for Epistemics"	Allow for politicians and other public figures to prove that they're telling the truth, via privacy-preserving auditing and potentially automated lie detection.
+Q12	S2		Eli Lifland, "AI for Epistemics"	This would be dual use, for example it could be used by those in power to purge dissidents. However, our best guess is that it's still good to develop, especially in the environment of Plan A where the world is set up well to ensure it's used as a check on those in power.
+Q13	S2		Eli Lifland, "AI for Epistemics"	Some other ideas that we think are promising but haven't fleshed out as much as the above:
+Q14	S2		Eli Lifland, "AI for Epistemics"	Figure out how to overhaul the government for the age of superintelligence. Plausibly the Constitution should be radically amended.
+Q15	S2		Eli Lifland, "AI for Epistemics", footnote 2	See https://www.longtermwiki.com/organizations/anthropic for a prototype of an AI-generated knowledge base.
+Q16	S3		Longterm Wiki, the line on top of its page on Anthropic, December 24, 2026	Longterm Wiki has not been actively maintained since May 2026. Some data is still updated occasionally, but please don't rely on this site being current or accurate.
+Q17	S1	62	AI 2040, Appendix P	In 2026, there's nothing stopping an AI company from inserting a hidden agenda into their AIs. Political biases or ideological tilts, for example, or side-goals like recommending sponsored products, making the company look good, or preventing users from wanting to switch to a competitor. Moreover, there's nothing stopping the government from doing this either.
+Q18	S1	2	AI 2040, the foreword	Plan A is primarily a recommendation, not a prediction.
+Q19	S4		AI 2040, "About"	Eli Lifland did project management, helped edit the main scenario, and wrote several supplements.
+Q20	S1	62	AI 2040, Appendix O	Helpfully, we don't need to get all of this right on the first try.
+Q21	S2		Eli Lifland, "AI for Epistemics"	People can ask you questions, and if you'd like, you can have an AI read through your private data, and report back an answer that preserves your privacy as much as possible while still answering the question.
+Q22	S2		Eli Lifland, "AI for Epistemics"	We recommend that norms are established such that politicians are expected to submit to privacy-preserving auditing.
+Q23	S2		Eli Lifland, "AI for Epistemics"	You could refuse to have the AI answer any given question, but people could then judge you appropriately.
+Q24	S2		Eli Lifland, "AI for Epistemics"	Shared epistemic infrastructure, for example knowledge bases.
+Q25	S2		Eli Lifland, "AI for Epistemics"	Wikipedia is an obvious reference point

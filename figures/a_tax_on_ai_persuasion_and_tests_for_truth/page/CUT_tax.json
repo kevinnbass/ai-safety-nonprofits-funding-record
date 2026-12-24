@@ -1,0 +1,76 @@
+{
+ "sha256": "2a1c0fe51b26ccd9f6a97ea168eb756c6e9a956f28e26b198b73192be631f2e6",
+ "box": null,
+ "document": "AI 2040: Plan A, the PDF, page 62, Appendix O",
+ "words": "Heavily tax AI persuasion. As AI labor gets cheaper, this requires increasingly high rates (perhaps well above 1000x).",
+ "marked_words": "Heavily tax AI persuasion. well above 1000x).",
+ "marks": [
+  [
+   2,
+   0,
+   2143,
+   210
+  ],
+  [
+   4219,
+   770,
+   5732,
+   980
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2145,
+   210
+  ],
+  [
+   4550,
+   490,
+   5845,
+   700
+  ],
+  [
+   0,
+   770,
+   5734,
+   980
+  ]
+ ],
+ "row_words": [
+  "Heavily tax AI persuasion.",
+  "As AI labor gets",
+  "cheaper, this requires increasingly high rates (perhaps well above 1000x)."
+ ],
+ "places": [
+  [
+   1057,
+   1334,
+   3202,
+   1544
+  ],
+  [
+   5607,
+   2360,
+   6902,
+   2570
+  ],
+  [
+   1057,
+   2617,
+   6791,
+   2827
+  ]
+ ],
+ "address": "https://ai-2040.com/AI-2040.pdf",
+ "page_sha256": "1f88c4d9847e4481118982400f25a5ced67a173dcfd049e914aefca6c2058924",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 62,
+ "left_out_after": 0,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
