@@ -1,0 +1,17 @@
+id	source_id	place	words
+Q1	S1	headline, page 2 of the file	Anthropic Has Maintained A Strong Relationship With The Federal Government
+Q2	S1	paragraph 6, page 3	Importantly, in developing its relationship with the government, Anthropic has strived to build a reputation as a nonpartisan advocate dedicated to building a safer AI ecosystem. In addition to supporting the bipartisan Future of AI Innovation Act, Anthropic recently donated over $20 million to Public First Action, a bipartisan nonprofit co-founded and co-led by Republican and Democratic former lawmakers, which supports public education about AI, promotes safeguards, and works to ensure America leads in the AI race.
+Q3	S1	paragraph 6, page 3	Anthropic invests in and undertakes this public policy work because it is committed to AI safety and the policies that underpin it.
+Q4	S1	page 7	I declare under penalty of perjury that the above is true and correct to the best of my knowledge.
+Q5	S1	paragraph 10, page 4	I engaged with DoW on behalf of Anthropic and was included in discussions between Anthropic CEO Dario Amodei and Emil Michael
+Q6	S2	paragraph 4, page 2	Anthropic and the Department had been negotiating a partnership for several months. I participated personally in these negotiations.
+Q7	S3	page 7, Dario Amodei, February 3	I am attaching here the draft contractual language (red text is ours, black text is your original).
+Q8	S3	page 5, Dario Amodei, February 9	I hope these terms provide a way forward.
+Q9	S3	page 2, Dario Amodei, February 15	I think we in fact could be close to an agreement
+Q10	S9	an Anthropic spokesperson	Anthropic restricted its donation from being used to influence federal elections
+Q11	S9	on how it came out	Anthropic only disclosed the restrictions after Transformer asked whether the donation complied with campaign finance laws that prohibit government contractors from making political contributions.
+Q12	S10	second paragraph	Both of our donations were made exclusively to support Public First Action's public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office.
+Q13	S11	(a)(1)	at any time between the commencement of negotiations for and the later of
+Q14	S11	(a)(1)	to any person for any political purpose or use
+Q15	S12	page 39	a contribution made while negotiating or performing a contract looks like a quid pro quo, whether or not it truly is
+Q16	S5	February 12, on the group	that will support public education about AI, promote safeguards, and ensure America leads the AI race

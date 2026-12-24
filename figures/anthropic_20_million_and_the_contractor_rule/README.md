@@ -6,6 +6,8 @@ Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and an
 
 **This is a late answer and an open question, and no finding that a law was broken.** With that restriction the gift is probably legal. Nobody has ruled on a gift like it.
 
+Added on Dec. 24, 2026: on March 9, 2026, 25 days after the announcement, a sworn statement of Anthropic named this gift to a federal court, in the part on its relationship with the federal government. It gives AI safety as the reason, and it doesn't mention a limit on the money. [The page on that statement](../anthropics_oath_and_the_20_million_gift/) has it whole.
+
 - **The tables:** [the days](tables/the_days.tsv), [116 pages that tell of the gift, before and after April 13](tables/stories.tsv), [every passage quoted, with its place](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **Three pages as pictures:** [the Pentagon's email of February 12](pages/pentagon_email_feb12.png), [the court on such gifts](pages/wagner_page39.png), [a fine of $34,000](pages/fine_34000.png).

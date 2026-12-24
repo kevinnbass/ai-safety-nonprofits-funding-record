@@ -1,0 +1,16 @@
+Anthropic told a judge about its $20 million gift under oath. It didn’t mention a limit.
+Sworn by Anthropic’s Head of Policy, March 9, 2026, in its suit against the Pentagon: “Anthropic Has Maintained A Strong Relationship With The Federal Government” “Importantly, in developing its relationship with the government, Anthropic has strived to build a reputation as a nonpartisan advocate dedicated to building a safer AI ecosystem. In addition to supporting the bipartisan Future of AI Innovation Act, Anthropic recently donated over $20 million to Public First Action, a bipartisan nonprofit co-founded and co-led by Republican and Democratic former lawmakers, which supports public education about AI, promotes safeguards, and works to ensure America leads in the AI race.”
+None of the eight pages says that the money can’t be used for elections.
+Feb. 9: Anthropic’s CEO sends the Pentagon new contract terms.
+Feb. 11: The State Department orders Claude for $18,960.
+Feb. 12: $20 million for Public First Action is announced.
+Feb. 17 to 24: The group gives super PACs $5.5 million.
+March 9: The oath. The group’s TV ad starts that day.
+April 13: Five weeks later the first word of a limit.
+Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and
+another $20 million on July 21. It says that neither can be used to influence an
+election. The first word of a limit came in April, when a newsletter had asked, and
+no paper we found shows when it was agreed. The statement gives AI safety as the
+reason. No paper we found says that the gift was for a contract, and no filing says
+whose money paid the super PACs or the TV ad. Sources: the declaration, court
+emails, FEC, USAspending, Transformer.

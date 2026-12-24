@@ -1,0 +1,36 @@
+{
+ "sha256": "dde20bde0473a7e4acb667e9d537a806c42de11472c230b58444b09fc5c933f5",
+ "box": null,
+ "document": "Declaration of Sarah Heck, March 9, 2026, Document 6-2, page 2 of 8",
+ "words": "Anthropic Has Maintained A Strong Relationship With The Federal Government",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   7540,
+   204
+  ]
+ ],
+ "row_words": [
+  "Anthropic Has Maintained A Strong Relationship With The Federal Government"
+ ],
+ "places": [
+  [
+   2218,
+   6529,
+   9758,
+   6733
+  ]
+ ],
+ "address": "https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.6.2.pdf",
+ "page_sha256": "509fc5ae1c592cac2f6b7fb830e921100067cf8dd2eac50814121f52ae0111da",
+ "how": "whole words of whole lines of the PDF, rendered at 1296 dots an inch, the lines closer together than on the page, nothing set anew",
+ "page": 2,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

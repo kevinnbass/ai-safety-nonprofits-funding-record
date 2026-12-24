@@ -1,0 +1,84 @@
+{
+ "card": {
+  "title": [
+   "Anthropic told a judge about its",
+   "$20 million gift under oath.",
+   "It didn't mention a limit."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. It says that neither can be used to influence an",
+   "election. The first word of a limit came in April, when a newsletter had asked, and",
+   "no paper we found shows when it was agreed. The statement gives AI safety as the",
+   "reason. No paper we found says that the gift was for a contract, and no filing says",
+   "whose money paid the super PACs or the TV ad. Sources: the declaration, court",
+   "emails, FEC, USAspending, Transformer."
+  ]
+ },
+ "picture": {
+  "kind": "oath",
+  "table": "the_days",
+  "tables": [
+   "the_days"
+  ],
+  "day": "day",
+  "high": 3600,
+  "title_size": 140,
+  "size": 0.31,
+  "over": "Sworn by Anthropic's Head of Policy, March 9, 2026, in its suit against the Pentagon:",
+  "cuts": [
+   "CUT_head",
+   "CUT_par"
+  ],
+  "under_print": "None of the eight pages says that the money can't be used for elections.",
+  "rows": [
+   {
+    "days": [
+     "2026-02-09"
+    ],
+    "color": "#3b4a5e",
+    "words": "Anthropic's CEO sends the Pentagon new contract terms"
+   },
+   {
+    "days": [
+     "2026-02-11"
+    ],
+    "color": "#3b4a5e",
+    "words": "The State Department orders Claude for $18,960"
+   },
+   {
+    "days": [
+     "2026-02-12"
+    ],
+    "color": "#c96442",
+    "words": "$20 million for Public First Action is announced"
+   },
+   {
+    "days": [
+     "2026-02-17",
+     "2026-02-23",
+     "2026-02-24"
+    ],
+    "color": "#31736b",
+    "words": "The group gives super PACs $5.5 million"
+   },
+   {
+    "days": [
+     "2026-03-09"
+    ],
+    "color": "#141413",
+    "words": "The oath. The group's TV ad starts that day",
+    "band": true
+   },
+   {
+    "days": [
+     "2026-04-13"
+    ],
+    "color": "#c96442",
+    "words": "Five weeks later the first word of a limit"
+   }
+  ]
+ }
+}

@@ -1,0 +1,433 @@
+{
+ "card": {
+  "cuts": [
+   {
+    "cut": "CUT_head",
+    "marks": [],
+    "words": "Anthropic Has Maintained A Strong Relationship With The Federal Government"
+   },
+   {
+    "cut": "CUT_par",
+    "marks": [
+     [
+      5968,
+      616,
+      8360,
+      828
+     ],
+     [
+      2,
+      924,
+      3446,
+      1136
+     ],
+     [
+      4735,
+      1232,
+      7852,
+      1444
+     ]
+    ],
+    "words": "Importantly, in developing its relationship with the government, Anthropic has strived to build a reputation as a nonpartisan advocate dedicated to building a safer AI ecosystem. In addition to supporting the bipartisan Future of AI Innovation Act, Anthropic recently donated over $20 million to Public First Action, a bipartisan nonprofit co-founded and co-led by Republican and Democratic former lawmakers, which supports public education about AI, promotes safeguards, and works to ensure America leads in the AI race."
+   }
+  ],
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. It says that neither can be used to influence an",
+   "election. The first word of a limit came in April, when a newsletter had asked, and",
+   "no paper we found shows when it was agreed. The statement gives AI safety as the",
+   "reason. No paper we found says that the gift was for a contract, and no filing says",
+   "whose money paid the super PACs or the TV ad. Sources: the declaration, court",
+   "emails, FEC, USAspending, Transformer."
+  ],
+  "high": 3600,
+  "kind": "oath",
+  "over": "Sworn by Anthropic’s Head of Policy, March 9, 2026, in its suit against the Pentagon:",
+  "rows": [
+   {
+    "band": false,
+    "color": "#3b4a5e",
+    "day": "Feb. 9",
+    "first": "2026-02-09",
+    "words": "Anthropic’s CEO sends the Pentagon new contract terms"
+   },
+   {
+    "band": false,
+    "color": "#3b4a5e",
+    "day": "Feb. 11",
+    "first": "2026-02-11",
+    "words": "The State Department orders Claude for $18,960"
+   },
+   {
+    "band": false,
+    "color": "#c96442",
+    "day": "Feb. 12",
+    "first": "2026-02-12",
+    "words": "$20 million for Public First Action is announced"
+   },
+   {
+    "band": false,
+    "color": "#31736b",
+    "day": "Feb. 17 to 24",
+    "first": "2026-02-17",
+    "words": "The group gives super PACs $5.5 million"
+   },
+   {
+    "band": true,
+    "color": "#141413",
+    "day": "March 9",
+    "first": "2026-03-09",
+    "words": "The oath. The group’s TV ad starts that day"
+   },
+   {
+    "band": false,
+    "color": "#c96442",
+    "day": "April 13",
+    "first": "2026-04-13",
+    "words": "Five weeks later the first word of a limit"
+   }
+  ],
+  "size": 0.31,
+  "title": [
+   "Anthropic told a judge about its",
+   "$20 million gift under oath.",
+   "It didn’t mention a limit."
+  ],
+  "title_size": 140,
+  "under": "",
+  "under_print": "None of the eight pages says that the money can’t be used for elections."
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2149,
+    258
+   ],
+   "text": "Anthropic told a judge about its"
+  },
+  {
+   "box": [
+    130,
+    292,
+    1863,
+    439
+   ],
+   "text": "$20 million gift under oath."
+  },
+  {
+   "box": [
+    130,
+    473,
+    1628,
+    578
+   ],
+   "text": "It didn’t mention a limit."
+  },
+  {
+   "box": [
+    130,
+    3417,
+    1383,
+    3485
+   ],
+   "text": "emails, FEC, USAspending, Transformer."
+  },
+  {
+   "box": [
+    130,
+    3323,
+    2607,
+    3391
+   ],
+   "text": "whose money paid the super PACs or the TV ad. Sources: the declaration, court"
+  },
+  {
+   "box": [
+    130,
+    3230,
+    2652,
+    3297
+   ],
+   "text": "reason. No paper we found says that the gift was for a contract, and no filing says"
+  },
+  {
+   "box": [
+    130,
+    3137,
+    2731,
+    3204
+   ],
+   "text": "no paper we found shows when it was agreed. The statement gives AI safety as the"
+  },
+  {
+   "box": [
+    130,
+    3044,
+    2635,
+    3111
+   ],
+   "text": "election. The first word of a limit came in April, when a newsletter had asked, and"
+  },
+  {
+   "box": [
+    130,
+    2943,
+    2546,
+    3018
+   ],
+   "text": "another $20 million on July 21. It says that neither can be used to influence an"
+  },
+  {
+   "box": [
+    130,
+    2842,
+    2532,
+    2917
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and"
+  },
+  {
+   "box": [
+    130,
+    659,
+    2525,
+    722
+   ],
+   "text": "Sworn by Anthropic’s Head of Policy, March 9, 2026, in its suit against the Pentagon:"
+  },
+  {
+   "box": [
+    130,
+    1628,
+    2642,
+    1700
+   ],
+   "text": "None of the eight pages says that the money can’t be used for elections."
+  },
+  {
+   "box": [
+    154,
+    1811,
+    365,
+    1868
+   ],
+   "text": "Feb. 9"
+  },
+  {
+   "box": [
+    790,
+    1810,
+    2662,
+    1882
+   ],
+   "text": "Anthropic’s CEO sends the Pentagon new contract terms"
+  },
+  {
+   "box": [
+    154,
+    1971,
+    378,
+    2027
+   ],
+   "text": "Feb. 11"
+  },
+  {
+   "box": [
+    790,
+    1962,
+    2404,
+    2041
+   ],
+   "text": "The State Department orders Claude for $18,960"
+  },
+  {
+   "box": [
+    154,
+    2131,
+    393,
+    2187
+   ],
+   "text": "Feb. 12"
+  },
+  {
+   "box": [
+    790,
+    2122,
+    2335,
+    2195
+   ],
+   "text": "$20 million for Public First Action is announced"
+  },
+  {
+   "box": [
+    154,
+    2291,
+    588,
+    2347
+   ],
+   "text": "Feb. 17 to 24"
+  },
+  {
+   "box": [
+    790,
+    2282,
+    2121,
+    2362
+   ],
+   "text": "The group gives super PACs $5.5 million"
+  },
+  {
+   "box": [
+    154,
+    2451,
+    442,
+    2508
+   ],
+   "text": "March 9"
+  },
+  {
+   "box": [
+    790,
+    2450,
+    2292,
+    2522
+   ],
+   "text": "The oath. The group’s TV ad starts that day"
+  },
+  {
+   "box": [
+    154,
+    2611,
+    413,
+    2681
+   ],
+   "text": "April 13"
+  },
+  {
+   "box": [
+    790,
+    2611,
+    2067,
+    2667
+   ],
+   "text": "Five weeks later the first word of a limit"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    746,
+    2870,
+    1548
+   ],
+   "name": "the paper"
+  },
+  {
+   "box": [
+    130,
+    1917,
+    2870,
+    1920
+   ],
+   "name": "the line under Feb. 9"
+  },
+  {
+   "box": [
+    690,
+    1814,
+    742,
+    1866
+   ],
+   "name": "the square of Feb. 9"
+  },
+  {
+   "box": [
+    130,
+    2077,
+    2870,
+    2080
+   ],
+   "name": "the line under Feb. 11"
+  },
+  {
+   "box": [
+    690,
+    1974,
+    742,
+    2026
+   ],
+   "name": "the square of Feb. 11"
+  },
+  {
+   "box": [
+    130,
+    2237,
+    2870,
+    2240
+   ],
+   "name": "the line under Feb. 12"
+  },
+  {
+   "box": [
+    690,
+    2134,
+    742,
+    2186
+   ],
+   "name": "the square of Feb. 12"
+  },
+  {
+   "box": [
+    130,
+    2397,
+    2870,
+    2400
+   ],
+   "name": "the line under Feb. 17 to 24"
+  },
+  {
+   "box": [
+    690,
+    2294,
+    742,
+    2346
+   ],
+   "name": "the square of Feb. 17 to 24"
+  },
+  {
+   "box": [
+    130,
+    2400,
+    2870,
+    2560
+   ],
+   "holds": [
+    "March 9",
+    "The oath. The group’s TV ad starts that day"
+   ],
+   "name": "the band"
+  },
+  {
+   "box": [
+    130,
+    2717,
+    2870,
+    2720
+   ],
+   "name": "the line under April 13"
+  },
+  {
+   "box": [
+    690,
+    2614,
+    742,
+    2666
+   ],
+   "name": "the square of April 13"
+  }
+ ],
+ "size": 1
+}
