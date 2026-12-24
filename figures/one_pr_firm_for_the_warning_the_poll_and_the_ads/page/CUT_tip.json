@@ -1,0 +1,57 @@
+{
+ "sha256": "e1a4b373bcfbe58442fef69c1bcc23b4d824f9556b17bd1df857c061827c06e4",
+ "box": null,
+ "document": "Bryson Gillette, newsletter of October 15, 2026, a tip in it",
+ "words": "If your AI messaging leads with jobs, test it against a control-and-safety frame.",
+ "marked_words": "control-and-safety frame.",
+ "marks": [
+  [
+   960,
+   185,
+   2538,
+   340
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2338,
+   155
+  ],
+  [
+   0,
+   185,
+   2555,
+   340
+  ]
+ ],
+ "row_words": [
+  "If your AI messaging leads with jobs,",
+  "test it against a control-and-safety frame."
+ ],
+ "places": [
+  [
+   63,
+   71,
+   2401,
+   226
+  ],
+  [
+   63,
+   279,
+   2618,
+   434
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.brysongillette.com/2026/10/15/message-received-voters-fear-extinction-more-than-layoffs/",
+ "page_sha256": "4fd438ff54a83cf2ee2d7b12db704bce2a54aaf6a709fe0be59d51a0d1bb6cfb",
+ "how": "whole lines of the saved page in a narrow window, in the browser's own type because the page was opened offline, nothing set anew",
+ "seen": "2026-12-24T14:53:44Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

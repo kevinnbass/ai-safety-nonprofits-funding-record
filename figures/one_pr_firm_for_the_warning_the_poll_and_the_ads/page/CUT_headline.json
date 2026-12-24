@@ -1,0 +1,63 @@
+{
+ "sha256": "51ad3a1f82d103f2200495ffa707dccb6b7e0f6af640d165b85b6cdbf63281d7",
+ "box": null,
+ "document": "Bryson Gillette, newsletter of October 15, 2026, its headline",
+ "words": "Message Received: Voters Fear Extinction More Than Layoffs",
+ "marked_words": "Voters Fear Extinction More Than Layoffs",
+ "marks": [
+  [
+   1907,
+   0,
+   2999,
+   232
+  ],
+  [
+   5,
+   262,
+   2801,
+   494
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3016,
+   232
+  ],
+  [
+   0,
+   262,
+   2818,
+   494
+  ]
+ ],
+ "row_words": [
+  "Message Received: Voters Fear",
+  "Extinction More Than Layoffs"
+ ],
+ "places": [
+  [
+   65,
+   72,
+   3081,
+   304
+  ],
+  [
+   65,
+   348,
+   2883,
+   580
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.brysongillette.com/2026/10/15/message-received-voters-fear-extinction-more-than-layoffs/",
+ "page_sha256": "4fd438ff54a83cf2ee2d7b12db704bce2a54aaf6a709fe0be59d51a0d1bb6cfb",
+ "how": "whole lines of the saved page in a narrow window, in the browser's own type because the page was opened offline, nothing set anew",
+ "seen": "2026-12-24T14:53:45Z",
+ "paper": [
+  244,
+  244,
+  244
+ ]
+}

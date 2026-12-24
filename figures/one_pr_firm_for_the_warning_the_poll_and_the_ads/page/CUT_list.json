@@ -1,0 +1,57 @@
+{
+ "sha256": "ff4f4d74e20c595866ba4def03f1764c7d45bcbe94f820a2b3b457b529f52ad4",
+ "box": null,
+ "document": "Bryson Gillette, newsletter of September 17, 2026, one line of its list",
+ "words": "Fox & Friends: Expert sounds alarm on 'uncontrollable' AI ahead of US-China safety talks",
+ "marked_words": "'uncontrollable' AI",
+ "marks": [
+  [
+   5,
+   188,
+   1157,
+   346
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2530,
+   158
+  ],
+  [
+   0,
+   188,
+   3122,
+   346
+  ]
+ ],
+ "row_words": [
+  "Fox & Friends: Expert sounds alarm on",
+  "'uncontrollable' AI ahead of US-China safety talks"
+ ],
+ "places": [
+  [
+   63,
+   99,
+   2593,
+   257
+  ],
+  [
+   63,
+   375,
+   3185,
+   533
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.brysongillette.com/2026/09/17/message-received-your-employees-are-the-brand-now/",
+ "page_sha256": "8f117c88a6a2b325c7db26e70f97bde075d06a9a3da8f0e11f2dbaff0326668a",
+ "how": "whole lines of the saved page in a narrow window, in the browser's own type because the page was opened offline, nothing set anew",
+ "seen": "2026-12-24T14:53:44Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

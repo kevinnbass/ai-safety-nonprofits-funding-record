@@ -1,0 +1,76 @@
+{
+ "card": {
+  "title": [
+   "The warning on TV, the poll that",
+   "says you're scared, the campaign ads.",
+   "One PR firm worked on all three."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another",
+   "$20 million on July 21. Most of the PAC's money came from that group. No filing says",
+   "whose money it passed on, and none says that the institute or the center paid for a",
+   "campaign ad. The poll's page doesn't say who asked for its questions. Hiring a PR firm",
+   "is legal, and the warnings are Harris's own. Sources: the firm's site, FEC, IRS."
+  ]
+ },
+ "picture": {
+  "kind": "onedesk",
+  "table": "ads_by_candidate",
+  "ads": "ads_by_candidate",
+  "payers": "who_paid_the_firm",
+  "tables": [
+   "ads_by_candidate",
+   "who_paid_the_firm"
+  ],
+  "high": 3720,
+  "title_size": 148,
+  "box": [
+   "Bryson",
+   "Gillette",
+   "a PR firm led by",
+   "Obama's former",
+   "campaign",
+   "spokesperson"
+  ],
+  "jobs": [
+   {
+    "label": "The warning on TV",
+    "prints": [
+     [
+      "Tristan Harris, Sept. 9, 2026. On its list \"What we're working on\":",
+      "CUT_list"
+     ]
+    ]
+   },
+   {
+    "label": "The poll that says you're scared",
+    "prints": [
+     [
+      "Its own poll, its own headline, Oct. 15, 2026:",
+      "CUT_headline"
+     ],
+     [
+      "Its tip for people who write messages:",
+      "CUT_tip"
+     ]
+    ]
+   },
+   {
+    "label": "The campaign ads",
+    "prints": []
+   }
+  ],
+  "part": "Alexander Bores",
+  "whole_says": "$18.5 million|bought since Feb. 2026,|all for Jobs and Democracy PAC",
+  "part_says": "$15 million of it for Alex Bores",
+  "rest_says": "others",
+  "payers_line": "Two groups that warn about AI paid the firm, too:",
+  "when": {
+   "Future of Life Institute": "in 2024 and 2025",
+   "Center for Humane Technology": "in 3 years to June 2025"
+  },
+  "size": 0.62
+ }
+}

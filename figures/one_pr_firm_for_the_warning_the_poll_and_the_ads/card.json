@@ -1,0 +1,490 @@
+{
+ "card": {
+  "box": [
+   "Bryson",
+   "Gillette",
+   "a PR firm led by",
+   "Obama’s former",
+   "campaign",
+   "spokesperson"
+  ],
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another",
+   "$20 million on July 21. Most of the PAC’s money came from that group. No filing says",
+   "whose money it passed on, and none says that the institute or the center paid for a",
+   "campaign ad. The poll’s page doesn’t say who asked for its questions. Hiring a PR firm",
+   "is legal, and the warnings are Harris’s own. Sources: the firm’s site, FEC, IRS."
+  ],
+  "high": 3720,
+  "jobs": [
+   {
+    "label": "The warning on TV",
+    "prints": [
+     {
+      "cut": "CUT_list",
+      "line": "Tristan Harris, Sept. 9, 2026. On its list “What we’re working on”:",
+      "marks": [
+       [
+        5,
+        188,
+        1157,
+        346
+       ]
+      ],
+      "words": "Fox & Friends: Expert sounds alarm on ‘uncontrollable’ AI ahead of US-China safety talks"
+     }
+    ]
+   },
+   {
+    "label": "The poll that says you’re scared",
+    "prints": [
+     {
+      "cut": "CUT_headline",
+      "line": "Its own poll, its own headline, Oct. 15, 2026:",
+      "marks": [
+       [
+        1907,
+        0,
+        2999,
+        232
+       ],
+       [
+        5,
+        262,
+        2801,
+        494
+       ]
+      ],
+      "words": "Message Received: Voters Fear Extinction More Than Layoffs"
+     },
+     {
+      "cut": "CUT_tip",
+      "line": "Its tip for people who write messages:",
+      "marks": [
+       [
+        960,
+        185,
+        2538,
+        340
+       ]
+      ],
+      "words": "If your AI messaging leads with jobs, test it against a control-and-safety frame."
+     }
+    ]
+   },
+   {
+    "label": "The campaign ads",
+    "prints": []
+   }
+  ],
+  "kind": "onedesk",
+  "part_says": "$15 million of it for Alex Bores",
+  "payers": [
+   {
+    "name": "Future of Life Institute",
+    "usd": "$1,849,900",
+    "when": "in 2024 and 2025"
+   },
+   {
+    "name": "Center for Humane Technology",
+    "usd": "$1,019,328",
+    "when": "in 3 years to June 2025"
+   }
+  ],
+  "payers_line": "Two groups that warn about AI paid the firm, too:",
+  "rest_says": "others",
+  "share": "0.8137605442390539472626801823",
+  "size": 0.62,
+  "title": [
+   "The warning on TV, the poll that",
+   "says you’re scared, the campaign ads.",
+   "One PR firm worked on all three."
+  ],
+  "title_size": 148,
+  "under": "",
+  "whole_says": [
+   "$18.5 million",
+   "bought since Feb. 2026,",
+   "all for Jobs and Democracy PAC"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2277,
+    265
+   ],
+   "text": "The warning on TV, the poll that"
+  },
+  {
+   "box": [
+    130,
+    299,
+    2709,
+    439
+   ],
+   "text": "says you’re scared, the campaign ads."
+  },
+  {
+   "box": [
+    130,
+    473,
+    2304,
+    584
+   ],
+   "text": "One PR firm worked on all three."
+  },
+  {
+   "box": [
+    130,
+    3537,
+    2478,
+    3605
+   ],
+   "text": "is legal, and the warnings are Harris’s own. Sources: the firm’s site, FEC, IRS."
+  },
+  {
+   "box": [
+    130,
+    3444,
+    2793,
+    3511
+   ],
+   "text": "campaign ad. The poll’s page doesn’t say who asked for its questions. Hiring a PR firm"
+  },
+  {
+   "box": [
+    130,
+    3351,
+    2698,
+    3418
+   ],
+   "text": "whose money it passed on, and none says that the institute or the center paid for a"
+  },
+  {
+   "box": [
+    130,
+    3250,
+    2765,
+    3325
+   ],
+   "text": "$20 million on July 21. Most of the PAC’s money came from that group. No filing says"
+  },
+  {
+   "box": [
+    130,
+    3149,
+    2790,
+    3224
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another"
+  },
+  {
+   "box": [
+    846,
+    685,
+    1645,
+    774
+   ],
+   "text": "The warning on TV"
+  },
+  {
+   "box": [
+    846,
+    795,
+    2544,
+    855
+   ],
+   "text": "Tristan Harris, Sept. 9, 2026. On its list “What we’re working on”:"
+  },
+  {
+   "box": [
+    846,
+    1203,
+    2182,
+    1290
+   ],
+   "text": "The poll that says you’re scared"
+  },
+  {
+   "box": [
+    846,
+    1312,
+    2010,
+    1372
+   ],
+   "text": "Its own poll, its own headline, Oct. 15, 2026:"
+  },
+  {
+   "box": [
+    846,
+    1781,
+    1859,
+    1840
+   ],
+   "text": "Its tip for people who write messages:"
+  },
+  {
+   "box": [
+    846,
+    2183,
+    1625,
+    2272
+   ],
+   "text": "The campaign ads"
+  },
+  {
+   "box": [
+    846,
+    2283,
+    1951,
+    2440
+   ],
+   "text": "$18.5 million"
+  },
+  {
+   "box": [
+    1991,
+    2304,
+    2600,
+    2360
+   ],
+   "text": "bought since Feb. 2026,"
+  },
+  {
+   "box": [
+    1991,
+    2380,
+    2801,
+    2436
+   ],
+   "text": "all for Jobs and Democracy PAC"
+  },
+  {
+   "box": [
+    886,
+    2491,
+    1916,
+    2563
+   ],
+   "text": "$15 million of it for Alex Bores"
+  },
+  {
+   "box": [
+    2596,
+    2502,
+    2766,
+    2549
+   ],
+   "text": "others"
+  },
+  {
+   "box": [
+    180,
+    1336,
+    720,
+    1484
+   ],
+   "text": "Bryson"
+  },
+  {
+   "box": [
+    169,
+    1490,
+    732,
+    1610
+   ],
+   "text": "Gillette"
+  },
+  {
+   "box": [
+    246,
+    1690,
+    654,
+    1746
+   ],
+   "text": "a PR firm led by"
+  },
+  {
+   "box": [
+    244,
+    1769,
+    656,
+    1815
+   ],
+   "text": "Obama’s former"
+  },
+  {
+   "box": [
+    321,
+    1850,
+    578,
+    1906
+   ],
+   "text": "campaign"
+  },
+  {
+   "box": [
+    268,
+    1930,
+    633,
+    1986
+   ],
+   "text": "spokesperson"
+  },
+  {
+   "box": [
+    130,
+    2664,
+    1740,
+    2731
+   ],
+   "text": "Two groups that warn about AI paid the firm, too:"
+  },
+  {
+   "box": [
+    176,
+    2778,
+    850,
+    2827
+   ],
+   "text": "Future of Life Institute"
+  },
+  {
+   "box": [
+    176,
+    2845,
+    865,
+    2964
+   ],
+   "text": "$1,849,900"
+  },
+  {
+   "box": [
+    176,
+    2976,
+    627,
+    3021
+   ],
+   "text": "in 2024 and 2025"
+  },
+  {
+   "box": [
+    1566,
+    2778,
+    2515,
+    2840
+   ],
+   "text": "Center for Humane Technology"
+  },
+  {
+   "box": [
+    1566,
+    2845,
+    2255,
+    2964
+   ],
+   "text": "$1,019,328"
+  },
+  {
+   "box": [
+    1566,
+    2976,
+    2162,
+    3032
+   ],
+   "text": "in 3 years to June 2025"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    846,
+    868,
+    2870,
+    1131
+   ],
+   "name": "the print CUT_list"
+  },
+  {
+   "box": [
+    846,
+    1385,
+    2870,
+    1739
+   ],
+   "name": "the print CUT_headline"
+  },
+  {
+   "box": [
+    846,
+    1853,
+    2870,
+    2112
+   ],
+   "name": "the print CUT_tip"
+  },
+  {
+   "box": [
+    846,
+    2462,
+    2870,
+    2592
+   ],
+   "holds": [
+    "$15 million of it for Alex Bores",
+    "others"
+   ],
+   "name": "the bar",
+   "share": "0.8137605442390539472626801823"
+  },
+  {
+   "box": [
+    130,
+    684,
+    770,
+    2592
+   ],
+   "holds": [
+    "Bryson",
+    "Gillette",
+    "a PR firm led by",
+    "Obama’s former",
+    "campaign",
+    "spokesperson"
+   ],
+   "name": "the box"
+  },
+  {
+   "box": [
+    130,
+    2750,
+    1480,
+    3050
+   ],
+   "holds": [
+    "Future of Life Institute",
+    "$1,849,900",
+    "in 2024 and 2025"
+   ],
+   "name": "the payer Future of Life Institute"
+  },
+  {
+   "box": [
+    1520,
+    2750,
+    2870,
+    3050
+   ],
+   "holds": [
+    "Center for Humane Technology",
+    "$1,019,328",
+    "in 3 years to June 2025"
+   ],
+   "name": "the payer Center for Humane Technology"
+  }
+ ],
+ "size": 1
+}
