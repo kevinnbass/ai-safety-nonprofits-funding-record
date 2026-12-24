@@ -1,0 +1,13 @@
+Why does China like AI when America doesn’t? Rich, individualist countries like it less.
+AI makes me nervous. Ipsos, percent who agree, late 2021 to spring 2026: Canada from 49 to 67; America from 52 to 64; France from 32 to 49; Italy from 26 to 45; China from 30 to 40; Japan from 20 to 31. Lines stand at ChatGPT and two warnings.
+Individualism. Up: more benefits than drawbacks, late 2021, percent. Across: how much a person counts as an individual, 0 to 100. 26 countries, R² 0.70, p < 0.0001. China 78, United States 35, India 71, Peru 70, Japan 42, France 31, Italy 50.
+Wealth. Up: more benefits than drawbacks, late 2021, percent. Across: dollars a year for each person, equal buying power. 26 countries, R² 0.66, p < 0.0001. China 78, United States 35, India 71, Peru 70, Japan 42, France 31, Italy 50.
+Both together. Up: more benefits than drawbacks, late 2021, percent. Across: what wealth and individualism let you expect. 26 countries, R² 0.77, p < 0.02 for each of the two. China 78, United States 35, India 71, Peru 70, Japan 42, France 31, Italy 50. China: 61 expected, 78 actual.
+Age adds nothing to that (p = 0.43).
+A pattern in 26 countries, no proof of a cause. By another new scale (Nature Human
+Behaviour, 2026) China is expected at 77. In 11 of the 26, China among them, Ipsos
+asked people more urban, educated or affluent than the country. Among the other 15
+the two explain 60 percent, among 12 Western ones neither is certain. They hardly
+explain the fear (R² 0.04). Older countries are less nervous. China wasn’t asked
+in 2023 and 2025. The 2023 poll was open when the second warning came. Sources:
+Ipsos, World Bank, Akaliyski and others 2025 (not for Belgium and Saudi Arabia).

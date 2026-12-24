@@ -1,0 +1,458 @@
+{
+ "card": {
+  "title": [
+   "Why does China like AI when America doesn't?",
+   "Rich, individualist countries like it less."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "A pattern in 26 countries, no proof of a cause. By another new scale (Nature Human",
+   "Behaviour, 2026) China is expected at 77. In 11 of the 26, China among them, Ipsos",
+   "asked people more urban, educated or affluent than the country. Among the other 15",
+   "the two explain 60 percent, among 12 Western ones neither is certain. They hardly",
+   "explain the fear (R² 0.04). Older countries are less nervous. China wasn't asked",
+   "in 2023 and 2025. The 2023 poll was open when the second warning came. Sources:",
+   "Ipsos, World Bank, Akaliyski and others 2025 (not for Belgium and Saudi Arabia)."
+  ]
+ },
+ "picture": {
+  "kind": "fourpanels",
+  "table": "countries",
+  "tables": [
+   "countries",
+   "all_countries"
+  ],
+  "up": "benefits_2021",
+  "countries": 26,
+  "high": 3750,
+  "title_size": 126,
+  "named": [
+   "China",
+   "United States",
+   "India",
+   "Peru",
+   "Japan",
+   "France",
+   "Italy"
+  ],
+  "tones": {
+   "China": "#c23b22",
+   "United States": "#1f5fa8"
+  },
+  "waves": [
+   {
+    "column": "nervous_2021",
+    "days": [
+     "2021-11-19",
+     "2021-12-03"
+    ]
+   },
+   {
+    "column": "nervous_2023",
+    "days": [
+     "2023-05-26",
+     "2023-06-09"
+    ]
+   },
+   {
+    "column": "nervous_2024",
+    "days": [
+     "2024-04-19",
+     "2024-05-03"
+    ]
+   },
+   {
+    "column": "nervous_2025",
+    "days": [
+     "2025-03-21",
+     "2025-04-04"
+    ]
+   },
+   {
+    "column": "nervous_2026",
+    "days": [
+     "2026-03-20",
+     "2026-04-03"
+    ]
+   }
+  ],
+  "lines": {
+   "table": "all_countries",
+   "head": "AI makes me nervous",
+   "ask": "Ipsos, percent who agree",
+   "up": [
+    25,
+    25
+   ],
+   "events": [
+    {
+     "day": "2022-11-30",
+     "words": "ChatGPT"
+    },
+    {
+     "day": "2023-03-22",
+     "words": ""
+    },
+    {
+     "day": "2023-05-30",
+     "words": "two warnings"
+    }
+   ],
+   "countries": [
+    {
+     "country": "Canada",
+     "name": "Canada",
+     "tone": "#1c9a8a",
+     "thick": false
+    },
+    {
+     "country": "United States",
+     "name": "America",
+     "tone": "#1f5fa8",
+     "thick": true
+    },
+    {
+     "country": "France",
+     "name": "France",
+     "tone": "#b9830f",
+     "thick": false
+    },
+    {
+     "country": "Italy",
+     "name": "Italy",
+     "tone": "#8250b8",
+     "thick": false
+    },
+    {
+     "country": "China",
+     "name": "China",
+     "tone": "#c23b22",
+     "thick": true
+    },
+    {
+     "country": "Japan",
+     "name": "Japan",
+     "tone": "#c2549a",
+     "thick": false
+    }
+   ]
+  },
+  "one": {
+   "column": "individualism",
+   "head": "Individualism",
+   "ask": "more benefits than drawbacks, late 2021, percent",
+   "across": "how much a person counts as an individual, 0 to 100",
+   "r2": "R² 0.70",
+   "p": "p < 0.0001"
+  },
+  "two": {
+   "column": "gdp_per_person_2021",
+   "head": "Wealth",
+   "ask": "more benefits than drawbacks, late 2021, percent",
+   "across": "dollars a year for each person, equal buying power",
+   "r2": "R² 0.66",
+   "p": "p < 0.0001",
+   "ticks": [
+    10000,
+    20000,
+    40000,
+    70000
+   ]
+  },
+  "both": {
+   "head": "Both together",
+   "ask": "more benefits than drawbacks, late 2021, percent",
+   "across": "what wealth and individualism let you expect",
+   "r2": "R² 0.77",
+   "p": "p < 0.02 for each of the two",
+   "percent": "77 percent",
+   "drop": {
+    "country": "China",
+    "words": "61 expected, 78 actual"
+   }
+  },
+  "place": {
+   "one": {
+    "China": [
+     37,
+     20,
+     "ls"
+    ],
+    "United States": [
+     -37,
+     20,
+     "rs"
+    ],
+    "India": [
+     26,
+     18,
+     "ls"
+    ],
+    "Peru": [
+     26,
+     18,
+     "ls"
+    ],
+    "Japan": [
+     -26,
+     18,
+     "rs"
+    ],
+    "France": [
+     -26,
+     18,
+     "rs"
+    ],
+    "Italy": [
+     5,
+     61,
+     "ms"
+    ]
+   },
+   "two": {
+    "China": [
+     37,
+     20,
+     "ls"
+    ],
+    "United States": [
+     85,
+     116,
+     "rs"
+    ],
+    "India": [
+     26,
+     18,
+     "ls"
+    ],
+    "Peru": [
+     26,
+     18,
+     "ls"
+    ],
+    "Japan": [
+     -26,
+     18,
+     "rs"
+    ],
+    "France": [
+     -24,
+     9,
+     "rs"
+    ],
+    "Italy": [
+     26,
+     18,
+     "ls"
+    ]
+   },
+   "both": {
+    "China": [
+     37,
+     20,
+     "ls"
+    ],
+    "United States": [
+     37,
+     20,
+     "ls"
+    ],
+    "India": [
+     26,
+     18,
+     "ls"
+    ],
+    "Peru": [
+     5,
+     -26,
+     "ms"
+    ],
+    "Japan": [
+     30,
+     24,
+     "ls"
+    ],
+    "France": [
+     26,
+     18,
+     "ls"
+    ],
+    "Italy": [
+     5,
+     -34,
+     "ms"
+    ]
+   }
+  },
+  "age": {
+   "column": "median_age_2021",
+   "words": "Age adds nothing to that (p = 0.43)."
+  },
+  "alone": {
+   "high": 3260,
+   "place": {
+    "one": {
+     "China": [
+      37,
+      20,
+      "ls"
+     ],
+     "United States": [
+      -37,
+      20,
+      "rs"
+     ],
+     "India": [
+      26,
+      18,
+      "ls"
+     ],
+     "Peru": [
+      26,
+      18,
+      "ls"
+     ],
+     "Japan": [
+      -26,
+      18,
+      "rs"
+     ],
+     "France": [
+      -26,
+      18,
+      "rs"
+     ],
+     "Italy": [
+      5,
+      61,
+      "ms"
+     ]
+    },
+    "two": {
+     "China": [
+      37,
+      21,
+      "ls"
+     ],
+     "United States": [
+      -52,
+      40,
+      "rs"
+     ],
+     "India": [
+      26,
+      18,
+      "ls"
+     ],
+     "Peru": [
+      26,
+      18,
+      "ls"
+     ],
+     "Japan": [
+      -26,
+      18,
+      "rs"
+     ],
+     "France": [
+      -26,
+      18,
+      "rs"
+     ],
+     "Italy": [
+      26,
+      18,
+      "ls"
+     ]
+    },
+    "both": {
+     "China": [
+      37,
+      21,
+      "ls"
+     ],
+     "United States": [
+      37,
+      21,
+      "ls"
+     ],
+     "India": [
+      26,
+      18,
+      "ls"
+     ],
+     "Peru": [
+      -26,
+      18,
+      "rs"
+     ],
+     "Japan": [
+      26,
+      18,
+      "ls"
+     ],
+     "France": [
+      26,
+      18,
+      "ls"
+     ],
+     "Italy": [
+      -26,
+      18,
+      "rs"
+     ]
+    }
+   },
+   "panels": [
+    {
+     "name": "1_the_fear",
+     "title": [
+      "The fear of AI came all at once,",
+      "in every country that was asked twice."
+     ],
+     "foot": [
+      "Percent who say that AI makes them nervous, Ipsos, six countries drawn. Twice means",
+      "late 2021 and June 2023. China wasn't asked in 2023 and 2025. The two warnings are",
+      "those of March 22 and May 30, 2023. The 2023 poll ran from May 26 to June 9, so the",
+      "second one came in the middle of it."
+     ]
+    },
+    {
+     "name": "2_individualism",
+     "title": [
+      "The more a person counts as an individual,",
+      "the less a country likes AI."
+     ],
+     "foot": [
+      "More benefits than drawbacks in AI, percent, 26 countries, Ipsos, late 2021.",
+      "Individualism: Akaliyski and others, 2025. A pattern, and no proof of a cause."
+     ]
+    },
+    {
+     "name": "3_wealth",
+     "title": [
+      "The richer a country is,",
+      "the less it likes AI."
+     ],
+     "foot": [
+      "More benefits than drawbacks in AI, percent, 26 countries, Ipsos, late 2021. Wealth:",
+      "World Bank, 2021, dollars at equal buying power. A pattern, and no proof of a cause."
+     ]
+    },
+    {
+     "name": "4_both_together",
+     "title": [
+      "The two together explain 77 percent",
+      "of the differences between the countries."
+     ],
+     "foot": [
+      "More benefits than drawbacks in AI, percent, 26 countries, Ipsos, late 2021. By",
+      "another new scale (Nature Human Behaviour, 2026) China is expected at 77. Age adds",
+      "nothing (p = 0.43). A pattern, and no proof of a cause."
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,18 @@
+question	scale	which	countries	r2_individualism	r2_wealth	r2_age	r2_both	p_individualism_wealth_held	p_wealth_individualism_held	p_age_on_top	china_expected	united_states_expected
+benefits_2021	new	all with a score	26	0.696	0.656	0.354	0.769	0.0028	0.013	0.43	60.7	40.4
+benefits_2021	hofstede	all with a score	26	0.744	0.698	0.370	0.859	3.4e-05	0.00024	0.76	67.2	32.1
+benefits_2021	2026	all with a score	28	0.750	0.481	0.404	0.770	8e-06	0.16	0.15	76.6	43.1
+benefits_2026	new	all with a score	25	0.686	0.650	0.343	0.752	0.0065	0.025	0.39	64.2	43.6
+benefits_2026	hofstede	all with a score	25	0.684	0.660	0.334	0.796	0.00089	0.0021	0.63	69.7	35.6
+benefits_2026	2026	all with a score	26	0.818	0.661	0.352	0.862	6.9e-06	0.013	0.83	78.4	44.2
+nervous_2021	new	all with a score	26	0.000	0.017	0.228	0.045	0.42	0.31	0.0011	40.0	36.2
+nervous_2021	hofstede	all with a score	26	0.071	0.001	0.171	0.153	0.054	0.15	0.00079	35.7	41.1
+nervous_2021	2026	all with a score	28	0.007	0.004	0.250	0.007	0.78	0.97	0.00054	40.9	38.7
+benefits_2021	new	Western countries	12	0.380	0.563	0.265	0.579	0.56	0.069	0.26		33.8
+benefits_2021	hofstede	Western countries	13	0.274	0.564	0.266	0.607	0.32	0.016	0.36		31.0
+benefits_2021	2026	Western countries	13	0.603	0.564	0.266	0.715	0.044	0.075	0.051		37.1
+benefits_2021	new	the countries where the people asked stand for the whole country	15	0.530	0.422	0.005	0.598	0.041	0.18	0.61		39.1
+benefits_2021	hofstede	the countries where the people asked stand for the whole country	16	0.549	0.432	0.006	0.673	0.0085	0.045	0.73		31.8
+benefits_2021	2026	the countries where the people asked stand for the whole country	16	0.681	0.432	0.006	0.708	0.0038	0.29	0.47		40.2
+benefits_2021	new	all with a score, the kind of sample held still, too	26	0.696	0.656	0.354	0.776	0.016	0.075	0.23	61.8	40.5
+benefits_2021	hofstede	Saudi Arabia with the score for Arab countries	27	0.716	0.504	0.417	0.763	3.1e-05	0.039	0.1	68.4	32.7

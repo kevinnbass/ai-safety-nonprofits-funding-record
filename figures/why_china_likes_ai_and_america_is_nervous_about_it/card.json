@@ -1,0 +1,1586 @@
+{
+ "card": {
+  "age": "Age adds nothing to that (p = 0.43).",
+  "both": {
+   "across": "what wealth and individualism let you expect",
+   "ask": "more benefits than drawbacks, late 2021, percent",
+   "dots": [
+    {
+     "country": "China",
+     "x": 60.7340899249729,
+     "y": 78.0
+    },
+    {
+     "country": "India",
+     "x": 77.39995060173355,
+     "y": 71.0
+    },
+    {
+     "country": "Peru",
+     "x": 67.07000983733995,
+     "y": 70.0
+    },
+    {
+     "country": "Mexico",
+     "x": 61.816971483154646,
+     "y": 65.0
+    },
+    {
+     "country": "Malaysia",
+     "x": 62.03313508618391,
+     "y": 65.0
+    },
+    {
+     "country": "Colombia",
+     "x": 64.62312209123067,
+     "y": 64.0
+    },
+    {
+     "country": "Chile",
+     "x": 54.62543135491662,
+     "y": 63.0
+    },
+    {
+     "country": "South Korea",
+     "x": 50.82705332421342,
+     "y": 62.0
+    },
+    {
+     "country": "Turkey",
+     "x": 64.67150212367031,
+     "y": 60.0
+    },
+    {
+     "country": "Brazil",
+     "x": 60.68050321555802,
+     "y": 57.0
+    },
+    {
+     "country": "South Africa",
+     "x": 65.23895454277128,
+     "y": 57.0
+    },
+    {
+     "country": "Argentina",
+     "x": 53.97188352274969,
+     "y": 55.0
+    },
+    {
+     "country": "Spain",
+     "x": 43.39937448524432,
+     "y": 53.0
+    },
+    {
+     "country": "Russia",
+     "x": 56.26438760808403,
+     "y": 53.0
+    },
+    {
+     "country": "Italy",
+     "x": 47.92523249393235,
+     "y": 50.0
+    },
+    {
+     "country": "Hungary",
+     "x": 51.8511117897322,
+     "y": 49.0
+    },
+    {
+     "country": "Poland",
+     "x": 53.09765331431076,
+     "y": 48.0
+    },
+    {
+     "country": "Japan",
+     "x": 46.183595538255254,
+     "y": 42.0
+    },
+    {
+     "country": "Sweden",
+     "x": 32.68043058948543,
+     "y": 40.0
+    },
+    {
+     "country": "Great Britain",
+     "x": 38.57488015282108,
+     "y": 38.0
+    },
+    {
+     "country": "Australia",
+     "x": 38.54234262505512,
+     "y": 37.0
+    },
+    {
+     "country": "Germany",
+     "x": 37.93468229191703,
+     "y": 37.0
+    },
+    {
+     "country": "United States",
+     "x": 40.416964357713134,
+     "y": 35.0
+    },
+    {
+     "country": "Netherlands",
+     "x": 34.68859100623144,
+     "y": 33.0
+    },
+    {
+     "country": "Canada",
+     "x": 38.413458385900135,
+     "y": 32.0
+    },
+    {
+     "country": "France",
+     "x": 41.334688252816804,
+     "y": 31.0
+    }
+   ],
+   "drop": {
+    "country": "China",
+    "words": "61 expected, 78 actual"
+   },
+   "head": "Both together",
+   "p": "p < 0.02 for each of the two",
+   "r2": "R² 0.77"
+  },
+  "first": {
+   "ask": "Ipsos, percent who agree",
+   "events": [
+    {
+     "at": 2022.911704312115,
+     "words": "ChatGPT"
+    },
+    {
+     "at": 2023.2190280629707,
+     "words": ""
+    },
+    {
+     "at": 2023.4079397672826,
+     "words": "two warnings"
+    }
+   ],
+   "head": "AI makes me nervous",
+   "lines": [
+    {
+     "gaps": false,
+     "name": "Canada",
+     "points": [
+      [
+       2021.9007529089665,
+       49
+      ],
+      [
+       2023.416153319644,
+       63
+      ],
+      [
+       2024.3175906913073,
+       63
+      ],
+      [
+       2025.2354551676933,
+       64
+      ],
+      [
+       2026.2327173169062,
+       67
+      ]
+     ],
+     "thick": false,
+     "tone": "#1c9a8a"
+    },
+    {
+     "gaps": false,
+     "name": "America",
+     "points": [
+      [
+       2021.9007529089665,
+       52
+      ],
+      [
+       2023.416153319644,
+       63
+      ],
+      [
+       2024.3175906913073,
+       64
+      ],
+      [
+       2025.2354551676933,
+       64
+      ],
+      [
+       2026.2327173169062,
+       64
+      ]
+     ],
+     "thick": true,
+     "tone": "#1f5fa8"
+    },
+    {
+     "gaps": false,
+     "name": "France",
+     "points": [
+      [
+       2021.9007529089665,
+       32
+      ],
+      [
+       2023.416153319644,
+       52
+      ],
+      [
+       2024.3175906913073,
+       49
+      ],
+      [
+       2025.2354551676933,
+       50
+      ],
+      [
+       2026.2327173169062,
+       49
+      ]
+     ],
+     "thick": false,
+     "tone": "#b9830f"
+    },
+    {
+     "gaps": false,
+     "name": "Italy",
+     "points": [
+      [
+       2021.9007529089665,
+       26
+      ],
+      [
+       2023.416153319644,
+       50
+      ],
+      [
+       2024.3175906913073,
+       43
+      ],
+      [
+       2025.2354551676933,
+       44
+      ],
+      [
+       2026.2327173169062,
+       45
+      ]
+     ],
+     "thick": false,
+     "tone": "#8250b8"
+    },
+    {
+     "gaps": true,
+     "name": "China",
+     "points": [
+      [
+       2021.9007529089665,
+       30
+      ],
+      [
+       2024.3175906913073,
+       34
+      ],
+      [
+       2026.2327173169062,
+       40
+      ]
+     ],
+     "thick": true,
+     "tone": "#c23b22"
+    },
+    {
+     "gaps": false,
+     "name": "Japan",
+     "points": [
+      [
+       2021.9007529089665,
+       20
+      ],
+      [
+       2023.416153319644,
+       23
+      ],
+      [
+       2024.3175906913073,
+       25
+      ],
+      [
+       2025.2354551676933,
+       29
+      ],
+      [
+       2026.2327173169062,
+       31
+      ]
+     ],
+     "thick": false,
+     "tone": "#c2549a"
+    }
+   ]
+  },
+  "foot": [
+   "A pattern in 26 countries, no proof of a cause. By another new scale (Nature Human",
+   "Behaviour, 2026) China is expected at 77. In 11 of the 26, China among them, Ipsos",
+   "asked people more urban, educated or affluent than the country. Among the other 15",
+   "the two explain 60 percent, among 12 Western ones neither is certain. They hardly",
+   "explain the fear (R² 0.04). Older countries are less nervous. China wasn’t asked",
+   "in 2023 and 2025. The 2023 poll was open when the second warning came. Sources:",
+   "Ipsos, World Bank, Akaliyski and others 2025 (not for Belgium and Saudi Arabia)."
+  ],
+  "high": 3750,
+  "kind": "fourpanels",
+  "named": [
+   "China",
+   "United States",
+   "India",
+   "Peru",
+   "Japan",
+   "France",
+   "Italy"
+  ],
+  "one": {
+   "across": "how much a person counts as an individual, 0 to 100",
+   "ask": "more benefits than drawbacks, late 2021, percent",
+   "dots": [
+    {
+     "country": "China",
+     "x": 49.4,
+     "y": 78.0
+    },
+    {
+     "country": "India",
+     "x": 38.7,
+     "y": 71.0
+    },
+    {
+     "country": "Peru",
+     "x": 44.4,
+     "y": 70.0
+    },
+    {
+     "country": "Mexico",
+     "x": 47.8,
+     "y": 65.0
+    },
+    {
+     "country": "Malaysia",
+     "x": 42.1,
+     "y": 65.0
+    },
+    {
+     "country": "Colombia",
+     "x": 46.2,
+     "y": 64.0
+    },
+    {
+     "country": "Chile",
+     "x": 53.7,
+     "y": 63.0
+    },
+    {
+     "country": "South Korea",
+     "x": 50.9,
+     "y": 62.0
+    },
+    {
+     "country": "Turkey",
+     "x": 37.0,
+     "y": 60.0
+    },
+    {
+     "country": "Brazil",
+     "x": 51.6,
+     "y": 57.0
+    },
+    {
+     "country": "South Africa",
+     "x": 48.2,
+     "y": 57.0
+    },
+    {
+     "country": "Argentina",
+     "x": 56.2,
+     "y": 55.0
+    },
+    {
+     "country": "Spain",
+     "x": 64.5,
+     "y": 53.0
+    },
+    {
+     "country": "Russia",
+     "x": 47.0,
+     "y": 53.0
+    },
+    {
+     "country": "Italy",
+     "x": 55.9,
+     "y": 50.0
+    },
+    {
+     "country": "Hungary",
+     "x": 53.6,
+     "y": 49.0
+    },
+    {
+     "country": "Poland",
+     "x": 50.9,
+     "y": 48.0
+    },
+    {
+     "country": "Japan",
+     "x": 59.7,
+     "y": 42.0
+    },
+    {
+     "country": "Sweden",
+     "x": 75.7,
+     "y": 40.0
+    },
+    {
+     "country": "Great Britain",
+     "x": 69.4,
+     "y": 38.0
+    },
+    {
+     "country": "Australia",
+     "x": 67.7,
+     "y": 37.0
+    },
+    {
+     "country": "Germany",
+     "x": 67.5,
+     "y": 37.0
+    },
+    {
+     "country": "United States",
+     "x": 61.9,
+     "y": 35.0
+    },
+    {
+     "country": "Netherlands",
+     "x": 71.2,
+     "y": 33.0
+    },
+    {
+     "country": "Canada",
+     "x": 68.3,
+     "y": 32.0
+    },
+    {
+     "country": "France",
+     "x": 65.1,
+     "y": 31.0
+    }
+   ],
+   "head": "Individualism",
+   "line": [
+    110.75435415453217,
+    -1.0623101259987813
+   ],
+   "p": "p < 0.0001",
+   "r2": "R² 0.70"
+  },
+  "only": null,
+  "place": {
+   "both": {
+    "China": [
+     37,
+     20,
+     "ls"
+    ],
+    "France": [
+     26,
+     18,
+     "ls"
+    ],
+    "India": [
+     26,
+     18,
+     "ls"
+    ],
+    "Italy": [
+     5,
+     -34,
+     "ms"
+    ],
+    "Japan": [
+     30,
+     24,
+     "ls"
+    ],
+    "Peru": [
+     5,
+     -26,
+     "ms"
+    ],
+    "United States": [
+     37,
+     20,
+     "ls"
+    ]
+   },
+   "one": {
+    "China": [
+     37,
+     20,
+     "ls"
+    ],
+    "France": [
+     -26,
+     18,
+     "rs"
+    ],
+    "India": [
+     26,
+     18,
+     "ls"
+    ],
+    "Italy": [
+     5,
+     61,
+     "ms"
+    ],
+    "Japan": [
+     -26,
+     18,
+     "rs"
+    ],
+    "Peru": [
+     26,
+     18,
+     "ls"
+    ],
+    "United States": [
+     -37,
+     20,
+     "rs"
+    ]
+   },
+   "two": {
+    "China": [
+     37,
+     20,
+     "ls"
+    ],
+    "France": [
+     -24,
+     9,
+     "rs"
+    ],
+    "India": [
+     26,
+     18,
+     "ls"
+    ],
+    "Italy": [
+     26,
+     18,
+     "ls"
+    ],
+    "Japan": [
+     -26,
+     18,
+     "rs"
+    ],
+    "Peru": [
+     26,
+     18,
+     "ls"
+    ],
+    "United States": [
+     85,
+     116,
+     "rs"
+    ]
+   }
+  },
+  "title": [
+   "Why does China like AI when America doesn’t?",
+   "Rich, individualist countries like it less."
+  ],
+  "title_size": 126,
+  "tones": {
+   "China": "#c23b22",
+   "United States": "#1f5fa8"
+  },
+  "two": {
+   "across": "dollars a year for each person, equal buying power",
+   "ask": "more benefits than drawbacks, late 2021, percent",
+   "dots": [
+    {
+     "country": "China",
+     "x": 9.94477343944167,
+     "y": 78.0
+    },
+    {
+     "country": "India",
+     "x": 8.964311948124514,
+     "y": 71.0
+    },
+    {
+     "country": "Peru",
+     "x": 9.63469265580283,
+     "y": 70.0
+    },
+    {
+     "country": "Mexico",
+     "x": 9.941890623819074,
+     "y": 65.0
+    },
+    {
+     "country": "Malaysia",
+     "x": 10.303035186880255,
+     "y": 65.0
+    },
+    {
+     "country": "Colombia",
+     "x": 9.76324799612154,
+     "y": 64.0
+    },
+    {
+     "country": "Chile",
+     "x": 10.278733974060291,
+     "y": 63.0
+    },
+    {
+     "country": "South Korea",
+     "x": 10.854372929174783,
+     "y": 62.0
+    },
+    {
+     "country": "Turkey",
+     "x": 10.376798207539359,
+     "y": 60.0
+    },
+    {
+     "country": "Brazil",
+     "x": 9.802340370531171,
+     "y": 57.0
+    },
+    {
+     "country": "South Africa",
+     "x": 9.56598478510039,
+     "y": 57.0
+    },
+    {
+     "country": "Argentina",
+     "x": 10.177324218165856,
+     "y": 55.0
+    },
+    {
+     "country": "Spain",
+     "x": 10.6976558471548,
+     "y": 53.0
+    },
+    {
+     "country": "Russia",
+     "x": 10.561991527152498,
+     "y": 53.0
+    },
+    {
+     "country": "Italy",
+     "x": 10.814202770077097,
+     "y": 50.0
+    },
+    {
+     "country": "Hungary",
+     "x": 10.568415283521176,
+     "y": 49.0
+    },
+    {
+     "country": "Poland",
+     "x": 10.622789690572924,
+     "y": 48.0
+    },
+    {
+     "country": "Japan",
+     "x": 10.736374936104498,
+     "y": 42.0
+    },
+    {
+     "country": "Sweden",
+     "x": 11.037965573724245,
+     "y": 40.0
+    },
+    {
+     "country": "Great Britain",
+     "x": 10.86030583558635,
+     "y": 38.0
+    },
+    {
+     "country": "Australia",
+     "x": 10.97790960240302,
+     "y": 37.0
+    },
+    {
+     "country": "Germany",
+     "x": 11.053331467023655,
+     "y": 37.0
+    },
+    {
+     "country": "United States",
+     "x": 11.176627213212772,
+     "y": 35.0
+    },
+    {
+     "country": "Netherlands",
+     "x": 11.135668733125653,
+     "y": 33.0
+    },
+    {
+     "country": "Canada",
+     "x": 10.95071882367088,
+     "y": 32.0
+    },
+    {
+     "country": "France",
+     "x": 10.867901559592012,
+     "y": 31.0
+    }
+   ],
+   "head": "Wealth",
+   "line": [
+    251.38910532397858,
+    -19.108215365564092
+   ],
+   "p": "p < 0.0001",
+   "r2": "R² 0.66",
+   "ticks": [
+    [
+     9.210340371976184,
+     "$10,000"
+    ],
+    [
+     9.903487552536127,
+     "$20,000"
+    ],
+    [
+     10.596634733096073,
+     "$40,000"
+    ],
+    [
+     11.156250521031495,
+     "$70,000"
+    ]
+   ]
+  },
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2847,
+    245
+   ],
+   "text": "Why does China like AI when America doesn’t?"
+  },
+  {
+   "box": [
+    130,
+    279,
+    2347,
+    391
+   ],
+   "text": "Rich, individualist countries like it less."
+  },
+  {
+   "box": [
+    130,
+    3564,
+    2630,
+    3635
+   ],
+   "text": "Ipsos, World Bank, Akaliyski and others 2025 (not for Belgium and Saudi Arabia)."
+  },
+  {
+   "box": [
+    130,
+    3470,
+    2798,
+    3538
+   ],
+   "text": "in 2023 and 2025. The 2023 poll was open when the second warning came. Sources:"
+  },
+  {
+   "box": [
+    130,
+    3368,
+    2579,
+    3444
+   ],
+   "text": "explain the fear (R² 0.04). Older countries are less nervous. China wasn’t asked"
+  },
+  {
+   "box": [
+    130,
+    3274,
+    2686,
+    3342
+   ],
+   "text": "the two explain 60 percent, among 12 Western ones neither is certain. They hardly"
+  },
+  {
+   "box": [
+    130,
+    3181,
+    2758,
+    3248
+   ],
+   "text": "asked people more urban, educated or affluent than the country. Among the other 15"
+  },
+  {
+   "box": [
+    130,
+    3081,
+    2687,
+    3155
+   ],
+   "text": "Behaviour, 2026) China is expected at 77. In 11 of the 26, China among them, Ipsos"
+  },
+  {
+   "box": [
+    130,
+    2981,
+    2732,
+    3055
+   ],
+   "text": "A pattern in 26 countries, no proof of a cause. By another new scale (Nature Human"
+  },
+  {
+   "box": [
+    130,
+    472,
+    880,
+    528
+   ],
+   "text": "AI makes me nervous"
+  },
+  {
+   "box": [
+    130,
+    556,
+    676,
+    603
+   ],
+   "text": "Ipsos, percent who agree"
+  },
+  {
+   "box": [
+    150,
+    1371,
+    206,
+    1406
+   ],
+   "text": "20"
+  },
+  {
+   "box": [
+    147,
+    1101,
+    206,
+    1136
+   ],
+   "text": "40"
+  },
+  {
+   "box": [
+    149,
+    831,
+    206,
+    866
+   ],
+   "text": "60"
+  },
+  {
+   "box": [
+    258,
+    652,
+    444,
+    686
+   ],
+   "text": "ChatGPT"
+  },
+  {
+   "box": [
+    575,
+    652,
+    842,
+    694
+   ],
+   "text": "two warnings"
+  },
+  {
+   "box": [
+    213,
+    1483,
+    323,
+    1518
+   ],
+   "text": "2022"
+  },
+  {
+   "box": [
+    420,
+    1483,
+    532,
+    1518
+   ],
+   "text": "2023"
+  },
+  {
+   "box": [
+    629,
+    1483,
+    741,
+    1518
+   ],
+   "text": "2024"
+  },
+  {
+   "box": [
+    837,
+    1483,
+    948,
+    1518
+   ],
+   "text": "2025"
+  },
+  {
+   "box": [
+    1046,
+    1483,
+    1157,
+    1518
+   ],
+   "text": "2026"
+  },
+  {
+   "box": [
+    1209,
+    721,
+    1465,
+    763
+   ],
+   "text": "Canada 67"
+  },
+  {
+   "box": [
+    1209,
+    783,
+    1500,
+    824
+   ],
+   "text": "America 64"
+  },
+  {
+   "box": [
+    1209,
+    971,
+    1448,
+    1013
+   ],
+   "text": "France 49"
+  },
+  {
+   "box": [
+    1209,
+    1032,
+    1384,
+    1083
+   ],
+   "text": "Italy 45"
+  },
+  {
+   "box": [
+    1209,
+    1097,
+    1437,
+    1138
+   ],
+   "text": "China 40"
+  },
+  {
+   "box": [
+    1209,
+    1217,
+    1420,
+    1269
+   ],
+   "text": "Japan 31"
+  },
+  {
+   "box": [
+    1555,
+    472,
+    2020,
+    528
+   ],
+   "text": "Individualism"
+  },
+  {
+   "box": [
+    1555,
+    555,
+    2620,
+    603
+   ],
+   "text": "more benefits than drawbacks, late 2021, percent"
+  },
+  {
+   "box": [
+    1573,
+    1371,
+    1631,
+    1406
+   ],
+   "text": "30"
+  },
+  {
+   "box": [
+    1574,
+    1101,
+    1631,
+    1136
+   ],
+   "text": "50"
+  },
+  {
+   "box": [
+    1578,
+    831,
+    1631,
+    866
+   ],
+   "text": "70"
+  },
+  {
+   "box": [
+    1778,
+    1483,
+    1837,
+    1518
+   ],
+   "text": "40"
+  },
+  {
+   "box": [
+    2053,
+    1483,
+    2110,
+    1518
+   ],
+   "text": "50"
+  },
+  {
+   "box": [
+    2327,
+    1483,
+    2384,
+    1518
+   ],
+   "text": "60"
+  },
+  {
+   "box": [
+    2604,
+    1483,
+    2657,
+    1518
+   ],
+   "text": "70"
+  },
+  {
+   "box": [
+    1651,
+    1543,
+    2738,
+    1587
+   ],
+   "text": "how much a person counts as an individual, 0 to 100"
+  },
+  {
+   "box": [
+    1798,
+    818,
+    1897,
+    853
+   ],
+   "text": "India"
+  },
+  {
+   "box": [
+    1955,
+    832,
+    2050,
+    867
+   ],
+   "text": "Peru"
+  },
+  {
+   "box": [
+    2206,
+    1145,
+    2293,
+    1189
+   ],
+   "text": "Italy"
+  },
+  {
+   "box": [
+    2193,
+    1210,
+    2322,
+    1254
+   ],
+   "text": "Japan"
+  },
+  {
+   "box": [
+    2327,
+    1358,
+    2470,
+    1393
+   ],
+   "text": "France"
+  },
+  {
+   "box": [
+    2103,
+    719,
+    2254,
+    761
+   ],
+   "text": "China"
+  },
+  {
+   "box": [
+    2153,
+    1299,
+    2372,
+    1341
+   ],
+   "text": "America"
+  },
+  {
+   "box": [
+    2435,
+    654,
+    2864,
+    746
+   ],
+   "text": "R² 0.70"
+  },
+  {
+   "box": [
+    2630,
+    775,
+    2864,
+    823
+   ],
+   "text": "p < 0.0001"
+  },
+  {
+   "box": [
+    130,
+    1672,
+    378,
+    1728
+   ],
+   "text": "Wealth"
+  },
+  {
+   "box": [
+    130,
+    1755,
+    1195,
+    1803
+   ],
+   "text": "more benefits than drawbacks, late 2021, percent"
+  },
+  {
+   "box": [
+    148,
+    2571,
+    206,
+    2606
+   ],
+   "text": "30"
+  },
+  {
+   "box": [
+    149,
+    2301,
+    206,
+    2336
+   ],
+   "text": "50"
+  },
+  {
+   "box": [
+    153,
+    2031,
+    206,
+    2066
+   ],
+   "text": "70"
+  },
+  {
+   "box": [
+    331,
+    2677,
+    504,
+    2723
+   ],
+   "text": "$10,000"
+  },
+  {
+   "box": [
+    658,
+    2677,
+    840,
+    2723
+   ],
+   "text": "$20,000"
+  },
+  {
+   "box": [
+    988,
+    2677,
+    1173,
+    2723
+   ],
+   "text": "$40,000"
+  },
+  {
+   "box": [
+    1259,
+    2677,
+    1438,
+    2723
+   ],
+   "text": "$70,000"
+  },
+  {
+   "box": [
+    226,
+    2743,
+    1270,
+    2787
+   ],
+   "text": "dollars a year for each person, equal buying power"
+  },
+  {
+   "box": [
+    325,
+    2018,
+    424,
+    2053
+   ],
+   "text": "India"
+  },
+  {
+   "box": [
+    646,
+    2032,
+    741,
+    2067
+   ],
+   "text": "Peru"
+  },
+  {
+   "box": [
+    1211,
+    2302,
+    1298,
+    2346
+   ],
+   "text": "Italy"
+  },
+  {
+   "box": [
+    993,
+    2410,
+    1122,
+    2454
+   ],
+   "text": "Japan"
+  },
+  {
+   "box": [
+    1044,
+    2549,
+    1187,
+    2584
+   ],
+   "text": "France"
+  },
+  {
+   "box": [
+    806,
+    1919,
+    957,
+    1961
+   ],
+   "text": "China"
+  },
+  {
+   "box": [
+    1225,
+    2595,
+    1444,
+    2637
+   ],
+   "text": "America"
+  },
+  {
+   "box": [
+    1010,
+    1855,
+    1439,
+    1946
+   ],
+   "text": "R² 0.66"
+  },
+  {
+   "box": [
+    1205,
+    1975,
+    1439,
+    2023
+   ],
+   "text": "p < 0.0001"
+  },
+  {
+   "box": [
+    1555,
+    1672,
+    2040,
+    1743
+   ],
+   "text": "Both together"
+  },
+  {
+   "box": [
+    1555,
+    1755,
+    2620,
+    1803
+   ],
+   "text": "more benefits than drawbacks, late 2021, percent"
+  },
+  {
+   "box": [
+    1573,
+    2571,
+    1631,
+    2606
+   ],
+   "text": "30"
+  },
+  {
+   "box": [
+    1574,
+    2301,
+    1631,
+    2336
+   ],
+   "text": "50"
+  },
+  {
+   "box": [
+    1578,
+    2031,
+    1631,
+    2066
+   ],
+   "text": "70"
+  },
+  {
+   "box": [
+    1740,
+    2683,
+    1798,
+    2718
+   ],
+   "text": "30"
+  },
+  {
+   "box": [
+    2133,
+    2683,
+    2190,
+    2718
+   ],
+   "text": "50"
+  },
+  {
+   "box": [
+    2528,
+    2683,
+    2581,
+    2718
+   ],
+   "text": "70"
+  },
+  {
+   "box": [
+    1651,
+    2743,
+    2578,
+    2787
+   ],
+   "text": "what wealth and individualism let you expect"
+  },
+  {
+   "box": [
+    1883,
+    1994,
+    2347,
+    2038
+   ],
+   "text": "61 expected, 78 actual"
+  },
+  {
+   "box": [
+    2727,
+    2018,
+    2826,
+    2053
+   ],
+   "text": "India"
+  },
+  {
+   "box": [
+    2455,
+    1988,
+    2550,
+    2023
+   ],
+   "text": "Peru"
+  },
+  {
+   "box": [
+    2083,
+    2250,
+    2170,
+    2294
+   ],
+   "text": "Italy"
+  },
+  {
+   "box": [
+    2117,
+    2416,
+    2246,
+    2460
+   ],
+   "text": "Japan"
+  },
+  {
+   "box": [
+    2018,
+    2558,
+    2161,
+    2593
+   ],
+   "text": "France"
+  },
+  {
+   "box": [
+    2410,
+    1919,
+    2561,
+    1961
+   ],
+   "text": "China"
+  },
+  {
+   "box": [
+    2010,
+    2499,
+    2229,
+    2541
+   ],
+   "text": "America"
+  },
+  {
+   "box": [
+    2435,
+    2452,
+    2864,
+    2544
+   ],
+   "text": "R² 0.77"
+  },
+  {
+   "box": [
+    2261,
+    2573,
+    2864,
+    2621
+   ],
+   "text": "p < 0.02 for each of the two"
+  },
+  {
+   "box": [
+    130,
+    2832,
+    1172,
+    2898
+   ],
+   "text": "Age adds nothing to that (p = 0.43)."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    226,
+    645,
+    1445,
+    1455
+   ],
+   "name": "the panel 1",
+   "under": true
+  },
+  {
+   "box": [
+    1651,
+    645,
+    2870,
+    1455
+   ],
+   "name": "the panel 2",
+   "under": true
+  },
+  {
+   "box": [
+    226,
+    1845,
+    1445,
+    2655
+   ],
+   "name": "the panel 3",
+   "under": true
+  },
+  {
+   "box": [
+    1651,
+    1845,
+    2870,
+    2655
+   ],
+   "name": "the panel 4",
+   "under": true
+  }
+ ],
+ "size": 1
+}

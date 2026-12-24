@@ -1,0 +1,36 @@
+country	benefits_2021	benefits_2026	nervous_2021	nervous_2023	nervous_2024	nervous_2025	nervous_2026	individualism	individualism_hofstede	collectivism_2026	gdp_per_person_2021	median_age_2021	western	english_speaking	sample_2021
+Argentina	55	56	33	46	47	46	44	56.2	46	59.6	26300	31.4			whole country
+Australia	37	43	51	69	64	67	67	67.7	90	30.0	58566	37.3	yes	yes	whole country
+Belgium	38	41	42	50	51	50	46		75	28.5	60669	40.9	yes		whole country
+Brazil	57	56	35	51	47	46	41	51.6	38	56.0	18076	33.1			more urban, educated or affluent
+Canada	32	34	49	63	63	64	67	68.3	80	32.3	56995	40.1	yes	yes	whole country
+Chile	63	60	36	54	51	60	50	53.7	23	52.6	29107	35.1			more urban, educated or affluent
+China	78	85	30		34		40	49.4	20	93.9	20843	38.0			more urban, educated or affluent
+Colombia	64	63	39	45	48	56	48	46.2	13	62.1	17383	30.8			more urban, educated or affluent
+France	31	38	32	52	49	50	49	65.1	71	25.5	52465	41.4	yes		whole country
+Germany	37	37	37	46	44	46	41	67.5	67	16.8	63154	44.9	yes		whole country
+Great Britain	38	38	50	65	64	61	62	69.4	89	36.7	52068	39.3	yes	yes	whole country
+Hungary	49	50	31	46	44	55	50	53.6	80	36.2	38887	42.7	yes		whole country
+India	71	80	53	58			63	38.7	48	84.7	7819	27.3			more urban, educated or affluent
+Indonesia		77		48	48	43	43	33.9	14	76.5	12757	29.3			
+Ireland		47		62	67	64	63		70	31.2	116709	37.6	yes	yes	
+Israel		51					30		54	56.4	46151	29.0			
+Italy	50	53	26	50	43	44	45	55.9	76	47.7	49722	46.8	yes		whole country
+Japan	42	50	20	23	25	29	31	59.7	46	56.5	45999	48.1			whole country
+Malaysia	65	70	48	55	50	55	53	42.1	26	72.0	29823	29.1			more urban, educated or affluent
+Mexico	65	66	38	48	48	54	51	47.8	30	62.1	20783	28.2			more urban, educated or affluent
+Netherlands	33	38	36	50	49	52	47	71.2	80	20.4	68574	41.6	yes		whole country
+New Zealand		46		63	66		65	69.6	79	22.4	48202	36.8	yes	yes	
+Peru	70	71	35	47	50	47	47	44.4	16	52.7	15286	28.8			more urban, educated or affluent
+Poland	48	47	30	38	37	40	37	50.9	60	55.6	41060	40.5	yes		whole country
+Romania				50				44.0	30	35.7	37338	42.2			
+Russia	53		28					47.0	39	58.0	38638	38.9			more urban, educated or affluent
+Saudi Arabia	76		51							69.4	62690	28.5			more urban, educated or affluent
+Singapore		68		53	56	58	58	52.4	20	69.0	133990	34.8			
+South Africa	57	66	52	53	54	47	53	48.2		73.2	14271	27.6			more urban, educated or affluent
+South Korea	62	67	32	44	40	40	40	50.9	18	64.1	51760	43.4			whole country
+Spain	53	54	48	51	48	51	52	64.5	51	59.5	44252	43.9	yes		whole country
+Sweden	40	47	37	53	56	55	57	75.7	71	31.0	62191	39.6	yes		whole country
+Thailand		74		57	52	58	61	45.7	20	75.4	20237	38.7			
+Turkey	60	65	48	54	53	58	48	37.0	37	77.3	32106	31.7			more urban, educated or affluent
+United States	35	38	52	63	64	64	64	61.9	91	40.9	71441	37.5	yes	yes	whole country
