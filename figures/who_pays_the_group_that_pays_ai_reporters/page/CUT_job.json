@@ -1,0 +1,62 @@
+{
+ "sha256": "047b10110ec15b89b1662f83230e3a0fdc6837d2b3a465293f6ed41d62b01bd8",
+ "document": "Tarbell Center, job ad for a Managing Director, read on December 23, 2026",
+ "box": [
+  226,
+  615,
+  3882,
+  1273
+ ],
+ "words": "funders have no say in which fellows we select or which grants we make, our staff never commission or review stories before publication, and we don’t take money from frontier AI companies or their employees.",
+ "marked_words": "we don’t take money from frontier AI companies or their employees.",
+ "marks": [
+  [
+   1715,
+   354,
+   3620,
+   471
+  ],
+  [
+   5,
+   540,
+   1866,
+   655
+  ]
+ ],
+ "rows": [
+  [
+   696,
+   0,
+   3429,
+   122
+  ],
+  [
+   0,
+   176,
+   3386,
+   298
+  ],
+  [
+   0,
+   352,
+   3656,
+   474
+  ],
+  [
+   0,
+   538,
+   1902,
+   658
+  ]
+ ],
+ "row_words": [
+  "funders have no say in which fellows we select or",
+  "which grants we make, our staff never commission or review",
+  "stories before publication, and we don’t take money from frontier",
+  "AI companies or their employees."
+ ],
+ "address": "https://www.tarbellcenter.org/careers/managing-director",
+ "page_sha256": "bb32672d20cb3b7cf9c555841689c82012948ea59765e08ca1ebd4fb668d9344",
+ "seen": "2026-12-23T15:14:47Z",
+ "how": "pieces of the saved page, the site's own type, as they stand after the site has faded them in, nothing set anew"
+}

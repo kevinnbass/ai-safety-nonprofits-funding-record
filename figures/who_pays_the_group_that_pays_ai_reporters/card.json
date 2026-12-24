@@ -1,0 +1,1305 @@
+{
+ "card": {
+  "foot": [
+   "A shareholder isn’t an employee, so the center’s sentence holds, and its website lists both funds. Most sums are",
+   "awards or recommendations, shown in whole cents. The shares of Moskovitz and Tuna went into a nonprofit in",
+   "early 2025, Forbes wrote, and nobody has shown that those shares paid for a grant. Whether Tallinn still has",
+   "shares isn’t shown here. The center says that it has raised over $30 million since 2023, and the $24.2 million on",
+   "record from the two funds are at most 81 cents of every dollar of that."
+  ],
+  "foot_size": 56,
+  "groups": [
+   {
+    "cents": 90,
+    "givers": 1,
+    "name": "Coefficient Giving",
+    "says": "mostly the money of Dustin Moskovitz and Cari Tuna",
+    "tone": "#31736b",
+    "usd": 22101930
+   },
+   {
+    "cents": 8,
+    "givers": 1,
+    "name": "Survival and Flourishing Fund",
+    "says": "for this group the money of Jaan Tallinn",
+    "tone": "#a3c2bc",
+    "usd": 2110000
+   },
+   {
+    "cents": 2,
+    "givers": 5,
+    "name": "Five others",
+    "says": "four funders and one couple",
+    "tone": "#cfc9ba",
+    "usd": 455043
+   }
+  ],
+  "high": 3600,
+  "kind": "cents",
+  "prints": [
+   {
+    "address": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+    "cut": "CUT_round",
+    "head": "Both men were in Anthropic’s first announced round. Anthropic, May 2021:",
+    "marks": [
+     [
+      1454,
+      2,
+      2646,
+      130
+     ],
+     [
+      3366,
+      202,
+      4494,
+      329
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      5454,
+      133
+     ],
+     [
+      0,
+      200,
+      5402,
+      332
+     ],
+     [
+      0,
+      400,
+      3126,
+      532
+     ]
+    ],
+    "says": "The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype. The round included participation from James McClave, Dustin Moskovitz, the Center for Emerging Risk Research, Eric Schmidt, and others."
+   },
+   {
+    "address": "https://www.tarbellcenter.org/careers/managing-director",
+    "cut": "CUT_job",
+    "head": "The Tarbell Center in a job ad, December 2026:",
+    "marks": [
+     [
+      1715,
+      354,
+      3620,
+      471
+     ],
+     [
+      5,
+      540,
+      1866,
+      655
+     ]
+    ],
+    "rows": [
+     [
+      696,
+      0,
+      3429,
+      122
+     ],
+     [
+      0,
+      176,
+      3386,
+      298
+     ],
+     [
+      0,
+      352,
+      3656,
+      474
+     ],
+     [
+      0,
+      538,
+      1902,
+      658
+     ]
+    ],
+    "says": "funders have no say in which fellows we select or which grants we make, our staff never commission or review stories before publication, and we don’t take money from frontier AI companies or their employees."
+   }
+  ],
+  "title": [
+   "Who pays the group that pays",
+   "AI reporters? Two funds, 98 cents of",
+   "every dollar with a public amount"
+  ],
+  "title_size": 158,
+  "under": "",
+  "under_": [
+   "The Tarbell Center pays reporters to cover AI. These are the grants to it,",
+   "$24.7 million since 2024"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2303,
+    273
+   ],
+   "text": "Who pays the group that pays"
+  },
+  {
+   "box": [
+    130,
+    307,
+    2772,
+    456
+   ],
+   "text": "AI reporters? Two funds, 98 cents of"
+  },
+  {
+   "box": [
+    130,
+    490,
+    2533,
+    637
+   ],
+   "text": "every dollar with a public amount"
+  },
+  {
+   "box": [
+    130,
+    3430,
+    1801,
+    3485
+   ],
+   "text": "record from the two funds are at most 81 cents of every dollar of that."
+  },
+  {
+   "box": [
+    130,
+    3344,
+    2820,
+    3404
+   ],
+   "text": "shares isn’t shown here. The center says that it has raised over $30 million since 2023, and the $24.2 million on"
+  },
+  {
+   "box": [
+    130,
+    3264,
+    2733,
+    3318
+   ],
+   "text": "early 2025, Forbes wrote, and nobody has shown that those shares paid for a grant. Whether Tallinn still has"
+  },
+  {
+   "box": [
+    130,
+    3185,
+    2796,
+    3238
+   ],
+   "text": "awards or recommendations, shown in whole cents. The shares of Moskovitz and Tuna went into a nonprofit in"
+  },
+  {
+   "box": [
+    130,
+    3105,
+    2820,
+    3159
+   ],
+   "text": "A shareholder isn’t an employee, so the center’s sentence holds, and its website lists both funds. Most sums are"
+  },
+  {
+   "box": [
+    130,
+    703,
+    2475,
+    775
+   ],
+   "text": "The Tarbell Center pays reporters to cover AI. These are the grants to it,"
+  },
+  {
+   "box": [
+    130,
+    793,
+    935,
+    866
+   ],
+   "text": "$24.7 million since 2024"
+  },
+  {
+   "box": [
+    246,
+    1441,
+    588,
+    1504
+   ],
+   "text": "90 cents"
+  },
+  {
+   "box": [
+    650,
+    1413,
+    1247,
+    1480
+   ],
+   "text": "Coefficient Giving"
+  },
+  {
+   "box": [
+    2405,
+    1432,
+    2870,
+    1516
+   ],
+   "text": "$22,101,930"
+  },
+  {
+   "box": [
+    650,
+    1494,
+    2021,
+    1551
+   ],
+   "text": "mostly the money of Dustin Moskovitz and Cari Tuna"
+  },
+  {
+   "box": [
+    246,
+    1631,
+    533,
+    1695
+   ],
+   "text": "8 cents"
+  },
+  {
+   "box": [
+    650,
+    1603,
+    1630,
+    1670
+   ],
+   "text": "Survival and Flourishing Fund"
+  },
+  {
+   "box": [
+    2454,
+    1622,
+    2870,
+    1706
+   ],
+   "text": "$2,110,000"
+  },
+  {
+   "box": [
+    650,
+    1685,
+    1673,
+    1741
+   ],
+   "text": "for this group the money of Jaan Tallinn"
+  },
+  {
+   "box": [
+    246,
+    1821,
+    531,
+    1884
+   ],
+   "text": "2 cents"
+  },
+  {
+   "box": [
+    650,
+    1793,
+    1019,
+    1846
+   ],
+   "text": "Five others"
+  },
+  {
+   "box": [
+    2481,
+    1812,
+    2870,
+    1896
+   ],
+   "text": "$455,043"
+  },
+  {
+   "box": [
+    650,
+    1875,
+    1382,
+    1931
+   ],
+   "text": "four funders and one couple"
+  },
+  {
+   "box": [
+    130,
+    2005,
+    2376,
+    2067
+   ],
+   "text": "Both men were in Anthropic’s first announced round. Anthropic, May 2021:"
+  },
+  {
+   "box": [
+    130,
+    2412,
+    1546,
+    2474
+   ],
+   "text": "The Tarbell Center in a job ad, December 2026:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    132,
+    913,
+    228,
+    1009
+   ],
+   "name": "coin 1 of group 1"
+  },
+  {
+   "box": [
+    242,
+    913,
+    338,
+    1009
+   ],
+   "name": "coin 2 of group 1"
+  },
+  {
+   "box": [
+    352,
+    913,
+    448,
+    1009
+   ],
+   "name": "coin 3 of group 1"
+  },
+  {
+   "box": [
+    462,
+    913,
+    558,
+    1009
+   ],
+   "name": "coin 4 of group 1"
+  },
+  {
+   "box": [
+    572,
+    913,
+    668,
+    1009
+   ],
+   "name": "coin 5 of group 1"
+  },
+  {
+   "box": [
+    682,
+    913,
+    778,
+    1009
+   ],
+   "name": "coin 6 of group 1"
+  },
+  {
+   "box": [
+    792,
+    913,
+    888,
+    1009
+   ],
+   "name": "coin 7 of group 1"
+  },
+  {
+   "box": [
+    902,
+    913,
+    998,
+    1009
+   ],
+   "name": "coin 8 of group 1"
+  },
+  {
+   "box": [
+    1012,
+    913,
+    1108,
+    1009
+   ],
+   "name": "coin 9 of group 1"
+  },
+  {
+   "box": [
+    1122,
+    913,
+    1218,
+    1009
+   ],
+   "name": "coin 10 of group 1"
+  },
+  {
+   "box": [
+    1232,
+    913,
+    1328,
+    1009
+   ],
+   "name": "coin 11 of group 1"
+  },
+  {
+   "box": [
+    1342,
+    913,
+    1438,
+    1009
+   ],
+   "name": "coin 12 of group 1"
+  },
+  {
+   "box": [
+    1452,
+    913,
+    1548,
+    1009
+   ],
+   "name": "coin 13 of group 1"
+  },
+  {
+   "box": [
+    1562,
+    913,
+    1658,
+    1009
+   ],
+   "name": "coin 14 of group 1"
+  },
+  {
+   "box": [
+    1672,
+    913,
+    1768,
+    1009
+   ],
+   "name": "coin 15 of group 1"
+  },
+  {
+   "box": [
+    1782,
+    913,
+    1878,
+    1009
+   ],
+   "name": "coin 16 of group 1"
+  },
+  {
+   "box": [
+    1892,
+    913,
+    1988,
+    1009
+   ],
+   "name": "coin 17 of group 1"
+  },
+  {
+   "box": [
+    2002,
+    913,
+    2098,
+    1009
+   ],
+   "name": "coin 18 of group 1"
+  },
+  {
+   "box": [
+    2112,
+    913,
+    2208,
+    1009
+   ],
+   "name": "coin 19 of group 1"
+  },
+  {
+   "box": [
+    2222,
+    913,
+    2318,
+    1009
+   ],
+   "name": "coin 20 of group 1"
+  },
+  {
+   "box": [
+    2332,
+    913,
+    2428,
+    1009
+   ],
+   "name": "coin 21 of group 1"
+  },
+  {
+   "box": [
+    2442,
+    913,
+    2538,
+    1009
+   ],
+   "name": "coin 22 of group 1"
+  },
+  {
+   "box": [
+    2552,
+    913,
+    2648,
+    1009
+   ],
+   "name": "coin 23 of group 1"
+  },
+  {
+   "box": [
+    2662,
+    913,
+    2758,
+    1009
+   ],
+   "name": "coin 24 of group 1"
+  },
+  {
+   "box": [
+    2772,
+    913,
+    2868,
+    1009
+   ],
+   "name": "coin 25 of group 1"
+  },
+  {
+   "box": [
+    132,
+    1023,
+    228,
+    1119
+   ],
+   "name": "coin 26 of group 1"
+  },
+  {
+   "box": [
+    242,
+    1023,
+    338,
+    1119
+   ],
+   "name": "coin 27 of group 1"
+  },
+  {
+   "box": [
+    352,
+    1023,
+    448,
+    1119
+   ],
+   "name": "coin 28 of group 1"
+  },
+  {
+   "box": [
+    462,
+    1023,
+    558,
+    1119
+   ],
+   "name": "coin 29 of group 1"
+  },
+  {
+   "box": [
+    572,
+    1023,
+    668,
+    1119
+   ],
+   "name": "coin 30 of group 1"
+  },
+  {
+   "box": [
+    682,
+    1023,
+    778,
+    1119
+   ],
+   "name": "coin 31 of group 1"
+  },
+  {
+   "box": [
+    792,
+    1023,
+    888,
+    1119
+   ],
+   "name": "coin 32 of group 1"
+  },
+  {
+   "box": [
+    902,
+    1023,
+    998,
+    1119
+   ],
+   "name": "coin 33 of group 1"
+  },
+  {
+   "box": [
+    1012,
+    1023,
+    1108,
+    1119
+   ],
+   "name": "coin 34 of group 1"
+  },
+  {
+   "box": [
+    1122,
+    1023,
+    1218,
+    1119
+   ],
+   "name": "coin 35 of group 1"
+  },
+  {
+   "box": [
+    1232,
+    1023,
+    1328,
+    1119
+   ],
+   "name": "coin 36 of group 1"
+  },
+  {
+   "box": [
+    1342,
+    1023,
+    1438,
+    1119
+   ],
+   "name": "coin 37 of group 1"
+  },
+  {
+   "box": [
+    1452,
+    1023,
+    1548,
+    1119
+   ],
+   "name": "coin 38 of group 1"
+  },
+  {
+   "box": [
+    1562,
+    1023,
+    1658,
+    1119
+   ],
+   "name": "coin 39 of group 1"
+  },
+  {
+   "box": [
+    1672,
+    1023,
+    1768,
+    1119
+   ],
+   "name": "coin 40 of group 1"
+  },
+  {
+   "box": [
+    1782,
+    1023,
+    1878,
+    1119
+   ],
+   "name": "coin 41 of group 1"
+  },
+  {
+   "box": [
+    1892,
+    1023,
+    1988,
+    1119
+   ],
+   "name": "coin 42 of group 1"
+  },
+  {
+   "box": [
+    2002,
+    1023,
+    2098,
+    1119
+   ],
+   "name": "coin 43 of group 1"
+  },
+  {
+   "box": [
+    2112,
+    1023,
+    2208,
+    1119
+   ],
+   "name": "coin 44 of group 1"
+  },
+  {
+   "box": [
+    2222,
+    1023,
+    2318,
+    1119
+   ],
+   "name": "coin 45 of group 1"
+  },
+  {
+   "box": [
+    2332,
+    1023,
+    2428,
+    1119
+   ],
+   "name": "coin 46 of group 1"
+  },
+  {
+   "box": [
+    2442,
+    1023,
+    2538,
+    1119
+   ],
+   "name": "coin 47 of group 1"
+  },
+  {
+   "box": [
+    2552,
+    1023,
+    2648,
+    1119
+   ],
+   "name": "coin 48 of group 1"
+  },
+  {
+   "box": [
+    2662,
+    1023,
+    2758,
+    1119
+   ],
+   "name": "coin 49 of group 1"
+  },
+  {
+   "box": [
+    2772,
+    1023,
+    2868,
+    1119
+   ],
+   "name": "coin 50 of group 1"
+  },
+  {
+   "box": [
+    132,
+    1133,
+    228,
+    1229
+   ],
+   "name": "coin 51 of group 1"
+  },
+  {
+   "box": [
+    242,
+    1133,
+    338,
+    1229
+   ],
+   "name": "coin 52 of group 1"
+  },
+  {
+   "box": [
+    352,
+    1133,
+    448,
+    1229
+   ],
+   "name": "coin 53 of group 1"
+  },
+  {
+   "box": [
+    462,
+    1133,
+    558,
+    1229
+   ],
+   "name": "coin 54 of group 1"
+  },
+  {
+   "box": [
+    572,
+    1133,
+    668,
+    1229
+   ],
+   "name": "coin 55 of group 1"
+  },
+  {
+   "box": [
+    682,
+    1133,
+    778,
+    1229
+   ],
+   "name": "coin 56 of group 1"
+  },
+  {
+   "box": [
+    792,
+    1133,
+    888,
+    1229
+   ],
+   "name": "coin 57 of group 1"
+  },
+  {
+   "box": [
+    902,
+    1133,
+    998,
+    1229
+   ],
+   "name": "coin 58 of group 1"
+  },
+  {
+   "box": [
+    1012,
+    1133,
+    1108,
+    1229
+   ],
+   "name": "coin 59 of group 1"
+  },
+  {
+   "box": [
+    1122,
+    1133,
+    1218,
+    1229
+   ],
+   "name": "coin 60 of group 1"
+  },
+  {
+   "box": [
+    1232,
+    1133,
+    1328,
+    1229
+   ],
+   "name": "coin 61 of group 1"
+  },
+  {
+   "box": [
+    1342,
+    1133,
+    1438,
+    1229
+   ],
+   "name": "coin 62 of group 1"
+  },
+  {
+   "box": [
+    1452,
+    1133,
+    1548,
+    1229
+   ],
+   "name": "coin 63 of group 1"
+  },
+  {
+   "box": [
+    1562,
+    1133,
+    1658,
+    1229
+   ],
+   "name": "coin 64 of group 1"
+  },
+  {
+   "box": [
+    1672,
+    1133,
+    1768,
+    1229
+   ],
+   "name": "coin 65 of group 1"
+  },
+  {
+   "box": [
+    1782,
+    1133,
+    1878,
+    1229
+   ],
+   "name": "coin 66 of group 1"
+  },
+  {
+   "box": [
+    1892,
+    1133,
+    1988,
+    1229
+   ],
+   "name": "coin 67 of group 1"
+  },
+  {
+   "box": [
+    2002,
+    1133,
+    2098,
+    1229
+   ],
+   "name": "coin 68 of group 1"
+  },
+  {
+   "box": [
+    2112,
+    1133,
+    2208,
+    1229
+   ],
+   "name": "coin 69 of group 1"
+  },
+  {
+   "box": [
+    2222,
+    1133,
+    2318,
+    1229
+   ],
+   "name": "coin 70 of group 1"
+  },
+  {
+   "box": [
+    2332,
+    1133,
+    2428,
+    1229
+   ],
+   "name": "coin 71 of group 1"
+  },
+  {
+   "box": [
+    2442,
+    1133,
+    2538,
+    1229
+   ],
+   "name": "coin 72 of group 1"
+  },
+  {
+   "box": [
+    2552,
+    1133,
+    2648,
+    1229
+   ],
+   "name": "coin 73 of group 1"
+  },
+  {
+   "box": [
+    2662,
+    1133,
+    2758,
+    1229
+   ],
+   "name": "coin 74 of group 1"
+  },
+  {
+   "box": [
+    2772,
+    1133,
+    2868,
+    1229
+   ],
+   "name": "coin 75 of group 1"
+  },
+  {
+   "box": [
+    132,
+    1243,
+    228,
+    1339
+   ],
+   "name": "coin 76 of group 1"
+  },
+  {
+   "box": [
+    242,
+    1243,
+    338,
+    1339
+   ],
+   "name": "coin 77 of group 1"
+  },
+  {
+   "box": [
+    352,
+    1243,
+    448,
+    1339
+   ],
+   "name": "coin 78 of group 1"
+  },
+  {
+   "box": [
+    462,
+    1243,
+    558,
+    1339
+   ],
+   "name": "coin 79 of group 1"
+  },
+  {
+   "box": [
+    572,
+    1243,
+    668,
+    1339
+   ],
+   "name": "coin 80 of group 1"
+  },
+  {
+   "box": [
+    682,
+    1243,
+    778,
+    1339
+   ],
+   "name": "coin 81 of group 1"
+  },
+  {
+   "box": [
+    792,
+    1243,
+    888,
+    1339
+   ],
+   "name": "coin 82 of group 1"
+  },
+  {
+   "box": [
+    902,
+    1243,
+    998,
+    1339
+   ],
+   "name": "coin 83 of group 1"
+  },
+  {
+   "box": [
+    1012,
+    1243,
+    1108,
+    1339
+   ],
+   "name": "coin 84 of group 1"
+  },
+  {
+   "box": [
+    1122,
+    1243,
+    1218,
+    1339
+   ],
+   "name": "coin 85 of group 1"
+  },
+  {
+   "box": [
+    1232,
+    1243,
+    1328,
+    1339
+   ],
+   "name": "coin 86 of group 1"
+  },
+  {
+   "box": [
+    1342,
+    1243,
+    1438,
+    1339
+   ],
+   "name": "coin 87 of group 1"
+  },
+  {
+   "box": [
+    1452,
+    1243,
+    1548,
+    1339
+   ],
+   "name": "coin 88 of group 1"
+  },
+  {
+   "box": [
+    1562,
+    1243,
+    1658,
+    1339
+   ],
+   "name": "coin 89 of group 1"
+  },
+  {
+   "box": [
+    1672,
+    1243,
+    1768,
+    1339
+   ],
+   "name": "coin 90 of group 1"
+  },
+  {
+   "box": [
+    1782,
+    1243,
+    1878,
+    1339
+   ],
+   "name": "coin 91 of group 2"
+  },
+  {
+   "box": [
+    1892,
+    1243,
+    1988,
+    1339
+   ],
+   "name": "coin 92 of group 2"
+  },
+  {
+   "box": [
+    2002,
+    1243,
+    2098,
+    1339
+   ],
+   "name": "coin 93 of group 2"
+  },
+  {
+   "box": [
+    2112,
+    1243,
+    2208,
+    1339
+   ],
+   "name": "coin 94 of group 2"
+  },
+  {
+   "box": [
+    2222,
+    1243,
+    2318,
+    1339
+   ],
+   "name": "coin 95 of group 2"
+  },
+  {
+   "box": [
+    2332,
+    1243,
+    2428,
+    1339
+   ],
+   "name": "coin 96 of group 2"
+  },
+  {
+   "box": [
+    2442,
+    1243,
+    2538,
+    1339
+   ],
+   "name": "coin 97 of group 2"
+  },
+  {
+   "box": [
+    2552,
+    1243,
+    2648,
+    1339
+   ],
+   "name": "coin 98 of group 2"
+  },
+  {
+   "box": [
+    2662,
+    1243,
+    2758,
+    1339
+   ],
+   "name": "coin 99 of group 3"
+  },
+  {
+   "box": [
+    2772,
+    1243,
+    2868,
+    1339
+   ],
+   "name": "coin 100 of group 3"
+  },
+  {
+   "box": [
+    138,
+    1435,
+    214,
+    1511
+   ],
+   "name": "swatch 1"
+  },
+  {
+   "box": [
+    138,
+    1625,
+    214,
+    1701
+   ],
+   "name": "swatch 2"
+  },
+  {
+   "box": [
+    138,
+    1815,
+    214,
+    1891
+   ],
+   "name": "swatch 3"
+  },
+  {
+   "box": [
+    130,
+    2083,
+    2870,
+    2358
+   ],
+   "name": "print round"
+  },
+  {
+   "box": [
+    130,
+    2490,
+    2870,
+    2938
+   ],
+   "name": "print job"
+  }
+ ],
+ "size": 1
+}

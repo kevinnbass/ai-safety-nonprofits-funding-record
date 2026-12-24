@@ -1,0 +1,60 @@
+{
+ "card": {
+  "title": [
+   "Who pays the group that pays",
+   "AI reporters? Two funds, 98 cents of",
+   "every dollar with a public amount"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "A shareholder isn't an employee, so the center's sentence holds, and its website lists both funds. Most sums are",
+   "awards or recommendations, shown in whole cents. The shares of Moskovitz and Tuna went into a nonprofit in",
+   "early 2025, Forbes wrote, and nobody has shown that those shares paid for a grant. Whether Tallinn still has",
+   "shares isn't shown here. The center says that it has raised over $30 million since 2023, and the $24.2 million on",
+   "record from the two funds are at most 81 cents of every dollar of that."
+  ]
+ },
+ "picture": {
+  "kind": "cents",
+  "table": "grants",
+  "tables": [
+   "grants"
+  ],
+  "high": 3600,
+  "title_size": 158,
+  "said_under": [
+   "The Tarbell Center pays reporters to cover AI. These are the grants to it,",
+   "$24.7 million since 2024"
+  ],
+  "groups": [
+   {
+    "funder": "Coefficient Giving",
+    "name": "Coefficient Giving",
+    "says": "mostly the money of Dustin Moskovitz and Cari Tuna",
+    "tone": "#31736b"
+   },
+   {
+    "funder": "Survival and Flourishing Fund",
+    "name": "Survival and Flourishing Fund",
+    "says": "for this group the money of Jaan Tallinn",
+    "tone": "#a3c2bc"
+   },
+   {
+    "name": "Five others",
+    "says": "four funders and one couple",
+    "tone": "#cfc9ba"
+   }
+  ],
+  "prints": [
+   {
+    "head": "Both men were in Anthropic's first announced round. Anthropic, May 2021:",
+    "cut": "CUT_round"
+   },
+   {
+    "head": "The Tarbell Center in a job ad, December 2026:",
+    "cut": "CUT_job"
+   }
+  ]
+ }
+}

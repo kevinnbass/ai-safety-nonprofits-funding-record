@@ -1,0 +1,58 @@
+{
+ "sha256": "b2138112a64a6cda653f27c9ff781e5e3873ffeb4e487a247668d2f72ddbc38c",
+ "document": "Anthropic, Anthropic raises 124 million dollars, May 28, 2021",
+ "box": [
+  64,
+  4457,
+  5518,
+  4989
+ ],
+ "words": "The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype. The round included participation from James McClave, Dustin Moskovitz, the Center for Emerging Risk Research, Eric Schmidt, and others.",
+ "marked_words": [
+  "led by Jaan Tallinn,",
+  "Dustin Moskovitz,"
+ ],
+ "marks": [
+  [
+   1454,
+   2,
+   2646,
+   130
+  ],
+  [
+   3366,
+   202,
+   4494,
+   329
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   5454,
+   133
+  ],
+  [
+   0,
+   200,
+   5402,
+   332
+  ],
+  [
+   0,
+   400,
+   3126,
+   532
+  ]
+ ],
+ "row_words": [
+  "The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype.",
+  "The round included participation from James McClave, Dustin Moskovitz, the Center for",
+  "Emerging Risk Research, Eric Schmidt, and others."
+ ],
+ "address": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+ "page_sha256": "cb417d13ba7b26e548405fffddc86b41198d2fed9ad250488e9a75ebd3853a9c",
+ "seen": "2026-12-23T15:14:12Z",
+ "how": "pieces of the saved page, the site's own type, nothing set anew"
+}
