@@ -1,0 +1,35 @@
+{
+ "sha256": "54dc25eaf16dc1802f457b5b605dae274f14b96f93d64c0081f5e817d681651c",
+ "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+ "box": [
+  3181,
+  702,
+  4660,
+  828
+ ],
+ "words": "every three-ish months",
+ "marked_words": "every three-ish months",
+ "marks": [
+  [
+   6,
+   2,
+   1471,
+   123
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1479,
+   126
+  ]
+ ],
+ "row_words": [
+  "every three-ish months"
+ ],
+ "address": "https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/",
+ "page_sha256": "7073fa2bee30e16f3a6fffe80715423036585a8d904818a1efd95fad93b77a0a",
+ "seen": "2026-12-24T01:04:17Z",
+ "how": "The saved page in its own type, the browser's window 688 dots wide. Nothing set anew."
+}

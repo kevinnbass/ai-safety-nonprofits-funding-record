@@ -1,0 +1,49 @@
+{
+ "sha256": "dc6a1f514869ce799be55216e73b4b8e12dd0b0c365744de6397bc40075d2e84",
+ "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+ "box": [
+  62,
+  84,
+  4429,
+  420
+ ],
+ "words": "an actual pandemic from an AI-created virus or something like that.",
+ "marked_words": "an actual pandemic",
+ "marks": [
+  [
+   1533,
+   2,
+   2781,
+   123
+  ]
+ ],
+ "rows": [
+  [
+   1526,
+   0,
+   3113,
+   126
+  ],
+  [
+   3116,
+   2,
+   4367,
+   101
+  ],
+  [
+   0,
+   208,
+   1429,
+   336
+  ]
+ ],
+ "row_words": [
+  "an actual pandemic from",
+  "an AI-created virus",
+  "or something like that."
+ ],
+ "address": "https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/",
+ "page_sha256": "7073fa2bee30e16f3a6fffe80715423036585a8d904818a1efd95fad93b77a0a",
+ "seen": "2026-12-24T01:02:52Z",
+ "how": "The saved page in its own type, the browser's window 604 dots wide. Nothing set anew."
+}

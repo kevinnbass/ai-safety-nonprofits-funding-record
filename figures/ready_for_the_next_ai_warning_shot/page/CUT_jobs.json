@@ -1,0 +1,49 @@
+{
+ "sha256": "549f09136c3e26e8427c29985987b925b436c6d4d15fb5aa31e1264d3cab0308",
+ "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+ "box": [
+  62,
+  292,
+  4878,
+  622
+ ],
+ "words": "if the US went from 4% unemployment to like 10% unemployment, that would be a huge deal.",
+ "marked_words": "10% unemployment,",
+ "marks": [
+  [
+   1626,
+   204,
+   2901,
+   327
+  ]
+ ],
+ "rows": [
+  [
+   3541,
+   0,
+   4816,
+   103
+  ],
+  [
+   0,
+   202,
+   2909,
+   330
+  ],
+  [
+   2913,
+   204,
+   4658,
+   330
+  ]
+ ],
+ "row_words": [
+  "if the US went from",
+  "4% unemployment to like 10% unemployment,",
+  "that would be a huge deal."
+ ],
+ "address": "https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/",
+ "page_sha256": "7073fa2bee30e16f3a6fffe80715423036585a8d904818a1efd95fad93b77a0a",
+ "seen": "2026-12-24T01:02:52Z",
+ "how": "The saved page in its own type, the browser's window 656 dots wide. Nothing set anew."
+}

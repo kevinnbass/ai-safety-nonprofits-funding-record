@@ -1,0 +1,57 @@
+{
+ "card": {
+  "title": [
+   "The plan for",
+   "the next AI scare"
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Muehlhauser expects more shocks, and these are some that he says could come. He doesn't",
+   "say that he wants them. The answers could be \"productive\" or \"counterproductive\", he says,",
+   "and he wants to \"help steer it\"."
+  ]
+ },
+ "picture": {
+  "kind": "shocks",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "shocks_so_far"
+  ],
+  "high": 3750,
+  "title_size": 184,
+  "who": [
+   "Luke Muehlhauser, who runs one of the AI policy teams at",
+   "Coefficient Giving, on a podcast, October 29, 2026:"
+  ],
+  "plan": {
+   "cut": "CUT_plan",
+   "row": "Q4"
+  },
+  "over": "What could come next:",
+  "rows": [
+   {
+    "cut": "CUT_hospital",
+    "row": "Q14",
+    "label": "Hospitals"
+   },
+   {
+    "cut": "CUT_virus",
+    "row": "Q16",
+    "label": "A virus"
+   },
+   {
+    "cut": "CUT_jobs",
+    "row": "Q17",
+    "label": "Jobs"
+   }
+  ],
+  "share": 0.775,
+  "beat": {
+   "cut": "CUT_beat",
+   "row": "Q19",
+   "label": "And more of them could be"
+  }
+ }
+}

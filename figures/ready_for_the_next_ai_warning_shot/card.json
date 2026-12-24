@@ -1,0 +1,465 @@
+{
+ "card": {
+  "beat": {
+   "cut": "CUT_beat",
+   "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+   "label": "And more of them could be",
+   "marked": "every three-ish months",
+   "marks": [
+    [
+     6,
+     2,
+     1471,
+     123
+    ]
+   ],
+   "points": [
+    [
+     "April 2026",
+     "Anthropic’s Mythos"
+    ],
+    [
+     "July 2026",
+     "the break-in at Hugging Face"
+    ]
+   ],
+   "rows": [
+    [
+     0,
+     0,
+     1479,
+     126
+    ]
+   ],
+   "says": "every three-ish months"
+  },
+  "foot": [
+   "Muehlhauser expects more shocks, and these are some that he says could come. He doesn’t",
+   "say that he wants them. The answers could be “productive” or “counterproductive”, he says,",
+   "and he wants to “help steer it”."
+  ],
+  "foot_size": 66,
+  "high": 3750,
+  "kind": "shocks",
+  "over": "What could come next:",
+  "plan": {
+   "cut": "CUT_plan",
+   "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+   "label": "",
+   "marked": "maximal use of those warning shots",
+   "marks": [
+    [
+     1343,
+     2,
+     2696,
+     99
+    ],
+    [
+     2714,
+     2,
+     3611,
+     126
+    ]
+   ],
+   "rows": [
+    [
+     0,
+     0,
+     1334,
+     129
+    ],
+    [
+     1337,
+     0,
+     2704,
+     102
+    ],
+    [
+     2708,
+     0,
+     3619,
+     129
+    ]
+   ],
+   "says": "just prepare to make maximal use of those warning shots"
+  },
+  "rows": [
+   {
+    "cut": "CUT_hospital",
+    "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+    "label": "Hospitals",
+    "marked": "some people die",
+    "marks": [
+     [
+      2167,
+      2,
+      3246,
+      123
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2157,
+      126
+     ],
+     [
+      2161,
+      0,
+      4722,
+      126
+     ]
+    ],
+    "says": "hacking into hospital systems and some people die or something like that."
+   },
+   {
+    "cut": "CUT_virus",
+    "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+    "label": "A virus",
+    "marked": "an actual pandemic",
+    "marks": [
+     [
+      1533,
+      2,
+      2781,
+      123
+     ]
+    ],
+    "rows": [
+     [
+      1526,
+      0,
+      3113,
+      126
+     ],
+     [
+      3116,
+      2,
+      4367,
+      101
+     ],
+     [
+      0,
+      208,
+      1429,
+      336
+     ]
+    ],
+    "says": "an actual pandemic from an AI-created virus or something like that."
+   },
+   {
+    "cut": "CUT_jobs",
+    "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+    "label": "Jobs",
+    "marked": "10% unemployment,",
+    "marks": [
+     [
+      1626,
+      204,
+      2901,
+      327
+     ]
+    ],
+    "rows": [
+     [
+      3541,
+      0,
+      4816,
+      103
+     ],
+     [
+      0,
+      202,
+      2909,
+      330
+     ],
+     [
+      2913,
+      204,
+      4658,
+      330
+     ]
+    ],
+    "says": "if the US went from 4% unemployment to like 10% unemployment, that would be a huge deal."
+   }
+  ],
+  "share": 0.775,
+  "title": [
+   "The plan for",
+   "the next AI scare"
+  ],
+  "title_size": 184,
+  "under": "",
+  "who": [
+   "Luke Muehlhauser, who runs one of the AI policy teams at",
+   "Coefficient Giving, on a podcast, October 29, 2026:"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1143,
+    297
+   ],
+   "text": "The plan for"
+  },
+  {
+   "box": [
+    130,
+    331,
+    1554,
+    467
+   ],
+   "text": "the next AI scare"
+  },
+  {
+   "box": [
+    130,
+    3573,
+    991,
+    3635
+   ],
+   "text": "and he wants to “help steer it”."
+  },
+  {
+   "box": [
+    130,
+    3485,
+    2729,
+    3547
+   ],
+   "text": "say that he wants them. The answers could be “productive” or “counterproductive”, he says,"
+  },
+  {
+   "box": [
+    130,
+    3397,
+    2773,
+    3459
+   ],
+   "text": "Muehlhauser expects more shocks, and these are some that he says could come. He doesn’t"
+  },
+  {
+   "box": [
+    130,
+    563,
+    2325,
+    646
+   ],
+   "text": "Luke Muehlhauser, who runs one of the AI policy teams at"
+  },
+  {
+   "box": [
+    130,
+    672,
+    2087,
+    757
+   ],
+   "text": "Coefficient Giving, on a podcast, October 29, 2026:"
+  },
+  {
+   "box": [
+    130,
+    1632,
+    1103,
+    1701
+   ],
+   "text": "What could come next:"
+  },
+  {
+   "box": [
+    130,
+    1785,
+    818,
+    1931
+   ],
+   "text": "Hospitals"
+  },
+  {
+   "box": [
+    130,
+    2103,
+    642,
+    2217
+   ],
+   "text": "A virus"
+  },
+  {
+   "box": [
+    130,
+    2531,
+    444,
+    2646
+   ],
+   "text": "Jobs"
+  },
+  {
+   "box": [
+    130,
+    2958,
+    665,
+    3057
+   ],
+   "text": "April 2026"
+  },
+  {
+   "box": [
+    130,
+    3184,
+    712,
+    3249
+   ],
+   "text": "Anthropic’s Mythos"
+  },
+  {
+   "box": [
+    1030,
+    2958,
+    1508,
+    3057
+   ],
+   "text": "July 2026"
+  },
+  {
+   "box": [
+    1030,
+    3184,
+    1471,
+    3236
+   ],
+   "text": "the break-in at"
+  },
+  {
+   "box": [
+    1030,
+    3252,
+    1455,
+    3317
+   ],
+   "text": "Hugging Face"
+  },
+  {
+   "box": [
+    1962,
+    2948,
+    2022,
+    3037
+   ],
+   "text": "?"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    827,
+    2213,
+    1075
+   ],
+   "name": "line 1 of CUT_plan"
+  },
+  {
+   "box": [
+    130,
+    1089,
+    2263,
+    1296
+   ],
+   "name": "line 2 of CUT_plan"
+  },
+  {
+   "box": [
+    130,
+    1310,
+    1570,
+    1558
+   ],
+   "name": "line 3 of CUT_plan"
+  },
+  {
+   "box": [
+    930,
+    1781,
+    2380,
+    1894
+   ],
+   "name": "line 1 of CUT_hospital"
+  },
+  {
+   "box": [
+    930,
+    1906,
+    2641,
+    2019
+   ],
+   "name": "line 2 of CUT_hospital"
+  },
+  {
+   "box": [
+    930,
+    2099,
+    2012,
+    2212
+   ],
+   "name": "line 1 of CUT_virus"
+  },
+  {
+   "box": [
+    930,
+    2224,
+    1794,
+    2320
+   ],
+   "name": "line 2 of CUT_virus"
+  },
+  {
+   "box": [
+    930,
+    2332,
+    1910,
+    2447
+   ],
+   "name": "line 3 of CUT_virus"
+  },
+  {
+   "box": [
+    930,
+    2527,
+    1810,
+    2626
+   ],
+   "name": "line 1 of CUT_jobs"
+  },
+  {
+   "box": [
+    930,
+    2638,
+    2866,
+    2753
+   ],
+   "name": "line 2 of CUT_jobs"
+  },
+  {
+   "box": [
+    930,
+    2765,
+    2114,
+    2878
+   ],
+   "name": "line 3 of CUT_jobs"
+  },
+  {
+   "box": [
+    1930,
+    3184,
+    2866,
+    3291
+   ],
+   "name": "line 1 of CUT_beat"
+  }
+ ],
+ "size": 1
+}

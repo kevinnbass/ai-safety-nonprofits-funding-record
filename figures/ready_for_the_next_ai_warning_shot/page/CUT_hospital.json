@@ -1,0 +1,42 @@
+{
+ "sha256": "36e7949c10ebd815503dbd6a87702aa00b7d058a50c84a90614c62b5cfcbc230",
+ "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+ "box": [
+  697,
+  289,
+  5419,
+  415
+ ],
+ "words": "hacking into hospital systems and some people die or something like that.",
+ "marked_words": "some people die",
+ "marks": [
+  [
+   2167,
+   2,
+   3246,
+   123
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2157,
+   126
+  ],
+  [
+   2161,
+   0,
+   4722,
+   126
+  ]
+ ],
+ "row_words": [
+  "hacking into hospital systems and",
+  "some people die or something like that."
+ ],
+ "address": "https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/",
+ "page_sha256": "7073fa2bee30e16f3a6fffe80715423036585a8d904818a1efd95fad93b77a0a",
+ "seen": "2026-12-24T01:02:52Z",
+ "how": "The saved page in its own type, the browser's window 740 dots wide. Nothing set anew."
+}

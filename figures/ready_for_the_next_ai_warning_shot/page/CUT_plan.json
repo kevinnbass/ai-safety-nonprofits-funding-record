@@ -1,0 +1,55 @@
+{
+ "sha256": "1232d5b5256baf762fe12e6cc4cccdbb7fe807e9f4519ac86c40d2127e772451",
+ "document": "80,000 Hours no. 258, October 29, 2026, the show's own transcript",
+ "box": [
+  336,
+  909,
+  3955,
+  1038
+ ],
+ "words": "just prepare to make maximal use of those warning shots",
+ "marked_words": "maximal use of those warning shots",
+ "marks": [
+  [
+   1343,
+   2,
+   2696,
+   99
+  ],
+  [
+   2714,
+   2,
+   3611,
+   126
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1334,
+   129
+  ],
+  [
+   1337,
+   0,
+   2704,
+   102
+  ],
+  [
+   2708,
+   0,
+   3619,
+   129
+  ]
+ ],
+ "row_words": [
+  "just prepare to make",
+  "maximal use of those",
+  "warning shots"
+ ],
+ "address": "https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/",
+ "page_sha256": "7073fa2bee30e16f3a6fffe80715423036585a8d904818a1efd95fad93b77a0a",
+ "seen": "2026-12-24T01:02:52Z",
+ "how": "The saved page in its own type, the browser's window 584 dots wide. Nothing set anew."
+}

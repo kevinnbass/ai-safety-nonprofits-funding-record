@@ -1,0 +1,42 @@
+id	source_id	place	words
+Q1	S1	Who's Luke Muehlhauser? [00:02:27]	Luke is the managing director of Coefficient Giving's AI Governance and International Policy team.
+Q2	S1	Who's Luke Muehlhauser? [00:02:27]	I should note that CG is one of 80K's biggest funders
+Q3	S1	How Luke's AI timelines have changed in the last year [01:00:13]	my original strategy was focused on the fact that we have all these ideas that would reduce the risk, and there are lots of people to implement the ideas, but there just isn't the political will to actually implement anything that's costly either at the frontier companies or in governments — so the main thing we need to do is push on political will.
+Q4	S1	How Luke's AI timelines have changed in the last year [01:00:13]	Now, with shorter timelines, my attitude is more like whatever warning shots we're going to get that create more political will are going to happen very soon. So instead of pushing on what we can get done with the political will we have now and trying to create more political will, just prepare to make maximal use of those warning shots and maximal use of those very-soon-coming Overton shifts.
+Q5	S1	How Luke's AI timelines have changed in the last year [01:00:13]	Within a month of that, we had the Mythos moment that really changed the political will a lot. Two, three months after that we had the Hugging Face hacking incident and similar hacking incidents.
+Q6	S1	How Luke's AI timelines have changed in the last year [01:00:13]	I wish I had made the update sooner to switch to preparing for those kinds of warning shots, because we were insufficiently prepared.
+Q7	S1	How much did Mythos shift the Overton window? [00:30:38]	So I've been shifting my attention there, I have been encouraging grantees and so on to shift their attention more to this, to prepare for future Overton shifts' focus.
+Q8	S1	What is it like to do grantmaking at Coefficient Giving? [02:02:42]	Or what are the top three warning shots that might be coming soon that we want to be most prepared for?
+Q9	S1	What is it like to do grantmaking at Coefficient Giving? [02:02:42]	then write up a 2–5 page memo with their conclusions
+Q10	S1	Preparing for the next warning shot [00:37:33]	having policy options ready to go for different kinds of scenarios
+Q11	S1	Preparing for the next warning shot [00:37:33]	it's very dependent on what exactly is the shape of the political will that's going to happen
+Q12	S1	Preparing for the next warning shot [00:37:33]	"People are policy," that's pretty true. If you train up a bunch of people and they have expertise and they're ready to go, then they can be pulled into whatever the particular crisis or development is and use their flexible intelligence and skill to do whatever needs doing in that moment.
+Q13	S1	Preparing for the next warning shot [00:37:33]	So then when the AI event happens, those people reach out to them
+Q14	S1	Preparing for the next warning shot [00:37:33]	actually stealing money or hacking into hospital systems and some people die or something like that. That could happen. That could create some Overton shifts.
+Q15	S1	Preparing for the next warning shot [00:37:33]	there's a demonstration that AI can design a new virus that would infect humans and so on. That could shift a lot of policy appetite
+Q16	S1	Preparing for the next warning shot [00:37:33]	Also we could just have an actual pandemic from an AI-created virus or something like that. That would probably create a big Overton shift.
+Q17	S1	Preparing for the next warning shot [00:37:33]	if the US went from 4% unemployment to like 10% unemployment, that would be a huge deal. Politicians would pay attention to that. The citizens would care a lot about that. That could produce a lot of motion.
+Q18	S1	Preparing for the next warning shot [00:37:33]	If China clearly had a consolidated AGI project and was using a significant fraction of all of its compute for this project or something, that would provoke a significant policy response.
+Q19	S1	Preparing for the next warning shot [00:37:33]	It wouldn't surprise me if future incidents of roughly that magnitude were coming every three-ish months from here on out, maybe accelerating over time.
+Q20	S1	Preparing for the next warning shot [00:37:33]	The responses to these different possible warning shots might be productive or they might be counterproductive. We'd like to try to be prepared to help steer it towards more productive responses than unproductive ones.
+Q21	S2	second paragraph	The idea is that AI will cause smaller disasters before it causes a really big one, and that when people see this they will realize we've been right all along and easily do what we suggest.
+Q22	S2	second paragraph	I can't count how many times someone (ostensibly from my own side) has said something to me like "we just have to hope for warning shots".
+Q23	S2	point 1	I will never hope for a disaster. That's what I'm trying to prevent. Hoping for disasters to make our job easier is callous
+Q24	S3	the team	Holly Elmore is the Founder and Executive Director of PauseAI US.
+Q25	S4	page 35	the Administrator determines that one or more frontier AI systems pose a clear and imminent major security risk that cannot be reliably prevented through ordinary civil and criminal enforcement, and publishes that determination in a formal declaration.
+Q26	S4	page 35	the emergency powers shall remain in effect for no more than 60 days unless they are confirmed by the President or the Congress of the United States.
+Q27	S4	page 35	the emergency powers shall remain in effect for no more than 1 year unless they are confirmed by Congress.
+Q28	S4	page 35	issue a general moratorium on the use or development of frontier AI
+Q29	S4	page 36	seize or destroy hardware that is used or designed or intended for use in frontier AI systems
+Q30	S4	page 3	any AI system classified under this Act as "high-concern" or "extremely high-concern."
+Q31	S4	page 5	ranked as one of the top five most capable AI systems in the world
+Q32	S5	page 12	Federal district courts can overturn a declaration of emergency, but only if they find "clear and convincing evidence" that either there are no major security risks, or that the Administrator or President has exceeded their lawful authority.
+Q33	S5	page 12	People are eventually entitled to compensation for any damage caused by an emergency order
+Q34	S6	Executive Summary	is no more. CAIP was an advocacy organization
+Q35	S7	the text	introduced the final version of the bill.
+Q36	S7	the text	The next day, the House approved the bill, 357 to 66.
+Q37	S7	the text	began its markup and debate on the bill in the fall of 2001
+Q38	S1	Mid-career pivots that paid off [00:18:58]	even young people can have an impact immediately after undergrad or grad school, or they do a three-month fellowship right after undergrad or something like that — and then they're immediately going to a frontier company working on safety there, or going into a congressional office and helping to write NDAA [National Defense Authorization Act] amendments on AI security or various things like that.
+Q39	S1	Mid-career pivots that paid off [00:18:58]	We had this [non-public] memo where somebody was collecting a bunch of examples of this, and the title of the memo is something like, "Just keep funding university talent programmes through the singularity" — because there are just so many examples of people being instantly useful even when they're very young.
+Q40	S1	How much did Mythos shift the Overton window? [00:30:38]	I think also policymakers tend to pass policy in response to some event; anticipatory governance is a lot harder.
+Q41	S1	Preparing for the next warning shot [00:37:33]	It's very hard to know which exact order they'll come in or what exact shape they'll come in, but just to list off a few
