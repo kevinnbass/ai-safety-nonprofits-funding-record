@@ -1,0 +1,88 @@
+{
+ "card": {
+  "title": [
+   "$30.9 million for politics.",
+   "$30 million for “education”."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "Public First Action is a nonprofit. Politics can't be its main activity. What it",
+   "spent on staff and offices isn't public. One difference from the example: this ad",
+   "was one of many like it. Anthropic announced $20 million for Public First Action",
+   "on Feb. 12, 2026, and another $20 million on July 21. No filing says whose money",
+   "paid for the ads. Sources: FEC, IRS, San Francisco Standard, Oct. 31, 2026."
+  ]
+ },
+ "picture": {
+  "kind": "scale",
+  "table": "the_prints_on_the_card",
+  "tables": [
+   "the_prints_on_the_card"
+  ],
+  "high": 3070,
+  "title_size": 172,
+  "words": "words",
+  "low": "low",
+  "highest": "high",
+  "row_of": {
+   "CUT_ad": "P1",
+   "CUT_irs": "P2"
+  },
+  "bars": [
+   {
+    "words": "Public First Action gave political committees in 2026, by the reports to the government",
+    "row": "B1",
+    "number": "${low:.1f} million",
+    "color": "#31736b"
+   },
+   {
+    "words": "It spent on polls and “educational” ads since July, by its own word",
+    "row": "B2",
+    "number": "${low:.0f} million",
+    "color": "#3b4a5e"
+   }
+  ],
+  "papers": [
+   {
+    "pair": [
+     {
+      "label": [
+       "One of the group's ads, July 2026:"
+      ],
+      "label_size": 70,
+      "cuts": [
+       "CUT_ad"
+      ],
+      "sizes": [
+       0.97
+      ],
+      "middle": true,
+      "after": [
+       "It ran on TV while Byron Donalds was",
+       "running for governor of Florida."
+      ]
+     },
+     {
+      "label": [
+       "The IRS's example, 2004:"
+      ],
+      "label_size": 70,
+      "cuts": [
+       "CUT_irs"
+      ],
+      "sizes": [
+       0.5
+      ],
+      "after": [
+       "The IRS counts that as politics. The senator",
+       "is made up. It's no ruling on this ad."
+      ]
+     }
+    ]
+   }
+  ],
+  "bar_high": 120,
+  "bar_words": 62
+ }
+}

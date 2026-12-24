@@ -1,0 +1,27 @@
+{
+ "sha256": "f99bf8a2c04fe02e65d5fb918a9cc494bab9f101fb7b6eb4e61f0a0ec51ee503",
+ "document": "Public First Action, the film “Byron Donalds Protecting Kids from AI”, 30 seconds, July 2026",
+ "box": null,
+ "words": "Call Congressman Donalds: (202) 225-2536 Tell Him to Keep Standing Against Washington Overreach PAID FOR BY PUBLIC FIRST ACTION. WWW.PUBLICFIRSTACTION.US",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   1280,
+   720
+  ]
+ ],
+ "row_words": [
+  "Call Congressman Donalds:",
+  "(202) 225-2536",
+  "Tell Him to Keep Standing",
+  "Against Washington Overreach",
+  "PAID FOR BY PUBLIC FIRST ACTION. WWW.PUBLICFIRSTACTION.US"
+ ],
+ "address": "https://www.youtube.com/watch?v=twHM9DlQaDg",
+ "page_sha256": "1d67299fb64c2da70e21cc3dae53ca1ac33961c5bf02ac5c3eba7531afe54cbb",
+ "how": "one picture of the film, whole, picture 705 of 0 to 719 (second 29.4), nothing changed",
+ "picture": 705
+}

@@ -1,0 +1,122 @@
+# The political nonprofit that Anthropic funds gave {#g1} million to political committees in 2026. By its own word it spent $30 million since July on polls and "educational" ads. What it spent in all, nobody outside knows
+
+PICTURE_LINE_HERE
+
+Public First Action is a 501(c)(4) nonprofit that wants rules for AI companies. Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. A nonprofit of this kind may take part in politics, but by the IRS politics may not be [its primary activity](../public_first_action_and_the_irs_rule_on_politics/). This page puts together every sum that we could find.
+
+| What | Dollars | Who says it |
+|---|---:|---|
+| Given to eight political committees, February 17 to October 27, 2026 | {#g0} | the committees' own reports, seven to [the Federal Election Commission](https://www.fec.gov/data/receipts/?contributor_name=public+first+action) and one to [the IRS](S3) |
+| Spent on polls and "educational" ads since July | $30 million | a spokesperson of the group, in [the San Francisco Standard of October 31, 2026](S1) |
+
+**Of these two sums together that is {#sg} percent and {#se} percent.** It is not the share of everything that the group spent. Staff, offices and the ads of the spring stand in neither of them. The tax return for 2026 is due in 2027.
+
+- **The tables:** [every gift](tables/gifts.tsv), [every ad order and online ad](tables/ads.tsv), [the ads by member](tables/ads_by_member.tsv), [where the ad on Byron Donalds ran](tables/donalds_by_market.tsv), [the IRS's list](tables/the_irs_list.tsv), [what it would take](tables/what_it_would_take.tsv), [every quotation](tables/quotations.tsv).
+- **The IRS's papers, whole:** [Revenue Ruling 2004-6](data/irs_rr_2004_6.pdf) and [Letter 5228 of 2013](data/irs_letter_5228.pdf).
+- **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
+- **What speaks against it, and what this page does not show:** [LIMITS.md](LIMITS.md). **It does not show that a rule was broken.**
+
+## The eight committees
+
+| Committee | Reports to | Gifts | First | Together |
+|---|---|---:|---|---:|
+{#com}
+| **All eight** | | **{#gn}** | | **{#g0}** |
+
+Jobs and Democracy PAC, Defending Our Values PAC and Public First belong to the group's own network. The other five don't.
+
+The Statehouse Fund stands in no report to the election commission. It told the IRS that it is a "{Q1}" The gift was made on August 7, 2026. Ten days later the fund paid $499,015 for a "Media buy". [Spotlight Delaware](S11) wrote that the fund ran a campaign for the attorney general of Delaware, Kathy Jennings, before the primary, and of its ads: "{Q2}." [Politico](S12) wrote: "{Q3}"
+
+## What the group has said about its money
+
+- **July 17, 2026, its own release:** "{Q19}" for ads on Republican members of Congress and for polls. Whether that is a part of the $30 million is not said. ([source](S17))
+- **August 20, 2026, Reuters:** the group had "{Q4}. {Q5}" ([as printed by KFGO](S4))
+- **October 31, 2026, the San Francisco Standard:** "{Q6}" ([source](S1))
+- **December 7, 2026, Brad Carson, who runs it, on a podcast:** "{Q7}" ([The Chuck ToddCast](S5)) That is the money of the nonprofit and its super PACs together, see [the page on it](../public_first_action_83_million_to_help_elect_people/).
+- **Its tax return for 2025** counts a gift of $50,000 to a super PAC as political, out of $131,053 of spending. That is 38 percent. ([The return](../public_first_action_and_the_irs_rule_on_politics/))
+
+## One ad: Byron Donalds
+
+The film has 30 seconds and is called "Byron Donalds Protecting Kids from AI". The group put it on [YouTube](S13) on July 9, 2026. It ends with the picture of Donalds at a rally and these words:
+
+> {Q8}
+
+On the screen stand the telephone number of the House office in Washington and "PAID FOR BY PUBLIC FIRST ACTION". The word "vote" is not in it. An ad tracker files it under "{Q20}" ([AdImpact](S18)).
+
+Donalds was running for governor of Florida. The primary was on August 18, 2026. By the papers of the TV stations the ad was booked from July 11 to July 24, 2026, that is 38 to 25 days before.
+
+**Where it ran:**
+
+| TV market | Orders | Dollars ordered |
+|---|---:|---:|
+{#mar}
+| **All** | **{#mn}** | **{#md}** |
+
+[Donalds is the member of Congress for the 19th district of Florida](S10), Naples and Cape Coral. None of these orders is for a station there. We read all {#pn} entries that [an index of station papers](S14) has for the five stations of Fort Myers and Naples in 2026. {#pd} of them, of July 6 to 31, are from the committee behind Donalds' own campaign. None is from Public First Action. ([the five stations](tables/five_stations.tsv), [every entry](tables/entries_of_the_five_stations.tsv))
+
+**The other side of it:** the four markets are among the biggest in Florida, and the ad on Senator Ashley Moody in August was booked in the same four. So the group may simply have bought where most people live. An ad tracker counted [$2.5 million](S15) for the ad on Donalds, that is $0.2 million more than these orders. We don't know where that part ran.
+
+## Politics or education? The IRS's own list
+
+In 2004 the IRS wrote down what it looks at when an ad names a candidate and does not say "vote" ([Revenue Ruling 2004-6](S6), pages 4 and 5): "{Q9}". Here is its list, held against the ad on Byron Donalds. The answers are ours. The IRS has not ruled on this ad.
+
+**What speaks for education**
+
+By its second list, point a), it speaks for education when a point of the first list is missing.
+
+| The IRS's point | What the papers show |
+|---|---|
+{#edu}
+
+**What speaks for politics**
+
+| The IRS's point | What the papers show |
+|---|---|
+{#pol}
+
+**The IRS's example that comes closest** is its Situation 3, pages 6 and 7. A nonprofit of the same kind runs an ad "beginning shortly before an election in which Senator D is a candidate for re-election". The ad praises the senator for two votes for a hospital:
+
+> {Q10}
+
+The answer of the IRS:
+
+> {Q11}
+
+An "exempt function" is its term for politics here. One thing is different, and it is the largest difference between the two: "{Q12}" The ad on Donalds looks like a part of one.
+
+## The ads, member by member
+
+Every ad of the nonprofit itself that names a member of Congress, as far as we found it. The ads of its super PACs are not in here. The low number counts what was billed, the high one adds what was only ordered. Google and Meta give ranges.
+
+| Member | Seat | On a ballot in 2026 | From | To | Low | High |
+|---|---|---|---|---|---:|---:|
+{#mem}
+| **Together** | | | | | **{#al}** | **{#ah}** |
+
+In July and August alone the ads named {#sn} Republicans, and {#sb} of them were on a ballot in 2026. The days are on [a page of their own](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/main/figures/PF2-public-first-actions-ads-the-days-and-the-reporting-rule). Ads that name nobody: {#nl} to {#nh}, all on Facebook and Instagram.
+
+## What it would take
+
+The law has no percentage. These are numbers that the IRS or its head has used, and what they would mean for gifts of {#g1} million.
+
+| Politics is | Where the number comes from | Then all spending is | And everything else is |
+|---|---|---:|---:|
+{#tak}
+
+The 40 percent come from [Letter 5228](S7), a fast track that the IRS offered in 2013 to groups that asked for this tax status. They had to sign that "{Q13}". It was voluntary, and "{Q14}" It counts money for a political committee as politics: "{Q15}". The other numbers stand in [the judgment in Freedom Path v. IRS](S8) of September 30, 2025, pages 6 and 16.
+
+## What Anthropic says about its money
+
+"{Q16}" ([July 21, 2026](S9)) No filing says whose money paid for the ads or for the gifts.
+
+## Check it
+
+```sh
+python3 -IB build/count.py --check
+```
+
+It adds up the gifts, the ads, the orders and the papers again, and holds this page against the tables. The last line is `PASS`. With your own copies of the sources in a folder, `python3 -IB build/count.py --papers FOLDER` looks for every quotation in them. It knows the files by their SHA-256. For the PDF files it needs the program pdftotext.
+
+## Who read it
+
+The papers were read and counted by Claude, an AI model made by Anthropic, the company that gives money to this group. So please open [the IRS's ruling](data/irs_rr_2004_6.pdf) yourself, pages 6 and 7.

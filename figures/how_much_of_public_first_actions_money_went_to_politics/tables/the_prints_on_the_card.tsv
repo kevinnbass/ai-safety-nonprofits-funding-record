@@ -1,0 +1,5 @@
+id	words	low	high	where_it_stands_in_the_tables
+P1	Call Congressman Donalds: (202) 225-2536 Tell Him to Keep Standing Against Washington Overreach PAID FOR BY PUBLIC FIRST ACTION. WWW.PUBLICFIRSTACTION.US			the film, S13 in sources.tsv, its picture 705 of 720, words read off the picture by Claude
+P2	The advertisement then ends with the statement “Let Senator D know you agree about the need for federal funding for hospitals.”			Q10 in quotations.tsv
+B1	given to political committees in 2026, in million dollars	30.9	30.9	the sum of gifts.tsv, rounded
+B2	spent on polls and "educational" ads since July 2026, in million dollars	30	30	Q6 in quotations.tsv

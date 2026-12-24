@@ -1,0 +1,109 @@
+{
+ "sha256": "4bddb058adb372772277655efff9571035dd1182afd5b9fb1bbd520e579bb84c",
+ "document": "IRS, Revenue Ruling 2004-6, page 6, Situation 3",
+ "box": null,
+ "words": "The advertisement then ends with the statement “Let Senator D know you agree about the need for federal funding for hospitals.”",
+ "marked_words": "“Let Senator D know you agree",
+ "marks": [
+  [
+   3,
+   492,
+   1869,
+   698
+  ],
+  [
+   3,
+   738,
+   874,
+   944
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1634,
+   206
+  ],
+  [
+   0,
+   246,
+   2494,
+   452
+  ],
+  [
+   0,
+   492,
+   1872,
+   698
+  ],
+  [
+   0,
+   738,
+   1729,
+   944
+  ],
+  [
+   0,
+   984,
+   2125,
+   1190
+  ],
+  [
+   0,
+   1230,
+   1256,
+   1436
+  ]
+ ],
+ "row_words": [
+  "The advertisement",
+  "then ends with the statement",
+  "“Let Senator D know",
+  "you agree about the",
+  "need for federal funding",
+  "for hospitals.”"
+ ],
+ "address": "https://www.irs.gov/pub/irs-drop/rr-04-6.pdf",
+ "page_sha256": "334bf1ea8a4305285975a6c1908e3f30a83c92e8aed77967b703aa13992ab38b",
+ "how": "whole words of three lines of page 6 of the PDF, rendered at 1296 dots an inch, set on six lines, blank paper under a line without a g or y, nothing set anew",
+ "page": 6,
+ "places": [
+  [
+   8023,
+   11937,
+   9657,
+   12099
+  ],
+  [
+   1280,
+   12185,
+   3774,
+   12347
+  ],
+  [
+   3796,
+   12185,
+   5668,
+   12348
+  ],
+  [
+   5690,
+   12185,
+   7419,
+   12391
+  ],
+  [
+   7441,
+   12185,
+   9566,
+   12391
+  ],
+  [
+   1280,
+   12433,
+   2536,
+   12639
+  ]
+ ]
+}

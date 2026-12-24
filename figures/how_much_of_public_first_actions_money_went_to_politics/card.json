@@ -1,0 +1,344 @@
+{
+ "card": {
+  "bar_high": 120,
+  "bar_words": 62,
+  "bars": [
+   {
+    "color": "#31736b",
+    "high": 30.9,
+    "light": null,
+    "low": 30.9,
+    "number": "$30.9 million",
+    "words": "Public First Action gave political committees in 2026, by the reports to the government"
+   },
+   {
+    "color": "#3b4a5e",
+    "high": 30.0,
+    "light": null,
+    "low": 30.0,
+    "number": "$30 million",
+    "words": "It spent on polls and “educational” ads since July, by its own word"
+   }
+  ],
+  "foot": [
+   "Public First Action is a nonprofit. Politics can’t be its main activity. What it",
+   "spent on staff and offices isn’t public. One difference from the example: this ad",
+   "was one of many like it. Anthropic announced $20 million for Public First Action",
+   "on Feb. 12, 2026, and another $20 million on July 21. No filing says whose money",
+   "paid for the ads. Sources: FEC, IRS, San Francisco Standard, Oct. 31, 2026."
+  ],
+  "high": 3070,
+  "kind": "scale",
+  "papers": [
+   {
+    "after": [],
+    "label": [],
+    "pair": [
+     {
+      "after": [
+       "It ran on TV while Byron Donalds was",
+       "running for governor of Florida."
+      ],
+      "cuts": [
+       {
+        "cut": "CUT_ad",
+        "marks": [],
+        "rows": [
+         [
+          0,
+          0,
+          1280,
+          720
+         ]
+        ],
+        "size": 0.97,
+        "words": "Call Congressman Donalds: (202) 225-2536 Tell Him to Keep Standing Against Washington Overreach PAID FOR BY PUBLIC FIRST ACTION. WWW.PUBLICFIRSTACTION.US"
+       }
+      ],
+      "label": [
+       "One of the group’s ads, July 2026:"
+      ],
+      "label_size": 70,
+      "middle": true
+     },
+     {
+      "after": [
+       "The IRS counts that as politics. The senator",
+       "is made up. It’s no ruling on this ad."
+      ],
+      "cuts": [
+       {
+        "cut": "CUT_irs",
+        "marks": [
+         [
+          3,
+          492,
+          1869,
+          698
+         ],
+         [
+          3,
+          738,
+          874,
+          944
+         ]
+        ],
+        "rows": [
+         [
+          0,
+          0,
+          1634,
+          206
+         ],
+         [
+          0,
+          246,
+          2494,
+          452
+         ],
+         [
+          0,
+          492,
+          1872,
+          698
+         ],
+         [
+          0,
+          738,
+          1729,
+          944
+         ],
+         [
+          0,
+          984,
+          2125,
+          1190
+         ],
+         [
+          0,
+          1230,
+          1256,
+          1436
+         ]
+        ],
+        "size": 0.5,
+        "words": "The advertisement then ends with the statement “Let Senator D know you agree about the need for federal funding for hospitals.”"
+       }
+      ],
+      "label": [
+       "The IRS’s example, 2004:"
+      ],
+      "label_size": 70,
+      "middle": false
+     }
+    ]
+   }
+  ],
+  "title": [
+   "$30.9 million for politics.",
+   "$30 million for “education”."
+  ],
+  "title_size": 172,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2081,
+    304
+   ],
+   "text": "$30.9 million for politics."
+  },
+  {
+   "box": [
+    130,
+    338,
+    2271,
+    501
+   ],
+   "text": "$30 million for “education”."
+  },
+  {
+   "box": [
+    130,
+    2887,
+    2456,
+    2955
+   ],
+   "text": "paid for the ads. Sources: FEC, IRS, San Francisco Standard, Oct. 31, 2026."
+  },
+  {
+   "box": [
+    130,
+    2786,
+    2649,
+    2861
+   ],
+   "text": "on Feb. 12, 2026, and another $20 million on July 21. No filing says whose money"
+  },
+  {
+   "box": [
+    130,
+    2685,
+    2590,
+    2760
+   ],
+   "text": "was one of many like it. Anthropic announced $20 million for Public First Action"
+  },
+  {
+   "box": [
+    130,
+    2591,
+    2564,
+    2659
+   ],
+   "text": "spent on staff and offices isn’t public. One difference from the example: this ad"
+  },
+  {
+   "box": [
+    130,
+    2498,
+    2388,
+    2565
+   ],
+   "text": "Public First Action is a nonprofit. Politics can’t be its main activity. What it"
+  },
+  {
+   "box": [
+    130,
+    605,
+    2594,
+    664
+   ],
+   "text": "Public First Action gave political committees in 2026, by the reports to the government"
+  },
+  {
+   "box": [
+    174,
+    711,
+    746,
+    790
+   ],
+   "text": "$30.9 million"
+  },
+  {
+   "box": [
+    130,
+    848,
+    1990,
+    907
+   ],
+   "text": "It spent on polls and “educational” ads since July, by its own word"
+  },
+  {
+   "box": [
+    174,
+    954,
+    666,
+    1033
+   ],
+   "text": "$30 million"
+  },
+  {
+   "box": [
+    130,
+    1141,
+    1221,
+    1206
+   ],
+   "text": "One of the group’s ads, July 2026:"
+  },
+  {
+   "box": [
+    1530,
+    1141,
+    2341,
+    1206
+   ],
+   "text": "The IRS’s example, 2004:"
+  },
+  {
+   "box": [
+    130,
+    2052,
+    1097,
+    2108
+   ],
+   "text": "It ran on TV while Byron Donalds was"
+  },
+  {
+   "box": [
+    130,
+    2122,
+    929,
+    2178
+   ],
+   "text": "running for governor of Florida."
+  },
+  {
+   "box": [
+    1530,
+    2052,
+    2655,
+    2109
+   ],
+   "text": "The IRS counts that as politics. The senator"
+  },
+  {
+   "box": [
+    1530,
+    2123,
+    2434,
+    2179
+   ],
+   "text": "is made up. It’s no ruling on this ad."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    684,
+    2870,
+    804
+   ],
+   "holds": [
+    "$30.9 million"
+   ],
+   "name": "the bar Public First Action gave political committees in 2026, by the reports to the government"
+  },
+  {
+   "box": [
+    130,
+    927,
+    2790,
+    1047
+   ],
+   "holds": [
+    "$30 million"
+   ],
+   "name": "the bar It spent on polls and “educational” ads since July, by its own word"
+  },
+  {
+   "box": [
+    130,
+    1236,
+    1470,
+    2022
+   ],
+   "name": "the print CUT_ad"
+  },
+  {
+   "box": [
+    1530,
+    1236,
+    2870,
+    2022
+   ],
+   "name": "the print CUT_irs"
+  }
+ ],
+ "size": 1
+}
