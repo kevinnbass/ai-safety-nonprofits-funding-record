@@ -1,0 +1,56 @@
+{
+ "sha256": "df7748eb82844d82cf49a2912d33cd222e95c6af12692de473be25e8a2d327ab",
+ "document": "Exhibits H and J in Twitter v. Musk, Court of Chancery of Delaware, the texts of Elon Musk",
+ "page": 9,
+ "words": "2022-03-31 21:26:26 (CDT) Ok then sure",
+ "marked_words": [],
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   1651,
+   245
+  ]
+ ],
+ "row_words": [
+  [
+   "2022-03-31 21:26:26 (CDT)",
+   "Ok then sure"
+  ]
+ ],
+ "cells": [
+  [
+   [
+    22,
+    21,
+    1110,
+    226
+   ],
+   [
+    1136,
+    21,
+    1651,
+    226
+   ]
+  ]
+ ],
+ "gap": 14,
+ "region": [
+  110,
+  225,
+  1300,
+  360
+ ],
+ "turned_by": -0.41,
+ "enlarged": 4,
+ "box": [
+  141,
+  138,
+  1792,
+  383
+ ],
+ "address": "https://s3.documentcloud.org/documents/23112929/elon-musk-text-exhibits-twitter-v-musk.pdf",
+ "page_sha256": "5d722032e24a6462d862ceaf53d0a4675615b222953a16919650743cad1db106",
+ "how": "a piece of the scanned sheet, rendered at 200 dots an inch like the scan, enlarged four times and turned straight by a part of a degree, nothing set anew"
+}

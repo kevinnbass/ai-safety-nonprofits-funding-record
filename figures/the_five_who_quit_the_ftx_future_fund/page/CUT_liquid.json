@@ -1,0 +1,65 @@
+{
+ "sha256": "e2d2483bac5468ae04d4a7e6c7cc53ecc40fe435d59448ad6c48375e50f24e86",
+ "document": "Exhibits H and J in Twitter v. Musk, Court of Chancery of Delaware, the texts of Elon Musk",
+ "page": 29,
+ "words": "2022-04-25 20:08:00 (CDT) Does Sam actually have $3B liquid?",
+ "marked_words": [
+  "Does Sam actually have $3B liquid?"
+ ],
+ "marks": [
+  [
+   1142,
+   135,
+   2445,
+   237
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2462,
+   252
+  ]
+ ],
+ "row_words": [
+  [
+   "2022-04-25 20:08:00 (CDT)",
+   "Does Sam actually have $3B liquid?"
+  ]
+ ],
+ "cells": [
+  [
+   [
+    22,
+    20,
+    1112,
+    231
+   ],
+   [
+    1138,
+    20,
+    2462,
+    231
+   ]
+  ]
+ ],
+ "gap": 14,
+ "region": [
+  90,
+  495,
+  1300,
+  630
+ ],
+ "turned_by": -0.165,
+ "enlarged": 4,
+ "box": [
+  142,
+  146,
+  2604,
+  398
+ ],
+ "address": "https://s3.documentcloud.org/documents/23112929/elon-musk-text-exhibits-twitter-v-musk.pdf",
+ "page_sha256": "5d722032e24a6462d862ceaf53d0a4675615b222953a16919650743cad1db106",
+ "how": "a piece of the scanned sheet, rendered at 200 dots an inch like the scan, enlarged four times and turned straight by a part of a degree, nothing set anew"
+}

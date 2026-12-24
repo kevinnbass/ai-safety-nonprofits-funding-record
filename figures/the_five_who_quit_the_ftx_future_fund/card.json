@@ -1,0 +1,510 @@
+{
+ "card": {
+  "chat": [
+   [
+    {
+     "address": "https://s3.documentcloud.org/documents/23112929/elon-musk-text-exhibits-twitter-v-musk.pdf",
+     "cut": "CUT_vouch",
+     "head": "The court file, sheet 8. Musk asks, William MacAskill answers:",
+     "marks": [
+      [
+       1133,
+       135,
+       1849,
+       221
+      ],
+      [
+       1133,
+       367,
+       1664,
+       463
+      ]
+     ],
+     "rows": [
+      [
+       0,
+       0,
+       4241,
+       479
+      ]
+     ],
+     "says": [
+      [
+       "2022-03-31 21:24:52 (CDT)",
+       "You vouch for him?"
+      ],
+      [
+       "2022-03-31 21:25:58 (CDT)",
+       "Very much so! Very dedicated to making the long-term future of humanity go well"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "address": "https://s3.documentcloud.org/documents/23112929/elon-musk-text-exhibits-twitter-v-musk.pdf",
+     "cut": "CUT_sure",
+     "head": "Musk, 28 seconds later:",
+     "marks": [],
+     "rows": [
+      [
+       0,
+       0,
+       1651,
+       245
+      ]
+     ],
+     "says": [
+      [
+       "2022-03-31 21:26:26 (CDT)",
+       "Ok then sure"
+      ]
+     ]
+    },
+    {
+     "address": "https://s3.documentcloud.org/documents/23112929/elon-musk-text-exhibits-twitter-v-musk.pdf",
+     "cut": "CUT_liquid",
+     "head": "Musk to a banker, in April:",
+     "marks": [
+      [
+       1142,
+       135,
+       2445,
+       237
+      ]
+     ],
+     "rows": [
+      [
+       0,
+       0,
+       2462,
+       252
+      ]
+     ],
+     "says": [
+      [
+       "2022-04-25 20:08:00 (CDT)",
+       "Does Sam actually have $3B liquid?"
+      ]
+     ]
+    }
+   ]
+  ],
+  "foot": [
+   "Nobody accuses the five of a crime, and a law firm found no sign that MacAskill or Beckstead knew of the fraud.",
+   "MacAskill was an unpaid adviser to the charity, the FTX Future Fund. Beckstead’s own website names the Future",
+   "Fund, without FTX. The texts are from the lawsuit Twitter against Musk, sheets 8, 9 and 29, where Musk is “Self”.",
+   "The five pages were read on December 23, 2026."
+  ],
+  "foot_size": 56,
+  "high": 3360,
+  "kind": "vouch",
+  "people": [
+   {
+    "answer": "no",
+    "company": true,
+    "name": "Avital Balwit",
+    "now": [
+     "chief of staff to the CEO of Anthropic, the only one",
+     "who reports to him, he said in June 2026"
+    ]
+   },
+   {
+    "answer": "no",
+    "company": false,
+    "name": "Nick Beckstead",
+    "now": [
+     "runs a group that helps lawmakers with AI bills, in nine states"
+    ]
+   },
+   {
+    "answer": "no",
+    "company": false,
+    "name": "Ketan Ramakrishnan",
+    "now": [
+     "law professor, works on who pays when AI does harm"
+    ]
+   },
+   {
+    "answer": "no",
+    "company": false,
+    "name": "Leopold Aschenbrenner",
+    "now": [
+     "started a hedge fund for AI, which invested in Anthropic in 2026"
+    ]
+   },
+   {
+    "answer": "no",
+    "company": false,
+    "name": "William MacAskill",
+    "now": [
+     "philosopher, writes about AI"
+    ]
+   }
+  ],
+  "people_head": [
+   "FTX went broke, Bankman-Fried went to prison.",
+   "The five who quit his charity, today:"
+  ],
+  "question": [
+   "Is FTX on the",
+   "page about them?"
+  ],
+  "title": [
+   "“You vouch for him?” “Very much so!”"
+  ],
+  "title_size": 178,
+  "under": "",
+  "under_": [
+   "In March 2022 Elon Musk asked about Sam Bankman-Fried of FTX,",
+   "and an adviser to Bankman-Fried’s charity answered"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2858,
+    274
+   ],
+   "text": "“You vouch for him?” “Very much so!”"
+  },
+  {
+   "box": [
+    130,
+    3190,
+    1332,
+    3245
+   ],
+   "text": "The five pages were read on December 23, 2026."
+  },
+  {
+   "box": [
+    130,
+    3109,
+    2837,
+    3164
+   ],
+   "text": "Fund, without FTX. The texts are from the lawsuit Twitter against Musk, sheets 8, 9 and 29, where Musk is “Self”."
+  },
+  {
+   "box": [
+    130,
+    3029,
+    2847,
+    3083
+   ],
+   "text": "MacAskill was an unpaid adviser to the charity, the FTX Future Fund. Beckstead’s own website names the Future"
+  },
+  {
+   "box": [
+    130,
+    2950,
+    2834,
+    3003
+   ],
+   "text": "Nobody accuses the five of a crime, and a law firm found no sign that MacAskill or Beckstead knew of the fraud."
+  },
+  {
+   "box": [
+    130,
+    340,
+    2352,
+    406
+   ],
+   "text": "In March 2022 Elon Musk asked about Sam Bankman-Fried of FTX,"
+  },
+  {
+   "box": [
+    130,
+    439,
+    1854,
+    509
+   ],
+   "text": "and an adviser to Bankman-Fried’s charity answered"
+  },
+  {
+   "box": [
+    130,
+    559,
+    1722,
+    612
+   ],
+   "text": "The court file, sheet 8. Musk asks, William MacAskill answers:"
+  },
+  {
+   "box": [
+    130,
+    1019,
+    746,
+    1072
+   ],
+   "text": "Musk, 28 seconds later:"
+  },
+  {
+   "box": [
+    1254,
+    1020,
+    1918,
+    1076
+   ],
+   "text": "Musk to a banker, in April:"
+  },
+  {
+   "box": [
+    130,
+    1385,
+    2149,
+    1473
+   ],
+   "text": "FTX went broke, Bankman-Fried went to prison."
+  },
+  {
+   "box": [
+    130,
+    1497,
+    1621,
+    1585
+   ],
+   "text": "The five who quit his charity, today:"
+  },
+  {
+   "box": [
+    2525,
+    1378,
+    2870,
+    1423
+   ],
+   "text": "Is FTX on the"
+  },
+  {
+   "box": [
+    2394,
+    1453,
+    2870,
+    1510
+   ],
+   "text": "page about them?"
+  },
+  {
+   "box": [
+    192,
+    1645,
+    719,
+    1715
+   ],
+   "text": "Avital Balwit"
+  },
+  {
+   "box": [
+    192,
+    1755,
+    1632,
+    1818
+   ],
+   "text": "chief of staff to the CEO of Anthropic, the only one"
+  },
+  {
+   "box": [
+    192,
+    1833,
+    1358,
+    1896
+   ],
+   "text": "who reports to him, he said in June 2026"
+  },
+  {
+   "box": [
+    2713,
+    1723,
+    2870,
+    1811
+   ],
+   "text": "No"
+  },
+  {
+   "box": [
+    192,
+    1949,
+    856,
+    2019
+   ],
+   "text": "Nick Beckstead"
+  },
+  {
+   "box": [
+    192,
+    2060,
+    1920,
+    2122
+   ],
+   "text": "runs a group that helps lawmakers with AI bills, in nine states"
+  },
+  {
+   "box": [
+    2713,
+    1988,
+    2870,
+    2076
+   ],
+   "text": "No"
+  },
+  {
+   "box": [
+    192,
+    2175,
+    1072,
+    2245
+   ],
+   "text": "Ketan Ramakrishnan"
+  },
+  {
+   "box": [
+    192,
+    2286,
+    1719,
+    2348
+   ],
+   "text": "law professor, works on who pays when AI does harm"
+  },
+  {
+   "box": [
+    2713,
+    2214,
+    2870,
+    2302
+   ],
+   "text": "No"
+  },
+  {
+   "box": [
+    192,
+    2402,
+    1211,
+    2489
+   ],
+   "text": "Leopold Aschenbrenner"
+  },
+  {
+   "box": [
+    192,
+    2511,
+    2012,
+    2574
+   ],
+   "text": "started a hedge fund for AI, which invested in Anthropic in 2026"
+  },
+  {
+   "box": [
+    2713,
+    2440,
+    2870,
+    2528
+   ],
+   "text": "No"
+  },
+  {
+   "box": [
+    192,
+    2627,
+    939,
+    2697
+   ],
+   "text": "William MacAskill"
+  },
+  {
+   "box": [
+    192,
+    2738,
+    981,
+    2800
+   ],
+   "text": "philosopher, writes about AI"
+  },
+  {
+   "box": [
+    2713,
+    2666,
+    2870,
+    2754
+   ],
+   "text": "No"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    628,
+    2870,
+    976
+   ],
+   "name": "print vouch"
+  },
+  {
+   "box": [
+    130,
+    1088,
+    1224,
+    1288
+   ],
+   "name": "print sure"
+  },
+  {
+   "box": [
+    1254,
+    1088,
+    2863,
+    1292
+   ],
+   "name": "print liquid"
+  },
+  {
+   "box": [
+    130,
+    1640,
+    152,
+    1892
+   ],
+   "name": "bar 1"
+  },
+  {
+   "box": [
+    130,
+    1944,
+    152,
+    2118
+   ],
+   "name": "bar 2"
+  },
+  {
+   "box": [
+    130,
+    2170,
+    152,
+    2344
+   ],
+   "name": "bar 3"
+  },
+  {
+   "box": [
+    130,
+    2396,
+    152,
+    2570
+   ],
+   "name": "bar 4"
+  },
+  {
+   "box": [
+    130,
+    2622,
+    152,
+    2796
+   ],
+   "name": "bar 5"
+  }
+ ],
+ "size": 1
+}

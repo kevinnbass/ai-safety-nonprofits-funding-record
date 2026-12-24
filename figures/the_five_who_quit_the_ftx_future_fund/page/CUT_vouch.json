@@ -1,0 +1,90 @@
+{
+ "sha256": "a36454441eb23b77534caa366b039d7cd2fc77f4ea38971617be85013fcd0079",
+ "document": "Exhibits H and J in Twitter v. Musk, Court of Chancery of Delaware, the texts of Elon Musk",
+ "page": 8,
+ "words": "2022-03-31 21:24:52 (CDT) You vouch for him? 2022-03-31 21:25:58 (CDT) Very much so! Very dedicated to making the long-term future of humanity go well",
+ "marked_words": [
+  "You vouch for him?",
+  "Very much so!"
+ ],
+ "marks": [
+  [
+   1133,
+   135,
+   1849,
+   221
+  ],
+  [
+   1133,
+   367,
+   1664,
+   463
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4241,
+   479
+  ]
+ ],
+ "row_words": [
+  [
+   "2022-03-31 21:24:52 (CDT)",
+   "You vouch for him?"
+  ],
+  [
+   "2022-03-31 21:25:58 (CDT)",
+   "Very much so! Very dedicated to making the long-term future of humanity go well"
+  ]
+ ],
+ "cells": [
+  [
+   [
+    22,
+    19,
+    1110,
+    231
+   ],
+   [
+    1136,
+    19,
+    4241,
+    231
+   ]
+  ],
+  [
+   [
+    22,
+    253,
+    1110,
+    459
+   ],
+   [
+    1136,
+    253,
+    4241,
+    459
+   ]
+  ]
+ ],
+ "gap": 14,
+ "region": [
+  110,
+  1360,
+  1300,
+  1560
+ ],
+ "turned_by": -0.358,
+ "enlarged": 4,
+ "box": [
+  139,
+  150,
+  4380,
+  629
+ ],
+ "address": "https://s3.documentcloud.org/documents/23112929/elon-musk-text-exhibits-twitter-v-musk.pdf",
+ "page_sha256": "5d722032e24a6462d862ceaf53d0a4675615b222953a16919650743cad1db106",
+ "how": "a piece of the scanned sheet, rendered at 200 dots an inch like the scan, enlarged four times and turned straight by a part of a degree, nothing set anew"
+}

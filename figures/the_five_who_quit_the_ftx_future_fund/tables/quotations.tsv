@@ -1,0 +1,26 @@
+id	source_id	place	words
+Q1	S3	the first sentence	We were shocked and immensely saddened to learn of the recent events at FTX.
+Q2	S3	on the leadership of FTX	we condemn that behavior in the strongest possible terms
+Q3	S4	the areas of interest	the safe development of artificial intelligence
+Q4	S5	the introduction	We have committed over $160 million to date.
+Q5	S6	on William MacAskill	who also was an advisor to the FTX Future Fund
+Q6	S7	on the warnings	sources say that MacAskill and Beckstead were repeatedly told that Bankman-Fried was untrustworthy
+Q7	S7	on those who warned	None of the early Alameda employees who witnessed Bankman-Fried's behavior years earlier say they anticipated this level of alleged criminal fraud.
+Q8	S8	the finding	Mintz found no evidence that anyone at EV (including employees, leaders of EV-sponsored projects, and trustees) was aware of the criminal fraud
+Q9	S9	on the trustees	the inquiry found no evidence of any improper conduct by the trustees
+Q10	S10	the whole text	Avital Balwit is Chief of Staff to Dario Amodei, CEO of Anthropic. Previously, she researched transformative AI at Oxford's Future of Humanity Institute and at UVA, campaign managed a House race, did grantmaking in AI safety and biosecurity, and won a Rhodes Scholarship.
+Q11	S11	the career	Previously, he worked at the Center for AI Safety as Policy Lead, as an AI safety and governance consultant, a philanthropic grantmaker, and a research fellow at the University of Oxford.
+Q12	S12	the current work	Ramakrishnan is the associate reporter for the American Law Institute's Principles of Civil Liability for Artificial Intelligence project.
+Q13	S13	the first lines	I recently founded an investment firm focused on AGI
+Q14	S15	the career	as CEO of the Future Fund
+Q15	S16	on the bills	We've supported prescient lawmakers in their efforts to develop, explain, negotiate, and advance such bills in nine states so far
+Q16	S17	on Dario Amodei	he reveals he has just one direct report
+Q17	S17	the next sentence	Everyone else on Anthropic's executive team reports to his sister, co-founder and president Daniela Amodei
+Q18	S18	on what the project is for	help courts, regulators, and technologists understand the legal implications of artificial intelligence
+Q19	S19	on the size of the hedge fund	Assets under management reportedly grew to as much as $45 billion during their peak
+Q20	S20	on the campaign	Flynn campaign manager Avital Balwit
+Q21	S23	on the sentence	loses appeal to overturn 25-year prison sentence
+Q22	S24	on the fund	a short email to resign from my unpaid advisor role at Future Fund
+Q23	S25	the investors, the first words	Significant investors in this round include
+Q24	S25	the investors, near the end	Situational Awareness LP
+Q25	S20	on the super PAC	a group funded by Bankman-Fried

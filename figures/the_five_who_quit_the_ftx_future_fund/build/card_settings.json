@@ -1,0 +1,89 @@
+{
+ "card": {
+  "title": [
+   "“You vouch for him?” “Very much so!”"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Nobody accuses the five of a crime, and a law firm found no sign that MacAskill or Beckstead knew of the fraud.",
+   "MacAskill was an unpaid adviser to the charity, the FTX Future Fund. Beckstead's own website names the Future",
+   "Fund, without FTX. The texts are from the lawsuit Twitter against Musk, sheets 8, 9 and 29, where Musk is “Self”.",
+   "The five pages were read on December 23, 2026."
+  ]
+ },
+ "picture": {
+  "kind": "vouch",
+  "table": "the_five",
+  "tables": [
+   "the_five"
+  ],
+  "answer": "the_name_ftx_on_that_page",
+  "high": 3360,
+  "title_size": 178,
+  "said_under": [
+   "In March 2022 Elon Musk asked about Sam Bankman-Fried of FTX,",
+   "and an adviser to Bankman-Fried's charity answered"
+  ],
+  "chat": [
+   [
+    {
+     "head": "The court file, sheet 8. Musk asks, William MacAskill answers:",
+     "cut": "CUT_vouch"
+    }
+   ],
+   [
+    {
+     "head": "Musk, 28 seconds later:",
+     "cut": "CUT_sure"
+    },
+    {
+     "head": "Musk to a banker, in April:",
+     "cut": "CUT_liquid"
+    }
+   ]
+  ],
+  "people_head": [
+   "FTX went broke, Bankman-Fried went to prison.",
+   "The five who quit his charity, today:"
+  ],
+  "question": [
+   "Is FTX on the",
+   "page about them?"
+  ],
+  "people": [
+   {
+    "who": "Avital Balwit",
+    "now": [
+     "chief of staff to the CEO of Anthropic, the only one",
+     "who reports to him, he said in June 2026"
+    ],
+    "company": true
+   },
+   {
+    "who": "Nick Beckstead",
+    "now": [
+     "runs a group that helps lawmakers with AI bills, in nine states"
+    ]
+   },
+   {
+    "who": "Ketan Ramakrishnan",
+    "now": [
+     "law professor, works on who pays when AI does harm"
+    ]
+   },
+   {
+    "who": "Leopold Aschenbrenner",
+    "now": [
+     "started a hedge fund for AI, which invested in Anthropic in 2026"
+    ]
+   },
+   {
+    "who": "William MacAskill",
+    "now": [
+     "philosopher, writes about AI"
+    ]
+   }
+  ]
+ }
+}

@@ -53,6 +53,10 @@ Grants to organizations that work on AI safety and AI policy, taken from the gra
 
 - [Joseph Gordon-Levitt asked Utah's lawmakers for an AI law. The year before, a group that lobbies for such laws had given $1,000,000 to a nonprofit that Gordon-Levitt runs](figures/gordon_levitt_and_the_future_of_life_institute/) · Two tax returns side by side, the testimony of January 27, 2026, the minutes that name the group beside the actor, and where the institute is named and where not: under 12 of 14 videos of the podcast since November 25, 2026, in none of the 63 posts of the newsletter. The money went to the nonprofit and not to the actor, who takes no pay from it.
 
+## FTX Future Fund
+
+- [Elon Musk asked if somebody vouched for Sam Bankman-Fried, and an adviser to Bankman-Fried's charity did. Where the five people who quit that charity's team are today](figures/the_five_who_quit_the_ftx_future_fund/) · The texts of March and April 2022 from the court file of Twitter against Musk, the letter of November 2022 with its five names, and the page about each of the five as it is up today. Nobody accuses the five of a crime, and the page says what they have said themselves.
+
 ## Horizon Institute for Public Service
 
 ![Horizon places fully funded fellows in congressional offices. Seven sponsors of donor-advised funds reported $17.9 million in grants to Horizon. Those entries do not name the underlying donors. That is 58.8% of the $30,511,030 in grants to Horizon reported by 15 identified grantmakers. A table lists the seven sponsors, from National Philanthropic Trust at $7,527,232 to Morgan Stanley Global Impact Funding Trust at $5,000. The entries don’t say whether the grants came from donor-advised accounts or paid for a particular fellowship. The source is 43 IRS Forms 990 and 990-PF for periods ending in 2022 through 2024.](figures/HZ2-horizon-institute-grants/Horizon.png)
