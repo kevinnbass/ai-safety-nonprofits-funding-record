@@ -1,0 +1,583 @@
+{
+ "card": {
+  "columns": [
+   {
+    "bill": "RAISE Act, signed into law",
+    "dollars": 126000,
+    "note": [
+     "He lost in June. The half for",
+     "November went back."
+    ],
+    "party": "Democrat",
+    "place": "New York",
+    "under": "16 of the 18 on his first day",
+    "who": "Alex Bores"
+   },
+   {
+    "bill": "SB 53, signed into law",
+    "dollars": 113000,
+    "note": [],
+    "party": "Democrat",
+    "place": "California",
+    "under": "12 of the 18 on his first day",
+    "who": "Scott Wiener"
+   },
+   {
+    "bill": "H.B. 286, died in March 2026",
+    "dollars": 43500,
+    "note": [],
+    "party": "Republican",
+    "place": "Utah",
+    "under": "from Sept. 23 to Oct. 23, 2026",
+    "who": "Doug Fiefia"
+   }
+  ],
+  "foot": [
+   "Every line is one person, by name and ZIP code. The first two sums are what the 18",
+   "gave by Dec. 31, 2025. On Aug. 6, 2026 Bores’ campaign sent $3,500 back to each of",
+   "them. It’s legal, and Utah gave Fiefia far more. Sources: federal campaign reports,",
+   "the State of Utah’s disclosures to Oct. 25, 2026, The San Francisco Standard."
+  ],
+  "high": 3680,
+  "key": "Five of them list Anthropic as their employer in federal filings.",
+  "kind": "threads",
+  "line": "Each line is one person who gave to all three:",
+  "printed": {
+   "cut": "CUT_together",
+   "line": "Wiener on what AI safety donors tell him:",
+   "marks": [
+    [
+     3048,
+     312,
+     3215,
+     442
+    ],
+    [
+     5,
+     468,
+     1239,
+     598
+    ]
+   ],
+   "words": "“It’s very common that I’ll be talking to someone in this world and asking them for support, and they’ll say, ‘I’m pretty confident I’m supporting you, but I need to check, because we like to move together.’”"
+  },
+  "size": 0.72,
+  "threads": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "title": [
+   "Three states, three AI bills,",
+   "the same 18 givers."
+  ],
+  "title_size": 150,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1961,
+    258
+   ],
+   "text": "Three states, three AI bills,"
+  },
+  {
+   "box": [
+    130,
+    300,
+    1444,
+    443
+   ],
+   "text": "the same 18 givers."
+  },
+  {
+   "box": [
+    130,
+    3502,
+    2528,
+    3565
+   ],
+   "text": "the State of Utah’s disclosures to Oct. 25, 2026, The San Francisco Standard."
+  },
+  {
+   "box": [
+    130,
+    3408,
+    2644,
+    3476
+   ],
+   "text": "them. It’s legal, and Utah gave Fiefia far more. Sources: federal campaign reports,"
+  },
+  {
+   "box": [
+    130,
+    3307,
+    2808,
+    3382
+   ],
+   "text": "gave by Dec. 31, 2025. On Aug. 6, 2026 Bores’ campaign sent $3,500 back to each of"
+  },
+  {
+   "box": [
+    130,
+    3213,
+    2708,
+    3281
+   ],
+   "text": "Every line is one person, by name and ZIP code. The first two sums are what the 18"
+  },
+  {
+   "box": [
+    170,
+    540,
+    769,
+    639
+   ],
+   "text": "New York"
+  },
+  {
+   "box": [
+    170,
+    676,
+    485,
+    724
+   ],
+   "text": "Alex Bores"
+  },
+  {
+   "box": [
+    511,
+    684,
+    733,
+    724
+   ],
+   "text": "Democrat"
+  },
+  {
+   "box": [
+    170,
+    762,
+    784,
+    814
+   ],
+   "text": "RAISE Act, signed into law"
+  },
+  {
+   "box": [
+    1110,
+    540,
+    1743,
+    639
+   ],
+   "text": "California"
+  },
+  {
+   "box": [
+    1110,
+    676,
+    1495,
+    724
+   ],
+   "text": "Scott Wiener"
+  },
+  {
+   "box": [
+    1521,
+    684,
+    1743,
+    724
+   ],
+   "text": "Democrat"
+  },
+  {
+   "box": [
+    1110,
+    762,
+    1628,
+    814
+   ],
+   "text": "SB 53, signed into law"
+  },
+  {
+   "box": [
+    2050,
+    540,
+    2364,
+    639
+   ],
+   "text": "Utah"
+  },
+  {
+   "box": [
+    2050,
+    676,
+    2385,
+    736
+   ],
+   "text": "Doug Fiefia"
+  },
+  {
+   "box": [
+    2411,
+    684,
+    2662,
+    734
+   ],
+   "text": "Republican"
+  },
+  {
+   "box": [
+    2050,
+    762,
+    2734,
+    811
+   ],
+   "text": "H.B. 286, died in March 2026"
+  },
+  {
+   "box": [
+    130,
+    901,
+    1481,
+    963
+   ],
+   "text": "Each line is one person who gave to all three:"
+  },
+  {
+   "box": [
+    130,
+    1880,
+    952,
+    2048
+   ],
+   "text": "$126,000"
+  },
+  {
+   "box": [
+    130,
+    2066,
+    747,
+    2118
+   ],
+   "text": "16 of the 18 on his first day"
+  },
+  {
+   "box": [
+    130,
+    2139,
+    804,
+    2180
+   ],
+   "text": "He lost in June. The half for"
+  },
+  {
+   "box": [
+    130,
+    2207,
+    673,
+    2248
+   ],
+   "text": "November went back."
+  },
+  {
+   "box": [
+    1070,
+    1880,
+    1892,
+    2048
+   ],
+   "text": "$113,000"
+  },
+  {
+   "box": [
+    1070,
+    2066,
+    1685,
+    2118
+   ],
+   "text": "12 of the 18 on his first day"
+  },
+  {
+   "box": [
+    2010,
+    1880,
+    2721,
+    2048
+   ],
+   "text": "$43,500"
+  },
+  {
+   "box": [
+    2010,
+    2066,
+    2725,
+    2118
+   ],
+   "text": "from Sept. 23 to Oct. 23, 2026"
+  },
+  {
+   "box": [
+    206,
+    2313,
+    1777,
+    2369
+   ],
+   "text": "Five of them list Anthropic as their employer in federal filings."
+  },
+  {
+   "box": [
+    130,
+    2427,
+    1373,
+    2489
+   ],
+   "text": "Wiener on what AI safety donors tell him:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    507,
+    990,
+    847
+   ],
+   "holds": [
+    "New York",
+    "Alex Bores",
+    "Democrat",
+    "RAISE Act, signed into law"
+   ],
+   "name": "the head New York"
+  },
+  {
+   "box": [
+    1070,
+    507,
+    1930,
+    847
+   ],
+   "holds": [
+    "California",
+    "Scott Wiener",
+    "Democrat",
+    "SB 53, signed into law"
+   ],
+   "name": "the head California"
+  },
+  {
+   "box": [
+    2010,
+    507,
+    2870,
+    847
+   ],
+   "holds": [
+    "Utah",
+    "Doug Fiefia",
+    "Republican",
+    "H.B. 286, died in March 2026"
+   ],
+   "name": "the head Utah"
+  },
+  {
+   "box": [
+    130,
+    993,
+    2870,
+    1029
+   ],
+   "name": "thread 1"
+  },
+  {
+   "box": [
+    130,
+    1041,
+    2870,
+    1077
+   ],
+   "name": "thread 2"
+  },
+  {
+   "box": [
+    130,
+    1089,
+    2870,
+    1125
+   ],
+   "name": "thread 3"
+  },
+  {
+   "box": [
+    130,
+    1137,
+    2870,
+    1173
+   ],
+   "name": "thread 4"
+  },
+  {
+   "box": [
+    130,
+    1185,
+    2870,
+    1221
+   ],
+   "name": "thread 5"
+  },
+  {
+   "box": [
+    130,
+    1233,
+    2870,
+    1269
+   ],
+   "name": "thread 6"
+  },
+  {
+   "box": [
+    130,
+    1281,
+    2870,
+    1317
+   ],
+   "name": "thread 7"
+  },
+  {
+   "box": [
+    130,
+    1329,
+    2870,
+    1365
+   ],
+   "name": "thread 8"
+  },
+  {
+   "box": [
+    130,
+    1377,
+    2870,
+    1413
+   ],
+   "name": "thread 9"
+  },
+  {
+   "box": [
+    130,
+    1425,
+    2870,
+    1461
+   ],
+   "name": "thread 10"
+  },
+  {
+   "box": [
+    130,
+    1473,
+    2870,
+    1509
+   ],
+   "name": "thread 11"
+  },
+  {
+   "box": [
+    130,
+    1521,
+    2870,
+    1557
+   ],
+   "name": "thread 12"
+  },
+  {
+   "box": [
+    130,
+    1569,
+    2870,
+    1605
+   ],
+   "name": "thread 13"
+  },
+  {
+   "box": [
+    130,
+    1617,
+    2870,
+    1653
+   ],
+   "name": "thread 14"
+  },
+  {
+   "box": [
+    130,
+    1665,
+    2870,
+    1701
+   ],
+   "name": "thread 15"
+  },
+  {
+   "box": [
+    130,
+    1713,
+    2870,
+    1749
+   ],
+   "name": "thread 16"
+  },
+  {
+   "box": [
+    130,
+    1761,
+    2870,
+    1797
+   ],
+   "name": "thread 17"
+  },
+  {
+   "box": [
+    130,
+    1809,
+    2870,
+    1845
+   ],
+   "name": "thread 18"
+  },
+  {
+   "box": [
+    130,
+    2313,
+    178,
+    2361
+   ],
+   "name": "the key"
+  },
+  {
+   "box": [
+    130,
+    2503,
+    2870,
+    2994
+   ],
+   "name": "the print"
+  }
+ ],
+ "size": 1
+}

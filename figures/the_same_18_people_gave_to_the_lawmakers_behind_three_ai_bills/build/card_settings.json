@@ -1,0 +1,69 @@
+{
+ "card": {
+  "title": [
+   "Three states, three AI bills,",
+   "the same 18 givers."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Every line is one person, by name and ZIP code. The first two sums are what the 18",
+   "gave by Dec. 31, 2025. On Aug. 6, 2026 Bores' campaign sent $3,500 back to each of",
+   "them. It's legal, and Utah gave Fiefia far more. Sources: federal campaign reports,",
+   "the State of Utah's disclosures to Oct. 25, 2026, The San Francisco Standard."
+  ]
+ },
+ "picture": {
+  "kind": "threads",
+  "table": "the_givers",
+  "tables": [
+   "the_givers"
+  ],
+  "high": 3680,
+  "title_size": 150,
+  "line": "Each line is one person who gave to all three:",
+  "columns": [
+   {
+    "place": "New York",
+    "who": "Alex Bores",
+    "party": "Democrat",
+    "bill": "RAISE Act, signed into law",
+    "dollars": "bores",
+    "under": "16 of the 18 on his first day",
+    "back": "bores_back",
+    "note": [
+     "He lost in June. The half for",
+     "November went back."
+    ]
+   },
+   {
+    "place": "California",
+    "who": "Scott Wiener",
+    "party": "Democrat",
+    "bill": "SB 53, signed into law",
+    "dollars": "wiener",
+    "under": "12 of the 18 on his first day"
+   },
+   {
+    "place": "Utah",
+    "who": "Doug Fiefia",
+    "party": "Republican",
+    "bill": "H.B. 286, died in March 2026",
+    "dollars": "fiefia",
+    "under": "from Sept. 23 to Oct. 23, 2026"
+   }
+  ],
+  "count": 18,
+  "marked": {
+   "column": "anthropic",
+   "value": "yes",
+   "count": 5,
+   "says": "Five of them list Anthropic as their employer in federal filings."
+  },
+  "print": {
+   "line": "Wiener on what AI safety donors tell him:",
+   "cut": "CUT_together"
+  },
+  "size": 0.72
+ }
+}

@@ -1,0 +1,7 @@
+person	day	zip	employer_as_printed	committee	report	line_id	address
+Peter Lofgren	2025-10-20	94010	Anthropic	C00923706	1941843	9147120	https://docquery.fec.gov/dcdev/posted/1941843.fec
+Daniel Ziegler	2025-10-20	94704	Anthropic PBC	C00923706	1941843	9147343	https://docquery.fec.gov/dcdev/posted/1941843.fec
+Jan Leike	2025-10-20	94105	Anthropic	C00923706	1941843	9147264	https://docquery.fec.gov/dcdev/posted/1941843.fec
+Rebecca Raible	2025-12-29	94704	Anthropic	C00923706	1941843	9272316	https://docquery.fec.gov/dcdev/posted/1941843.fec
+Todor Markov	2025-10-20	94105	OpenAI	C00923706	1941843	9147318	https://docquery.fec.gov/dcdev/posted/1941843.fec
+Todor Markov	2026-09-25	94105	Anthropic PBC	C00757344	2025487	25704779	https://docquery.fec.gov/dcdev/posted/2025487.fec

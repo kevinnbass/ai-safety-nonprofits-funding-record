@@ -1,0 +1,565 @@
+day	name	city	state_as_printed	zip	from	dollars	year_of_the_file	report	state_id	kind
+2023-10-04	Douglas Fiefia	Herriman	UT	84096	Utah	0.01	2023	Year End	1249002	-
+2023-11-15	Douglas Fiefia	Herriman	UT	84096	Utah	2500.00	2023	Year End	1243706	-
+2023-11-24	Douglas Fiefia	Herriman	UT	84096	Utah	2500.00	2023	Year End	1244903	-
+2023-11-27	Douglas Fiefia	Herriman	UT	84096	Utah	2500.00	2023	Year End	1244905	-
+2023-11-28	Andy Pierucci	Riverton	UT	84096	Utah	104.48	2023	Year End	1248990	-
+2023-11-28	Daniel Breisch	South Jordan	UT	84095	Utah	50.00	2023	Year End	1244911	-
+2023-11-28	Greg Saylin	North Salt Lake	UT	84054	Utah	100.00	2023	Year End	1244902	-
+2023-11-28	Justin Howell	Salt Lake City	UT	84103	Utah	1041.98	2023	Year End	1244899	-
+2023-11-28	Kevin Mehner	Woodland Hills	UT	84653	Utah	1041.98	2023	Year End	1244901	-
+2023-11-28	McKay Hawkes	Bountiful	UT	84010	Utah	50.00	2023	Year End	1244909	-
+2023-11-28	Michael Conti	Bountiful	UT	84010	Utah	52.40	2023	Year End	1244910	-
+2023-11-28	Rhett Ballantyne	Lehi	UT	84043	Utah	10.73	2023	Year End	1244908	-
+2023-11-28	Ty Couey	Silver Spring	MD	20906	Elsewhere	200.00	2023	Year End	1248986	-
+2023-11-30	Derek Tuimauga	West Jordan	UT	84081	Utah	208.65	2023	Year End	1244912	-
+2023-12-03	Willemina Yospe	Park City	UT	84060	Utah	104.48	2023	Year End	1248992	-
+2023-12-04	Lucas Stevens	Riverdale	UT	84005	Utah	26.35	2023	Year End	1244915	-
+2023-12-04	Mele Viola Kinikini	Taylorsville	UT	84123	Utah	104.48	2023	Year End	1248994	-
+2023-12-05	Benjamin Aguayo	North Salt Lake	UT	84054	Utah	52.40	2023	Year End	1244916	-
+2023-12-05	Brad Wilson	Kaysville	UT	84037	Utah	500.00	2023	Year End	1244920	-
+2023-12-05	Bryan Larsen	Millville	UT	84326	Utah	104.48	2023	Year End	1248995	-
+2023-12-07	Solo Tuiaki	South Jordan	UT	84095	Utah	458.65	2023	Year End	1247823	-
+2023-12-08	Tevita Fiefia	South Jordan	UT	84009	Utah	235.00	2023	Year End	1247821	-
+2023-12-09	Anela Ongoongotau	Herriman	UT	84096	Utah	5.52	2023	Year End	1247828	-
+2023-12-09	Hailame Kinikini	American Fork	UT	84003	Utah	781.56	2023	Year End	1247795	-
+2023-12-09	Heleine Faka'osiula	Taylorsville	UT	84129	Utah	100.00	2023	Year End	1247790	-
+2023-12-09	Justin Ford	South Jordan	UT	84009	Utah	104.48	2023	Year End	1247802	-
+2023-12-09	Justin Spangler	Salt Lake City	UT	84106	Utah	50.00	2023	Year End	1247804	-
+2023-12-09	King Apaisa	Magna	UT	84044	Utah	21.15	2023	Year End	1247800	-
+2023-12-09	Paige Ellsworth	Monterey	CA	93940	California	156.56	2023	Year End	1247805	-
+2023-12-09	Rochelle Robinson	South Jordan	UT	84009	Utah	104.48	2023	Year End	1247799	-
+2023-12-09	Sione Havili	Sandy	UT	84092	Utah	104.48	2023	Year End	1247797	-
+2023-12-09	Susette Vanderbeek	Sandy	UT	84070	Utah	260.73	2023	Year End	1247803	-
+2023-12-09	Tevita Fiefia	Salt Lake City	UT	84116	Utah	104.48	2023	Year End	1247798	-
+2023-12-09	Westlee Tonga	Saratoga Springs	UT	84045	Utah	200.00	2023	Year End	1247801	-
+2023-12-11	LaChelle Fiefia	Salt Lake City	UT	84116	Utah	104.48	2023	Year End	1247815	-
+2023-12-12	Tina Worton	Salt Lake City	UT	84117	Utah	300.00	2023	Year End	1247813	-
+2023-12-12	Tyler McArthur	Holladay	UT	84117	Utah	100.00	2023	Year End	1247818	-
+2023-12-13	Will Kinikini	Saratoga Springs	UT	84045	Utah	521.15	2023	Year End	1247816	-
+2023-12-18	Jeff Moss	Saratoga Springs	UT	84045	Utah	250.00	2023	Year End	1247791	-
+2023-12-23	Cory Maloy	Lehi	UT	84043	Utah	150.00	2023	Year End	1247792	-
+2023-12-26	Stephanie Gricius	Eagle Mountain	UT	84005	Utah	250.00	2023	Year End	1248760	-
+2023-12-27	Skyla Fiefia Liavaa	South Jordan	UT	84095	Utah	377.00	2023	Year End	1248983	-
+2024-01-09	Rachelle Morris	Salt Lake City	UT	84105	Utah	150.00	2024	Convention	1264202	-
+2024-01-09	Stan Lockhart	Pleasant Grove	UT	84062	Utah	300.00	2024	Convention	1267627	-
+2024-01-10	Conservative Millennials PAC	Riverton	UT	84096	Utah	1050.00	2024	Convention	1264199	-
+2024-01-10	Friends of Casey Snider	PARADISE	UT	84328	Utah	500.00	2024	Convention	1264198	-
+2024-01-10	Margaret Sekona	Juneau	AK	99801	Elsewhere	100.00	2024	Convention	1264201	-
+2024-01-10	Star Lotulelei	Bluffdale	UT	84065	Utah	10416.98	2024	Convention	1264200	-
+2024-01-26	Ana Bucknor	San Diego	CA	92126	California	104.48	2024	Convention	1271422	-
+2024-01-26	Asipeli Tuitupou	Riverton	UT	84065	Utah	323.80	2024	Convention	1271432	-
+2024-01-26	Brandon Beck	New York	NY	10001	Elsewhere	104.48	2024	Convention	1271423	-
+2024-01-28	Joshua Soffe	South Jordan	UT	84095	Utah	323.80	2024	Convention	1271433	-
+2024-01-31	Casey Saxton	Riverton	UT	84065	Utah	161.90	2024	Convention	1271435	-
+2024-02-02	Chris Smith	West Jordan	UT	84088	Utah	323.80	2024	Convention	1271449	-
+2024-02-02	Max Britton	Riverton	UT	84095	Utah	1602.45	2024	Convention	1271438	-
+2024-02-02	Reno Mahe	Lehi	UT	84043	Utah	1602.45	2024	Convention	1271436	-
+2024-02-03	Bryan Larsen	Millville	UT	84326	Utah	156.56	2024	Convention	1271424	-
+2024-02-05	Chris Roberts	Syracuse	UT	84075	Utah	323.80	2024	Convention	1271460	-
+2024-02-05	Justin Spangler	Salt Lake City	UT	84106	Utah	300.00	2024	Convention	1271427	-
+2024-02-05	LaChelle Fiefia	Salt Lake City	UT	84116	Utah	647.60	2024	Convention	1271450	-
+2024-02-05	Lani Taufa	West Jordan	UT	84088	Utah	323.80	2024	Convention	1271454	-
+2024-02-05	Mele Fifita	Herriman	UT	84096	Utah	323.80	2024	Convention	1271451	-
+2024-02-06	Brianna Maualaivao	Centenial	CO	80015	Elsewhere	156.56	2024	Convention	1271425	-
+2024-02-08	Ila Vaenuku	South Jordan	UT	84095	Utah	323.80	2024	Convention	1271467	-
+2024-02-17	Anna Thompson	West Jordan	UT	84088	Utah	161.90	2024	Convention	1276384	-
+2024-02-17	Kate Britton	South Jordan	UT	84095	Utah	323.80	2024	Convention	1276381	-
+2024-02-17	Uona Kaveinga	Herriman	UT	84096	Utah	535.38	2024	Convention	1276383	-
+2024-02-19	Anela Ongoongotau	Herriman	UT	84096	Utah	323.80	2024	Convention	1276377	-
+2024-02-19	Frank Tusieseina	Highland	UT	84003	Utah	647.60	2024	Convention	1276376	-
+2024-02-19	Kirsten Robbs	Salt Lake City	UT	84116	Utah	1295.20	2024	Convention	1276369	-
+2024-02-19	Ruben Matangi	Henderson	NV	89014	Elsewhere	500.00	2024	Convention	1271428	-
+2024-02-19	Willemina Yospe	Park City	UT	84060	Utah	1295.20	2024	Convention	1276371	-
+2024-02-20	Sitalaiti Lotulelei	South Jordan	UT	84095	Utah	323.80	2024	Convention	1276362	-
+2024-02-21	Sione Tuione	Riverton	UT	84096	Utah	161.90	2024	Convention	1276359	-
+2024-02-22	Denia Hanson	Woods Cross	UT	84010	Utah	323.80	2024	Convention	1276353	-
+2024-02-22	Fane Heitonga	South Jordan	UT	84009	Utah	323.80	2024	Convention	1276357	-
+2024-02-22	Hailame Kinikini	American Fork	UT	84003	Utah	535.38	2024	Convention	1276358	-
+2024-02-22	Suzanne Pierce Moore	Park City	UT	84060	Utah	521.15	2024	Convention	1271426	-
+2024-02-23	Beti Mounga	Salt Lake City	UT	84116	Utah	161.90	2024	Convention	1276352	-
+2024-02-23	Carlos Moreno	West Jordan	UT	84081	Utah	156.56	2024	Convention	1276321	-
+2024-02-23	Cody Broderick	Riverton	UT	84096	Utah	260.73	2024	Convention	1276315	-
+2024-02-23	Kalo Saluni	Springville	UT	84663	Utah	161.90	2024	Convention	1283596	-
+2024-02-23	LaChelle Fiefia	Salt Lake City	UT	84116	Utah	321.96	2024	Convention	1276335	-
+2024-02-23	Lani Maka	West Jordan	UT	84088	Utah	161.90	2024	Convention	1276345	-
+2024-02-23	Liliani Talakai	Salt Lake City	UT	84116	Utah	161.90	2024	Convention	1276344	-
+2024-02-23	Lorin Palmer	Herriman	UT	84096	Utah	156.56	2024	Convention	1276319	-
+2024-02-23	Nathan Morris	Salt Lake City	UT	84106	Utah	535.38	2024	Convention	1283594	-
+2024-02-23	Rhett Ballantyne	Lehi	UT	84043	Utah	156.56	2024	Convention	1276320	-
+2024-02-23	Sami Ahmed	Salt Lake City	UT	84116	Utah	161.90	2024	Convention	1276346	-
+2024-02-23	Siaosi Brown	Taylorsville	UT	84123	Utah	300.00	2024	Convention	1276318	-
+2024-02-23	Tangikina Brown	Magna	UT	84044	Utah	321.96	2024	Convention	1276342	-
+2024-02-23	Taniela Fiefia	Salt Lake City	UT	84116	Utah	321.96	2024	Convention	1276333	-
+2024-02-23	Tiare Olevao	Salt Lake City	UT	84117	Utah	1068.91	2024	Convention	1276348	-
+2024-02-23	Tiena Latai	South Jordan	UT	84009	Utah	300.00	2024	Convention	1276317	-
+2024-02-23	Tokase Fotu	Herriman	UT	84096	Utah	300.00	2024	Convention	1276322	-
+2024-02-23	Tonata Lauti	Herriman	UT	84096	Utah	161.90	2024	Convention	1276340	-
+2024-02-23	Viola Brunt	West Jordan	UT	84081	Utah	200.00	2024	Convention	1276316	-
+2024-02-23	Will Kinikini	Saratoga Springs	UT	84045	Utah	643.92	2024	Convention	1276331	-
+2024-02-24	Ofa Tavake	West Jordan	UT	84088	Utah	208.65	2024	Convention	1276323	-
+2024-03-05	Teddy Hodges	Herriman	UT	84096	Utah	104.48	2024	Convention	1276324	-
+2024-03-06	Sosiua Sekona	Highland	UT	84003	Utah	104.48	2024	Convention	1276325	-
+2024-03-15	Matt Holton	Cottonwood Heights	UT	84121	Utah	650.00	2024	Convention	1276326	-
+2024-03-19	Mike Bird	Murray	UT	84107	Utah	104.48	2024	Convention	1285133	-
+2024-03-29	Chad Knowles	Bountiful	UT	84010	Utah	104.48	2024	Convention	1285138	-
+2024-03-29	Michael McKell	Spanish Fork	UT	84660	Utah	260.73	2024	Convention	1285141	-
+2024-03-29	Troy Keller	Farmington	UT	84025	Utah	200.00	2024	Convention	1285135	-
+2024-03-30	Aisake Ongoongotau	Herriman	UT	84096	Utah	75.00	2024	Convention	1283736	-
+2024-03-30	Akesiu Fulilangi	West Valley City	UT	84119	Utah	96.00	2024	Convention	1283648	-
+2024-03-30	Ala Toutai	West Jordan	UT	84088	Utah	50.00	2024	Convention	1283643	-
+2024-03-30	Aleanga Moli	Salt Lake City	UT	84123	Utah	98.00	2024	Convention	1283614	-
+2024-03-30	Alfred Seui	Sandy	UT	84093	Utah	63.00	2024	Convention	1283629	-
+2024-03-30	Allison Hancock	West Jordan	UT	84084	Utah	75.00	2024	Convention	1283744	-
+2024-03-30	Amy Paasi	Riverton	UT	84065	Utah	75.00	2024	Convention	1283653	-
+2024-03-30	Ana Fualalo	Farmington	UT	84025	Utah	75.00	2024	Convention	1283704	-
+2024-03-30	Angie Peffer	Sandy	UT	84070	Utah	137.50	2024	Convention	1283660	-
+2024-03-30	Apo Ahohako	South Jordan	UT	84095	Utah	112.50	2024	Convention	1283654	-
+2024-03-30	Arlene Hawkins	Highland	UT	84003	Utah	75.00	2024	Convention	1283737	-
+2024-03-30	Avery Jones	Draper	UT	84020	Utah	75.00	2024	Convention	1283624	-
+2024-03-30	Bailey Britton	Bluffdale	UT	84065	Utah	40.00	2024	Convention	1283632	-
+2024-03-30	Beti Mounga	Salt Lake City	UT	84116	Utah	96.00	2024	Convention	1283612	-
+2024-03-30	Brendan Britton	South Jordan	UT	84095	Utah	500.00	2024	Convention	1283769	-
+2024-03-30	Celestia Fiefia	Farmington	UT	84025	Utah	1000.00	2024	Convention	1283762	-
+2024-03-30	Emili Brown	Magna	UT	84044	Utah	75.00	2024	Convention	1283625	-
+2024-03-30	Emili Brown	Magna	UT	84044	Utah	165.00	2024	Convention	1283636	-
+2024-03-30	Emily Ellis	Ogden	UT	84403	Utah	75.00	2024	Convention	1283708	-
+2024-03-30	Fane Heitonga	South Jordan	UT	84009	Utah	94.00	2024	Convention	1283634	-
+2024-03-30	Fatai Makavaha	Lehi	UT	84043	Utah	75.00	2024	Convention	1283721	-
+2024-03-30	Fekeila Niutupuivaha	Layton	UT	84041	Utah	75.00	2024	Convention	1283734	-
+2024-03-30	Fui Kinikini	Herriman	UT	84096	Utah	75.00	2024	Convention	1283683	-
+2024-03-30	Fulilangi Hola	Sandy	UT	84070	Utah	100.00	2024	Convention	1283619	-
+2024-03-30	Fusipala Taukolo	West Jordan	UT	84084	Utah	112.50	2024	Convention	1283645	-
+2024-03-30	Hailame Kinikini	American Fork	UT	84003	Utah	149.00	2024	Convention	1283608	-
+2024-03-30	Hailame Kinikini	American Fork	UT	84003	Utah	5400.00	2024	Convention	1283604	in kind
+2024-03-30	Heidi Wray	Bluffdale	UT	84065	Utah	75.00	2024	Convention	1283741	-
+2024-03-30	Hopoate Folau	Sandy	UT	84070	Utah	75.00	2024	Convention	1283754	-
+2024-03-30	Janie Findley	Alpine	UT	84004	Utah	75.00	2024	Convention	1283731	-
+2024-03-30	Jill Smith	Taylorsville	UT	84123	Utah	75.00	2024	Convention	1283687	-
+2024-03-30	John Tauteoli	Taylorsville	UT	84129	Utah	50.00	2024	Convention	1283700	-
+2024-03-30	John Tauteoli	Taylorsville	UT	84129	Utah	75.00	2024	Convention	1283727	-
+2024-03-30	Johnny Mahe	Stansbury Park	UT	84074	Utah	75.00	2024	Convention	1283649	-
+2024-03-30	Jordan Teuscher	South Jordan	UT	84009	Utah	175.00	2024	Convention	1283622	-
+2024-03-30	Kasimea Tangi	Saratoga Springs	UT	84005	Utah	75.00	2024	Convention	1283752	-
+2024-03-30	Kirsten Robbs	Salt Lake City	UT	84116	Utah	100.00	2024	Convention	1283606	-
+2024-03-30	Knute Sorenson	Sandy	UT	84093	Utah	30.00	2024	Convention	1283630	-
+2024-03-30	Knute Sorenson	Sandy	UT	84093	Utah	75.00	2024	Convention	1283714	-
+2024-03-30	LaFloura Fonua	West Valley City	UT	84120	Utah	150.00	2024	Convention	1283712	-
+2024-03-30	Lavaka Kefu	Herriman	UT	84096	Utah	50.00	2024	Convention	1283637	-
+2024-03-30	Lavaka Kefu	Herriman	UT	84096	Utah	75.00	2024	Convention	1283702	-
+2024-03-30	Lehai Tauteoli	Salt Lake City	UT	84104	Utah	205.00	2024	Convention	1283635	-
+2024-03-30	Lini Tongotua	South Jordan	UT	84095	Utah	75.00	2024	Convention	1283751	-
+2024-03-30	Lisiate Fevaliaki	Draper	UT	84020	Utah	75.00	2024	Convention	1283726	-
+2024-03-30	Loa Kauvaka	Bountiful	UT	84010	Utah	75.00	2024	Convention	1283730	-
+2024-03-30	Logan Otu	Murray	UT	84123	Utah	125.00	2024	Convention	1283693	-
+2024-03-30	Lupe Faulao	South Jordan	UT	84095	Utah	75.00	2024	Convention	1283745	-
+2024-03-30	Manoa Pikula	South Jordan	UT	84095	Utah	100.00	2024	Convention	1283627	-
+2024-03-30	Manu Tuitavake	West Jordan	UT	84081	Utah	80.00	2024	Convention	1283610	-
+2024-03-30	Mark Angilau	Salt Lake City	UT	84120	Utah	75.00	2024	Convention	1283732	-
+2024-03-30	Mele Faasavalu	Salt Lake City	UT	84104	Utah	150.00	2024	Convention	1283613	-
+2024-03-30	Mele Taufa	Highland	UT	84003	Utah	150.00	2024	Convention	1283758	-
+2024-03-30	Mele Toli	Salt Lake City	UT	84104	Utah	150.00	2024	Convention	1283746	-
+2024-03-30	Mele Topui	Sandy	UT	84070	Utah	75.00	2024	Convention	1283663	-
+2024-03-30	Meleane Taufa	Highland	UT	84003	Utah	325.00	2024	Convention	1283655	-
+2024-03-30	Melody Fineanganofo	West Jordan	UT	84008	Utah	75.00	2024	Convention	1283739	-
+2024-03-30	Melolini Fiefia	Herriman	UT	84096	Utah	677.00	2024	Convention	1283759	-
+2024-03-30	Michael Filipe	Herriman	UT	84096	Utah	75.00	2024	Convention	1283717	-
+2024-03-30	Moni Falepapalangi	West Valley City	UT	84120	Utah	75.00	2024	Convention	1283729	-
+2024-03-30	Nakitta Faupula	Herriman	UT	84096	Utah	70.00	2024	Convention	1283633	-
+2024-03-30	Nandan Hosea	Salt Lake City	UT	84117	Utah	75.00	2024	Convention	1283733	-
+2024-03-30	Ofa Kaufusi	West Valley City	UT	84118	Utah	75.00	2024	Convention	1283743	-
+2024-03-30	Oloveti Makihele	Nampa	ID	83686	Elsewhere	150.00	2024	Convention	1283677	-
+2024-03-30	Osi Makoni	West Jordan	UT	84088	Utah	75.00	2024	Convention	1283742	-
+2024-03-30	Patrick Makaafi	West Jordan	UT	84084	Utah	73.48	2024	Convention	1283724	-
+2024-03-30	Peni Lausii	Kearns	UT	84118	Utah	75.00	2024	Convention	1283750	-
+2024-03-30	Reno Mahe	Lehi	UT	84043	Utah	150.00	2024	Convention	1283617	-
+2024-03-30	Rosella Lavaka	West Jordan	UT	84084	Utah	150.00	2024	Convention	1283747	-
+2024-03-30	Russel Makihele	Nampa	ID	83686	Elsewhere	75.00	2024	Convention	1283753	-
+2024-03-30	Saane Lutui	West Valley City	UT	84120	Utah	136.00	2024	Convention	1283620	-
+2024-03-30	Sela Brown	Taylorsville	UT	84123	Utah	75.00	2024	Convention	1283749	-
+2024-03-30	Seluvaia Tuipulotu	West Jordan	UT	84084	Utah	205.00	2024	Convention	1283615	-
+2024-03-30	Siaosi Brown	Taylorsville	UT	84123	Utah	125.00	2024	Convention	1283713	-
+2024-03-30	Simote Lokotui	South Jordan	UT	84095	Utah	75.00	2024	Convention	1283716	-
+2024-03-30	Sinaveti Tauteoli	Salt Lake City	UT	84104	Utah	151.00	2024	Convention	1283697	-
+2024-03-30	Solo Tuiaki	South Jordan	UT	84095	Utah	70.00	2024	Convention	1283623	-
+2024-03-30	Solo Tuiaki	South Jordan	UT	84095	Utah	160.00	2024	Convention	1283728	-
+2024-03-30	Soloi Vakalahi	West Jordan	UT	84081	Utah	62.00	2024	Convention	1283626	-
+2024-03-30	Stephanie Finau	American Fork	UT	84003	Utah	50.00	2024	Convention	1283621	-
+2024-03-30	Susette Vanderbeek	Sandy	UT	84070	Utah	75.00	2024	Convention	1283616	-
+2024-03-30	Susette Vanderbeek	Sandy	UT	84070	Utah	500.00	2024	Convention	1283611	-
+2024-03-30	Taniela Faulao	South Jordan	UT	84095	Utah	2000.00	2024	Convention	1283605	in kind
+2024-03-30	Taniela Maile	Bountiful	UT	84010	Utah	75.00	2024	Convention	1283735	-
+2024-03-30	Teresa Mokofisi	West Jordan	UT	84088	Utah	74.00	2024	Convention	1283631	-
+2024-03-30	Teresa Mokofisi	West Jordan	UT	84088	Utah	225.00	2024	Convention	1283646	-
+2024-03-30	Tevita Makaafi	West Jordan	UT	84084	Utah	150.00	2024	Convention	1283757	-
+2024-03-30	Tiena Togiai	Herriman	UT	84096	Utah	500.00	2024	Convention	1283760	-
+2024-03-30	Tupou Pikula	South Jordan	UT	84095	Utah	75.00	2024	Convention	1283647	-
+2024-03-30	Uote Havea	West Jordan	UT	84081	Utah	125.00	2024	Convention	1283672	-
+2024-03-30	Vili Alusa	Copperton	UT	84006	Utah	75.00	2024	Convention	1283740	-
+2024-03-30	Vita Fiefia	Salt Lake City	UT	84119	Utah	200.00	2024	Convention	1283707	-
+2024-03-30	Vita Havili	Salt Lake City	UT	84104	Utah	195.00	2024	Convention	1283618	-
+2024-03-30	Vite Makaafi	South Jordan	UT	84095	Utah	150.00	2024	Convention	1283748	-
+2024-04-01	Kassie Feinga	Herriman	UT	84096	Utah	900.00	2024	Convention	1283603	in kind
+2024-04-03	Brad Winget	Draper	UT	84020	Utah	104.48	2024	Convention	1285147	-
+2024-04-03	Derek Brown	Salt Lake City	UT	84171	Utah	150.00	2024	Convention	1285145	-
+2024-04-03	Nik Anderson	South Jordan	UT	84009	Utah	3000.00	2024	Convention	1283776	in kind
+2024-04-04	Atiga Imagery	West Valley City	UT	84128	Utah	1500.00	2024	Primary	1283602	in kind
+2024-04-10	Yemi Arunsi	North Salt Lake	UT	84054	Utah	150.00	2024	Primary	1289377	-
+2024-04-11	Corey Astill	Lehi	UT	84043	Utah	100.00	2024	Primary	1287123	-
+2024-04-13	Thomas Faaliliu	Mapleton	UT	84664	Utah	208.65	2024	Primary	1289378	-
+2024-04-15	Joe Ross	South Jordan	UT	84009	Utah	260.73	2024	Primary	1298909	-
+2024-04-15	Polystrong Foundation Inc	Lehi	UT	84043	Utah	1500.00	2024	Primary	1289375	-
+2024-04-15	Tamara Zander	South Jordan	UT	84009	Utah	50.00	2024	Primary	1298904	-
+2024-04-30	Andy Pierucci	Riverton	UT	84096	Utah	104.48	2024	Primary	1298917	-
+2024-04-30	Casey Saxton	Riverton	UT	84065	Utah	250.00	2024	Primary	1298916	-
+2024-04-30	David Haunga	west jordan	UT	84088	Utah	208.65	2024	Primary	1298911	-
+2024-04-30	Hailame Kinikini	American Fork	UT	84003	Utah	500.00	2024	Primary	1298903	-
+2024-04-30	Haloti Ngata	Park City	UT	84098	Utah	500.00	2024	Primary	1298900	-
+2024-04-30	Jeff Moss	Saratoga Springs	UT	84045	Utah	521.15	2024	Primary	1298915	-
+2024-04-30	Koloa Wolfgramm	Park City	UT	84098	Utah	10000.00	2024	Primary	1298931	in kind
+2024-04-30	Matt Holton	Cottonwood Heights	UT	84121	Utah	250.00	2024	Primary	1298906	-
+2024-04-30	Max Britton	Riverton	UT	84095	Utah	2000.00	2024	Primary	1298902	-
+2024-04-30	Tina Worton	Salt Lake City	UT	84117	Utah	300.00	2024	Primary	1298930	in kind
+2024-04-30	Tony Finau	Lehi	UT	84043	Utah	5208.65	2024	Primary	1298914	-
+2024-05-01	Justin Howell	Salt Lake City	UT	84103	Utah	500.00	2024	Primary	1298898	-
+2024-05-01	Tina Worton	Salt Lake City	UT	84117	Utah	1000.00	2024	Primary	1298928	-
+2024-05-02	Clarence B Owens	Athens	GA	30605	Elsewhere	500.00	2024	Primary	1305069	-
+2024-05-07	Neil Abercrombie	Logan	UT	84321	Utah	500.00	2024	Primary	1305071	-
+2024-05-07	Will Kinikini	Saratoga Springs	UT	84045	Utah	2083.65	2024	Primary	1305070	-
+2024-05-20	AGPAC	Sandy	UT	84070	Utah	500.00	2024	Primary	1305072	-
+2024-05-20	Stokes Strategies	Salt Lake City	UT	84102	Utah	500.00	2024	Primary	1305074	-
+2024-05-28	Utah Bankers Association	Salt Lake City	UT	84111	Utah	500.00	2024	Primary	1306080	-
+2024-06-11	Nathan Evershed	South Jordan	UT	84009	Utah	50.00	2024	Primary	1316272	-
+2024-07-08	Mark Francis	Las Cruces	NM	88005	Elsewhere	104.48	2024	September 30th	1332030	-
+2024-08-02	Al To'a	Herriman	UT	84096	Utah	20.00	2024	September 30th	1343166	-
+2024-08-02	Tevita Haunga	West Jordan	UT	84088	Utah	20.00	2024	September 30th	1343167	-
+2024-08-02	Vaitaki Aholelei	South Jordan	UT	84009	Utah	20.00	2024	September 30th	1343168	-
+2024-08-18	Tema & Mike Laussen	Provo	UT	84601	Utah	1000.00	2024	September 30th	1343150	-
+2024-08-23	Sui Lang Panoke	Salt Lake City	UT	84103	Utah	100.00	2024	September 30th	1343151	-
+2024-08-26	Utah House Republican Election Committee PAC	Salt Lake City	UT	84111	Utah	1000.00	2024	September 30th	1343154	-
+2024-08-26	Utah Rural Electric PAC	South Jordan	UT	84095	Utah	500.00	2024	September 30th	1343153	-
+2024-09-20	Friends of Chris Wilson	Logan	UT	84341	Utah	1000.00	2024	September 30th	1356725	-
+2024-09-22	Conservative Millennials PAC	Riverton	UT	84096	Utah	1000.00	2024	September 30th	1356728	-
+2024-09-22	Utah House Republican Election Committee PAC	Salt Lake City	UT	84111	Utah	1000.00	2024	September 30th	1356731	-
+2024-09-25	Case Lawrence	Mapleton	UT	84664	Utah	2083.65	2024	September 30th	1356738	-
+2024-09-29	Dan Paniagua	Eagle Mountain	UT	84005	Utah	500.00	2024	General	1364543	-
+2024-10-14	Susi Lafaele	St George	UT	84790	Utah	26.35	2024	General	1374973	-
+2024-10-18	Marshall Crawford	Denver	UT	80220	Elsewhere	521.15	2024	General	1374978	-
+2024-10-26	Brad Bonham	Draper	UT	84020	Utah	1041.98	2024	Year End	1379246	-
+2024-11-12	Home Depot	Riverton	UT	84096	Utah	1379.53	2024	Year End	1386865	-
+2024-11-14	Recreation Outdoor Advertising	Salt Lake City	UT	84116	Utah	700.00	2024	Year End	1386822	-
+2024-11-14	Utah Realtors Association	Sandy	UT	84070	Utah	2000.00	2024	Year End	1386823	-
+2024-12-31	Gregory Curtis	Sandy	UT	84093	Utah	200.00	2024	Year End	1396820	-
+2024-12-31	MJH Advisors	Salt Lake City	UT	84121	Utah	250.00	2024	Year End	1396819	-
+2024-12-31	Select Health	Murray	UT	84123	Utah	500.00	2024	Year End	1396818	-
+2024-12-31	Stan Lockhart	Pleasant Grove	UT	84062	Utah	250.00	2024	Year End	1396824	-
+2024-12-31	Stokes Strategies	Salt Lake City	UT	84102	Utah	250.00	2024	Year End	1396822	-
+2024-12-31	UAC	Salt Lake City	UT	84110	Utah	50.00	2024	Year End	1396823	-
+2024-12-31	Utah Medical Action Committee	Salt Lake City	UT	84107	Utah	300.00	2024	Year End	1396817	-
+2024-12-31	Utah TaxPayers Association	Salt Lake City	UT	84101	Utah	250.00	2024	Year End	1396821	-
+2025-03-11	Lumen Techonologies Service Group	Monroe	LA	71211	Elsewhere	500.00	2025	Year End	1405125	-
+2025-03-31	Republic Services	Orem	UT	84097	Utah	250.00	2025	Year End	1405124	-
+2025-06-09	Utah Hospac	Salt Lake City	UT	84106	Utah	1000.00	2025	Year End	1413851	-
+2025-08-22	Entertainment Software Association	Washington DC	UT	20001	Elsewhere	1000.00	2025	Year End	1424609	-
+2025-08-22	Utah Health Care Association	Salt Lake City	UT	84117	Utah	1000.00	2025	Year End	1424608	-
+2025-08-22	Utah Home Builder's Association	Draper	UT	84020	Utah	700.00	2025	Year End	1424598	-
+2025-08-22	Utah Realtors Association	Sandy	UT	84070	Utah	1000.00	2025	Year End	1424607	-
+2025-08-25	Frank Mccourt	New York	NY	10001	Elsewhere	10000.00	2025	Year End	1424579	-
+2025-09-04	H3 PAC	Salt Lake City	UT	84103	Utah	250.00	2025	Year End	1424615	-
+2025-09-04	Paul Rogers & Associates LLC	Provo	UT	84604	Utah	250.00	2025	Year End	1424613	-
+2025-09-04	Revere Health	Provo	UT	84604	Utah	250.00	2025	Year End	1424588	-
+2025-09-04	Tourism Works PAC	Montecello	UT	84535	Utah	250.00	2025	Year End	1424617	-
+2025-09-04	Utah Apartment Association PAC	Salt Lake City	UT	84107	Utah	750.00	2025	Year End	1424585	-
+2025-09-04	Utah Bankers Association	Salt Lake City	UT	84111	Utah	500.00	2025	Year End	1424619	-
+2025-09-04	Utah Food Industry Association Food PAC	Murray	UT	84107	Utah	250.00	2025	Year End	1424618	-
+2025-09-04	Utah Property Rights Coalition	Salt Lake City	UT	84117	Utah	500.00	2025	Year End	1424614	-
+2025-09-04	Utah Rural Electric PAC	South Jordan	UT	84095	Utah	500.00	2025	Year End	1424589	-
+2025-09-04	Utah Rural Telecom Association	Salt Lake City	UT	84111	Utah	250.00	2025	Year End	1424612	-
+2025-11-05	Evvia Enterprises	Cottonwood Heights	UT	84121	Utah	200.00	2025	Year End	1440151	-
+2025-11-05	RAI Services Company	Winston-Salem	NC	27101	Elsewhere	350.00	2025	Year End	1440152	-
+2025-11-09	Holland & Hart LLP	Salt Lake City	UT	84101	Utah	250.00	2025	Year End	1440153	-
+2025-11-23	Conservative Millennials PAC	Riverton	UT	84096	Utah	1000.00	2025	Year End	1442531	-
+2025-12-17	Crystal Young	Salem	UT	84653	Utah	250.00	2025	Year End	1446636	-
+2025-12-17	Jennifer Willie	Sandy	UT	84092	Utah	100.00	2025	Year End	1446634	-
+2025-12-25	Bridger Bolinder	Salt Lake City	UT	84114	Utah	1000.00	2025	Year End	1450940	-
+2025-12-25	Crystal Young	Salem	UT	84653	Utah	250.00	2025	Year End	1451655	-
+2025-12-25	Johnson & Johnson PAC	Washington DC	NA	20005	Elsewhere	500.00	2025	Year End	1450931	-
+2025-12-29	Hannah Curtis	Sandy	UT	84093	Utah	100.00	2025	Year End	1447506	-
+2025-12-29	Hemmco	Orem	UT	84097	Utah	250.00	2025	Year End	1447503	-
+2025-12-29	Home Builders Association of Utah Pac Fund	Draper	UT	84020	Utah	500.00	2025	Year End	1447509	-
+2025-12-29	Kathie Johnson	South Jordan	UT	84095	Utah	100.00	2025	Year End	1447500	-
+2025-12-29	MJH Advisors	Salt Lake City	UT	84121	Utah	750.00	2025	Year End	1451660	-
+2025-12-29	Molina Healthcare	Long Beach	CA	90802	California	1000.00	2025	Year End	1447501	-
+2025-12-29	Nucor Corporation Political Action Committee	Plymouth	UT	84330	Utah	400.00	2025	Year End	1447502	-
+2025-12-29	Parsons Behle & Latimer	Salt Lake City	UT	84111	Utah	100.00	2025	Year End	1447508	-
+2025-12-29	RRJ Consulting LLC	Draper	UT	84020	Utah	250.00	2025	Year End	1447511	-
+2025-12-29	Stokes Strategies	Salt Lake City	UT	84102	Utah	1250.00	2025	Year End	1451658	-
+2025-12-29	Utah Association of Realtors	Sandy	UT	84070	Utah	1500.00	2025	Year End	1447510	-
+2025-12-29	Utah TaxPayers Association	Salt Lake City	UT	84101	Utah	200.00	2025	Year End	1447507	-
+2025-12-30	Utah Trucking Association	West Valley City	UT	84120	Utah	250.00	2025	Year End	1451656	-
+2025-12-31	Muka Atiga	West Valley City	UT	84120	Utah	2000.00	2025	Year End	1454114	in kind
+2025-12-31	Select Health	Murray	UT	84123	Utah	500.00	2025	Year End	1451848	-
+2026-01-01	Fredrick Jenny	Salt Lake City	UT	84101	Utah	25.00	2026	Convention	1454167	-
+2026-01-01	Mele Viola	Taylorsville	UT	84123	Utah	100.00	2026	Convention	1454163	-
+2026-01-01	Tema Laussen	Provo	UT	84606	Utah	500.00	2026	Convention	1454153	-
+2026-01-02	Andy Pierucci	Riverton	UT	84096	Utah	250.00	2026	Convention	1454168	-
+2026-01-14	Encode AI Corporation	Washington DC	DC	20005	Elsewhere	10000.00	2026	Convention	1461432	-
+2026-01-14	Taylor Kinikini	Vinyard	UT	84059	Utah	5000.00	2026	Convention	1461532	-
+2026-01-15	Luke Searle	Heber City	UT	84032	Utah	26.35	2026	Convention	1461437	-
+2026-01-15	ProDough	Highland	UT	84003	Utah	20000.00	2026	Convention	1461537	-
+2026-01-15	Ryan Frost	Draper	UT	84020	Utah	50.00	2026	Convention	1461433	-
+2026-01-16	Amelia Langi	Herriman	UT	84096	Utah	40.00	2026	Convention	1461509	-
+2026-01-16	Apo Ahohako	South Jordan	UT	84095	Utah	80.00	2026	Convention	1461515	-
+2026-01-16	Asipeli Tuitupou	Riverton	UT	84096	Utah	100.00	2026	Convention	1461512	-
+2026-01-16	Gus Lavaka	West Jordan	UT	84084	Utah	80.00	2026	Convention	1461516	-
+2026-01-16	Hola Ponitini	West Valley City	UT	84120	Utah	60.00	2026	Convention	1461529	-
+2026-01-16	Kaliopasi Vaitai	Herriman	UT	84096	Utah	100.00	2026	Convention	1461514	-
+2026-01-16	Malinga Mahe	South Jordan	UT	84009	Utah	60.00	2026	Convention	1461510	-
+2026-01-16	Marky Filipe	Riverton	UT	84065	Utah	100.00	2026	Convention	1461511	-
+2026-01-16	Mele Lapuaho	West Valley	UT	84120	Utah	80.00	2026	Convention	1461527	-
+2026-01-16	Mele Tonata	Salt Lake City	UT	84116	Utah	40.00	2026	Convention	1461521	-
+2026-01-16	Noah Afu	Herriman	UT	84096	Utah	60.00	2026	Convention	1461524	-
+2026-01-16	Rep Labs	Springville	UT	84663	Utah	5000.00	2026	Convention	1461504	-
+2026-01-16	Saia Uhila	West Valley Utah	UT	84120	Utah	40.00	2026	Convention	1461526	-
+2026-01-16	Silia Fifita	Herriman	UT	84096	Utah	40.00	2026	Convention	1461523	-
+2026-01-16	Sione Havili	84092	UT	84092	Utah	60.00	2026	Convention	1461518	-
+2026-01-16	Siope Siulua	South Jordan	UT	84095	Utah	100.00	2026	Convention	1461517	-
+2026-01-16	Starlite Lotulelei	South Jordan	UT	84095	Utah	100.00	2026	Convention	1461519	-
+2026-01-16	Sulin Schaumkel	Herriman	UT	84096	Utah	400.00	2026	Convention	1461530	-
+2026-01-16	Taniela Fa'ulao	South Jordan	UT	84095	Utah	100.00	2026	Convention	1461522	-
+2026-01-16	Tave Heitonga	South Jordan	UT	84095	Utah	100.00	2026	Convention	1461525	-
+2026-01-16	Tevita Fiefia	Salt Lake City	UT	84115	Utah	200.00	2026	Convention	1461513	-
+2026-01-16	Tu'u Afu	Sandy	UT	84070	Utah	200.00	2026	Convention	1461481	-
+2026-01-16	Wendy Kichiro	South Jordan	UT	84009	Utah	1000.00	2026	Convention	1461477	-
+2026-01-17	Ana Mokofisi	West Jordan	UT	84081	Utah	50.00	2026	Convention	1461470	-
+2026-01-17	Annie Pikula	South Jordan	UT	84095	Utah	100.00	2026	Convention	1461442	-
+2026-01-17	Ben Afuvai	South Jordan	UT	84009	Utah	50.00	2026	Convention	1461471	-
+2026-01-17	Brett Hilton	South Jordan	UT	84095	Utah	50.01	2026	Convention	1461450	-
+2026-01-17	Bryan Straight	Kaneoha	HI	96744	Elsewhere	250.00	2026	Convention	1461496	-
+2026-01-17	Celestia Fiefia	Farmington	UT	84025	Utah	2000.00	2026	Convention	1461474	-
+2026-01-17	Charles Falatea	Herriman	UT	84096	Utah	500.00	2026	Convention	1461457	-
+2026-01-17	Darek Tuckett	Hooper	UT	84315	Utah	200.00	2026	Convention	1461497	-
+2026-01-17	David Niumeitolu	Midvale	UT	84047	Utah	100.00	2026	Convention	1461458	-
+2026-01-17	Derek Tuimauga	West Jordan	UT	84081	Utah	1000.00	2026	Convention	1461492	-
+2026-01-17	Dusty Heap	South Jordan	UT	84095	Utah	100.00	2026	Convention	1461455	-
+2026-01-17	Elk Ridge Management	American Fork	UT	84003	Utah	10000.00	2026	Convention	1461490	-
+2026-01-17	Fane Heitonga	South Jordan	UT	84095	Utah	1000.00	2026	Convention	1461473	-
+2026-01-17	Fui Kinikini	Herriman	UT	84096	Utah	200.00	2026	Convention	1461500	-
+2026-01-17	Greg Saylin	Salt Lake City	UT	84101	Utah	250.00	2026	Convention	1461451	-
+2026-01-17	Hailame Kinikini	Vinyard	UT	84059	Utah	3000.00	2026	Convention	1461456	-
+2026-01-17	Hehea Heitonga	South Jordan	UT	84095	Utah	226.00	2026	Convention	1461472	-
+2026-01-17	Ila Vaenuku	South Jordan	UT	84095	Utah	100.00	2026	Convention	1461486	-
+2026-01-17	Josh Soffe	South Jordan	UT	84095	Utah	1000.00	2026	Convention	1461462	-
+2026-01-17	Justin Spangler	Salt Lake City	UT	84108	Utah	100.00	2026	Convention	1461453	-
+2026-01-17	Kassie Feinga	Herriman	UT	84096	Utah	300.00	2026	Convention	1461505	-
+2026-01-17	Kate Britton	South Jordan	UT	84095	Utah	1500.00	2026	Convention	1461488	-
+2026-01-17	Kava Afu	Sandy	UT	84070	Utah	100.00	2026	Convention	1461465	-
+2026-01-17	Keenan Nuehring	Highland	UT	84003	Utah	100.00	2026	Convention	1461445	-
+2026-01-17	Kimberly Navratil	Riverton	UT	84065	Utah	25.00	2026	Convention	1461447	-
+2026-01-17	Kina Brown	Magna	UT	84044	Utah	200.00	2026	Convention	1461484	-
+2026-01-17	Kolo Filipe	Herriman	UT	84096	Utah	100.00	2026	Convention	1461499	-
+2026-01-17	Kurt Soffe	South Jordan	UT	84095	Utah	2000.00	2026	Convention	1461452	-
+2026-01-17	Latai Fonua	Salt Lake City	UT	84104	Utah	100.00	2026	Convention	1461495	-
+2026-01-17	Leila Faletau	Sandy	UT	84093	Utah	300.00	2026	Convention	1461454	-
+2026-01-17	Leka Tuiaki	Draper	UT	84020	Utah	300.00	2026	Convention	1461506	-
+2026-01-17	Lona Palu	84081	UT	84081	Utah	100.00	2026	Convention	1461469	-
+2026-01-17	Lyla Nock	South Jordan	UT	84095	Utah	100.00	2026	Convention	1461508	-
+2026-01-17	Martin Navratil	Riverton	UT	84065	Utah	25.00	2026	Convention	1461449	-
+2026-01-17	Melolini Fiefia	Herriman	UT	84096	Utah	1100.00	2026	Convention	1461463	-
+2026-01-17	Pepe Talakai	Salt Lake City	UT	84116	Utah	200.00	2026	Convention	1461483	-
+2026-01-17	Ram Vamanrav	Herriman	UT	84096	Utah	100.00	2026	Convention	1461501	-
+2026-01-17	Robert Melkonian	South Jordan	UT	84009	Utah	20.00	2026	Convention	1461444	-
+2026-01-17	Ruben Matangi	Las Vegas	NV	89121	Elsewhere	500.00	2026	Convention	1461502	-
+2026-01-17	Saane Mokofisi	Kearns	UT	84118	Utah	200.00	2026	Convention	1461482	-
+2026-01-17	Solo Tuiaki	West Jordan	UT	84081	Utah	500.00	2026	Convention	1461491	-
+2026-01-17	Spencer Jones	Salt Lake City	UT	84106	Utah	50.00	2026	Convention	1461441	-
+2026-01-17	Susette Afu	Sandy	UT	84070	Utah	100.00	2026	Convention	1461466	-
+2026-01-17	Teresa Mokofisi	West Jordan	UT	84118	Utah	100.00	2026	Convention	1461468	-
+2026-01-17	Tevita Anitoni	Herriman	UT	84096	Utah	100.00	2026	Convention	1461487	-
+2026-01-17	Tevita Fiefia	Salt Lake City	UT	84115	Utah	200.00	2026	Convention	1461460	-
+2026-01-17	Tevita T Fiefia	Herriman	UT	84096	Utah	1000.00	2026	Convention	1461464	-
+2026-01-17	Tiena Afu	Herriman	UT	84096	Utah	100.00	2026	Convention	1461467	-
+2026-01-17	Tony Brown	Saratoga Springs	UT	84045	Utah	100.00	2026	Convention	1461459	-
+2026-01-17	Treena Tuione	Riverton	UT	84065	Utah	200.00	2026	Convention	1461461	-
+2026-01-17	Truman Ballard	North Salt Lake	UT	84054	Utah	200.00	2026	Convention	1461440	-
+2026-01-17	Tyler McRae	Bluffdale	UT	84065	Utah	250.00	2026	Convention	1461498	-
+2026-01-17	Unga Haunga	West Jordan	UT	84088	Utah	300.00	2026	Convention	1461507	-
+2026-01-17	Wayne Pikula	South Jordan	UT	84095	Utah	100.00	2026	Convention	1461443	-
+2026-01-17	Westlee Tonga	Lindon	UT	84042	Utah	1000.00	2026	Convention	1461494	-
+2026-01-17	Will Kinikini	Saratoga Springs	UT	84045	Utah	2000.00	2026	Convention	1461493	-
+2026-01-18	Fiefia Granite Countertops	Salt Lake City	UT	84115	Utah	4500.00	2026	Convention	1461533	-
+2026-01-18	Scott Cuthbertson	Salt Lake City	UT	84121	Utah	250.00	2026	Convention	1461438	-
+2026-01-19	Mele Fifita	Herriman	UT	84096	Utah	2000.00	2026	Convention	1461475	-
+2026-01-19	North Eastern Services Inc	Orem	UT	84058	Utah	350.00	2026	Convention	1461357	-
+2026-01-19	SOJO Management	Herriman	UT	84096	Utah	5000.00	2026	Convention	1461539	-
+2026-01-19	Troy Keller	Farmington	UT	84025	Utah	300.00	2026	Convention	1461439	-
+2026-03-09	Jeremy Andrus	Las Vegas	NV	89103	Elsewhere	10000.00	2026	Convention	1475715	-
+2026-03-10	Linda Kinikini	West Valley	UT	84120	Utah	500.00	2026	Convention	1475714	-
+2026-03-11	Bridgeway Integrated Healthcare	Taylorsville	UT	84123	Utah	1000.00	2026	Convention	1475712	-
+2026-03-11	Doug Fiefia for State House D48	Herriman	UT	84096	His own older account	31504.12	2026	Convention	1475711	-
+2026-03-11	Keisini Kinikini	West Valley	UT	84120	Utah	1000.00	2026	Convention	1475713	-
+2026-03-25	Carl Albrecht	Richfield	UT	84701	Utah	200.00	2026	Convention	1480358	-
+2026-03-26	Nathaniel Johnson	Bluffdale	UT	84065	Utah	250.00	2026	Convention	1480359	-
+2026-03-27	David Haunga	West Jordan	UT	84088	Utah	200.00	2026	Convention	1480361	-
+2026-03-27	Derek Tuimauga	West Jordan	UT	84081	Utah	500.00	2026	Convention	1480360	-
+2026-04-13	Ma'afu Pua	Taylorsville	UT	84129	Utah	1000.00	2026	Convention	1490449	-
+2026-04-13	Sione Havili	84092	UT	84092	Utah	1000.00	2026	Convention	1490450	-
+2026-04-16	Anela Ongoongotau	Herriman	UT	84096	Utah	250.00	2026	Primary	1490452	-
+2026-04-16	Asipeli Tuitupou	Riverton	UT	84096	Utah	250.00	2026	Primary	1490451	-
+2026-04-16	Fusi Taukeiaho	Midvale	UT	84047	Utah	250.00	2026	Primary	1490447	-
+2026-04-16	Laite Filipe	Herriman	UT	84096	Utah	250.00	2026	Primary	1490453	-
+2026-04-16	Maloni Tuikolovatu	South Jordan	UT	84095	Utah	250.00	2026	Primary	1490459	-
+2026-04-16	Ofa Kefu	Herriman	UT	84096	Utah	250.00	2026	Primary	1490454	-
+2026-04-16	Sini Vamanrav	Herriman	UT	84096	Utah	250.00	2026	Primary	1490446	-
+2026-04-16	Sitenli Feinga	Bountiful	UT	84087	Utah	250.00	2026	Primary	1490460	-
+2026-04-16	Trent Staggs	Riverton	UT	84065	Utah	500.00	2026	Primary	1490512	-
+2026-04-16	Via Kefu	Bluffdale	UT	84065	Utah	250.00	2026	Primary	1490448	-
+2026-04-17	Alisi Sekona	Riverton	UT	84096	Utah	1000.00	2026	Primary	1490440	-
+2026-04-17	Anthony Hansen	Saratoga Springs	UT	84045	Utah	1000.00	2026	Primary	1490441	-
+2026-04-17	Clint Chamberlain	Farmington	UT	84025	Utah	250.00	2026	Primary	1490475	-
+2026-04-17	Damian Andre	Herriman	UT	84096	Utah	100.00	2026	Primary	1490513	-
+2026-04-17	Emili Brown	Magna	UT	84044	Utah	1000.00	2026	Primary	1490511	-
+2026-04-17	Emma Wilson	Saratoga Springs	UT	84045	Utah	50.00	2026	Primary	1490519	-
+2026-04-17	Fane Heitonga	South Jordan	UT	84095	Utah	1000.00	2026	Primary	1490465	-
+2026-04-17	Feao Vaitaki	Salt Lake City	UT	84104	Utah	250.00	2026	Primary	1490506	-
+2026-04-17	Hailame Kinikini	Vinyard	UT	84059	Utah	2000.00	2026	Primary	1490436	-
+2026-04-17	Haine Fifita	Herriman	UT	84096	Utah	1000.00	2026	Primary	1490466	-
+2026-04-17	Heamoni Filimoeatu	Magna	UT	84044	Utah	250.00	2026	Primary	1490472	-
+2026-04-17	Ilaisaane Mokofisi	Kearns	UT	84118	Utah	750.00	2026	Primary	1490474	-
+2026-04-17	Lachelle Fiefia	West Jordan	UT	84084	Utah	375.00	2026	Primary	1490457	-
+2026-04-17	Latu Motulalo	Salt Lake City	UT	84116	Utah	50.00	2026	Primary	1490518	-
+2026-04-17	Latu Tavo	West Valley City	UT	84119	Utah	250.00	2026	Primary	1490461	-
+2026-04-17	Liliani Talakai	Salt Lake City	UT	84116	Utah	1000.00	2026	Primary	1490507	-
+2026-04-17	Linda Kinikini	West Valley	UT	84120	Utah	1000.00	2026	Primary	1490445	-
+2026-04-17	Ma'ake Tuatonga	Salt Lake City	UT	84116	Utah	250.00	2026	Primary	1490471	-
+2026-04-17	Makelesi Taua'alo	Salt Lake City	UT	84118	Utah	250.00	2026	Primary	1490468	-
+2026-04-17	Matila Tukuafu	North Salt Lake	UT	84054	Utah	100.00	2026	Primary	1490517	-
+2026-04-17	Meleane Taufa	Highland	UT	84003	Utah	1000.00	2026	Primary	1490464	-
+2026-04-17	Mili Vunipola	Bountiful	UT	84010	Utah	2000.00	2026	Primary	1490443	-
+2026-04-17	Nolisi Lavulo	Salt Lake City	UT	84104	Utah	1000.00	2026	Primary	1490470	-
+2026-04-17	Olisi Lui	Sandy	UT	84092	Utah	1000.00	2026	Primary	1490514	-
+2026-04-17	Paea Sotele	West Valley City	UT	84128	Utah	250.00	2026	Primary	1490473	-
+2026-04-17	Peni Lausi	Salt Lake City	UT	84118	Utah	250.00	2026	Primary	1490458	-
+2026-04-17	Peta Leakehe	West Valley City	UT	84120	Utah	125.00	2026	Primary	1490467	-
+2026-04-17	Polo Fifita	Herriman	UT	84096	Utah	1000.00	2026	Primary	1490469	-
+2026-04-17	Saia Uhila	West Valley Utah	UT	84120	Utah	250.00	2026	Primary	1490505	-
+2026-04-17	Silia Fifita	Herriman	UT	84096	Utah	1000.00	2026	Primary	1490439	-
+2026-04-17	Silipa Mahe	South Jordan	UT	84009	Utah	1000.00	2026	Primary	1490455	-
+2026-04-17	Sione Tuipulotu	Salt Lake City	UT	84171	Utah	250.00	2026	Primary	1490462	-
+2026-04-17	Skyla Liava'a	South Jordan	UT	84009	Utah	1000.00	2026	Primary	1490437	-
+2026-04-17	Solo Tuiaki	West Jordan	UT	84081	Utah	1000.00	2026	Primary	1490509	-
+2026-04-17	Susette Afu	Sandy	UT	84070	Utah	2000.00	2026	Primary	1490438	-
+2026-04-17	Taniela Fiefia	Salt Lake City	UT	84116	Utah	250.00	2026	Primary	1490456	-
+2026-04-17	Teresa Hamilton	Bountiful	UT	84010	Utah	150.00	2026	Primary	1490515	-
+2026-04-17	Tiare Olevao	Salt Lake City	UT	84117	Utah	1000.00	2026	Primary	1490442	-
+2026-04-17	Tiena Latai	South Jordan	UT	84009	Utah	1000.00	2026	Primary	1490510	-
+2026-04-17	Tofua Pututau	North Salt Lake	UT	84054	Utah	250.00	2026	Primary	1490463	-
+2026-04-17	Truman Ballard	North Salt Lake	UT	84054	Utah	250.00	2026	Primary	1490516	-
+2026-04-17	Tupou Fakatoufifita	Salt Lake City	UT	84104	Utah	1000.00	2026	Primary	1490508	-
+2026-04-17	Waqa Damuni	Logan	UT	84322	Utah	250.00	2026	Primary	1490476	-
+2026-04-17	Wendy Kichiro	South Jordan	UT	84009	Utah	2000.00	2026	Primary	1490444	-
+2026-04-19	Ofeira Kinikini	Sandy	UT	84070	Utah	2000.00	2026	Primary	1490477	-
+2026-05-01	Sydnee Stowe	Stockton	UT	84071	Utah	100.00	2026	Primary	1494933	-
+2026-05-01	Utah Assisted Living Association	Draper	UT	84020	Utah	250.00	2026	Primary	1494934	-
+2026-05-15	James Jenkins	Holladay	UT	84117	Utah	500.00	2026	Primary	1497753	-
+2026-05-15	Katrina Kennedy	Bluffdale	UT	84065	Utah	250.00	2026	Primary	1497751	-
+2026-05-19	ROA	Salt Lake City	UT	84116	Utah	3696.00	2026	Primary	1498304	in kind
+2026-05-19	Troy Anderson	Riverton	UT	84065	Utah	100.00	2026	Primary	1497763	-
+2026-05-20	Edward Jordan	Salt Lake City	UT	84403	Utah	1999.00	2026	Primary	1498309	-
+2026-05-24	Citizens to Elect Jeff Burton	Salem	UT	84653	Utah	5000.00	2026	Primary	1502559	-
+2026-06-09	Alan Lord	Bluffdale	UT	84065	Utah	104.48	2026	Primary	1508667	-
+2026-06-09	Bonnie Beesley	Salt Lake City	UT	84103	Utah	1000.00	2026	Primary	1508662	-
+2026-06-09	Claude III	Riverton	UT	84065	Utah	521.15	2026	Primary	1508661	-
+2026-06-09	Jacey Skinner	Salt Lake City	UT	84106	Utah	312.81	2026	Primary	1508663	-
+2026-06-10	Education First Utah	Centerville	UT	84014	Utah	5000.00	2026	Primary	1518988	-
+2026-06-10	Leila Faletau	Sandy	UT	84093	Utah	1000.00	2026	Primary	1508672	-
+2026-06-10	Ray Ward	Bountiful	UT	84010	Utah	500.00	2026	Primary	1508669	-
+2026-06-10	Rob Taylor	Saratoga Springs	UT	84045	Utah	104.48	2026	Primary	1508668	-
+2026-06-25	Committee to Elect Lincoln Fillmore	South Jordan	UT	84095	Utah	1500.00	2026	September 30th	1528081	-
+2026-06-25	U Car PAC	Murray	UT	84107	Utah	1001.00	2026	September 30th	1528080	-
+2026-06-25	Utah Bankers Association	Salt Lake City	UT	84111	Utah	500.00	2026	September 30th	1528079	-
+2026-09-23	Matthew Fisher	Burlingame	CA	94010	California	2500.00	2026	September 30th	1558804	-
+2026-09-23	Peter Lofgren	Burlingame	CA	94010	California	2500.00	2026	September 30th	1558805	-
+2026-09-24	Daniel Ziegler	Berkeley	CA	94704	California	2500.00	2026	September 30th	1558806	-
+2026-09-24	Scott Siskind	Oakland	UT	94609	California	2500.00	2026	September 30th	1558807	-
+2026-09-25	Jan Leike	San Francisco	CA	94105	California	2500.00	2026	September 30th	1558809	-
+2026-09-25	Todor Markov	San Francisco	UT	94105	California	2500.00	2026	September 30th	1558808	-
+2026-09-26	Peter McCluskey	Berkeley	CA	94703	California	2500.00	2026	General	1558812	-
+2026-10-06	Ben West	Berkeley	CA	94709	California	2500.00	2026	General	1566363	-
+2026-10-06	Chana Messinger	Berkley	CA	94709	California	2500.00	2026	General	1566365	-
+2026-10-06	Elizabeth Van Nostrand	Berkley	CA	94704	California	1000.00	2026	General	1566368	-
+2026-10-06	Emma Abele	Berkeley	CA	94709	California	2500.00	2026	General	1566362	-
+2026-10-06	Home Builders Association	Draper	UT	84020	Utah	1000.00	2026	General	1566352	-
+2026-10-06	John Curtis	Salt Lake City	UT	84138	Utah	500.00	2026	General	1566374	-
+2026-10-06	Paul Rogers & Associates	Provo	UT	84604	Utah	500.00	2026	General	1566354	-
+2026-10-06	Sam Bowman	Salt Lake City	UT	84101	Utah	2500.00	2026	General	1566371	-
+2026-10-06	Tourism Works PAC	Monticello	UT	84535	Utah	1000.00	2026	General	1566358	-
+2026-10-06	Utah Beer Wholesalers Association	Bountiful	UT	84010	Utah	250.00	2026	General	1566360	-
+2026-10-06	Utah Beverage Association	Ogden	UT	84404	Utah	500.00	2026	General	1566357	-
+2026-10-06	Utah Doers PAC	Mountain Brook	AL	35223	Elsewhere	500.00	2026	General	1566355	-
+2026-10-06	Utah Healthcare Association	SLC	UT	84117	Utah	1500.00	2026	General	1566353	-
+2026-10-06	Utah Hospac	Salt Lake City	UT	84106	Utah	1000.00	2026	General	1566359	-
+2026-10-06	Utah Restaurant Association	Salt Lake City	UT	84121	Utah	1000.00	2026	General	1566351	-
+2026-10-06	WCF Mutual Insurance Company	Sandy	UT	84070	Utah	500.00	2026	General	1566356	-
+2026-10-20	Adam Gadiner	West Jordan	UT	84081	Utah	500.00	2026	General	1570744	-
+2026-10-20	Angela Balfour	Riverton	UT	84065	Utah	250.00	2026	General	1570639	-
+2026-10-20	Antony Kellermann	Berkeley	CA	94704	California	2500.00	2026	General	1570727	-
+2026-10-20	Charles Riedel	San Francisco	CA	94116	California	2250.00	2026	General	1570698	-
+2026-10-20	Clyde Companies	Orem	UT	84057	Utah	1000.00	2026	General	1570616	-
+2026-10-20	Cullimore for Senate	Draper	UT	84020	Utah	5000.00	2026	General	1570610	-
+2026-10-20	Daniel Filan	Berkeley	CA	94704	California	2500.00	2026	General	1570694	-
+2026-10-20	Eli Rose	Berkeley	CA	94704	California	2000.00	2026	General	1570692	-
+2026-10-20	Energy Solutions	Salt Lake City	UT	84111	Utah	750.00	2026	General	1570626	-
+2026-10-20	Evan J Vickers Campaign Fund	Cedar City	UT	84721	Utah	1500.00	2026	General	1570615	-
+2026-10-20	Fluckinger & Sutterfield PC	Provo	UT	84604	Utah	500.00	2026	General	1570630	-
+2026-10-20	Foundation Physical Therapy PLLC	South Jordan	UT	84095	Utah	100.00	2026	General	1570644	-
+2026-10-20	Friends of Chris Wilson	Logan	UT	84341	Utah	2000.00	2026	General	1570613	-
+2026-10-20	Gage Weston	New Braunfels	TX	78130	Elsewhere	5000.00	2026	General	1570708	-
+2026-10-20	Gershon & Ayala Barnett	Monsey	NY	10952	Elsewhere	5000.00	2026	General	1570611	-
+2026-10-20	Gregory P Dibble	Riverton	UT	84065	Utah	50.00	2026	General	1570654	-
+2026-10-20	HF Sinclair Pac	Dallas	TX	75219	Elsewhere	800.00	2026	General	1570624	-
+2026-10-20	Jesse Gilbert	Berkeley	CA	94704	California	2500.00	2026	General	1570732	-
+2026-10-20	Johnson Livingston PLLC	Orem	UT	84058	Utah	100.00	2026	General	1570649	-
+2026-10-20	Jolynn Page	Riverton	UT	84065	Utah	150.00	2026	General	1570642	-
+2026-10-20	Julia Wise	Somerville	MA	02144	Elsewhere	2500.00	2026	General	1570725	-
+2026-10-20	Kurt Brett London	Sandy	UT	84070	Utah	250.00	2026	General	1570640	-
+2026-10-20	Linda Abel	Riverton	UT	84065	Utah	52.40	2026	General	1570743	-
+2026-10-20	Lindsey & Bryce Pope	Riverton	UT	84065	Utah	60.00	2026	General	1570650	-
+2026-10-20	MJH Advisors	Salt Lake City	UT	84121	Utah	500.00	2026	General	1570634	-
+2026-10-20	NFIB Utah Pac	Nashville	TN	37214	Elsewhere	100.00	2026	General	1570646	-
+2026-10-20	Nelson Warr	Mountain View	UT	94043	California	1000.00	2026	General	1570619	-
+2026-10-20	Parsons Behle & Latimer	Salt Lake City	UT	84111	Utah	300.00	2026	General	1570636	-
+2026-10-20	RLJ Consulting	Draper	UT	84020	Utah	1000.00	2026	General	1570621	-
+2026-10-20	Rebecca Raible	Berkeley	CA	94704	California	2500.00	2026	General	1570724	-
+2026-10-20	SEL Inc	Pleasant Grove	UT	84062	Utah	500.00	2026	General	1570629	-
+2026-10-20	SEO Werkz	Riverton	UT	84096	Utah	250.00	2026	General	1570638	-
+2026-10-20	Scott Johnston	San Francisco	CA	94103	California	2500.00	2026	General	1570729	-
+2026-10-20	Scott Sandall Campaign Fund	Tremonton	UT	84337	Utah	1000.00	2026	General	1570623	-
+2026-10-20	Siegfried & Jensen	Murray	UT	84123	Utah	500.00	2026	General	1570632	-
+2026-10-20	Strata Networks	Roosevelt	UT	84066	Utah	500.00	2026	General	1570628	-
+2026-10-20	Strokes Strategies	Salt Lake City	UT	84102	Utah	500.00	2026	General	1570631	-
+2026-10-20	Utah Republican Senate Campaign Committee	Layton	UT	84041	Utah	10000.00	2026	General	1570609	-
+2026-10-20	W Joseph Griffin	Riverton	UT	84065	Utah	55.00	2026	General	1570652	-
+2026-10-23	Blake Borgeson	Austin	TX	78701	Elsewhere	2500.00	2026	Year End	1570739	-
+2026-10-23	Brian Chen	San Francisco	CA	94103	California	2500.00	2026	Year End	1570734	-
+2026-10-23	Comcast Financial Agency Corporation	Philadelphia	PA	19103	Elsewhere	500.00	2026	Year End	1570671	-
+2026-10-23	Committee to Elect Mike McKell	Spanish Fork	UT	84660	Utah	2000.00	2026	Year End	1570660	-
+2026-10-23	Conservative Millennials	Riverton	UT	84096	Utah	1000.00	2026	Year End	1570668	-
+2026-10-23	Craig Swapp & Associates	Sandy	UT	84070	Utah	500.00	2026	Year End	1570669	-
+2026-10-23	Driggs Bills & Day PC	Salt Lake City	UT	84107	Utah	500.00	2026	Year End	1570670	-
+2026-10-23	Eli Daniel	Berkeley	CA	94703	California	2500.00	2026	Year End	1570737	-
+2026-10-23	Entertainment Software Association	Washington DC	NA	20001	Elsewhere	1000.00	2026	Year End	1570664	-
+2026-10-23	Friends of Chris Wilson	Logan	UT	84341	Utah	2000.00	2026	Year End	1570661	-
+2026-10-23	Jeff Kaufman	Somerville	MA	02144	Elsewhere	2500.00	2026	Year End	1570722	-
+2026-10-23	Kei Nishimura Gasparian	Berkeley	CA	94704	California	2500.00	2026	Year End	1570736	-
+2026-10-23	Miles Brundage	San Francisco	CA	94127	California	2500.00	2026	Year End	1570733	-
+2026-10-23	Patrick BrinichLanglois	Berkeley	CA	94704	California	2500.00	2026	Year End	1570720	-
+2026-10-23	Regan Outdoor Advertising	Salt Lake City	UT	84116	Utah	1000.00	2026	Year End	1570667	-
+2026-10-23	Robert J Debry & Associates PC	Salt Lake City	UT	84101	Utah	500.00	2026	Year End	1570672	-
+2026-10-23	UCU Political Action Committee	Salt Lake City	UT	84111	Utah	1000.00	2026	Year End	1570666	-
+2026-10-23	Utah Assisted Living Association	Draper	UT	84020	Utah	250.00	2026	Year End	1570673	-
+2026-10-23	Zachary Perlman	Berkeley	CA	94704	California	2500.00	2026	Year End	1570723	-
+2026-10-25	Carolyn Sharette	Draper	UT	84020	Utah	500.00	2026	Year End	1570741	-
+2026-10-25	Elizabeth Mcknight	Salt Lake City	UT	84103	Utah	26.35	2026	Year End	1570742	-
+2026-10-25	Evan J Vickers Campaign Fund	Cedar City	UT	84721	Utah	1000.00	2026	Year End	1570745	-
+2026-10-25	Utah Bankers Association	Salt Lake City	UT	84111	Utah	2000.00	2026	Year End	1570746	-

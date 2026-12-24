@@ -1,0 +1,89 @@
+{
+ "sha256": "55f7b629aba266242cf1d6e588b5f9e29a309e85fff4cf88cca09cb7384daa88",
+ "box": null,
+ "document": "The San Francisco Standard, September 24, 2026",
+ "words": "“It’s very common that I’ll be talking to someone in this world and asking them for support, and they’ll say, ‘I’m pretty confident I’m supporting you, but I need to check, because we like to move together.’”",
+ "marked_words": "we like to move together.’”",
+ "marks": [
+  [
+   3048,
+   312,
+   3215,
+   442
+  ],
+  [
+   5,
+   468,
+   1239,
+   598
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3238,
+   130
+  ],
+  [
+   0,
+   156,
+   2896,
+   286
+  ],
+  [
+   0,
+   312,
+   3220,
+   442
+  ],
+  [
+   0,
+   468,
+   1244,
+   598
+  ]
+ ],
+ "row_words": [
+  "“It’s very common that I’ll be talking to someone in this world",
+  "and asking them for support, and they’ll say, ‘I’m pretty",
+  "confident I’m supporting you, but I need to check, because we",
+  "like to move together.’”"
+ ],
+ "places": [
+  [
+   50,
+   333,
+   3288,
+   463
+  ],
+  [
+   50,
+   477,
+   2946,
+   607
+  ],
+  [
+   50,
+   621,
+   3270,
+   751
+  ],
+  [
+   50,
+   765,
+   1294,
+   895
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://sfstandard.com/2026/09/24/ai-safety-movement-campaign-donations/",
+ "page_sha256": "36b8a8dab24e95778781dd85c30a0f8cc6f055ec0d509f9e1cbf9d01d32c0096",
+ "how": "one whole sentence, whole lines of the saved page in a narrow window, in the browser's own type because the page was opened offline, nothing set anew",
+ "seen": "2026-12-24T15:48:22Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
