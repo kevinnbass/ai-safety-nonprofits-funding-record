@@ -1,0 +1,102 @@
+{
+ "sha256": "8e9aedc8ace8eeed976fa90c39ca80894447c52daa78dd34ebcf7d645cda13aa",
+ "box": null,
+ "document": "From Catastrophic to Concrete, arXiv 2511.06525, version 2, November 12, 2025, section 8",
+ "words": "1. Engage the publics on proximate harms in ways that are emotionally resonant and relatable; 2. Translate that engagement into structural governance reforms that are flexible and scalable enough to address the full spectrum of AI risks, including existential ones.",
+ "marked_words": "proximate harms including existential ones.",
+ "marks": [
+  [
+   1557,
+   0,
+   2541,
+   133
+  ],
+  [
+   1575,
+   652,
+   3010,
+   785
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3320,
+   133
+  ],
+  [
+   0,
+   163,
+   2214,
+   296
+  ],
+  [
+   0,
+   326,
+   3320,
+   459
+  ],
+  [
+   0,
+   489,
+   3158,
+   622
+  ],
+  [
+   0,
+   652,
+   3027,
+   785
+  ]
+ ],
+ "row_words": [
+  "1. Engage the publics on proximate harms in ways that",
+  "are emotionally resonant and relatable;",
+  "2. Translate that engagement into structural governance",
+  "reforms that are flexible and scalable enough to address",
+  "the full spectrum of AI risks, including existential ones."
+ ],
+ "places": [
+  [
+   66,
+   86,
+   3386,
+   219
+  ],
+  [
+   228,
+   278,
+   2442,
+   411
+  ],
+  [
+   66,
+   598,
+   3386,
+   731
+  ],
+  [
+   228,
+   790,
+   3386,
+   923
+  ],
+  [
+   228,
+   982,
+   3255,
+   1115
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://arxiv.org/html/2511.06525v2",
+ "page_sha256": "213b458776285fb7d163dde8ef68c1b1a12ab6716f2f21b418621121a8cd74ef",
+ "how": "one whole paragraph, as the page shows it in a narrow window, nothing set anew",
+ "seen": "2026-12-24T15:09:43Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

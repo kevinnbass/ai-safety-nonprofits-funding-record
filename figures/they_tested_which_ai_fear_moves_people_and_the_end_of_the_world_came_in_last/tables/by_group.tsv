@@ -1,0 +1,22 @@
+who	jobs	children	weapons	inequality	mental_health	existential_risk
+Everybody	1	2	3	4	5	6
+Women	1	2	3	6	4	5
+Men	1	2	4	3	5	6
+18 to 24	1	2	6	5	3	4
+25 to 34	1	3	4	2	5	6
+35 to 44	1	3	4	6	2	5
+45 to 54	1	2	3	4	5	6
+55 to 64	1	2	4	3	5	6
+65 to 74	2	3	1	6	4	5
+75 and older	1	3	2	6	4	5
+No college degree	1	2	3	4	6	5
+College degree	1	2	3	5	4	6
+Voted for Trump	1	2	3	6	4	5
+Voted for Harris	1	2	4	3	5	6
+Voted for somebody else	3	2	1	4	6	5
+Didn't vote	1	2	4	3	6	5
+No children	1	2	3	4	5	6
+Children, all over 18	1	2	3	6	4	5
+A child under 18	1	2	5	3	4	6
+Not religious	1	2	3	4	5	6
+Religious	1	2	3	5	4	6

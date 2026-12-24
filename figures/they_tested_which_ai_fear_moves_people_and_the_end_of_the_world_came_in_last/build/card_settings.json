@@ -1,0 +1,64 @@
+{
+ "card": {
+  "title": [
+   "They tested which AI fear",
+   "moves you. The end of the",
+   "world came in last."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Above zero, a message was picked more often as the one that would make people act.",
+   "Two of the four authors wrote the paper at the Seismic Foundation. The foundation",
+   "paid for ads about children in Utah in December 2026, says the Salt Lake Tribune. No",
+   "document says that this test is behind them. The authors believe in the danger that",
+   "came in last, and in today's harms, too. Source: arXiv 2511.06525v2."
+  ]
+ },
+ "picture": {
+  "kind": "zerobars",
+  "table": "the_fears",
+  "messages": "the_messages",
+  "score": "score",
+  "tables": [
+   "the_fears",
+   "the_messages"
+  ],
+  "high": 3720,
+  "title_size": 176,
+  "ours": "Existential risk",
+  "line": "Score of each fear, from a test with 1,063 Americans in October 2025:",
+  "labels": {
+   "Jobs": "Your job",
+   "Children": "Children",
+   "Weapons of mass destruction": "Weapons of mass destruction",
+   "Inequality": "Inequality",
+   "Mental health": "Mental health",
+   "Existential risk": "The end of the world"
+  },
+  "two": [
+   {
+    "place": "1",
+    "head": "1st of 18 messages",
+    "lines": [
+     "\"AI could disrupt or eliminate",
+     "millions of jobs for ordinary",
+     "people.\""
+    ]
+   },
+   {
+    "place": "17",
+    "head": "17th of 18 messages",
+    "lines": [
+     "\"Superintelligent AI could",
+     "get out of our control and",
+     "kill us all.\""
+    ]
+   }
+  ],
+  "print": "CUT_plan",
+  "print_line": "The paper has a plan in two steps:",
+  "gloss": "Proximate harms are the ones close to you, like jobs and children.",
+  "size": 0.68
+ }
+}

@@ -1,0 +1,10 @@
+They tested which AI fear moves you. The end of the world came in last.
+Score of each fear, from a test with 1,063 Americans in October 2025: Your job +0.13; Children +0.05; Weapons of mass destruction +0.01; Inequality −0.05; Mental health −0.05; The end of the world −0.08.
+1st of 18 messages “AI could disrupt or eliminate millions of jobs for ordinary people.” 17th of 18 messages “Superintelligent AI could get out of our control and kill us all.”
+The paper has a plan in two steps: 1. Engage the publics on proximate harms in ways that are emotionally resonant and relatable; 2. Translate that engagement into structural governance reforms that are flexible and scalable enough to address the full spectrum of AI risks, including existential ones.
+Proximate harms are the ones close to you, like jobs and children.
+Above zero, a message was picked more often as the one that would make people act.
+Two of the four authors wrote the paper at the Seismic Foundation. The foundation
+paid for ads about children in Utah in December 2026, says the Salt Lake Tribune. No
+document says that this test is behind them. The authors believe in the danger that
+came in last, and in today’s harms, too. Source: arXiv 2511.06525v2.
