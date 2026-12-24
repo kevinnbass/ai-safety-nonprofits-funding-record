@@ -1,0 +1,12 @@
+id	source_id	who	place	words
+Q1	S1	IRS	the first paragraph	However, if an organization is organized exclusively to promote social welfare, it may still obtain exemption even if it participates legally in some political activity on behalf of or in opposition to candidates for public office.
+Q2	S1	IRS	the next sentence	Political activities may not be the organization's primary activities, however.
+Q3	S2	IRS	the text	a section 501(c)(4) social welfare organization may engage in some political activities, so long as that is not its primary activity.
+Q4	S3	Brad Carson	minute 4:48	We spent $83 million to help elect people who were good on the question of AI regulation.
+Q5	S4	Reuters, on a spokesman of the group	on Anthropic	About half of its funds go toward elections through two aligned PACs, he said.
+Q6	S5	Bloomberg	on who pays	Public First Action y su red —que incluye al super PAC Public First— han recaudado US$83 millones, según el grupo.
+Q7	S7	IRS	Definitions, on political expenditures	An expenditure includes a payment, distribution, loan, advance, deposit, or gift of money, or anything of value.
+Q8	S8	the court	page 6	In the context of 501(c)(4) organizations, no regulation or Revenue Ruling appears to address that question.
+Q9	S8	the court	page 53	unconstitutionally vague, at least as applied to Freedom Path
+Q10	S9	the court	page 7	the Better Business Bureau standard applies under both provisions.
+Q11	S10	Anthropic	the text	Both of our donations were made exclusively to support Public First Action's public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office.

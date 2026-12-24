@@ -1,0 +1,42 @@
+{
+ "sha256": "79584a859046eaf2d454fdd052cddd36ebbc90bdf608bcc348ab00fa6e3e3846",
+ "document": "Reuters, August 20, 2026, as printed by KFGO",
+ "box": [
+  61,
+  1268,
+  3092,
+  1649
+ ],
+ "words": "About half of its funds go toward elections through two aligned PACs, he said.",
+ "marked_words": "About half of its funds",
+ "marks": [
+  [
+   560,
+   2,
+   2062,
+   146
+  ]
+ ],
+ "rows": [
+  [
+   555,
+   0,
+   2826,
+   149
+  ],
+  [
+   0,
+   234,
+   3031,
+   381
+  ]
+ ],
+ "row_words": [
+  "About half of its funds go toward",
+  "elections through two aligned PACs, he said."
+ ],
+ "address": "https://kfgo.com/2026/08/20/the-new-kingmakers-crypto-ai-and-betting-firms-fuel-record-spending-on-the-2026-midterms/",
+ "page_sha256": "2558b3d078f657ed4647e969410207ab66f9074b78d43c2d5fa8ad9ae15f49bd",
+ "seen": "2026-12-24T04:40:37Z",
+ "how": "the page's own letters, one sentence in two lines, nothing set anew"
+}

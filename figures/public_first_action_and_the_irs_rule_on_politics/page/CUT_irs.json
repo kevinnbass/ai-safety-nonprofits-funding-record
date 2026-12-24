@@ -1,0 +1,48 @@
+{
+ "sha256": "fb98911ef6e7f8279f23c7b3b6a65adf5ab0850a8207a996ee93a201e860d779",
+ "document": "IRS, Political activity and social welfare",
+ "box": [
+  63,
+  1235,
+  3390,
+  1549
+ ],
+ "words": "Political activities may not be the organization's primary activities , however.",
+ "marked_words": "may not be the organization's primary activities",
+ "marks": [
+  [
+   2468,
+   2,
+   3285,
+   117
+  ],
+  [
+   7,
+   194,
+   1725,
+   311
+  ]
+ ],
+ "rows": [
+  [
+   1504,
+   0,
+   3327,
+   120
+  ],
+  [
+   0,
+   192,
+   2319,
+   314
+  ]
+ ],
+ "row_words": [
+  "Political activities may not be the",
+  "organization's primary activities , however."
+ ],
+ "address": "https://www.irs.gov/charities-non-profits/other-non-profits/political-activity-and-social-welfare",
+ "page_sha256": "3c5cd7b86638d359809b15296afce8467533ef57b882934b8367de716e7e896c",
+ "seen": "2026-12-24T04:40:37Z",
+ "how": "the page's own letters, one sentence in two lines, nothing set anew"
+}

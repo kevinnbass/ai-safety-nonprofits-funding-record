@@ -1,0 +1,213 @@
+{
+ "card": {
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. It says the money can’t be used for elections."
+  ],
+  "foot_size": 66,
+  "high": 3300,
+  "kind": "reply",
+  "parts": [
+   {
+    "cut": "CUT_reuters",
+    "marks": [
+     [
+      560,
+      2,
+      2062,
+      146
+     ]
+    ],
+    "rows": [
+     [
+      555,
+      0,
+      2826,
+      149
+     ],
+     [
+      0,
+      234,
+      3031,
+      381
+     ]
+    ],
+    "rule": false,
+    "under": [],
+    "who": "Public First Action’s spokesman to Reuters, August 20, 2026:",
+    "words": "About half of its funds go toward elections through two aligned PACs, he said."
+   },
+   {
+    "big": 262,
+    "cut": null,
+    "hot": [
+     "$83 million"
+    ],
+    "lines": [
+     "We spent $83 million",
+     "to help elect people"
+    ],
+    "rule": false,
+    "under": [
+     "That’s the nonprofit and its super PACs together. In September",
+     "the group said that they had raised $83 million."
+    ],
+    "who": "Brad Carson, who runs the group, December 7, 2026:",
+    "words": "We spent $83 million to help elect people"
+   },
+   {
+    "cut": "CUT_irs",
+    "marks": [
+     [
+      2468,
+      2,
+      3285,
+      117
+     ],
+     [
+      7,
+      194,
+      1725,
+      311
+     ]
+    ],
+    "rows": [
+     [
+      1504,
+      0,
+      3327,
+      120
+     ],
+     [
+      0,
+      192,
+      2319,
+      314
+     ]
+    ],
+    "rule": true,
+    "under": [],
+    "who": "The IRS on nonprofits like Public First Action:",
+    "words": "Political activities may not be the organization’s primary activities, however."
+   }
+  ],
+  "title": [
+   "Half or all?"
+  ],
+  "title_size": 270,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1448,
+    329
+   ],
+   "text": "Half or all?"
+  },
+  {
+   "box": [
+    130,
+    3115,
+    2297,
+    3185
+   ],
+   "text": "another $20 million on July 21. It says the money can’t be used for elections."
+  },
+  {
+   "box": [
+    130,
+    3019,
+    2332,
+    3089
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and"
+  },
+  {
+   "box": [
+    130,
+    439,
+    2477,
+    519
+   ],
+   "text": "Public First Action’s spokesman to Reuters, August 20, 2026:"
+  },
+  {
+   "box": [
+    130,
+    1059,
+    2153,
+    1139
+   ],
+   "text": "Brad Carson, who runs the group, December 7, 2026:"
+  },
+  {
+   "box": [
+    130,
+    1175,
+    2842,
+    1437
+   ],
+   "text": "“We spent $83 million"
+  },
+  {
+   "box": [
+    130,
+    1496,
+    2572,
+    1739
+   ],
+   "text": "to help elect people”"
+  },
+  {
+   "box": [
+    130,
+    1788,
+    2020,
+    1854
+   ],
+   "text": "That’s the nonprofit and its super PACs together. In September"
+  },
+  {
+   "box": [
+    130,
+    1873,
+    1550,
+    1946
+   ],
+   "text": "the group said that they had raised $83 million."
+  },
+  {
+   "box": [
+    130,
+    2130,
+    1862,
+    2209
+   ],
+   "text": "The IRS on nonprofits like Public First Action:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    555,
+    2870,
+    963
+   ],
+   "name": "the print CUT_reuters"
+  },
+  {
+   "box": [
+    130,
+    2245,
+    2870,
+    2671
+   ],
+   "name": "the print CUT_irs"
+  }
+ ],
+ "size": 1
+}
