@@ -1,0 +1,83 @@
+{
+ "card": {
+  "title": [
+   "One man. Both jobs."
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Public First Action is the nonprofit behind the super PACs. Anthropic announced",
+   "$20 million for Public First Action on Feb. 12, 2026, and another $20 million",
+   "on July 21. It says the money can't be used for elections."
+  ]
+ },
+ "picture": {
+  "kind": "hands",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "ads_for_two_members",
+   "lobbying_reports"
+  ],
+  "high": 3610,
+  "title_size": 236,
+  "say": {
+   "row": "Q4",
+   "who": "Brad Carson on The Chuck ToddCast, March 19, 2026:",
+   "lines": [
+    "That super PAC network, of which",
+    "Anthropic is a contributor,",
+    "I actually run that as well."
+   ],
+   "big": 190,
+   "hot": [
+    "I actually run that as well."
+   ],
+   "name": "Anthropic"
+  },
+  "sides": [
+   {
+    "head": "The election",
+    "runs": "He runs a super PAC network",
+    "table": "ads_for_two_members",
+    "only": {
+     "candidate": "Valerie Foushee"
+    },
+    "under": [
+     "of ads for Rep. Valerie Foushee,",
+     "a Democrat, in February 2026"
+    ],
+    "quiet": [
+     "By Jobs and Democracy PAC.",
+     "No filing says whose money paid for them."
+    ],
+    "over": [
+     "To her campaign on",
+     "election night, Nov. 3, 2026:"
+    ],
+    "cut": "CUT_nov3",
+    "post": "Q35"
+   },
+   {
+    "head": "The law",
+    "runs": "His group lobbies Congress on AI",
+    "table": "lobbying_reports",
+    "only": {},
+    "under": [
+     "in lobbying since 2024,",
+     "by its own reports"
+    ],
+    "quiet": [
+     "By Americans for",
+     "Responsible Innovation."
+    ],
+    "over": [
+     "On the AI Bill of Rights by Foushee",
+     "and two others, Dec. 16, 2026:"
+    ],
+    "cut": "CUT_dec16",
+    "post": "Q34"
+   }
+  ]
+ }
+}
