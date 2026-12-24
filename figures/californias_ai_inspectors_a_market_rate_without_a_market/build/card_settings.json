@@ -1,0 +1,69 @@
+{
+ "card": {
+  "title": [
+   "Make it the law, and there's a market.",
+   "Three papers in five weeks say so."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "IVOs and embedded evaluators are outside inspectors for the big AI companies. It",
+   "would be the companies' money and not the state's. A company couldn't pick its own",
+   "inspector anymore, and after three years it would have to be a different one. All three",
+   "papers want the inspectors for safety, the market is the means. Anthropic would rather",
+   "have a pooled fund. AB 1 is a bill, no law yet. Sources: Carnegie Endowment, California",
+   "Government Operations Agency, AB 1 (copy of its sponsors, assureact.org), Anthropic."
+  ]
+ },
+ "picture": {
+  "kind": "fourdays",
+  "table": "three_papers",
+  "tables": [
+   "three_papers"
+  ],
+  "high": 3600,
+  "title_size": 126,
+  "columns": {
+   "day": "day"
+  },
+  "span": "35 days",
+  "boxes": [
+   {
+    "day": "2026-11-10",
+    "say": "Nov. 10",
+    "short": "Carnegie",
+    "over": "a study published by the Carnegie Endowment:",
+    "law": false,
+    "cut": "CUT_carnegie",
+    "size": 0.58
+   },
+   {
+    "day": "2026-11-16",
+    "say": "Nov. 16",
+    "short": "the state",
+    "over": "California's own AI report:",
+    "law": false,
+    "cut": "CUT_state",
+    "size": 0.31
+   },
+   {
+    "day": "2026-12-07",
+    "say": "Dec. 7",
+    "short": "the bill",
+    "over": "California's AI bill, AB 1:",
+    "law": true,
+    "cut": "CUT_bill",
+    "size": 0.6
+   },
+   {
+    "day": "2026-12-15",
+    "say": "Dec. 15",
+    "short": "Anthropic",
+    "over": "Anthropic:",
+    "law": false,
+    "cut": "CUT_anthropic",
+    "size": 0.62
+   }
+  ]
+ }
+}

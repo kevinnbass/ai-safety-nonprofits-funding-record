@@ -1,0 +1,12 @@
+Make it the law, and there’s a market. Three papers in five weeks say so.
+A line of 35 days with four dots: Nov. 10, Carnegie; Nov. 16, the state; Dec. 7, the bill; Dec. 15, Anthropic.
+Nov. 10, a study published by the Carnegie Endowment: Requiring that safety assessments be conducted by IVOs would help incentivize the market for AI assessments while ensuring that assessments are high quality and independent.
+Nov. 16, California’s own AI report: Building this robust ecosystem poses something of a chicken-and-egg problem: mandating the use of IVOs drives the development of the market by generating sufficient demand to warrant investment and scale; but it is challenging to mandate the use of IVOs while demand significantly exceeds supply.
+Dec. 7, California’s AI bill, AB 1: A large frontier developer shall compensate its assigned embedded evaluators at a reasonable market rate.
+Dec. 15, Anthropic: Developing a market for this work is critically important for the field to attract talent and build capacity. Legally mandated evaluations can help by creating steady demand and by giving evaluators sufficient experience.
+IVOs and embedded evaluators are outside inspectors for the big AI companies. It
+would be the companies’ money and not the state’s. A company couldn’t pick its own
+inspector anymore, and after three years it would have to be a different one. All three
+papers want the inspectors for safety, the market is the means. Anthropic would rather
+have a pooled fund. AB 1 is a bill, no law yet. Sources: Carnegie Endowment, California
+Government Operations Agency, AB 1 (copy of its sponsors, assureact.org), Anthropic.

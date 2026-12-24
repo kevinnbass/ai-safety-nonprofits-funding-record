@@ -1,0 +1,391 @@
+{
+ "card": {
+  "boxes": [
+   {
+    "at": 0,
+    "cut": "CUT_carnegie",
+    "day": "Nov. 10",
+    "law": false,
+    "marks": [
+     [
+      426,
+      178,
+      2108,
+      330
+     ]
+    ],
+    "over": "a study published by the Carnegie Endowment:",
+    "short": "Carnegie",
+    "size": 0.58,
+    "words": "Requiring that safety assessments be conducted by IVOs would help incentivize the market for AI assessments while ensuring that assessments are high quality and independent."
+   },
+   {
+    "at": 6,
+    "cut": "CUT_state",
+    "day": "Nov. 16",
+    "law": false,
+    "marks": [
+     [
+      5769,
+      250,
+      8280,
+      470
+     ],
+     [
+      13,
+      500,
+      1442,
+      720
+     ],
+     [
+      5635,
+      750,
+      7841,
+      970
+     ],
+     [
+      13,
+      1000,
+      1716,
+      1220
+     ]
+    ],
+    "over": "California’s own AI report:",
+    "short": "the state",
+    "size": 0.31,
+    "words": "Building this robust ecosystem poses something of a chicken-and-egg problem: mandating the use of IVOs drives the development of the market by generating sufficient demand to warrant investment and scale; but it is challenging to mandate the use of IVOs while demand significantly exceeds supply."
+   },
+   {
+    "at": 27,
+    "cut": "CUT_bill",
+    "day": "Dec. 7",
+    "law": true,
+    "marks": [
+     [
+      1597,
+      172,
+      3251,
+      318
+     ]
+    ],
+    "over": "California’s AI bill, AB 1:",
+    "short": "the bill",
+    "size": 0.6,
+    "words": "A large frontier developer shall compensate its assigned embedded evaluators at a reasonable market rate."
+   },
+   {
+    "at": 35,
+    "cut": "CUT_anthropic",
+    "day": "Dec. 15",
+    "law": false,
+    "marks": [
+     [
+      5,
+      0,
+      1280,
+      149
+     ],
+     [
+      2553,
+      350,
+      3491,
+      499
+     ],
+     [
+      5,
+      525,
+      523,
+      674
+     ]
+    ],
+    "over": "Anthropic:",
+    "short": "Anthropic",
+    "size": 0.62,
+    "words": "Developing a market for this work is critically important for the field to attract talent and build capacity. Legally mandated evaluations can help by creating steady demand and by giving evaluators sufficient experience."
+   }
+  ],
+  "foot": [
+   "IVOs and embedded evaluators are outside inspectors for the big AI companies. It",
+   "would be the companies’ money and not the state’s. A company couldn’t pick its own",
+   "inspector anymore, and after three years it would have to be a different one. All three",
+   "papers want the inspectors for safety, the market is the means. Anthropic would rather",
+   "have a pooled fund. AB 1 is a bill, no law yet. Sources: Carnegie Endowment, California",
+   "Government Operations Agency, AB 1 (copy of its sponsors, assureact.org), Anthropic."
+  ],
+  "high": 3600,
+  "kind": "fourdays",
+  "span": "35 days",
+  "title": [
+   "Make it the law, and there’s a market.",
+   "Three papers in five weeks say so."
+  ],
+  "title_size": 126,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2251,
+    237
+   ],
+   "text": "Make it the law, and there’s a market."
+  },
+  {
+   "box": [
+    130,
+    271,
+    2108,
+    390
+   ],
+   "text": "Three papers in five weeks say so."
+  },
+  {
+   "box": [
+    130,
+    3414,
+    2795,
+    3485
+   ],
+   "text": "Government Operations Agency, AB 1 (copy of its sponsors, assureact.org), Anthropic."
+  },
+  {
+   "box": [
+    130,
+    3320,
+    2803,
+    3388
+   ],
+   "text": "have a pooled fund. AB 1 is a bill, no law yet. Sources: Carnegie Endowment, California"
+  },
+  {
+   "box": [
+    130,
+    3227,
+    2810,
+    3294
+   ],
+   "text": "papers want the inspectors for safety, the market is the means. Anthropic would rather"
+  },
+  {
+   "box": [
+    130,
+    3134,
+    2749,
+    3201
+   ],
+   "text": "inspector anymore, and after three years it would have to be a different one. All three"
+  },
+  {
+   "box": [
+    130,
+    3041,
+    2767,
+    3108
+   ],
+   "text": "would be the companies’ money and not the state’s. A company couldn’t pick its own"
+  },
+  {
+   "box": [
+    130,
+    2947,
+    2666,
+    3015
+   ],
+   "text": "IVOs and embedded evaluators are outside inspectors for the big AI companies. It"
+  },
+  {
+   "box": [
+    130,
+    448,
+    344,
+    498
+   ],
+   "text": "Nov. 10"
+  },
+  {
+   "box": [
+    130,
+    608,
+    375,
+    667
+   ],
+   "text": "Carnegie"
+  },
+  {
+   "box": [
+    535,
+    448,
+    747,
+    498
+   ],
+   "text": "Nov. 16"
+  },
+  {
+   "box": [
+    535,
+    608,
+    771,
+    655
+   ],
+   "text": "the state"
+  },
+  {
+   "box": [
+    1951,
+    448,
+    2136,
+    497
+   ],
+   "text": "Dec. 7"
+  },
+  {
+   "box": [
+    1951,
+    608,
+    2126,
+    655
+   ],
+   "text": "the bill"
+  },
+  {
+   "box": [
+    2490,
+    448,
+    2704,
+    497
+   ],
+   "text": "Dec. 15"
+  },
+  {
+   "box": [
+    2490,
+    608,
+    2751,
+    667
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    130,
+    754,
+    363,
+    808
+   ],
+   "text": "Nov. 10"
+  },
+  {
+   "box": [
+    393,
+    757,
+    1745,
+    820
+   ],
+   "text": "a study published by the Carnegie Endowment:"
+  },
+  {
+   "box": [
+    130,
+    1245,
+    361,
+    1299
+   ],
+   "text": "Nov. 16"
+  },
+  {
+   "box": [
+    391,
+    1248,
+    1113,
+    1311
+   ],
+   "text": "California’s own AI report:"
+  },
+  {
+   "box": [
+    130,
+    1819,
+    331,
+    1872
+   ],
+   "text": "Dec. 7"
+  },
+  {
+   "box": [
+    361,
+    1822,
+    1008,
+    1880
+   ],
+   "text": "California’s AI bill, AB 1:"
+  },
+  {
+   "box": [
+    130,
+    2206,
+    363,
+    2259
+   ],
+   "text": "Dec. 15"
+  },
+  {
+   "box": [
+    393,
+    2210,
+    686,
+    2272
+   ],
+   "text": "Anthropic:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    524,
+    2550,
+    584
+   ],
+   "name": "the line of days"
+  },
+  {
+   "box": [
+    130,
+    838,
+    2870,
+    1193
+   ],
+   "name": "the print of Nov. 10"
+  },
+  {
+   "box": [
+    130,
+    1329,
+    2870,
+    1767
+   ],
+   "name": "the print of Nov. 16"
+  },
+  {
+   "box": [
+    130,
+    1903,
+    2870,
+    2154
+   ],
+   "name": "the print of Dec. 7"
+  },
+  {
+   "box": [
+    130,
+    2290,
+    2870,
+    2768
+   ],
+   "name": "the print of Dec. 15"
+  }
+ ],
+ "size": 1
+}

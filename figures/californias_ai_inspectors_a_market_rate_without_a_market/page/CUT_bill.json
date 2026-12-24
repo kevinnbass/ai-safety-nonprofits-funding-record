@@ -1,0 +1,57 @@
+{
+ "sha256": "28d525c739913fddf386baaecc26a02267684ebef728c29097a4ddff25969fe9",
+ "box": null,
+ "document": "California's bill AB 1, as introduced December 7, 2026, section 22757.12.7 (a)(8), copy of its sponsors",
+ "words": "A large frontier developer shall compensate its assigned embedded evaluators at a reasonable market rate.",
+ "marked_words": "a reasonable market rate.",
+ "marks": [
+  [
+   1597,
+   172,
+   3251,
+   318
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3635,
+   146
+  ],
+  [
+   0,
+   172,
+   3256,
+   318
+  ]
+ ],
+ "row_words": [
+  "A large frontier developer shall compensate its assigned",
+  "embedded evaluators at a reasonable market rate."
+ ],
+ "places": [
+  [
+   445,
+   59,
+   4080,
+   205
+  ],
+  [
+   258,
+   280,
+   3514,
+   426
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://assureact.org/text/",
+ "page_sha256": "de3031aa4549365a41a6096fc6957ccb8c36fa263987edfee59c363ecae8f04c",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T22:50:33Z",
+ "paper": [
+  238,
+  243,
+  247
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "sha256": "0c53e4dcb03b5267c68474c8e538f453543dc97b12bb4b6d5ea82a8a3a5c7a3e",
+ "box": null,
+ "document": "Carnegie Endowment, Trust but Verify, November 10, 2026",
+ "words": "Requiring that safety assessments be conducted by IVOs would help incentivize the market for AI assessments while ensuring that assessments are high quality and independent.",
+ "marked_words": "help incentivize the market",
+ "marks": [
+  [
+   426,
+   178,
+   2108,
+   330
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3464,
+   152
+  ],
+  [
+   0,
+   178,
+   3678,
+   330
+  ],
+  [
+   0,
+   356,
+   3707,
+   508
+  ]
+ ],
+ "row_words": [
+  "Requiring that safety assessments be conducted by IVOs",
+  "would help incentivize the market for AI assessments while",
+  "ensuring that assessments are high quality and independent."
+ ],
+ "places": [
+  [
+   66,
+   72,
+   3530,
+   224
+  ],
+  [
+   66,
+   288,
+   3744,
+   440
+  ],
+  [
+   66,
+   504,
+   3773,
+   656
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://carnegieendowment.org/research/2026/11/trust-but-verify-implementing-frontier-ai-policy-in-california-and-beyond",
+ "page_sha256": "1a541783e54c3430d45f3b580c98e5e18fa3878690b60a7dfd234098a5860175",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T22:49:32Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

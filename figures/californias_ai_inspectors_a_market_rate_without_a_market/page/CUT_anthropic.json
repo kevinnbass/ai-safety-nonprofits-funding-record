@@ -1,0 +1,95 @@
+{
+ "sha256": "91740b7e36c7870852d847e72e28fbcc65b0daf07f1ea0626a91a202d10ba375",
+ "box": null,
+ "document": "Anthropic, Policy principles for embedding independent evaluators in frontier AI companies, December 15, 2026, point 7",
+ "words": "Developing a market for this work is critically important for the field to attract talent and build capacity. Legally mandated evaluations can help by creating steady demand and by giving evaluators sufficient experience.",
+ "marked_words": "Developing a market creating steady demand",
+ "marks": [
+  [
+   5,
+   0,
+   1280,
+   149
+  ],
+  [
+   2553,
+   350,
+   3491,
+   499
+  ],
+  [
+   5,
+   525,
+   523,
+   674
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2749,
+   149
+  ],
+  [
+   0,
+   175,
+   3456,
+   324
+  ],
+  [
+   0,
+   350,
+   3496,
+   499
+  ],
+  [
+   0,
+   525,
+   3340,
+   674
+  ]
+ ],
+ "row_words": [
+  "Developing a market for this work is critically",
+  "important for the field to attract talent and build capacity.",
+  "Legally mandated evaluations can help by creating steady",
+  "demand and by giving evaluators sufficient experience."
+ ],
+ "places": [
+  [
+   681,
+   62,
+   3430,
+   211
+  ],
+  [
+   66,
+   259,
+   3522,
+   408
+  ],
+  [
+   66,
+   456,
+   3562,
+   605
+  ],
+  [
+   66,
+   654,
+   3406,
+   803
+  ]
+ ],
+ "left_out_after": "But developers should not wait for a mandate; we have already started working with embedded evaluators, and we encourage other developers to do the same.",
+ "address": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+ "page_sha256": "79267c78cc98bb270c7dfd6f8ccdffc71b04fc3398e5fa1f1edfe97df3f12cf2",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T23:01:20Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}
