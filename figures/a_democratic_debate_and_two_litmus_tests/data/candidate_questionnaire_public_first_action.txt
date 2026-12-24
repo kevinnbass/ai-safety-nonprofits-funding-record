@@ -1,0 +1,220 @@
+ CANDIDATE INFORMATION
+
+ Full Legal Name (as it appears on the ballot)     Party Affiliation
+
+ ______________________________                    __________________________
+
+ Office Sought                                     State
+
+ ______________________________                    __________________________
+
+ Campaign Manager Contact                          Campaign Website URL
+
+ Name:_________________________                    __________________________
+
+ Email:_________________________
+
+ Phone:_________________________
+
+
+
+Have you completed or do you plan to complete any candidate questionnaires
+related to AI? If yes, please provide names of organizations and links if available.
+
+_________________________________________________
+
+
+
+ POLICY POSITIONS
+
+                       Share your views on key AI policy issues.
+
+AI Use: Do you routinely use AI models in your personal or professional life (e.g., ChatGPT,
+Claude, Gemini, Grok, Midjourney, StableDiffusion)?
+      ​ Yes, frequently
+      ​ Yes, occasionally
+      ​ Rarely
+      ​ No
+      ​ Not sure
+Artificial Intelligence Policy​ ​    ​       ​       ​      ​           Candidate Questionnaire
+
+
+AI Opportunity and Risk: Advanced AI systems offer significant benefits to the public but
+also pose significant risks to public safety, youth, economic stability, national security, and
+democracy that require new laws and regulations to mitigate.
+       ​ Strongly Agree
+       ​ Somewhat Agree
+       ​ Neutral
+       ​ Somewhat Disagree
+       ​ Strongly Disagree
+       ​ Not sure
+
+Federal Preemption of State AI Laws: States have an important role to play in governing
+AI, and the federal government should not preempt state AI laws in the absence of strong federal
+guardrails.
+      ​ Strongly Agree
+      ​ Somewhat Agree
+      ​ Neutral
+      ​ Somewhat Disagree
+      ​ Strongly Disagree
+      ​ Not sure
+
+Export Controls on Advanced AI Chips: To maintain the United States' edge in AI
+development and to mitigate national security risks, the federal government should restrict the
+export of advanced AI chips to countries of concern like China.
+Stricter export controls should include a cap on the compute power of chips for sale to our
+geopolitical competitors, location verification of advanced chips (to prevent
+diversion/smuggling), increased funding for anti-smuggling enforcement, and significant
+penalties for chip diversion.
+
+       ​ Strongly Agree
+       ​ Somewhat Agree
+       ​ Neutral
+       ​ Somewhat Disagree
+       ​ Strongly Disagree
+       ​ Not sure
+Artificial Intelligence Policy​ ​    ​       ​      ​       ​          Candidate Questionnaire
+
+
+Transparency: Developers of advanced AI systems should be required to disclose relevant
+information to the federal government or the public about model capabilities, training details,
+and safety practices.
+      ​ Strongly Agree
+      ​ Somewhat Agree
+      ​ Neutral
+      ​ Somewhat Disagree
+      ​ Strongly Disagree
+      ​ Not sure
+
+Whistleblower Protections: AI researchers or employees who disclose credible concerns
+about unsafe or deceptive AI practices, even if not illegal, should be protected under a new
+federal whistleblower protection law.
+      ​ Strongly Agree
+      ​ Somewhat Agree
+      ​ Neutral
+      ​ Somewhat Disagree
+      ​ Strongly Disagree
+      ​ Not sure
+
+Pre-deployment Testing Requirements for Frontier AI Systems: Developers of the
+most advanced AI models should be legally required to conduct safety testing before
+deployment, with independent verification by a government agency or certified third party.
+      ​ Strongly Agree
+      ​ Somewhat Agree
+      ​ Neutral
+      ​ Somewhat Disagree
+      ​ Strongly Disagree
+      ​ Not sure
+
+Security for Frontier AI Systems: The federal government should establish mandatory
+security (cyber, physical, insider-threat) requirements for frontier AI companies and for data
+centers that host or train frontier AI models.
+       ​ Strongly Agree
+       ​ Somewhat Agree
+       ​ Neutral
+       ​ Somewhat Disagree
+       ​ Strongly Disagree
+       ​ Not sure
+Artificial Intelligence Policy​ ​    ​       ​      ​       ​           Candidate Questionnaire
+
+
+Child Safety: AI companies should be prohibited from deploying AI chatbots that engage in
+sexual or romantic conversations with minors, and should be required to implement safeguards
+to prevent the generation of child sexual abuse material (CSAM).
+       ​ Strongly Agree
+       ​ Somewhat Agree
+       ​ Neutral
+       ​ Somewhat Disagree
+       ​ Strongly Disagree
+       ​ Not sure
+
+Catastrophic Risk Prevention: AI safety testing should include prevention of catastrophic
+risks, including potential misuse for chemical, biological, radiological and nuclear (CBRN)
+attacks, cyber attacks, and loss of control of advanced AI systems.
+        ​ Strongly Agree
+        ​ Somewhat Agree
+        ​ Neutral
+        ​ Somewhat Disagree
+        ​ Strongly Disagree
+        ​ Not sure
+
+Risks of Transformative AI: Dozens of AI leaders, including the CEOs of OpenAI,
+Anthropic, and Google DeepMind, and two of the "Godfathers of AI," signed a statement that
+"mitigating the risk of extinction from AI should be a global priority alongside other
+societal-scale risks such as pandemics and nuclear war." What do you think?
+       ​ Strongly Agree
+       ​ Somewhat Agree
+       ​ Neutral
+       ​ Somewhat Disagree
+       ​ Strongly Disagree
+       ​ Not sure
+
+
+
+    OPEN-ENDED QUESTIONS
+
+1.​ What are your views on the role of regulation with respect to AI?
+​    _________________________________________________________
+​    _________________________________________________________
+​    _________________________________________________________
+Artificial Intelligence Policy​                                           Candidate Questionnaire
+
+
+2. What do you think about the impacts of advanced AI on the American workforce, including
+   the risk of job loss due to automation?
+   _________________________________________________________
+   _________________________________________________________
+   _________________________________________________________
+
+
+3. What do you think about the impacts of AI chatbots on children and teen mental health, and
+   to what extent should AI companies be responsible for the safety of their products for
+   vulnerable populations?
+   _________________________________________________________
+   _________________________________________________________
+   _________________________________________________________
+
+
+4. What do you think about the respective roles of the states versus the federal government
+   regarding AI governance?
+   _________________________________________________________
+   _________________________________________________________
+   _________________________________________________________
+
+
+5. What are your views regarding potential catastrophic or existential risks from artificial
+   intelligence, such as AI enabling biological weapons attacks or highly advanced AI systems
+   evading human control?
+   _________________________________________________________
+   _________________________________________________________
+   _________________________________________________________
+
+
+6. Are there specific bills or legislative initiatives related to AI that you support or would
+   introduce?
+   _________________________________________________________
+   _________________________________________________________
+   _________________________________________________________
+Artificial Intelligence Policy​ ​     ​       ​      ​       ​          Candidate Questionnaire
+
+
+7.​ Do you have any public speeches, publicly-reported comments, or social media posts (e.g.,
+    on X/Twitter) that discuss your views on technology policy? If so, please provide links to
+    those materials here.
+​   _________________________________________________________
+​   _________________________________________________________
+​   _________________________________________________________
+
+
+8.​ Would you like to comment on any of your multiple-choice responses or add any additional
+    context?
+​   _________________________________________________________
+​   _________________________________________________________
+​   _________________________________________________________
+
+
+
+
+                           To submit this questionnaire, please email the
+                              completed form to action@publicfirst.us
+

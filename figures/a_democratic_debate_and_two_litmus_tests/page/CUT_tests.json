@@ -1,0 +1,42 @@
+{
+ "sha256": "c8ee5c2c3167a58f8320a7ca1c3162908ed6a32bac85fff807f4f86ea20bd4bf",
+ "document": "Politico, Sept. 17, 2026, on Yahoo",
+ "box": [
+  63,
+  93,
+  3369,
+  450
+ ],
+ "words": "Public First Action uses two \"litmus tests\" to weigh whether or not to jump into races, Carson said.",
+ "marked_words": "two \"litmus tests\"",
+ "marks": [
+  [
+   1542,
+   2,
+   2688,
+   130
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3306,
+   133
+  ],
+  [
+   0,
+   224,
+   3002,
+   357
+  ]
+ ],
+ "row_words": [
+  "Public First Action uses two \"litmus tests\" to weigh",
+  "whether or not to jump into races, Carson said."
+ ],
+ "address": "https://www.yahoo.com/news/politics/articles/democratic-advisers-warning-candidates-not-175520327.html",
+ "page_sha256": "d5eccb71a6df7e2d90d318edc27c7c9c7e8618c0f442288a68644bd454e15292",
+ "seen": "2026-12-24T06:00:36Z",
+ "how": "the article's own words at the width of a phone, from the saved copy on Yahoo"
+}

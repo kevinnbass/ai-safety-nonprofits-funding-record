@@ -1,0 +1,56 @@
+{
+ "sha256": "c899c335d425a4868d93f1c64632d895a96734e0838c2106adeee64c5ad3bed6",
+ "document": "Politico, Sept. 17, 2026, on Yahoo",
+ "box": [
+  63,
+  95,
+  3532,
+  900
+ ],
+ "words": "And if a candidate were to hold the opposite position — opposition to export controls and support for the preemption of state laws — his group would be inclined to jump in and spend against them.",
+ "marked_words": "jump in and spend against them.",
+ "marks": [
+  [
+   703,
+   674,
+   2769,
+   802
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3469,
+   133
+  ],
+  [
+   0,
+   224,
+   3361,
+   357
+  ],
+  [
+   0,
+   448,
+   3026,
+   581
+  ],
+  [
+   0,
+   672,
+   2811,
+   805
+  ]
+ ],
+ "row_words": [
+  "And if a candidate were to hold the opposite position",
+  "— opposition to export controls and support for the",
+  "preemption of state laws — his group would be",
+  "inclined to jump in and spend against them."
+ ],
+ "address": "https://www.yahoo.com/news/politics/articles/democratic-advisers-warning-candidates-not-175520327.html",
+ "page_sha256": "d5eccb71a6df7e2d90d318edc27c7c9c7e8618c0f442288a68644bd454e15292",
+ "seen": "2026-12-24T06:00:37Z",
+ "how": "the article's own words at the width of a phone, from the saved copy on Yahoo"
+}

@@ -1,0 +1,48 @@
+{
+ "card": {
+  "title": [
+   "What if a politician",
+   "disagrees?"
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21."
+  ]
+ },
+ "picture": {
+  "kind": "litmus",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3260,
+  "title_size": 236,
+  "parts": [
+   {
+    "row": "Q3",
+    "who": "Brad Carson on crypto's super PAC, March 19, 2026:",
+    "lines": [
+     "made it impossible for people",
+     "to be against that issue.",
+     "We don't want that for AI"
+    ],
+    "big": 200,
+    "hot": [
+     "We don't want that for AI"
+    ]
+   },
+   {
+    "row": "Q4",
+    "who": "Politico on Carson's own group, September 17, 2026:",
+    "cut": "CUT_tests"
+   },
+   {
+    "row": "Q6",
+    "who": "",
+    "cut": "CUT_against"
+   }
+  ]
+ }
+}

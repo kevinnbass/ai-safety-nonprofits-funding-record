@@ -1,0 +1,212 @@
+{
+ "card": {
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21."
+  ],
+  "foot_size": 66,
+  "high": 3260,
+  "kind": "litmus",
+  "parts": [
+   {
+    "big": 200,
+    "cut": null,
+    "hot": [
+     "We don’t want that for AI"
+    ],
+    "lines": [
+     "made it impossible for people",
+     "to be against that issue.",
+     "We don’t want that for AI"
+    ],
+    "rule": false,
+    "under": [],
+    "who": "Brad Carson on crypto’s super PAC, March 19, 2026:",
+    "wide": 2620,
+    "words": "made it impossible for people to be against that issue. We don’t want that for AI"
+   },
+   {
+    "cut": "CUT_tests",
+    "marks": [
+     [
+      1542,
+      2,
+      2688,
+      130
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      3306,
+      133
+     ],
+     [
+      0,
+      224,
+      3002,
+      357
+     ]
+    ],
+    "rule": false,
+    "under": [],
+    "who": "Politico on Carson’s own group, September 17, 2026:",
+    "wide": 2620,
+    "words": "Public First Action uses two “litmus tests” to weigh whether or not to jump into races, Carson said."
+   },
+   {
+    "cut": "CUT_against",
+    "marks": [
+     [
+      703,
+      674,
+      2769,
+      802
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      3469,
+      133
+     ],
+     [
+      0,
+      224,
+      3361,
+      357
+     ],
+     [
+      0,
+      448,
+      3026,
+      581
+     ],
+     [
+      0,
+      672,
+      2811,
+      805
+     ]
+    ],
+    "rule": false,
+    "under": [],
+    "who": "",
+    "wide": 2620,
+    "words": "And if a candidate were to hold the opposite position — opposition to export controls and support for the preemption of state laws — his group would be inclined to jump in and spend against them."
+   }
+  ],
+  "title": [
+   "What if a politician",
+   "disagrees?"
+  ],
+  "title_size": 236,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2147,
+    347
+   ],
+   "text": "What if a politician"
+  },
+  {
+   "box": [
+    130,
+    381,
+    1332,
+    606
+   ],
+   "text": "disagrees?"
+  },
+  {
+   "box": [
+    130,
+    3075,
+    999,
+    3145
+   ],
+   "text": "another $20 million on July 21."
+  },
+  {
+   "box": [
+    130,
+    2979,
+    2332,
+    3049
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and"
+  },
+  {
+   "box": [
+    130,
+    716,
+    2123,
+    795
+   ],
+   "text": "Brad Carson on crypto’s super PAC, March 19, 2026:"
+  },
+  {
+   "box": [
+    130,
+    831,
+    2821,
+    1012
+   ],
+   "text": "“made it impossible for people"
+  },
+  {
+   "box": [
+    130,
+    1054,
+    2202,
+    1237
+   ],
+   "text": "to be against that issue."
+  },
+  {
+   "box": [
+    130,
+    1277,
+    2485,
+    1421
+   ],
+   "text": "We don’t want that for AI”"
+  },
+  {
+   "box": [
+    130,
+    1558,
+    2137,
+    1638
+   ],
+   "text": "Politico on Carson’s own group, September 17, 2026:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1674,
+    2870,
+    2036
+   ],
+   "name": "the print CUT_tests"
+  },
+  {
+   "box": [
+    130,
+    2062,
+    2870,
+    2702
+   ],
+   "name": "the print CUT_against"
+  }
+ ],
+ "size": 1
+}
