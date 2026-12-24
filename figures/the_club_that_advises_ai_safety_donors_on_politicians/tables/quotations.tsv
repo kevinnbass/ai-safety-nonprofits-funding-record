@@ -1,0 +1,21 @@
+id	source_id	who	words
+Q1	S1	San Francisco Standard, September 24, 2026, on a person who works in AI safety politics	Another person in the space said she'd started joking with friends outside the industry about the amount of money set to pour in on both sides.
+Q2	S1	San Francisco Standard, September 24, 2026, the joke in that person's words	The joke has become, '2028: It's the last democratic election, so we'd better buy it,'
+Q3	S2	Eric Neyman on LessWrong, December 23, 2026	My new organization, Citizens for Safe AI, advises its members on political giving. If you think you'll donate over $10,000 in 2027, you can express interest in membership here.
+Q4	S2	Eric Neyman on LessWrong, December 23, 2026	Below, I sometimes state things without full or adequate justification, in some cases because I'm limited in what I can say publicly.
+Q5	S3	Citizens for Safe AI, the form for donors	What is your Signal/phone number?
+Q6	S3	Citizens for Safe AI, the form for donors	What would your donation budget be over the next 12 months if there were lots of high impact opportunities you are excited about?
+Q7	S3	Citizens for Safe AI, the form for donors	Who is someone in the AI safety community that we can reach out to as a reference for you?
+Q8	S1	San Francisco Standard, September 24, 2026, on Neyman and Jay Shooster	Several weeks ago, the pair formed a donor advisory called Citizens for Safe AI, which rallies support for left-of-center candidates.
+Q9	S6	Politico, printed by Yahoo on November 6, 2026	Bores reported raising over $1.2 million on his first day in the race; much of that was from the bundling efforts of Shooster and Neyman.
+Q10	S5	a post on LessWrong, November 25, 2026	On the AI safety side, Neyman and Stein-Perlman's working group evaluates time-sensitive political opportunities and sends recommendations to donors
+Q11	S7	Spotlight Delaware, August 27, 2026	Jeff Kaufman, a Massachusetts-based former Google employee and an active member of Effective Altruism forums, said he does not know Smith personally. Several people, however, told him to donate to Smith because he is "good on AI policy."
+Q12	S8	Eric Neyman on X, November 10, 2026	I will state things plainly: We are all in imminent danger.
+Q13	S8	Eric Neyman on X, November 10, 2026	Absent strong government regulation, it is very plausible that we will all be dead in two years.
+Q14	S1	San Francisco Standard, September 24, 2026, on the other side	PACs funded by tech executives like Brockman and venture capitalist Marc Andreessen have raised more than $100 million to fight regulation
+Q15	S9	Delaware Code, title 15, section 8010(a)	with respect to a statewide election, $1,200 during an election period
+Q16	S4	Citizens for Safe AI on itself	Citizens for Safe AI (CSAI) is an advocacy organization focused on preventing catastrophic risks posed by advanced artificial intelligence.
+Q17	S1	Scott Wiener in the San Francisco Standard, September 24, 2026	It's very common that I'll be talking to someone in this world and asking them for support, and they'll say, 'I'm pretty confident I'm supporting you, but I need to check, because we like to move together.'
+Q18	S1	Eric Neyman in the San Francisco Standard, September 24, 2026	I want to make sure the people willing to stand up on this issue aren't outspent for doing so
+Q19	S7	Jeff Kaufman in Spotlight Delaware, August 27, 2026	is important to have across government given how important I expect it to be in the near future.
+Q20	S3	Citizens for Safe AI, the form for donors, right under the question on the reference	If we have no mutual connections, please provide links to your online presence (e.g. LinkedIn, Facebook, website, etc.) and say a little bit about your interest in AI safety.

@@ -1,0 +1,43 @@
+{
+ "sha256": "9cf69bbbd3cd99e3acf53566c5083b09d5731d1376b6502bb0d98cd57b33eb08",
+ "box": null,
+ "document": "Citizens for Safe AI, donor expression of interest",
+ "words": "Who is someone in the AI safety community that we can reach out to as a reference for you? * If we have no mutual connections, please provide links to your online presence (e.g. LinkedIn, Facebook, website, etc.) and say a little bit about your interest in AI safety.",
+ "marked_words": "a reference for you?",
+ "marks": [
+  [
+   224,
+   208,
+   1370,
+   380
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4112,
+   952
+  ]
+ ],
+ "row_words": [
+  "Who is someone in the AI safety community that we can reach out to as a reference for you? * If we have no mutual connections, please provide links to your online presence (e.g. LinkedIn, Facebook, website, etc.) and say a little bit about your interest in AI safety."
+ ],
+ "places": [
+  [
+   0,
+   0,
+   4112,
+   952
+  ]
+ ],
+ "address": "https://safeai.org/eoi",
+ "page_sha256": "089ab08b3fa0e7978bf16be035dfedc7f526484044e455af06d113a15b66ee7e",
+ "how": "the question as the page shows it in a narrow window, without the empty field under it, nothing set anew",
+ "seen": "2026-12-24T11:14:14Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "sha256": "7144c3590510bab5193dae6267a1b7e4cad6dd89aa497e088f2b134a0089c501",
+ "box": null,
+ "document": "Citizens for Safe AI, donor expression of interest",
+ "words": "What is your Signal/phone number? *",
+ "marked_words": "Signal/phone number?",
+ "marks": [
+  [
+   804,
+   34,
+   2113,
+   206
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4112,
+   648
+  ]
+ ],
+ "row_words": [
+  "What is your Signal/phone number? *"
+ ],
+ "places": [
+  [
+   0,
+   0,
+   4112,
+   648
+  ]
+ ],
+ "address": "https://safeai.org/eoi",
+ "page_sha256": "089ab08b3fa0e7978bf16be035dfedc7f526484044e455af06d113a15b66ee7e",
+ "how": "the question as the page shows it in a narrow window, with its empty field, nothing set anew",
+ "seen": "2026-12-24T11:14:14Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

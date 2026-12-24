@@ -1,0 +1,43 @@
+{
+ "sha256": "ab1591331d5c46389651a7507e0566aec4e9af118387cde1ae1c9f394265a999",
+ "box": null,
+ "document": "Citizens for Safe AI, donor expression of interest",
+ "words": "What would your donation budget be over the next 12 months if there were lots of high impact opportunities you are excited about? *",
+ "marked_words": "donation budget",
+ "marks": [
+  [
+   1061,
+   34,
+   2032,
+   206
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4112,
+   398
+  ]
+ ],
+ "row_words": [
+  "What would your donation budget be over the next 12 months if there were lots of high impact opportunities you are excited about? *"
+ ],
+ "places": [
+  [
+   0,
+   0,
+   4112,
+   398
+  ]
+ ],
+ "address": "https://safeai.org/eoi",
+ "page_sha256": "089ab08b3fa0e7978bf16be035dfedc7f526484044e455af06d113a15b66ee7e",
+ "how": "the question as the page shows it in a narrow window, without the empty field under it, nothing set anew",
+ "seen": "2026-12-24T11:14:14Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

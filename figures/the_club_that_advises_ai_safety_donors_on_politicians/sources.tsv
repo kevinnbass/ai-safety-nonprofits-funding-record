@@ -1,0 +1,14 @@
+source_id	what	address	saved	sha256_of_the_saved_file
+S1	San Francisco Standard, September 24, 2026, by Emily Shugerman	https://sfstandard.com/2026/09/24/ai-safety-movement-campaign-donations/	2026-11-24	986f08763eef804c6384f091bbe9c915478ea3d70f29fe896e89b25c7a6c9b25
+S2	Eric Neyman on LessWrong, December 23, 2026, "For most US AI safety donors, I recommend political giving"	https://www.lesswrong.com/posts/5Z5TeCBkaxeAa2p3v/for-most-us-ai-safety-donors-i-recommend-political-giving	2026-12-24	665a08460f751eaac52b8cd7fd55422297036a25bc05780aa42af9db5c37328f
+S3	Citizens for Safe AI, "donor expression of interest"	https://safeai.org/eoi	2026-12-24	089ab08b3fa0e7978bf16be035dfedc7f526484044e455af06d113a15b66ee7e
+S4	Citizens for Safe AI, its page	https://safeai.org/	2026-12-24	e52913aaa0f5ccc6604e349417110ba3f87692eacaf648efe5248f1ad252b8a8
+S5	a post on LessWrong, November 25, 2026, "Effective Giving in Politics: Spending Better for AI Safety"	https://www.lesswrong.com/posts/eBfuqL3YQfeM6cBEs/effective-giving-in-politics-spending-better-for-ai-safety	2026-12-24	a4bd0bd6eb81a5e839d8fd86eaa33f001b71789b1ab6c379249c5e69661d10ef
+S6	Politico, "How the AI Doomers Won 2026", printed by Yahoo on November 6, 2026	https://www.yahoo.com/news/politics/articles/ai-doomers-won-2026-100000274.html	2026-12-24	4a8df60f8c50a4c9dfc5e089e09b37a40f80cd661fddb2c89eedc295b5e52f9a
+S7	Spotlight Delaware, August 27, 2026	https://spotlightdelaware.org/2026/08/27/democratic-treasurer-race-tops-1m-in-funding-as-outside-groups-join/	2026-12-24	ab132e3cf663975543ad5f10a5b8e6eff6e62d5d1bc5843e2c8a2676db4e61e4
+S8	Eric Neyman on X, November 10, 2026	https://x.com/ericneyman/status/2120222477171425717	2026-12-24	637cacf683954e3b5588c834020d9e0cac4e8540fdaaa137bfd297fc06375165
+S9	Delaware Code, title 15, section 8010	https://delcode.delaware.gov/title15/c080/sc02/index.html	2026-12-24	bac11364c020de90745e221dbf4c58ceeec902d69cb82acee1743be8110cc9c8
+S10	Delaware's export of all campaign gifts of February 2026	https://cfrs.elections.delaware.gov/Public/ViewReceipts?theme=vista	2026-12-12	029c174a3fe4f6c81ebc8d5550306aa17a86d17c5e1448bed8a43317d8816919
+S11	Delaware's export of all campaign gifts of March 2026	https://cfrs.elections.delaware.gov/Public/ViewReceipts?theme=vista	2026-12-12	7d9017728e2812421b24b6a062969cf08a4fd4eabbc4bd2a0def7b51f995c4be
+S12	Delaware's exports of all campaign gifts, 72 files for the months since January 2021; the hash is that of the list of their hashes	https://cfrs.elections.delaware.gov/Public/ViewReceipts?theme=vista	2026-12-12	675ce5afac175038066d2b11b9ad23a89b050391dd4e61cd85a02b4a9fb0a226
+S13	Federal Election Commission, gifts by three of the givers since September 2025, the answers of its data service; the hash is that of the list of the hashes of the three saved files	https://www.fec.gov/data/receipts/individual-contributions/	2026-12-24	c18af1c94a9a3ed040ff9c13f2b04525a8029d4fd10f863ab5b0734ab82abe31

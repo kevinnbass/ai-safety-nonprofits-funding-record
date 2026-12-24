@@ -1,0 +1,478 @@
+{
+ "card": {
+  "accent": "2026-03",
+  "beside": [
+   "Each block is one check of $1,200,",
+   "the most that one person may give,",
+   "from the San Francisco Bay Area."
+  ],
+  "colors": [
+   "#3b4a5e",
+   "#a9b2bf"
+  ],
+  "count": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   4,
+   0,
+   0,
+   13,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "cuts": [
+   {
+    "cut": "CUT_phone",
+    "marks": [
+     [
+      804,
+      34,
+      2113,
+      206
+     ]
+    ],
+    "words": "What is your Signal/phone number? *"
+   },
+   {
+    "cut": "CUT_budget",
+    "marks": [
+     [
+      1061,
+      34,
+      2032,
+      206
+     ]
+    ],
+    "words": "What would your donation budget be over the next 12 months if there were lots of high impact opportunities you are excited about? *"
+   },
+   {
+    "cut": "CUT_ref",
+    "marks": [
+     [
+      224,
+      208,
+      1370,
+      380
+     ]
+    ],
+    "words": "Who is someone in the AI safety community that we can reach out to as a reference for you? * If we have no mutual connections, please provide links to your online presence (e.g. LinkedIn, Facebook, website, etc.) and say a little bit about your interest in AI safety."
+   }
+  ],
+  "foot": [
+   "The checks are public and within the legal limit. One of the 13 worked at Anthropic,",
+   "one was a director at Coefficient Giving. PACs funded by tech executives on the other",
+   "side have raised over $100 million. Form read on Dec. 24, 2026, months to October",
+   "2026. Sources: safeai.org, Delaware, FEC, San Francisco Standard."
+  ],
+  "form": "The form of Citizens for Safe AI, three of its seven questions:",
+  "head": "In Delaware: 13 checks from the Bay Area in 12 days",
+  "high": 3750,
+  "kind": "club",
+  "labels": [
+   "13 in March 2026",
+   "4 in December 2025"
+  ],
+  "last": "No paper shows who asked the 13. The club started months later.",
+  "months": [
+   "2021-01",
+   "2021-02",
+   "2021-03",
+   "2021-04",
+   "2021-05",
+   "2021-06",
+   "2021-07",
+   "2021-08",
+   "2021-09",
+   "2021-10",
+   "2021-11",
+   "2021-12",
+   "2022-01",
+   "2022-02",
+   "2022-03",
+   "2022-04",
+   "2022-05",
+   "2022-06",
+   "2022-07",
+   "2022-08",
+   "2022-09",
+   "2022-10",
+   "2022-11",
+   "2022-12",
+   "2023-01",
+   "2023-02",
+   "2023-03",
+   "2023-04",
+   "2023-05",
+   "2023-06",
+   "2023-07",
+   "2023-08",
+   "2023-09",
+   "2023-10",
+   "2023-11",
+   "2023-12",
+   "2024-01",
+   "2024-02",
+   "2024-03",
+   "2024-04",
+   "2024-05",
+   "2024-06",
+   "2024-07",
+   "2024-08",
+   "2024-09",
+   "2024-10",
+   "2024-11",
+   "2024-12",
+   "2025-01",
+   "2025-02",
+   "2025-03",
+   "2025-04",
+   "2025-05",
+   "2025-06",
+   "2025-07",
+   "2025-08",
+   "2025-09",
+   "2025-10",
+   "2025-11",
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09",
+   "2026-10"
+  ],
+  "second": "2025-12",
+  "size": 0.625,
+  "title": [
+   "A donors’ club for AI safety wants",
+   "your phone number, your budget and",
+   "somebody who can vouch for you."
+  ],
+  "title_size": 130,
+  "under": "",
+  "under_head": "$1,200 each to the attorney general. One of the club’s founders gave that four days earlier."
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2145,
+    249
+   ],
+   "text": "A donors’ club for AI safety wants"
+  },
+  {
+   "box": [
+    130,
+    283,
+    2329,
+    407
+   ],
+   "text": "your phone number, your budget and"
+  },
+  {
+   "box": [
+    130,
+    441,
+    2177,
+    565
+   ],
+   "text": "somebody who can vouch for you."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    2209,
+    3635
+   ],
+   "text": "2026. Sources: safeai.org, Delaware, FEC, San Francisco Standard."
+  },
+  {
+   "box": [
+    130,
+    3471,
+    2708,
+    3541
+   ],
+   "text": "side have raised over $100 million. Form read on Dec. 24, 2026, months to October"
+  },
+  {
+   "box": [
+    130,
+    3377,
+    2794,
+    3445
+   ],
+   "text": "one was a director at Coefficient Giving. PACs funded by tech executives on the other"
+  },
+  {
+   "box": [
+    130,
+    3283,
+    2697,
+    3351
+   ],
+   "text": "The checks are public and within the legal limit. One of the 13 worked at Anthropic,"
+  },
+  {
+   "box": [
+    130,
+    646,
+    1854,
+    709
+   ],
+   "text": "The form of Citizens for Safe AI, three of its seven questions:"
+  },
+  {
+   "box": [
+    130,
+    2224,
+    2111,
+    2303
+   ],
+   "text": "In Delaware: 13 checks from the Bay Area in 12 days"
+  },
+  {
+   "box": [
+    130,
+    2323,
+    2455,
+    2386
+   ],
+   "text": "$1,200 each to the attorney general. One of the club’s founders gave that four days earlier."
+  },
+  {
+   "box": [
+    154,
+    3020,
+    271,
+    3063
+   ],
+   "text": "2021"
+  },
+  {
+   "box": [
+    622,
+    3020,
+    751,
+    3063
+   ],
+   "text": "2022"
+  },
+  {
+   "box": [
+    1090,
+    3019,
+    1221,
+    3063
+   ],
+   "text": "2023"
+  },
+  {
+   "box": [
+    1558,
+    3020,
+    1689,
+    3063
+   ],
+   "text": "2024"
+  },
+  {
+   "box": [
+    2026,
+    3020,
+    2155,
+    3063
+   ],
+   "text": "2025"
+  },
+  {
+   "box": [
+    2494,
+    3020,
+    2624,
+    3063
+   ],
+   "text": "2026"
+  },
+  {
+   "box": [
+    1219,
+    2423,
+    2532,
+    2539
+   ],
+   "text": "13 in March 2026"
+  },
+  {
+   "box": [
+    1853,
+    2826,
+    2415,
+    2871
+   ],
+   "text": "4 in December 2025"
+  },
+  {
+   "box": [
+    130,
+    2573,
+    1030,
+    2632
+   ],
+   "text": "Each block is one check of $1,200,"
+  },
+  {
+   "box": [
+    130,
+    2658,
+    1045,
+    2714
+   ],
+   "text": "the most that one person may give,"
+  },
+  {
+   "box": [
+    130,
+    2735,
+    994,
+    2792
+   ],
+   "text": "from the San Francisco Bay Area."
+  },
+  {
+   "box": [
+    130,
+    3124,
+    2095,
+    3186
+   ],
+   "text": "No paper shows who asked the 13. The club started months later."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    733,
+    2870,
+    2156
+   ],
+   "name": "the form"
+  },
+  {
+   "box": [
+    647,
+    2952,
+    686,
+    2996
+   ],
+   "name": "2022-02: 1"
+  },
+  {
+   "box": [
+    2324,
+    2952,
+    2363,
+    2996
+   ],
+   "name": "2025-09: 1"
+  },
+  {
+   "box": [
+    2441,
+    2820,
+    2480,
+    2996
+   ],
+   "name": "2025-12: 4"
+  },
+  {
+   "box": [
+    2558,
+    2424,
+    2597,
+    2996
+   ],
+   "name": "2026-03: 13"
+  },
+  {
+   "box": [
+    140,
+    2996,
+    2870,
+    3000
+   ],
+   "name": "the line of the months"
+  }
+ ],
+ "size": 1
+}
