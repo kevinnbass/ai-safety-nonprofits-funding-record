@@ -1,0 +1,77 @@
+{
+ "card": {
+  "title": [
+   "52 percent politics got a no.",
+   "54 percent got a yes.",
+   "And about half?"
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "The final no to Freedom Path rests on an earlier count of about 60 percent, and its",
+   "case is open. An appeals officer gave Crossroads GPS its yes, without a public",
+   "reason. The first two are shares of one year's spending. \"About half\" is what a",
+   "spokesman told Reuters about the group's funds. Anthropic announced $20 million for",
+   "Public First Action on Feb. 12, 2026, and another $20 million on July 21. No filing",
+   "says whose money paid for the ad. Sources: Freedom Path v. IRS, Document 54-2, a",
+   "letter by opponents of Crossroads GPS that quotes the IRS, the election commission,",
+   "Reuters, and the group's film on YouTube."
+  ]
+ },
+ "picture": {
+  "kind": "verdicts",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3750,
+  "title_size": 160,
+  "bars_line": "How much of the money went to politics?",
+  "bars": [
+   {
+    "name": "Freedom Path, conservative, counted by an IRS appeals officer",
+    "row": "Q11",
+    "in_the_words": "51.80%",
+    "big": "52%",
+    "stamp": "NO, 2020",
+    "dark": true
+   },
+   {
+    "name": "Crossroads GPS, conservative, counted by the IRS staff",
+    "row": "Q27",
+    "in_the_words": "54 percent",
+    "big": "54%",
+    "stamp": "YES, 2015"
+   },
+   {
+    "name": "Public First Action, which Anthropic funds, by its spokesman's word",
+    "row": "Q19",
+    "in_the_words": "About half",
+    "big": "about half",
+    "stamp": "?",
+    "open": true
+   }
+  ],
+  "sides": [
+   {
+    "line": "Freedom Path's ad, March 2012:",
+    "under": [
+     "The words, from a court paper.",
+     "31 days before the vote in Hatch's",
+     "party. The IRS called it politics."
+    ]
+   },
+   {
+    "line": "Public First Action's ad, March 2026:",
+    "under": [
+     "The voice: \"tell her to keep going\".",
+     "On TV from 8 days before her primary.",
+     "Nobody has ruled on it."
+    ]
+   }
+  ],
+  "court": "CUT_court",
+  "film": "CUT_film",
+  "size": 0.32
+ }
+}

@@ -1,0 +1,468 @@
+{
+ "card": {
+  "bars": [
+   {
+    "big": "52%",
+    "dark": true,
+    "name": "Freedom Path, conservative, counted by an IRS appeals officer",
+    "open": false,
+    "share": 51.8,
+    "stamp": "NO, 2020"
+   },
+   {
+    "big": "54%",
+    "dark": false,
+    "name": "Crossroads GPS, conservative, counted by the IRS staff",
+    "open": false,
+    "share": 54.0,
+    "stamp": "YES, 2015"
+   },
+   {
+    "big": "about half",
+    "dark": false,
+    "name": "Public First Action, which Anthropic funds, by its spokesman’s word",
+    "open": true,
+    "share": 50.0,
+    "stamp": "?"
+   }
+  ],
+  "bars_line": "How much of the money went to politics?",
+  "court": {
+   "cut": "CUT_court",
+   "marks": [
+    [
+     2,
+     287,
+     2390,
+     494
+    ]
+   ],
+   "words": "Call Senators Hatch and Lee. Tell them to keep fighting for the Balanced Budget Amendment."
+  },
+  "film": {
+   "cut": "CUT_film",
+   "words": "CALL CONGRESSWOMAN BUDZINSKI’S OFFICE"
+  },
+  "foot": [
+   "The final no to Freedom Path rests on an earlier count of about 60 percent, and its",
+   "case is open. An appeals officer gave Crossroads GPS its yes, without a public",
+   "reason. The first two are shares of one year’s spending. “About half” is what a",
+   "spokesman told Reuters about the group’s funds. Anthropic announced $20 million for",
+   "Public First Action on Feb. 12, 2026, and another $20 million on July 21. No filing",
+   "says whose money paid for the ad. Sources: Freedom Path v. IRS, Document 54-2, a",
+   "letter by opponents of Crossroads GPS that quotes the IRS, the election commission,",
+   "Reuters, and the group’s film on YouTube."
+  ],
+  "high": 3750,
+  "kind": "verdicts",
+  "sides": [
+   {
+    "line": "Freedom Path’s ad, March 2012:",
+    "under": [
+     "The words, from a court paper.",
+     "31 days before the vote in Hatch’s",
+     "party. The IRS called it politics."
+    ]
+   },
+   {
+    "line": "Public First Action’s ad, March 2026:",
+    "under": [
+     "The voice: “tell her to keep going”.",
+     "On TV from 8 days before her primary.",
+     "Nobody has ruled on it."
+    ]
+   }
+  ],
+  "size": 0.32,
+  "title": [
+   "52 percent politics got a no.",
+   "54 percent got a yes.",
+   "And about half?"
+  ],
+  "title_size": 160,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2169,
+    278
+   ],
+   "text": "52 percent politics got a no."
+  },
+  {
+   "box": [
+    130,
+    312,
+    1678,
+    463
+   ],
+   "text": "54 percent got a yes."
+  },
+  {
+   "box": [
+    130,
+    497,
+    1303,
+    618
+   ],
+   "text": "And about half?"
+  },
+  {
+   "box": [
+    130,
+    3568,
+    1412,
+    3635
+   ],
+   "text": "Reuters, and the group’s film on YouTube."
+  },
+  {
+   "box": [
+    130,
+    3474,
+    2767,
+    3542
+   ],
+   "text": "letter by opponents of Crossroads GPS that quotes the IRS, the election commission,"
+  },
+  {
+   "box": [
+    130,
+    3380,
+    2751,
+    3448
+   ],
+   "text": "says whose money paid for the ad. Sources: Freedom Path v. IRS, Document 54-2, a"
+  },
+  {
+   "box": [
+    130,
+    3279,
+    2616,
+    3354
+   ],
+   "text": "Public First Action on Feb. 12, 2026, and another $20 million on July 21. No filing"
+  },
+  {
+   "box": [
+    130,
+    3178,
+    2805,
+    3253
+   ],
+   "text": "spokesman told Reuters about the group’s funds. Anthropic announced $20 million for"
+  },
+  {
+   "box": [
+    130,
+    3085,
+    2516,
+    3152
+   ],
+   "text": "reason. The first two are shares of one year’s spending. “About half” is what a"
+  },
+  {
+   "box": [
+    130,
+    2991,
+    2563,
+    3059
+   ],
+   "text": "case is open. An appeals officer gave Crossroads GPS its yes, without a public"
+  },
+  {
+   "box": [
+    130,
+    2897,
+    2676,
+    2965
+   ],
+   "text": "The final no to Freedom Path rests on an earlier count of about 60 percent, and its"
+  },
+  {
+   "box": [
+    130,
+    713,
+    1576,
+    783
+   ],
+   "text": "How much of the money went to politics?"
+  },
+  {
+   "box": [
+    130,
+    817,
+    1917,
+    880
+   ],
+   "text": "Freedom Path, conservative, counted by an IRS appeals officer"
+  },
+  {
+   "box": [
+    1231,
+    920,
+    1508,
+    1018
+   ],
+   "text": "52%"
+  },
+  {
+   "box": [
+    2381,
+    944,
+    2729,
+    1015
+   ],
+   "text": "NO, 2020"
+  },
+  {
+   "box": [
+    130,
+    1091,
+    1716,
+    1154
+   ],
+   "text": "Crossroads GPS, conservative, counted by the IRS staff"
+  },
+  {
+   "box": [
+    1276,
+    1194,
+    1553,
+    1291
+   ],
+   "text": "54%"
+  },
+  {
+   "box": [
+    2370,
+    1218,
+    2739,
+    1289
+   ],
+   "text": "YES, 2015"
+  },
+  {
+   "box": [
+    130,
+    1366,
+    2042,
+    1428
+   ],
+   "text": "Public First Action, which Anthropic funds, by its spokesman’s word"
+  },
+  {
+   "box": [
+    1194,
+    1466,
+    1849,
+    1566
+   ],
+   "text": "about half"
+  },
+  {
+   "box": [
+    2532,
+    1492,
+    2577,
+    1552
+   ],
+   "text": "?"
+  },
+  {
+   "box": [
+    130,
+    1689,
+    1148,
+    1751
+   ],
+   "text": "Freedom Path’s ad, March 2012:"
+  },
+  {
+   "box": [
+    130,
+    2562,
+    926,
+    2618
+   ],
+   "text": "The words, from a court paper."
+  },
+  {
+   "box": [
+    130,
+    2637,
+    998,
+    2694
+   ],
+   "text": "31 days before the vote in Hatch’s"
+  },
+  {
+   "box": [
+    130,
+    2713,
+    923,
+    2770
+   ],
+   "text": "party. The IRS called it politics."
+  },
+  {
+   "box": [
+    1530,
+    1689,
+    2701,
+    1751
+   ],
+   "text": "Public First Action’s ad, March 2026:"
+  },
+  {
+   "box": [
+    1530,
+    2562,
+    2405,
+    2618
+   ],
+   "text": "The voice: “tell her to keep going”."
+  },
+  {
+   "box": [
+    1530,
+    2637,
+    2525,
+    2694
+   ],
+   "text": "On TV from 8 days before her primary."
+  },
+  {
+   "box": [
+    1530,
+    2714,
+    2131,
+    2770
+   ],
+   "text": "Nobody has ruled on it."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    1197,
+    894,
+    2190,
+    1054
+   ],
+   "holds": [
+    "52%"
+   ],
+   "name": "the rest: Freedom Path, conservative, counted by an IRS appeals officer"
+  },
+  {
+   "box": [
+    130,
+    894,
+    1197,
+    1054
+   ],
+   "name": "the share: Freedom Path, conservative, counted by an IRS appeals officer"
+  },
+  {
+   "box": [
+    2240,
+    894,
+    2870,
+    1054
+   ],
+   "holds": [
+    "NO, 2020"
+   ],
+   "name": "the stamp NO, 2020 for Freedom Path, conservative, counted by an IRS appeals officer"
+  },
+  {
+   "box": [
+    1242,
+    1168,
+    2190,
+    1328
+   ],
+   "holds": [
+    "54%"
+   ],
+   "name": "the rest: Crossroads GPS, conservative, counted by the IRS staff"
+  },
+  {
+   "box": [
+    130,
+    1168,
+    1242,
+    1328
+   ],
+   "name": "the share: Crossroads GPS, conservative, counted by the IRS staff"
+  },
+  {
+   "box": [
+    2240,
+    1168,
+    2870,
+    1328
+   ],
+   "holds": [
+    "YES, 2015"
+   ],
+   "name": "the stamp YES, 2015 for Crossroads GPS, conservative, counted by the IRS staff"
+  },
+  {
+   "box": [
+    1160,
+    1442,
+    2190,
+    1602
+   ],
+   "holds": [
+    "about half"
+   ],
+   "name": "the rest: Public First Action, which Anthropic funds, by its spokesman’s word"
+  },
+  {
+   "box": [
+    130,
+    1442,
+    1160,
+    1602
+   ],
+   "name": "the share: Public First Action, which Anthropic funds, by its spokesman’s word"
+  },
+  {
+   "box": [
+    2240,
+    1442,
+    2870,
+    1602
+   ],
+   "holds": [
+    "?"
+   ],
+   "name": "the stamp ? for Public First Action, which Anthropic funds, by its spokesman’s word"
+  },
+  {
+   "box": [
+    130,
+    1776,
+    1470,
+    2530
+   ],
+   "name": "the print of 2012"
+  },
+  {
+   "box": [
+    1530,
+    1776,
+    2870,
+    2530
+   ],
+   "name": "the frame of 2026"
+  }
+ ],
+ "size": 1
+}

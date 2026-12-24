@@ -1,0 +1,70 @@
+{
+ "sha256": "a99cfdc39b7924144594b9861911f409171b1e4cee3f584a0dc0e210c9f9f3be",
+ "box": null,
+ "document": "Freedom Path v. IRS, Document 54-2, page 8, the audio of the ad Three Men",
+ "words": "Call Senators Hatch and Lee. Tell them to keep fighting for the Balanced Budget Amendment.",
+ "marked_words": "Tell them to keep fighting",
+ "marks": [
+  [
+   2,
+   287,
+   2390,
+   494
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2541,
+   207
+  ],
+  [
+   0,
+   287,
+   3899,
+   494
+  ],
+  [
+   0,
+   574,
+   1832,
+   781
+  ]
+ ],
+ "row_words": [
+  "Call Senators Hatch and Lee.",
+  "Tell them to keep fighting for the Balanced",
+  "Budget Amendment."
+ ],
+ "places": [
+  [
+   1389,
+   9012,
+   3930,
+   9219
+  ],
+  [
+   1389,
+   10511,
+   5288,
+   10718
+  ],
+  [
+   1389,
+   10757,
+   3221,
+   10964
+  ]
+ ],
+ "address": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.218275/gov.uscourts.dcd.218275.54.2.pdf",
+ "page_sha256": "cacf23b27e6421947f718f349e4a77575d98d0584f64c890c927298ad354c30f",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 8,
+ "left_out_after": null,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
