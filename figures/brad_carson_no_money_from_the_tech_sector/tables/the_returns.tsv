@@ -1,6 +1,14 @@
-source_id	place	what	dollars
-S6	Schedule I, Part II	Grant to Americans for Responsible Innovation, general support	2948728
-S5	Part I, line 8	All gifts and grants of the year	5235582
-S5	Part I, line 12	All income of the year	5244469
-S5	Part X, line 3, end of the year	Pledges and grants not yet paid in	3100000
-S6	Part VII	Dustin Moskovitz, director	
+source_id	place	what	dollars	year
+S6	Schedule I, Part II	Grant to Americans for Responsible Innovation, general support	2948728	2024
+S5	Part I, line 8	All gifts and grants of the year	5235582	2024
+S5	Part I, line 12	All income of the year	5244469	2024
+S5	Part X, line 3, end of the year	Pledges and grants not yet paid in	3100000	2024
+S6	Part VII	Dustin Moskovitz, director		2024
+S17	Schedule I, Part II	Grant to Americans for Responsible Innovation, general support	9283100	2025
+S17	Schedule I, Part II	Grant to Americans for Responsible Innovation, policy advocacy work on the intersection of AI and bio risks	446500	2025
+S17	Schedule I, Part II	Second grant to Americans for Responsible Innovation, general support	51272	2025
+S17	Schedule I, Part II, the three lines added up	Grants to Americans for Responsible Innovation in 2025	9780872	2025
+S18	Part I, line 8	All gifts and grants of 2025	10111501	2025
+S18	Part I, line 12	All income of the year	10244468	2025
+S18	Part X, line 3, end of the year	Pledges and grants not yet paid in	8423	2025
+S17	Part VII	Dustin Moskovitz, director		2025
