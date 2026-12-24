@@ -1,0 +1,1088 @@
+{
+ "card": {
+  "alone": "for one",
+  "foot": [
+   "The House ethics committee approved the trip of May 2025 in advance. The Aspen",
+   "Institute ran it and says that the charity “did not play a role in organizing or",
+   "conducting the conference”. Two people from Google DeepMind spoke, too.",
+   "Costs: the sponsor’s forms to the House."
+  ],
+  "head": "What each trip cost, for two:",
+  "high": 3750,
+  "kind": "trip",
+  "line": [
+   "Three senators went, too: Durbin, Heinrich,",
+   "Van Hollen. Their forms aren’t in the sum."
+  ],
+  "over": [
+   "$306,818 for the 19 from the House and the 17 they brought along."
+  ],
+  "people": [
+   {
+    "name": "Dan Crenshaw",
+    "one": false,
+    "part": 1.0,
+    "usd": "$24,104",
+    "where": "Texas"
+   },
+   {
+    "name": "Andy Harris",
+    "one": false,
+    "part": 0.8028542980418187,
+    "usd": "$19,352",
+    "where": "Maryland"
+   },
+   {
+    "name": "Jim Baird",
+    "one": false,
+    "part": 0.7546050448058413,
+    "usd": "$18,189",
+    "where": "Indiana"
+   },
+   {
+    "name": "Neal Dunn",
+    "one": false,
+    "part": 0.7484649850647196,
+    "usd": "$18,041",
+    "where": "Florida"
+   },
+   {
+    "name": "Jay Obernolte",
+    "one": false,
+    "part": 0.7430302024560239,
+    "usd": "$17,910",
+    "where": "California"
+   },
+   {
+    "name": "Pete Aguilar",
+    "one": false,
+    "part": 0.7391304347826086,
+    "usd": "$17,816",
+    "where": "California"
+   },
+   {
+    "name": "Diana DeGette",
+    "one": false,
+    "part": 0.7269747759707932,
+    "usd": "$17,523",
+    "where": "Colorado"
+   },
+   {
+    "name": "Ted Lieu",
+    "one": false,
+    "part": 0.7205443079986724,
+    "usd": "$17,368",
+    "where": "California"
+   },
+   {
+    "name": "Ami Bera",
+    "one": false,
+    "part": 0.7063972784600067,
+    "usd": "$17,027",
+    "where": "California"
+   },
+   {
+    "name": "Adam Smith",
+    "one": false,
+    "part": 0.7000497842681712,
+    "usd": "$16,874",
+    "where": "Washington"
+   },
+   {
+    "name": "Jim McGovern",
+    "one": false,
+    "part": 0.6899684699634915,
+    "usd": "$16,631",
+    "where": "Massachusetts"
+   },
+   {
+    "name": "Darin LaHood",
+    "one": false,
+    "part": 0.6746598075008298,
+    "usd": "$16,262",
+    "where": "Illinois"
+   },
+   {
+    "name": "Bill Foster",
+    "one": false,
+    "part": 0.6704281447062728,
+    "usd": "$16,160",
+    "where": "Illinois"
+   },
+   {
+    "name": "Rick Larsen",
+    "one": false,
+    "part": 0.614669764354464,
+    "usd": "$14,816",
+    "where": "Washington"
+   },
+   {
+    "name": "Darrell Issa",
+    "one": false,
+    "part": 0.5867076003982742,
+    "usd": "$14,142",
+    "where": "California"
+   },
+   {
+    "name": "Kim Schrier",
+    "one": false,
+    "part": 0.584550282110853,
+    "usd": "$14,090",
+    "where": "Washington"
+   },
+   {
+    "name": "Pete Sessions",
+    "one": false,
+    "part": 0.5729339528708928,
+    "usd": "$13,810",
+    "where": "Texas"
+   },
+   {
+    "name": "Sara Jacobs",
+    "one": true,
+    "part": 0.3813889810819781,
+    "usd": "$9,193",
+    "where": "California"
+   },
+   {
+    "name": "John Joyce",
+    "one": true,
+    "part": 0.31156654497178893,
+    "usd": "$7,510",
+    "where": "Pennsylvania"
+   }
+  ],
+  "shown": [
+   {
+    "after": "That’s Brad Carson’s charity.",
+    "cut": "CUT_paid",
+    "label": [
+     "The House ethics",
+     "committee’s letter:"
+    ],
+    "marks": [
+     [
+      1625,
+      210,
+      3733,
+      379
+     ]
+    ],
+    "rows": [
+     [
+      4894,
+      48,
+      5729,
+      208
+     ],
+     [
+      46,
+      214,
+      1603,
+      373
+     ],
+     [
+      1617,
+      214,
+      3033,
+      373
+     ],
+     [
+      3047,
+      214,
+      3771,
+      373
+     ]
+    ],
+    "words": "sponsored by Aspen Institute, Inc., and Center for Responsible Innovation."
+   },
+   {
+    "after": "",
+    "cut": "CUT_hour",
+    "label": [
+     "The hour before dinner",
+     "on Wednesday:"
+    ],
+    "marks": [
+     [
+      55,
+      234,
+      2456,
+      407
+     ]
+    ],
+    "rows": [
+     [
+      49,
+      49,
+      1253,
+      212
+     ],
+     [
+      1257,
+      49,
+      2888,
+      212
+     ],
+     [
+      2892,
+      49,
+      4552,
+      212
+     ],
+     [
+      49,
+      237,
+      1748,
+      401
+     ],
+     [
+      1751,
+      237,
+      2462,
+      401
+     ]
+    ],
+    "words": "6:30 – 7:30 PM: Pre-Dinner Remarks: Software Singularity Jack Clark, Co-Founder of Anthropic,"
+   },
+   {
+    "after": "",
+    "cut": "CUT_last",
+    "label": [
+     "The last session:"
+    ],
+    "marks": [
+     [
+      1773,
+      46,
+      4564,
+      219
+     ]
+    ],
+    "rows": [
+     [
+      50,
+      49,
+      1764,
+      213
+     ],
+     [
+      1768,
+      49,
+      3097,
+      213
+     ],
+     [
+      3101,
+      49,
+      4579,
+      213
+     ],
+     [
+      4583,
+      49,
+      5648,
+      213
+     ],
+     [
+      50,
+      238,
+      806,
+      401
+     ]
+    ],
+    "words": "In this concluding session, Dr. Brad Carson will synthesize key insights from the week’s discussions"
+   }
+  ],
+  "title": [
+   "22 members of Congress went",
+   "to Spain to learn about AI."
+  ],
+  "title_size": 196,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2864,
+    309
+   ],
+   "text": "22 members of Congress went"
+  },
+  {
+   "box": [
+    130,
+    343,
+    2414,
+    525
+   ],
+   "text": "to Spain to learn about AI."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    1389,
+    3635
+   ],
+   "text": "Costs: the sponsor’s forms to the House."
+  },
+  {
+   "box": [
+    130,
+    3473,
+    2485,
+    3541
+   ],
+   "text": "conducting the conference”. Two people from Google DeepMind spoke, too."
+  },
+  {
+   "box": [
+    130,
+    3380,
+    2421,
+    3447
+   ],
+   "text": "Institute ran it and says that the charity “did not play a role in organizing or"
+  },
+  {
+   "box": [
+    130,
+    3286,
+    2725,
+    3354
+   ],
+   "text": "The House ethics committee approved the trip of May 2025 in advance. The Aspen"
+  },
+  {
+   "box": [
+    130,
+    599,
+    2478,
+    684
+   ],
+   "text": "$306,818 for the 19 from the House and the 17 they brought along."
+  },
+  {
+   "box": [
+    130,
+    758,
+    1067,
+    825
+   ],
+   "text": "What each trip cost, for two:"
+  },
+  {
+   "box": [
+    152,
+    877,
+    803,
+    939
+   ],
+   "text": "Dan Crenshaw, Texas"
+  },
+  {
+   "box": [
+    1350,
+    870,
+    1608,
+    940
+   ],
+   "text": "$24,104"
+  },
+  {
+   "box": [
+    152,
+    991,
+    825,
+    1056
+   ],
+   "text": "Andy Harris, Maryland"
+  },
+  {
+   "box": [
+    1351,
+    983,
+    1608,
+    1053
+   ],
+   "text": "$19,352"
+  },
+  {
+   "box": [
+    152,
+    1105,
+    689,
+    1166
+   ],
+   "text": "Jim Baird, Indiana"
+  },
+  {
+   "box": [
+    1370,
+    1097,
+    1608,
+    1167
+   ],
+   "text": "$18,189"
+  },
+  {
+   "box": [
+    152,
+    1218,
+    708,
+    1279
+   ],
+   "text": "Neal Dunn, Florida"
+  },
+  {
+   "box": [
+    1363,
+    1210,
+    1608,
+    1280
+   ],
+   "text": "$18,041"
+  },
+  {
+   "box": [
+    152,
+    1331,
+    899,
+    1397
+   ],
+   "text": "Jay Obernolte, California"
+  },
+  {
+   "box": [
+    1373,
+    1324,
+    1608,
+    1394
+   ],
+   "text": "$17,910"
+  },
+  {
+   "box": [
+    152,
+    1444,
+    831,
+    1510
+   ],
+   "text": "Pete Aguilar, California"
+  },
+  {
+   "box": [
+    1375,
+    1437,
+    1608,
+    1507
+   ],
+   "text": "$17,816"
+  },
+  {
+   "box": [
+    152,
+    1558,
+    906,
+    1620
+   ],
+   "text": "Diana DeGette, Colorado"
+  },
+  {
+   "box": [
+    1361,
+    1551,
+    1608,
+    1621
+   ],
+   "text": "$17,523"
+  },
+  {
+   "box": [
+    152,
+    1671,
+    728,
+    1733
+   ],
+   "text": "Ted Lieu, California"
+  },
+  {
+   "box": [
+    1360,
+    1664,
+    1608,
+    1734
+   ],
+   "text": "$17,368"
+  },
+  {
+   "box": [
+    152,
+    1784,
+    747,
+    1846
+   ],
+   "text": "Ami Bera, California"
+  },
+  {
+   "box": [
+    1364,
+    1777,
+    1608,
+    1847
+   ],
+   "text": "$17,027"
+  },
+  {
+   "box": [
+    152,
+    1898,
+    919,
+    1964
+   ],
+   "text": "Adam Smith, Washington"
+  },
+  {
+   "box": [
+    1354,
+    1891,
+    1608,
+    1961
+   ],
+   "text": "$16,874"
+  },
+  {
+   "box": [
+    152,
+    2011,
+    1087,
+    2073
+   ],
+   "text": "Jim McGovern, Massachusetts"
+  },
+  {
+   "box": [
+    1365,
+    2004,
+    1608,
+    2074
+   ],
+   "text": "$16,631"
+  },
+  {
+   "box": [
+    152,
+    2126,
+    786,
+    2187
+   ],
+   "text": "Darin LaHood, Illinois"
+  },
+  {
+   "box": [
+    1349,
+    2118,
+    1608,
+    2188
+   ],
+   "text": "$16,262"
+  },
+  {
+   "box": [
+    152,
+    2239,
+    661,
+    2300
+   ],
+   "text": "Bill Foster, Illinois"
+  },
+  {
+   "box": [
+    1368,
+    2231,
+    1608,
+    2301
+   ],
+   "text": "$16,160"
+  },
+  {
+   "box": [
+    152,
+    2352,
+    899,
+    2417
+   ],
+   "text": "Rick Larsen, Washington"
+  },
+  {
+   "box": [
+    1362,
+    2344,
+    1608,
+    2414
+   ],
+   "text": "$14,816"
+  },
+  {
+   "box": [
+    152,
+    2465,
+    803,
+    2527
+   ],
+   "text": "Darrell Issa, California"
+  },
+  {
+   "box": [
+    1367,
+    2458,
+    1608,
+    2528
+   ],
+   "text": "$14,142"
+  },
+  {
+   "box": [
+    152,
+    2578,
+    891,
+    2644
+   ],
+   "text": "Kim Schrier, Washington"
+  },
+  {
+   "box": [
+    1342,
+    2571,
+    1608,
+    2641
+   ],
+   "text": "$14,090"
+  },
+  {
+   "box": [
+    152,
+    2692,
+    785,
+    2754
+   ],
+   "text": "Pete Sessions, Texas"
+  },
+  {
+   "box": [
+    1361,
+    2685,
+    1608,
+    2755
+   ],
+   "text": "$13,810"
+  },
+  {
+   "box": [
+    152,
+    2805,
+    1093,
+    2867
+   ],
+   "text": "Sara Jacobs, California, for one"
+  },
+  {
+   "box": [
+    1398,
+    2798,
+    1608,
+    2868
+   ],
+   "text": "$9,193"
+  },
+  {
+   "box": [
+    152,
+    2920,
+    1182,
+    2985
+   ],
+   "text": "John Joyce, Pennsylvania, for one"
+  },
+  {
+   "box": [
+    1403,
+    2912,
+    1608,
+    2982
+   ],
+   "text": "$7,510"
+  },
+  {
+   "box": [
+    130,
+    3040,
+    1343,
+    3097
+   ],
+   "text": "Three senators went, too: Durbin, Heinrich,"
+  },
+  {
+   "box": [
+    130,
+    3113,
+    1298,
+    3162
+   ],
+   "text": "Van Hollen. Their forms aren’t in the sum."
+  },
+  {
+   "box": [
+    1720,
+    758,
+    2361,
+    818
+   ],
+   "text": "The House ethics"
+  },
+  {
+   "box": [
+    1720,
+    836,
+    2401,
+    896
+   ],
+   "text": "committee’s letter:"
+  },
+  {
+   "box": [
+    1720,
+    1439,
+    2598,
+    1507
+   ],
+   "text": "That’s Brad Carson’s charity."
+  },
+  {
+   "box": [
+    1720,
+    1581,
+    2562,
+    1641
+   ],
+   "text": "The hour before dinner"
+  },
+  {
+   "box": [
+    1720,
+    1659,
+    2286,
+    1733
+   ],
+   "text": "on Wednesday:"
+  },
+  {
+   "box": [
+    1720,
+    2472,
+    2335,
+    2532
+   ],
+   "text": "The last session:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    855,
+    1630,
+    954
+   ],
+   "holds": [
+    "Dan Crenshaw, Texas",
+    "$24,104"
+   ],
+   "name": "the bar of Dan Crenshaw",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    968,
+    1334,
+    1067
+   ],
+   "holds": [
+    "Andy Harris, Maryland",
+    "$19,352"
+   ],
+   "name": "the bar of Andy Harris",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1082,
+    1262,
+    1181
+   ],
+   "holds": [
+    "Jim Baird, Indiana",
+    "$18,189"
+   ],
+   "name": "the bar of Jim Baird",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1195,
+    1253,
+    1294
+   ],
+   "holds": [
+    "Neal Dunn, Florida",
+    "$18,041"
+   ],
+   "name": "the bar of Neal Dunn",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1309,
+    1245,
+    1408
+   ],
+   "holds": [
+    "Jay Obernolte, California",
+    "$17,910"
+   ],
+   "name": "the bar of Jay Obernolte",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1422,
+    1239,
+    1521
+   ],
+   "holds": [
+    "Pete Aguilar, California",
+    "$17,816"
+   ],
+   "name": "the bar of Pete Aguilar",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1536,
+    1220,
+    1635
+   ],
+   "holds": [
+    "Diana DeGette, Colorado",
+    "$17,523"
+   ],
+   "name": "the bar of Diana DeGette",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1649,
+    1211,
+    1748
+   ],
+   "holds": [
+    "Ted Lieu, California",
+    "$17,368"
+   ],
+   "name": "the bar of Ted Lieu",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1762,
+    1190,
+    1861
+   ],
+   "holds": [
+    "Ami Bera, California",
+    "$17,027"
+   ],
+   "name": "the bar of Ami Bera",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1876,
+    1180,
+    1975
+   ],
+   "holds": [
+    "Adam Smith, Washington",
+    "$16,874"
+   ],
+   "name": "the bar of Adam Smith",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1989,
+    1165,
+    2088
+   ],
+   "holds": [
+    "Jim McGovern, Massachusetts",
+    "$16,631"
+   ],
+   "name": "the bar of Jim McGovern",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2103,
+    1142,
+    2202
+   ],
+   "holds": [
+    "Darin LaHood, Illinois",
+    "$16,262"
+   ],
+   "name": "the bar of Darin LaHood",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2216,
+    1136,
+    2315
+   ],
+   "holds": [
+    "Bill Foster, Illinois",
+    "$16,160"
+   ],
+   "name": "the bar of Bill Foster",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2329,
+    1052,
+    2428
+   ],
+   "holds": [
+    "Rick Larsen, Washington",
+    "$14,816"
+   ],
+   "name": "the bar of Rick Larsen",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2443,
+    1010,
+    2542
+   ],
+   "holds": [
+    "Darrell Issa, California",
+    "$14,142"
+   ],
+   "name": "the bar of Darrell Issa",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2556,
+    1007,
+    2655
+   ],
+   "holds": [
+    "Kim Schrier, Washington",
+    "$14,090"
+   ],
+   "name": "the bar of Kim Schrier",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2670,
+    989,
+    2769
+   ],
+   "holds": [
+    "Pete Sessions, Texas",
+    "$13,810"
+   ],
+   "name": "the bar of Pete Sessions",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2783,
+    702,
+    2882
+   ],
+   "holds": [
+    "Sara Jacobs, California, for one",
+    "$9,193"
+   ],
+   "name": "the bar of Sara Jacobs",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2897,
+    597,
+    2996
+   ],
+   "holds": [
+    "John Joyce, Pennsylvania, for one",
+    "$7,510"
+   ],
+   "name": "the bar of John Joyce",
+   "under": true
+  },
+  {
+   "box": [
+    1720,
+    928,
+    2870,
+    1417
+   ],
+   "name": "the print CUT_paid"
+  },
+  {
+   "box": [
+    1720,
+    1765,
+    2870,
+    2376
+   ],
+   "name": "the print CUT_hour"
+  },
+  {
+   "box": [
+    1720,
+    2564,
+    2870,
+    3175
+   ],
+   "name": "the print CUT_last"
+  }
+ ],
+ "size": 1
+}

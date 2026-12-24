@@ -1,0 +1,57 @@
+{
+ "sha256": "c457d075c5620b57d12761e7fafda3d86ba4da8a5bc6183d7e884afbb437aad7",
+ "document": "Letter of the House Committee on Ethics to Ted Lieu, May 21, 2025",
+ "box": [
+  800,
+  3911,
+  6545,
+  4236
+ ],
+ "pad": 48,
+ "page": 8,
+ "words": "your and your spouse's proposed trip to Spain, 1 scheduled for May 23 to 31, 2025, sponsored by Aspen Institute, Inc., and Center for Responsible Innovation. We note that this trip includes",
+ "marked_words": "Center for Responsible Innovation.",
+ "marks": [
+  [
+   1625,
+   210,
+   3733,
+   379
+  ]
+ ],
+ "rows": [
+  [
+   4894,
+   48,
+   5729,
+   208
+  ],
+  [
+   46,
+   214,
+   1603,
+   373
+  ],
+  [
+   1617,
+   214,
+   3033,
+   373
+  ],
+  [
+   3047,
+   214,
+   3771,
+   373
+  ]
+ ],
+ "row_words": [
+  "sponsored by",
+  "Aspen Institute, Inc., and",
+  "Center for Responsible",
+  "Innovation."
+ ],
+ "address": "https://disclosures-clerk.house.gov/gtimages/ST/2025/500031250.pdf",
+ "page_sha256": "002c741962247ca269a63dffaf376d6a663a35eadb0e2b8661f75ed929919dbc",
+ "how": "Whole words of page 8, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

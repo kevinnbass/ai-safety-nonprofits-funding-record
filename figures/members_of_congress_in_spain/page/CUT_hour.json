@@ -1,0 +1,64 @@
+{
+ "sha256": "790963f18f7305af6f0143f76516eb33523aaa2e8bf9b4e56a7e33cf8cf77b4b",
+ "document": "Program of the conference, Wednesday, May 28, 2025, attached to the filing of Ted Lieu",
+ "box": [
+  799,
+  5192,
+  5367,
+  5544
+ ],
+ "pad": 49,
+ "page": 14,
+ "words": "6:30 – 7:30 PM: Pre-Dinner Remarks: Software Singularity Jack Clark, Co-Founder of Anthropic, will deliver thought-provoking",
+ "marked_words": "Jack Clark, Co-Founder of Anthropic,",
+ "marks": [
+  [
+   55,
+   234,
+   2456,
+   407
+  ]
+ ],
+ "rows": [
+  [
+   49,
+   49,
+   1253,
+   212
+  ],
+  [
+   1257,
+   49,
+   2888,
+   212
+  ],
+  [
+   2892,
+   49,
+   4552,
+   212
+  ],
+  [
+   49,
+   237,
+   1748,
+   401
+  ],
+  [
+   1751,
+   237,
+   2462,
+   401
+  ]
+ ],
+ "row_words": [
+  "6:30 – 7:30 PM:",
+  "Pre-Dinner Remarks:",
+  "Software Singularity",
+  "Jack Clark, Co-Founder of",
+  "Anthropic,"
+ ],
+ "address": "https://disclosures-clerk.house.gov/gtimages/ST/2025/500031250.pdf",
+ "page_sha256": "002c741962247ca269a63dffaf376d6a663a35eadb0e2b8661f75ed929919dbc",
+ "how": "Whole words of page 14, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

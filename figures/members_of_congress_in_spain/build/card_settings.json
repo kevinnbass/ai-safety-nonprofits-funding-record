@@ -1,0 +1,62 @@
+{
+ "card": {
+  "title": [
+   "22 members of Congress went",
+   "to Spain to learn about AI."
+  ],
+  "under": "",
+  "foot_size": 62,
+  "foot": [
+   "The House ethics committee approved the trip of May 2025 in advance. The Aspen",
+   "Institute ran it and says that the charity \"did not play a role in organizing or",
+   "conducting the conference\". Two people from Google DeepMind spoke, too.",
+   "Costs: the sponsor's forms to the House."
+  ]
+ },
+ "picture": {
+  "kind": "trip",
+  "table": "travelers",
+  "tables": [
+   "travelers"
+  ],
+  "high": 3750,
+  "title_size": 196,
+  "over": [
+   "{total} for the {n} from the House and the {more} they brought along."
+  ],
+  "also": [
+   "Dick Durbin",
+   "Martin Heinrich",
+   "Chris Van Hollen"
+  ],
+  "line": [
+   "Three senators went, too: Durbin, Heinrich,",
+   "Van Hollen. Their forms aren't in the sum."
+  ],
+  "head": "What each trip cost, for two:",
+  "alone": "for one",
+  "shown": [
+   {
+    "cut": "CUT_paid",
+    "label": [
+     "The House ethics",
+     "committee's letter:"
+    ],
+    "after": "That's Brad Carson's charity."
+   },
+   {
+    "cut": "CUT_hour",
+    "label": [
+     "The hour before dinner",
+     "on Wednesday:"
+    ]
+   },
+   {
+    "cut": "CUT_last",
+    "label": [
+     "The last session:"
+    ]
+   }
+  ]
+ }
+}

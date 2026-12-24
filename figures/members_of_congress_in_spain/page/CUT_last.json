@@ -1,0 +1,64 @@
+{
+ "sha256": "86de0064690a418d8d1fffb1131e0c110f2b23251cfe6a335fec8aa8c0c74aae",
+ "document": "Program of the conference, Friday, May 30, 2025, attached to the filing of Ted Lieu",
+ "box": [
+  799,
+  4627,
+  6464,
+  4979
+ ],
+ "pad": 49,
+ "page": 18,
+ "words": "In this concluding session, Dr. Brad Carson will synthesize key insights from the week’s discussions and reflect on what they mean for U.S. global leadership in an era shaped by",
+ "marked_words": "Dr. Brad Carson will synthesize key insights",
+ "marks": [
+  [
+   1773,
+   46,
+   4564,
+   219
+  ]
+ ],
+ "rows": [
+  [
+   50,
+   49,
+   1764,
+   213
+  ],
+  [
+   1768,
+   49,
+   3097,
+   213
+  ],
+  [
+   3101,
+   49,
+   4579,
+   213
+  ],
+  [
+   4583,
+   49,
+   5648,
+   213
+  ],
+  [
+   50,
+   238,
+   806,
+   401
+  ]
+ ],
+ "row_words": [
+  "In this concluding session,",
+  "Dr. Brad Carson will",
+  "synthesize key insights",
+  "from the week’s",
+  "discussions"
+ ],
+ "address": "https://disclosures-clerk.house.gov/gtimages/ST/2025/500031250.pdf",
+ "page_sha256": "002c741962247ca269a63dffaf376d6a663a35eadb0e2b8661f75ed929919dbc",
+ "how": "Whole words of page 18, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}
