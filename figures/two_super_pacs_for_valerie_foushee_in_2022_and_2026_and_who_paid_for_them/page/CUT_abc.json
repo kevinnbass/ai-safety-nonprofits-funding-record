@@ -1,0 +1,76 @@
+{
+ "sha256": "793ab64ace61917199c429d2cc1e5e4494a811dd8c27483be4927da4ed1cb2e6",
+ "box": null,
+ "document": "ABC News, April 2, 2026, on the page of Good Morning America",
+ "words": "\"Public First Action doesn't disclose its donors,\" Rivera-Rodriguez told ABC News.",
+ "marked_words": "doesn't disclose its donors,\"",
+ "marks": [
+  [
+   1246,
+   0,
+   2291,
+   151
+  ],
+  [
+   5,
+   177,
+   728,
+   328
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2296,
+   151
+  ],
+  [
+   0,
+   177,
+   2209,
+   328
+  ],
+  [
+   0,
+   354,
+   730,
+   505
+  ]
+ ],
+ "row_words": [
+  "\"Public First Action doesn't disclose",
+  "its donors,\" Rivera-Rodriguez told",
+  "ABC News."
+ ],
+ "places": [
+  [
+   65,
+   114,
+   2361,
+   265
+  ],
+  [
+   65,
+   370,
+   2274,
+   521
+  ],
+  [
+   65,
+   626,
+   795,
+   777
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.goodmorningamerica.com/news/story/ai-industry-2026-midterms-government-regulations-looming-131610305",
+ "page_sha256": "e385df2caccd65efecdb55dae58a1e5d537ec065e4c112b3587b6f636d9d2923",
+ "how": "whole lines of the saved page in a narrow window, nothing set anew",
+ "seen": "2026-12-24T17:59:10Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

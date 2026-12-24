@@ -1,0 +1,463 @@
+{
+ "card": {
+  "foot": [
+   "Foushee is a Democrat in Congress from North Carolina. She doesn’t pick who runs ads",
+   "for her, and no paper connects the two super PACs. Bankman-Fried’s money turned out",
+   "to be his customers’, and his next $10 million stood in a report three days after",
+   "the primary. Jobs and Democracy PAC and the nonprofit Public First Action belong to",
+   "Brad Carson’s network. A nonprofit like that mostly doesn’t have to name its donors.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. It says that its money can’t be used to influence",
+   "elections. No filing says whose money the group passed on. The second $20 million",
+   "came after the primary. Sources: FEC, ABC News."
+  ],
+  "high": 3580,
+  "kind": "twoclocks",
+  "races": [
+   {
+    "ads": [
+     -33,
+     -11
+    ],
+    "cuts": [],
+    "days": "28 days before",
+    "name": "Protect Our Future PAC",
+    "named": {
+     "label": "April 19 report:",
+     "words": "Samuel Bankman-Fried, $13,000,000"
+    },
+    "paid": "$1.0 million for ads, April 14 to May 6",
+    "papers": "",
+    "reports": [
+     {
+      "at": -32,
+      "label": "April 15 report: ",
+      "words": "the name of a trust company"
+     },
+     {
+      "at": -28,
+      "label": "April 19 report: ",
+      "words": "Samuel Bankman-Fried"
+     }
+    ],
+    "vote": "primary, May 17",
+    "year": "2022"
+   },
+   {
+    "ads": [
+     -12,
+     -8
+    ],
+    "cuts": [
+     {
+      "cut": "CUT_abc",
+      "label": [
+       "And who gave to that one?",
+       "Its spokesperson, April 2:"
+      ],
+      "marks": [
+       [
+        1246,
+        0,
+        2291,
+        151
+       ],
+       [
+        5,
+        177,
+        728,
+        328
+       ]
+      ],
+      "size": 0.5,
+      "words": "“Public First Action doesn’t disclose its donors,” Rivera-Rodriguez told ABC News."
+     }
+    ],
+    "days": "43 days after",
+    "name": "Jobs and Democracy PAC",
+    "named": {
+     "label": "April 15 report:",
+     "words": "Public First Action, $2,650,000"
+    },
+    "paid": "$1.6 million for ads, February 19 to 23",
+    "papers": "",
+    "reports": [
+     {
+      "at": 43,
+      "label": "April 15 report: ",
+      "words": "Public First Action"
+     }
+    ],
+    "vote": "primary, March 3",
+    "year": "2026"
+   }
+  ],
+  "span": [
+   -36,
+   46
+  ],
+  "title": [
+   "Two super PACs ran ads for Valerie Foushee.",
+   "Whose money was it?"
+  ],
+  "title_size": 126,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2703,
+    245
+   ],
+   "text": "Two super PACs ran ads for Valerie Foushee."
+  },
+  {
+   "box": [
+    130,
+    279,
+    1403,
+    399
+   ],
+   "text": "Whose money was it?"
+  },
+  {
+   "box": [
+    130,
+    3397,
+    1678,
+    3465
+   ],
+   "text": "came after the primary. Sources: FEC, ABC News."
+  },
+  {
+   "box": [
+    130,
+    3296,
+    2740,
+    3371
+   ],
+   "text": "elections. No filing says whose money the group passed on. The second $20 million"
+  },
+  {
+   "box": [
+    130,
+    3195,
+    2571,
+    3270
+   ],
+   "text": "another $20 million on July 21. It says that its money can’t be used to influence"
+  },
+  {
+   "box": [
+    130,
+    3094,
+    2532,
+    3169
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and"
+  },
+  {
+   "box": [
+    130,
+    3000,
+    2723,
+    3068
+   ],
+   "text": "Brad Carson’s network. A nonprofit like that mostly doesn’t have to name its donors."
+  },
+  {
+   "box": [
+    130,
+    2906,
+    2777,
+    2974
+   ],
+   "text": "the primary. Jobs and Democracy PAC and the nonprofit Public First Action belong to"
+  },
+  {
+   "box": [
+    130,
+    2805,
+    2540,
+    2880
+   ],
+   "text": "to be his customers’, and his next $10 million stood in a report three days after"
+  },
+  {
+   "box": [
+    130,
+    2711,
+    2848,
+    2779
+   ],
+   "text": "for her, and no paper connects the two super PACs. Bankman-Fried’s money turned out"
+  },
+  {
+   "box": [
+    130,
+    2617,
+    2855,
+    2685
+   ],
+   "text": "Foushee is a Democrat in Congress from North Carolina. She doesn’t pick who runs ads"
+  },
+  {
+   "box": [
+    130,
+    469,
+    574,
+    597
+   ],
+   "text": "2022"
+  },
+  {
+   "box": [
+    624,
+    469,
+    1354,
+    520
+   ],
+   "text": "Protect Our Future PAC"
+  },
+  {
+   "box": [
+    624,
+    545,
+    1504,
+    605
+   ],
+   "text": "$1.0 million for ads, April 14 to May 6"
+  },
+  {
+   "box": [
+    1359,
+    692,
+    1756,
+    745
+   ],
+   "text": "primary, May 17"
+  },
+  {
+   "box": [
+    659,
+    723,
+    1088,
+    774
+   ],
+   "text": "name in the report"
+  },
+  {
+   "box": [
+    613,
+    780,
+    1135,
+    850
+   ],
+   "text": "28 days before"
+  },
+  {
+   "box": [
+    572,
+    902,
+    650,
+    940
+   ],
+   "text": "ads"
+  },
+  {
+   "box": [
+    170,
+    1032,
+    1269,
+    1087
+   ],
+   "text": "April 15 report: the name of a trust company"
+  },
+  {
+   "box": [
+    170,
+    1149,
+    655,
+    1216
+   ],
+   "text": "April 19 report:"
+  },
+  {
+   "box": [
+    724,
+    1109,
+    2830,
+    1225
+   ],
+   "text": "Samuel Bankman-Fried, $13,000,000"
+  },
+  {
+   "box": [
+    130,
+    1380,
+    574,
+    1511
+   ],
+   "text": "2026"
+  },
+  {
+   "box": [
+    624,
+    1383,
+    1432,
+    1447
+   ],
+   "text": "Jobs and Democracy PAC"
+  },
+  {
+   "box": [
+    624,
+    1459,
+    1522,
+    1519
+   ],
+   "text": "$1.6 million for ads, February 19 to 23"
+  },
+  {
+   "box": [
+    877,
+    1606,
+    1311,
+    1659
+   ],
+   "text": "primary, March 3"
+  },
+  {
+   "box": [
+    1828,
+    1637,
+    2257,
+    1688
+   ],
+   "text": "name in the report"
+  },
+  {
+   "box": [
+    1812,
+    1694,
+    2274,
+    1764
+   ],
+   "text": "43 days after"
+  },
+  {
+   "box": [
+    967,
+    1816,
+    1045,
+    1854
+   ],
+   "text": "ads"
+  },
+  {
+   "box": [
+    170,
+    1979,
+    653,
+    2046
+   ],
+   "text": "April 15 report:"
+  },
+  {
+   "box": [
+    1066,
+    1939,
+    2830,
+    2055
+   ],
+   "text": "Public First Action, $2,650,000"
+  },
+  {
+   "box": [
+    130,
+    2206,
+    1015,
+    2273
+   ],
+   "text": "And who gave to that one?"
+  },
+  {
+   "box": [
+    130,
+    2300,
+    962,
+    2367
+   ],
+   "text": "Its spokesperson, April 2:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    150,
+    669,
+    2850,
+    891
+   ],
+   "holds": [
+    "name in the report",
+    "28 days before",
+    "primary, May 17"
+   ],
+   "name": "the days 2022"
+  },
+  {
+   "box": [
+    130,
+    987,
+    2870,
+    1261
+   ],
+   "holds": [
+    "April 15 report: the name of a trust company",
+    "April 19 report:",
+    "Samuel Bankman-Fried, $13,000,000"
+   ],
+   "name": "the giver 2022"
+  },
+  {
+   "box": [
+    150,
+    1583,
+    2850,
+    1805
+   ],
+   "holds": [
+    "name in the report",
+    "43 days after",
+    "primary, March 3"
+   ],
+   "name": "the days 2026"
+  },
+  {
+   "box": [
+    130,
+    1901,
+    2870,
+    2091
+   ],
+   "holds": [
+    "April 15 report:",
+    "Public First Action, $2,650,000"
+   ],
+   "name": "the giver 2026"
+  },
+  {
+   "box": [
+    1650,
+    2125,
+    2870,
+    2433
+   ],
+   "name": "the print CUT_abc"
+  }
+ ],
+ "size": 1
+}

@@ -1,0 +1,90 @@
+{
+ "card": {
+  "title": [
+   "Two super PACs ran ads for Valerie Foushee.",
+   "Whose money was it?"
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "Foushee is a Democrat in Congress from North Carolina. She doesn't pick who runs ads",
+   "for her, and no paper connects the two super PACs. Bankman-Fried's money turned out",
+   "to be his customers', and his next $10 million stood in a report three days after",
+   "the primary. Jobs and Democracy PAC and the nonprofit Public First Action belong to",
+   "Brad Carson's network. A nonprofit like that mostly doesn't have to name its donors.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. It says that its money can't be used to influence",
+   "elections. No filing says whose money the group passed on. The second $20 million",
+   "came after the primary. Sources: FEC, ABC News."
+  ]
+ },
+ "picture": {
+  "kind": "twoclocks",
+  "table": "the_days",
+  "tables": [
+   "the_days",
+   "ads"
+  ],
+  "ads": "ads",
+  "high": 3580,
+  "title_size": 126,
+  "span": [
+   -36,
+   46
+  ],
+  "races": [
+   {
+    "super_pac": "Protect Our Future PAC",
+    "primary": "2022-05-17",
+    "paid": "$1.0 million",
+    "days": "28 days before",
+    "reports": [
+     {
+      "report": "1586623",
+      "giver": "Prime Trust LLC",
+      "words": "the name of a trust company"
+     },
+     {
+      "report": "1588354",
+      "giver": "Samuel Bankman-Fried",
+      "words": "Samuel Bankman-Fried"
+     }
+    ],
+    "named": {
+     "report": "1588354",
+     "giver": "Samuel Bankman-Fried",
+     "words": "Samuel Bankman-Fried, $13,000,000"
+    },
+    "cuts": []
+   },
+   {
+    "super_pac": "Jobs and Democracy PAC",
+    "primary": "2026-03-03",
+    "paid": "$1.6 million",
+    "days": "43 days after",
+    "reports": [
+     {
+      "report": "1966728",
+      "giver": "Public First Action",
+      "words": "Public First Action"
+     }
+    ],
+    "named": {
+     "report": "1966728",
+     "giver": "Public First Action",
+     "words": "Public First Action, $2,650,000"
+    },
+    "cuts": [
+     {
+      "cut": "CUT_abc",
+      "size": 0.5,
+      "label": [
+       "And who gave to that one?",
+       "Its spokesperson, April 2:"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
