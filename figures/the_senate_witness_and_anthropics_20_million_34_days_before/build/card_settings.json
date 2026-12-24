@@ -1,0 +1,83 @@
+{
+ "card": {
+  "title": [
+   "A witness told the Senate that Anthropic",
+   "is \"an incredible AI lab\"."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "The Senate's rules don't ask a witness about things like that. In the House a",
+   "witness has to name such an office in writing. Carson also said that what a chatbot",
+   "tells you isn't protected speech, and he named Anthropic's Claude, too. Anthropic",
+   "announced $20 million for Public First Action on Feb. 12, 2026, and another $20",
+   "million on July 21. Sources: the Senate's film, Tech Policy Press, Anthropic, the",
+   "Chuck ToddCast."
+  ]
+ },
+ "picture": {
+  "kind": "podium",
+  "table": "the_days",
+  "tables": [
+   "the_days",
+   "quotations",
+   "the_introductions"
+  ],
+  "high": 3300,
+  "title_size": 136,
+  "still": "CUT_still",
+  "still_size": 1.4,
+  "said": "Q1",
+  "who": [
+   "Brad Carson, a witness",
+   "March 18, 2026,",
+   "asked what it means when the government",
+   "blacklists an American AI company"
+  ],
+  "words": [
+   "\"It's an indefensible decision",
+   "that will chill the innovation",
+   "economy and an attempt",
+   "to murder one of the leading",
+   "instruments of national power",
+   "that our country has,",
+   "which is an incredible AI lab",
+   "in Anthropic.\""
+  ],
+  "marked": [
+   "an incredible AI lab",
+   "in Anthropic.”"
+  ],
+  "colored": "$20 million",
+  "over": "How the chairman had introduced two of the witnesses:",
+  "told": [
+   {
+    "witness": "Daphne Keller",
+    "name": "Daphne Keller (in her own testimony, too)",
+    "words": [
+     "\"previously served as associate",
+     "general counsel at Google\""
+    ]
+   },
+   {
+    "witness": "Brad Carson",
+    "name": "Brad Carson",
+    "words": [
+     "\"President and Co-Founder of",
+     "Americans for Responsible Innovation\""
+    ]
+   }
+  ],
+  "box": [
+   "Not said in the hearing:",
+   "Anthropic had just announced $20 million",
+   "for a second group that Carson runs."
+  ],
+  "gap": "34 days",
+  "labels": [
+   "Feb. 12: Anthropic announces the money",
+   "March 18: the hearing",
+   "March 19, a podcast: \"we convinced Anthropic to contribute to it\""
+  ]
+ }
+}

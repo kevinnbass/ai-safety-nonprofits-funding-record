@@ -1,0 +1,444 @@
+{
+ "card": {
+  "box": [
+   "Not said in the hearing:",
+   "Anthropic had just announced $20 million",
+   "for a second group that Carson runs."
+  ],
+  "colored": "$20 million",
+  "days": 36,
+  "foot": [
+   "The Senate’s rules don’t ask a witness about things like that. In the House a",
+   "witness has to name such an office in writing. Carson also said that what a chatbot",
+   "tells you isn’t protected speech, and he named Anthropic’s Claude, too. Anthropic",
+   "announced $20 million for Public First Action on Feb. 12, 2026, and another $20",
+   "million on July 21. Sources: the Senate’s film, Tech Policy Press, Anthropic, the",
+   "Chuck ToddCast."
+  ],
+  "gap": "34 days",
+  "hearing": 34,
+  "high": 3300,
+  "kind": "podium",
+  "labels": [
+   "Feb. 12: Anthropic announces the money",
+   "March 18: the hearing",
+   "March 19, a podcast: “we convinced Anthropic to contribute to it”"
+  ],
+  "marked": [
+   "an incredible AI lab",
+   "in Anthropic.”"
+  ],
+  "over": "How the chairman had introduced two of the witnesses:",
+  "still": "CUT_still",
+  "still_size": 1.4,
+  "title": [
+   "A witness told the Senate that Anthropic",
+   "is “an incredible AI lab”."
+  ],
+  "title_size": 136,
+  "told": [
+   {
+    "name": "Daphne Keller (in her own testimony, too)",
+    "words": [
+     "“previously served as associate",
+     "general counsel at Google”"
+    ]
+   },
+   {
+    "name": "Brad Carson",
+    "words": [
+     "“President and Co-Founder of",
+     "Americans for Responsible Innovation”"
+    ]
+   }
+  ],
+  "under": "",
+  "who": [
+   "Brad Carson, a witness",
+   "March 18, 2026,",
+   "asked what it means when the government",
+   "blacklists an American AI company"
+  ],
+  "words": [
+   "“It’s an indefensible decision",
+   "that will chill the innovation",
+   "economy and an attempt",
+   "to murder one of the leading",
+   "instruments of national power",
+   "that our country has,",
+   "which is an incredible AI lab",
+   "in Anthropic.”"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2670,
+    254
+   ],
+   "text": "A witness told the Senate that Anthropic"
+  },
+  {
+   "box": [
+    130,
+    288,
+    1578,
+    390
+   ],
+   "text": "is “an incredible AI lab”."
+  },
+  {
+   "box": [
+    130,
+    3131,
+    672,
+    3185
+   ],
+   "text": "Chuck ToddCast."
+  },
+  {
+   "box": [
+    130,
+    3037,
+    2540,
+    3105
+   ],
+   "text": "million on July 21. Sources: the Senate’s film, Tech Policy Press, Anthropic, the"
+  },
+  {
+   "box": [
+    130,
+    2941,
+    2615,
+    3011
+   ],
+   "text": "announced $20 million for Public First Action on Feb. 12, 2026, and another $20"
+  },
+  {
+   "box": [
+    130,
+    2847,
+    2651,
+    2915
+   ],
+   "text": "tells you isn’t protected speech, and he named Anthropic’s Claude, too. Anthropic"
+  },
+  {
+   "box": [
+    130,
+    2753,
+    2696,
+    2821
+   ],
+   "text": "witness has to name such an office in writing. Carson also said that what a chatbot"
+  },
+  {
+   "box": [
+    130,
+    2659,
+    2459,
+    2727
+   ],
+   "text": "The Senate’s rules don’t ask a witness about things like that. In the House a"
+  },
+  {
+   "box": [
+    1712,
+    460,
+    2344,
+    513
+   ],
+   "text": "Brad Carson, a witness"
+  },
+  {
+   "box": [
+    1712,
+    531,
+    2092,
+    580
+   ],
+   "text": "March 18, 2026,"
+  },
+  {
+   "box": [
+    1712,
+    600,
+    2738,
+    651
+   ],
+   "text": "asked what it means when the government"
+  },
+  {
+   "box": [
+    1712,
+    668,
+    2544,
+    719
+   ],
+   "text": "blacklists an American AI company"
+  },
+  {
+   "box": [
+    1712,
+    784,
+    2747,
+    843
+   ],
+   "text": "“It’s an indefensible decision"
+  },
+  {
+   "box": [
+    1712,
+    868,
+    2743,
+    927
+   ],
+   "text": "that will chill the innovation"
+  },
+  {
+   "box": [
+    1712,
+    952,
+    2617,
+    1027
+   ],
+   "text": "economy and an attempt"
+  },
+  {
+   "box": [
+    1712,
+    1036,
+    2745,
+    1112
+   ],
+   "text": "to murder one of the leading"
+  },
+  {
+   "box": [
+    1712,
+    1121,
+    2822,
+    1195
+   ],
+   "text": "instruments of national power"
+  },
+  {
+   "box": [
+    1712,
+    1204,
+    2478,
+    1279
+   ],
+   "text": "that our country has,"
+  },
+  {
+   "box": [
+    1712,
+    1288,
+    2733,
+    1347
+   ],
+   "text": "which is an incredible AI lab"
+  },
+  {
+   "box": [
+    1712,
+    1372,
+    2222,
+    1447
+   ],
+   "text": "in Anthropic.”"
+  },
+  {
+   "box": [
+    130,
+    1518,
+    1823,
+    1567
+   ],
+   "text": "How the chairman had introduced two of the witnesses:"
+  },
+  {
+   "box": [
+    164,
+    1640,
+    1190,
+    1698
+   ],
+   "text": "Daphne Keller (in her own testimony, too)"
+  },
+  {
+   "box": [
+    164,
+    1727,
+    1096,
+    1787
+   ],
+   "text": "“previously served as associate"
+  },
+  {
+   "box": [
+    164,
+    1809,
+    956,
+    1869
+   ],
+   "text": "general counsel at Google”"
+  },
+  {
+   "box": [
+    1559,
+    1642,
+    1873,
+    1687
+   ],
+   "text": "Brad Carson"
+  },
+  {
+   "box": [
+    1559,
+    1727,
+    2443,
+    1775
+   ],
+   "text": "“President and Co-Founder of"
+  },
+  {
+   "box": [
+    1559,
+    1809,
+    2702,
+    1869
+   ],
+   "text": "Americans for Responsible Innovation”"
+  },
+  {
+   "box": [
+    174,
+    1988,
+    791,
+    2047
+   ],
+   "text": "Not said in the hearing:"
+  },
+  {
+   "box": [
+    173,
+    2056,
+    2293,
+    2166
+   ],
+   "text": "Anthropic had just announced $20 million"
+  },
+  {
+   "box": [
+    174,
+    2175,
+    1981,
+    2280
+   ],
+   "text": "for a second group that Carson runs."
+  },
+  {
+   "box": [
+    130,
+    2347,
+    1211,
+    2402
+   ],
+   "text": "Feb. 12: Anthropic announces the money"
+  },
+  {
+   "box": [
+    2297,
+    2347,
+    2870,
+    2402
+   ],
+   "text": "March 18: the hearing"
+  },
+  {
+   "box": [
+    130,
+    2514,
+    333,
+    2570
+   ],
+   "text": "34 days"
+  },
+  {
+   "box": [
+    1248,
+    2514,
+    2870,
+    2570
+   ],
+   "text": "March 19, a podcast: “we convinced Anthropic to contribute to it”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    454,
+    1642,
+    1462
+   ],
+   "name": "the picture"
+  },
+  {
+   "box": [
+    130,
+    1610,
+    1475,
+    1900
+   ],
+   "holds": [
+    "Daphne Keller (in her own testimony, too)",
+    "“previously served as associate",
+    "general counsel at Google”"
+   ],
+   "name": "told about Daphne Keller (in her own testimony, too)"
+  },
+  {
+   "box": [
+    1525,
+    1610,
+    2870,
+    1900
+   ],
+   "holds": [
+    "Brad Carson",
+    "“President and Co-Founder of",
+    "Americans for Responsible Innovation”"
+   ],
+   "name": "told about Brad Carson"
+  },
+  {
+   "box": [
+    130,
+    1950,
+    2870,
+    2290
+   ],
+   "holds": [
+    "Not said in the hearing:",
+    "Anthropic had just announced $20 million",
+    "for a second group that Carson runs."
+   ],
+   "name": "not said"
+  },
+  {
+   "box": [
+    130,
+    2424,
+    2870,
+    2484
+   ],
+   "name": "the days"
+  }
+ ],
+ "size": 1
+}

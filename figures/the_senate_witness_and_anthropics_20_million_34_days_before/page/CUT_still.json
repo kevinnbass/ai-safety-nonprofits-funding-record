@@ -1,0 +1,15 @@
+{
+ "what": "one picture of the Senate's film of the hearing, cut at its left and right edge",
+ "address": "https://www.senate.gov/isvp/?type=arch&auto_play=false&comm=commerce&filename=commerce031826&stt=7421",
+ "time_in_the_stream": "2:05:41.0",
+ "page_sha256": "e61fbc3a41a897d70634ab4d07e8464b631016da71e197068b2a026b7ecb9664",
+ "picture_of_the_part": 4470,
+ "box": [
+  130,
+  0,
+  1210,
+  720
+ ],
+ "sha256": "ce1d628a81ffaaf29d70795e2f092b58ad1129b9fcc5084f5a91fc14e166e04f",
+ "words": "MR. CARSON"
+}
