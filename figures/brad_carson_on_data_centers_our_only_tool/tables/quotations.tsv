@@ -1,0 +1,28 @@
+id	source_id	who	day	place	words
+Q1	S1	Anthropic	2026-02-12	the text	Anthropic is contributing $20 million to Public First Action, a new bipartisan 501(c)(4) that will support public education about AI, promote safeguards, and ensure America leads the AI race.
+Q2	S1	Anthropic	2026-02-12	the text	In circumstances like these, we need good policy: flexible regulation that allows us to reap the benefits of AI, keep the risks in check, and keep America ahead in the AI race.
+Q3	S2	Anthropic	2026-07-21	the text	We're contributing an additional $20 million to Public First Action, bringing our total support to $40 million.
+Q4	S2	Anthropic	2026-07-21	the text	Both of our donations were made exclusively to support Public First Action's public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office.
+Q5	S3	Anthropic	2026-02-11	the text	The country needs to build new data centers quickly to maintain its competitiveness on AI and national security—but AI companies shouldn't leave American ratepayers to pick up the tab.
+Q6	S3	Anthropic	2026-02-11	the text	We will pay for 100% of the grid upgrades needed to interconnect our data centers, paid through increases to our monthly electricity charges.
+Q7	S4	Anthropic	2025-11-12	the text	we are announcing a $50 billion investment in American computing infrastructure, building data centers with Fluidstack in Texas and New York, with more sites to come.
+Q8	S5	Anthropic	2026-11-19	page 177	are approximately $900.9 billion, substantially all of which is related to compute and infrastructure.
+Q9	S5	Anthropic	2026-11-19	page 177	Approximately $186.2 billion of the aggregate total of our contractual obligations relates to arrangements that are subject to either exercisable termination rights or contingent conditions prior to commencement
+Q10	S5	Anthropic	2026-11-19	page 44	Such moratoriums, or similar actions, could delay or prevent the construction or expansion of facilities on which we depend for compute.
+Q11	S5	Anthropic	2026-11-19	page 44	Opposition to data center development has also become more organized and coordinated across jurisdictions, and our public profile may draw particular attention to projects associated with us.
+Q12	S6	Chuck Todd	2026-12-07	minute 46:56	If we want to slow down, is stopping the development of data centers an effective way to slow this down or is it a distraction?
+Q13	S6	Brad Carson	2026-12-07	minute 47:05	Definitely not a distraction, and it is a way to slow it down. Maybe not the easiest, most efficient way to slow it down, but it is how people at the grassroots can have some ability to control their destiny.
+Q14	S6	Brad Carson	2026-12-07	minute 47:16	That's why I think the data center movement is an organic and very profound one that transcends a lot of traditional divides in American politics. It's a lot of Republicans. It's a lot of farmers, a lot of Trump voters.
+Q15	S6	Brad Carson	2026-12-07	minute 48:14	There are better ways to get after AI than the data centers, though, which is to say, yes, the president or Congress should stop and call the labs in and say, stop doing this. And then the data center issue becomes much less powerful.
+Q16	S6	Brad Carson	2026-12-07	minute 48:25	Right now, it's our only tool to stop the crazy race that's going on in AI.
+Q17	S7	Mike Pesca	2025-11-13	minute 14:53	You think data centers are going to be a big issue? I haven't thought of that one too much.
+Q18	S7	Brad Carson	2025-11-13	from minute 14:57	There's a lot of concern out there on the ground about electricity prices, about water usage. Some of it is actually misinformation, not well-informed, but it is actually quite visceral to people when they see their electricity bill going up, and the easiest explanation is, "Hey, that's that big data center down the street and those oligarchs out in San Francisco are bringing this to you."
+Q19	S7	Brad Carson	2025-11-13	from minute 14:57	that's a great democratic message, and I think you're going to see people talk about it.
+Q20	S7	Brad Carson	2025-11-13	a few seconds before minute 14:53	There's a lot of burgeoning issues like data centers, for example, the Democrats have a crisper message on.
+Q21	S11	Brad Carson	2026-09-22	next to last paragraph	We don't have to choose between building the infrastructure of the future and protecting the communities where it is built.
+Q22	S11	Brad Carson	2026-09-22	the middle	What our country needs right now is a data center fair deal: a basic set of rules that give voters transparency and control over what gets built in their neighborhood.
+Q23	S13	Brad Carson	2025-10-24	the answer from second 280	So, this is why race dynamics are very dangerous.
+Q24	S14	Brad Carson	2025-10-24	the answer from second 150	We are in a race in some ways. I prefer to think of it as a competition.
+Q25	S9	Brad Carson	2026-11-03	the post	So the 41 datacenter moratoria across the country are, I predict, going to go 41-0. In nearly every case it's about 67-80% opposing datacenters. True in California, Ohio, everywhere. Read all the results here:
+Q26	S10	Brad Carson	2026-11-04	the post	So the results are all in. Data center moratoria (various flavors) went 43-1. All hyperscalers must now converge on Harwood, North Dakota, the one outlier. Find out what's in the water or in the air. There is only one precinct and 400 voters, but they alone sided with you!
+Q27	S15	Brad Carson	2026-08-02	the second sentence of the post	Yes, data centers are going to have to be built if America is going to retain its leadership in the AI race, but not every community will want a data center, and that should be its right.

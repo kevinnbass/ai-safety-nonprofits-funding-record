@@ -1,0 +1,70 @@
+{
+ "sha256": "536f4dece6777231373431aadee44fda703a145bab960e8af91d253d056c25cc",
+ "document": "Anthropic, Anthropic is donating $20 million to Public First Action, February 12, 2026",
+ "box": [
+  64,
+  673,
+  2128,
+  1753
+ ],
+ "words": "Anthropic is contributing $20 million to Public First Action , a new bipartisan 501(c)(4) that will support public education about AI, promote safeguards, and ensure America leads the AI race.",
+ "marked_words": "ensure America leads the AI race.",
+ "marks": [
+  [
+   6,
+   981,
+   2017,
+   1077
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1826,
+   134
+  ],
+  [
+   0,
+   195,
+   1902,
+   314
+  ],
+  [
+   0,
+   388,
+   2064,
+   525
+  ],
+  [
+   0,
+   587,
+   1932,
+   717
+  ],
+  [
+   0,
+   787,
+   1740,
+   918
+  ],
+  [
+   0,
+   979,
+   2057,
+   1080
+  ]
+ ],
+ "row_words": [
+  "Anthropic is contributing $20",
+  "million to Public First Action , a",
+  "new bipartisan 501(c)(4) that will",
+  "support public education about",
+  "AI, promote safeguards, and",
+  "ensure America leads the AI race."
+ ],
+ "address": "https://www.anthropic.com/news/donate-public-first-action",
+ "page_sha256": "5621cb02ca5325e936b18f4780db7313e0760b5f2f90b853f94e5ccc467f3a2e",
+ "seen": "2026-12-24T04:07:18Z",
+ "how": "one paragraph of the page's own HTML, six lines, 330 px wide"
+}

@@ -1,0 +1,64 @@
+{
+ "card": {
+  "title": [
+   "Lead the race, or stop it?"
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Anthropic says the money is for education and policy."
+  ]
+ },
+ "picture": {
+  "kind": "pick",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "posts"
+  ],
+  "high": 3700,
+  "title_size": 210,
+  "print": {
+   "cut": "CUT_print",
+   "row": "Q1",
+   "who": "Anthropic on the group it funds, February 12, 2026:"
+  },
+  "sum": {
+   "number": "$40 million",
+   "row": "Q3",
+   "fixed": [
+    "Anthropic announced",
+    "$20 million for Public",
+    "First Action on Feb. 12,",
+    "2026, and another",
+    "$20 million on July 21."
+   ]
+  },
+  "head": "Brad Carson, who runs that group:",
+  "post": {
+   "cut": "CUT_post",
+   "row": "P3",
+   "beside": [
+    "August 2,",
+    "2026"
+   ],
+   "note": [
+    "The beginning",
+    "of a long post"
+   ]
+  },
+  "say": {
+   "row": "Q16",
+   "who": "The Chuck ToddCast, Dec. 7, 2026, asked about stopping data centers:",
+   "lines": [
+    "Right now, it's our only tool",
+    "to stop the crazy race",
+    "that's going on in AI."
+   ],
+   "big": 244,
+   "hot": [
+    "to stop the crazy race"
+   ]
+  }
+ }
+}

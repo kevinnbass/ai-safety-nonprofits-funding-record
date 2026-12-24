@@ -1,0 +1,300 @@
+{
+ "card": {
+  "foot": [
+   "Anthropic says the money is for education and policy."
+  ],
+  "foot_size": 66,
+  "head": "Brad Carson, who runs that group:",
+  "high": 3700,
+  "kind": "pick",
+  "post": {
+   "beside": [
+    "August 2,",
+    "2026"
+   ],
+   "cut": "CUT_post",
+   "marks": [
+    [
+     1242,
+     610,
+     2513,
+     730
+    ],
+    [
+     80,
+     730,
+     317,
+     850
+    ]
+   ],
+   "note": [
+    "The beginning",
+    "of a long post"
+   ],
+   "says": "Yes, data centers are going to have to be built if America is going to retain its leadership in the AI race, but not every community will want a data center, and that should be its right."
+  },
+  "print_": {
+   "cut": "CUT_print",
+   "marks": [
+    [
+     6,
+     981,
+     2017,
+     1077
+    ]
+   ],
+   "rows": [
+    [
+     0,
+     0,
+     1826,
+     134
+    ],
+    [
+     0,
+     195,
+     1902,
+     314
+    ],
+    [
+     0,
+     388,
+     2064,
+     525
+    ],
+    [
+     0,
+     587,
+     1932,
+     717
+    ],
+    [
+     0,
+     787,
+     1740,
+     918
+    ],
+    [
+     0,
+     979,
+     2057,
+     1080
+    ]
+   ],
+   "says": "Anthropic is contributing $20 million to Public First Action, a new bipartisan 501(c)(4) that will support public education about AI, promote safeguards, and ensure America leads the AI race.",
+   "who": "Anthropic on the group it funds, February 12, 2026:"
+  },
+  "say": {
+   "big": 244,
+   "hot": [
+    "to stop the crazy race"
+   ],
+   "lines": [
+    "Right now, it’s our only tool",
+    "to stop the crazy race",
+    "that’s going on in AI."
+   ],
+   "who": "The Chuck ToddCast, Dec. 7, 2026, asked about stopping data centers:"
+  },
+  "sum": {
+   "fixed": [
+    "Anthropic announced",
+    "$20 million for Public",
+    "First Action on Feb. 12,",
+    "2026, and another",
+    "$20 million on July 21."
+   ],
+   "number": "$40 million"
+  },
+  "title": [
+   "Lead the race, or stop it?"
+  ],
+  "title_size": 210,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2508,
+    323
+   ],
+   "text": "Lead the race, or stop it?"
+  },
+  {
+   "box": [
+    130,
+    3523,
+    1648,
+    3585
+   ],
+   "text": "Anthropic says the money is for education and policy."
+  },
+  {
+   "box": [
+    130,
+    397,
+    2089,
+    477
+   ],
+   "text": "Anthropic on the group it funds, February 12, 2026:"
+  },
+  {
+   "box": [
+    1930,
+    505,
+    2869,
+    661
+   ],
+   "text": "$40 million"
+  },
+  {
+   "box": [
+    1930,
+    709,
+    2584,
+    774
+   ],
+   "text": "Anthropic announced"
+  },
+  {
+   "box": [
+    1930,
+    793,
+    2569,
+    860
+   ],
+   "text": "$20 million for Public"
+  },
+  {
+   "box": [
+    1930,
+    892,
+    2613,
+    954
+   ],
+   "text": "First Action on Feb. 12,"
+  },
+  {
+   "box": [
+    1930,
+    984,
+    2488,
+    1046
+   ],
+   "text": "2026, and another"
+  },
+  {
+   "box": [
+    1930,
+    1069,
+    2601,
+    1142
+   ],
+   "text": "$20 million on July 21."
+  },
+  {
+   "box": [
+    130,
+    1590,
+    1447,
+    1670
+   ],
+   "text": "Brad Carson, who runs that group:"
+  },
+  {
+   "box": [
+    2110,
+    1730,
+    2483,
+    1810
+   ],
+   "text": "August 2,"
+  },
+  {
+   "box": [
+    2110,
+    1834,
+    2317,
+    1897
+   ],
+   "text": "2026"
+  },
+  {
+   "box": [
+    2110,
+    1956,
+    2546,
+    2021
+   ],
+   "text": "The beginning"
+  },
+  {
+   "box": [
+    2110,
+    2048,
+    2523,
+    2113
+   ],
+   "text": "of a long post"
+  },
+  {
+   "box": [
+    130,
+    2570,
+    2845,
+    2650
+   ],
+   "text": "The Chuck ToddCast, Dec. 7, 2026, asked about stopping data centers:"
+  },
+  {
+   "box": [
+    130,
+    2684,
+    2816,
+    2878
+   ],
+   "text": "“Right now, it’s our only tool"
+  },
+  {
+   "box": [
+    130,
+    2926,
+    2145,
+    3120
+   ],
+   "text": "to stop the crazy race"
+  },
+  {
+   "box": [
+    130,
+    3168,
+    2133,
+    3362
+   ],
+   "text": "that’s going on in AI.”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    511,
+    1840,
+    1444
+   ],
+   "name": "the print CUT_print"
+  },
+  {
+   "box": [
+    130,
+    1710,
+    2030,
+    2494
+   ],
+   "name": "the capture CUT_post"
+  }
+ ],
+ "size": 1
+}
