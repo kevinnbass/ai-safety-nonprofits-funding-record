@@ -1,0 +1,69 @@
+{
+ "sha256": "fef580dfc2267f4230fdec824411ca0c1cdba1868e677fe17b8b9e2f8b299453",
+ "box": null,
+ "document": "Future of Life Institute, Our work, on its ad campaign",
+ "words": "We’re building a pro-human movement for commonsense regulation to keep AI safe and under our control, kicking off with a national ad campaign airing in the US.",
+ "marked_words": "We're building a pro-human movement",
+ "marks": [
+  [
+   5,
+   0,
+   2406,
+   144
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3559,
+   144
+  ],
+  [
+   0,
+   200,
+   3656,
+   344
+  ],
+  [
+   0,
+   400,
+   2748,
+   544
+  ]
+ ],
+ "row_words": [
+  "We’re building a pro-human movement for commonsense",
+  "regulation to keep AI safe and under our control, kicking off",
+  "with a national ad campaign airing in the US."
+ ],
+ "places": [
+  [
+   66,
+   92,
+   3625,
+   236
+  ],
+  [
+   66,
+   323,
+   3722,
+   467
+  ],
+  [
+   66,
+   554,
+   2814,
+   698
+  ]
+ ],
+ "address": "https://futureoflife.org/our-work/",
+ "page_sha256": "643eb22c111d8e7a490efa057fad9330afa039ed0ebfcf85c2a94627a7413490",
+ "how": "whole lines as the page shows them in a narrow window, nothing set anew",
+ "seen": "2026-12-24T11:33:06Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

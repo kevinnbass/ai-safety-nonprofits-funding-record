@@ -1,0 +1,69 @@
+{
+ "card": {
+  "title": [
+   "The left-right movement against the AI",
+   "companies had a call for proposals."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "No page we found ties a grant to a signature. 291 of the 302 organizations on the list",
+   "have no grant page of their own there. The sums are the institute's recommended",
+   "amounts. Sanders didn't sign. The institute says it takes no money from AI companies.",
+   "Sources: its own pages, the declaration, The Verge, NPR."
+  ]
+ },
+ "picture": {
+  "kind": "steps",
+  "table": "grants_to_signers",
+  "tables": [
+   "grants_to_signers"
+  ],
+  "high": 3750,
+  "title_size": 128,
+  "steps": [
+   {
+    "date": "Dec. 2024",
+    "words": "The call, up to $5 million. One idea on its list:",
+    "cut": "CUT_call",
+    "size": 0.62
+   },
+   {
+    "date": "By 2025",
+    "words": "The grants: $4.9 million for 10 later signers",
+    "only": {
+     "before_or_after_the_hotel": "before"
+    },
+    "number": 10,
+    "name": "signer_as_printed",
+    "dollars": "dollars_recommended",
+    "split": "round",
+    "dark": "Multistakeholder Engagement",
+    "colors": [
+     "#3b4a5e",
+     "#a9b2bf"
+    ],
+    "note": "Dark: from this call. Light: other rounds, two from before 2025."
+   },
+   {
+    "date": "Jan. 2026",
+    "words": "The hotel: about 90 people, left and right",
+    "cut": "CUT_place",
+    "size": 0.27
+   },
+   {
+    "date": "Sept. 2026",
+    "words": "The stage: Bernie Sanders, then Steve Bannon",
+    "cut": "CUT_stage",
+    "size": 0.66
+   },
+   {
+    "date": "Dec. 2026",
+    "words": "The institute's website",
+    "cut": "CUT_now",
+    "size": 0.62
+   }
+  ],
+  "over": "Four steps of one nonprofit, the Future of Life Institute, and its own word for it:"
+ }
+}

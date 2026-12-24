@@ -1,0 +1,56 @@
+{
+ "sha256": "ac21d321f29c23cefd9e4a22eb43a35de05063393adb5141fe9c15f724d81168",
+ "box": null,
+ "document": "NPR, September 15, 2026",
+ "words": "Bannon, who took the stage directly after Sanders, called AI the defining issue of our time and laid out a nationalist approach to the technology.",
+ "marked_words": "Bannon, who took the stage directly after Sanders,",
+ "marks": [
+  [
+   5,
+   0,
+   2607,
+   130
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3757,
+   130
+  ],
+  [
+   0,
+   186,
+   3621,
+   316
+  ]
+ ],
+ "row_words": [
+  "Bannon, who took the stage directly after Sanders, called AI the defining",
+  "issue of our time and laid out a nationalist approach to the technology."
+ ],
+ "places": [
+  [
+   50,
+   44,
+   3807,
+   174
+  ],
+  [
+   50,
+   188,
+   3671,
+   318
+  ]
+ ],
+ "address": "https://www.npr.org/2026/09/15/nx-s1-5968678/bernie-sanders-and-steve-bannon-to-share-a-stage-to-promote-curbs-on-ai",
+ "page_sha256": "906f61f819d79459d1aec553204c64e9c2054e45024d57198e433e2f7ab40746",
+ "how": "the first sentence of the paragraph, whole lines up to its last word, as the page shows them in a narrow window in the browser's own type, nothing set anew",
+ "seen": "2026-12-24T11:29:42Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

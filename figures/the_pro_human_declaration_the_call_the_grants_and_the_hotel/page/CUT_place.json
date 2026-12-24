@@ -1,0 +1,56 @@
+{
+ "sha256": "d8aba38341d8ccb31b00c83bd7ef76fb7d15253f85f68748ccf78ecec310a06d",
+ "box": null,
+ "document": "The Pro-Human AI Declaration, the PDF of the Future of Life Institute, page 1, its first two lines",
+ "words": "The Pro-Human AI Declaration New Orleans, Jan 26-28, 2026",
+ "marked_words": "New Orleans, Jan 26-28, 2026",
+ "marks": [
+  [
+   1827,
+   516,
+   4538,
+   713
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   6388,
+   386
+  ],
+  [
+   1827,
+   516,
+   4538,
+   713
+  ]
+ ],
+ "row_words": [
+  "The Pro-Human AI Declaration",
+  "New Orleans, Jan 26-28, 2026"
+ ],
+ "places": [
+  [
+   2316,
+   1749,
+   8704,
+   2135
+  ],
+  [
+   4143,
+   2489,
+   6854,
+   2686
+  ]
+ ],
+ "address": "https://futureoflife.org/wp-content/uploads/2026/01/pro-human-ai-declaration.pdf",
+ "page_sha256": "d45dba73534594fc8d24bbdba9989a73de143162eb85d5fcf3fa72b199556926",
+ "how": "whole words of the first two lines of the PDF, rendered at 1296 dots an inch, one under the other as on the page and closer together, nothing set anew",
+ "page": 1,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

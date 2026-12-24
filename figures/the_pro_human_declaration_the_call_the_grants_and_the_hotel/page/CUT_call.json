@@ -1,0 +1,88 @@
+{
+ "sha256": "2df32d798c9ac0685118e0a44461cadad67722069aae79aa62baab792e37ecc1",
+ "box": null,
+ "document": "Future of Life Institute, the call for proposals, one of its examples of projects",
+ "words": "Experienced organizers applying lessons from other successful campaigns to surface widespread anxieties about advancing AI, coordinate and grow public engagement/activism, and catalyze a movement that is impossible to ignore.",
+ "marked_words": "catalyze a movement that is impossible to ignore.",
+ "marks": [
+  [
+   3376,
+   404,
+   3906,
+   550
+  ],
+  [
+   5,
+   606,
+   2493,
+   752
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3920,
+   146
+  ],
+  [
+   0,
+   202,
+   3942,
+   348
+  ],
+  [
+   0,
+   404,
+   3911,
+   550
+  ],
+  [
+   0,
+   606,
+   2498,
+   752
+  ]
+ ],
+ "row_words": [
+  "Experienced organizers applying lessons from other successful",
+  "campaigns to surface widespread anxieties about advancing AI,",
+  "coordinate and grow public engagement/activism, and catalyze",
+  "a movement that is impossible to ignore."
+ ],
+ "places": [
+  [
+   66,
+   92,
+   3986,
+   238
+  ],
+  [
+   66,
+   323,
+   4008,
+   469
+  ],
+  [
+   66,
+   554,
+   3977,
+   700
+  ],
+  [
+   66,
+   785,
+   2564,
+   931
+  ]
+ ],
+ "address": "https://futureoflife.org/grant-program/multistakeholder-engagement-for-safe-and-prosperous-ai/",
+ "page_sha256": "f5b8417f7a378ba4379d15c19f7a0cd262990a013e34ad82ea744130e9841af3",
+ "how": "whole lines as the page shows them in a narrow window, nothing set anew",
+ "seen": "2026-12-24T11:29:42Z",
+ "paper": [
+  242,
+  242,
+  242
+ ]
+}

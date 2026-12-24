@@ -1,0 +1,532 @@
+{
+ "card": {
+  "foot": [
+   "No page we found ties a grant to a signature. 291 of the 302 organizations on the list",
+   "have no grant page of their own there. The sums are the institute’s recommended",
+   "amounts. Sanders didn’t sign. The institute says it takes no money from AI companies.",
+   "Sources: its own pages, the declaration, The Verge, NPR."
+  ],
+  "high": 3750,
+  "kind": "steps",
+  "over": "Four steps of one nonprofit, the Future of Life Institute, and its own word for it:",
+  "steps": [
+   {
+    "cut": {
+     "cut": "CUT_call",
+     "marks": [
+      [
+       3376,
+       404,
+       3906,
+       550
+      ],
+      [
+       5,
+       606,
+       2493,
+       752
+      ]
+     ],
+     "rows": [
+      [
+       0,
+       0,
+       3920,
+       146
+      ],
+      [
+       0,
+       202,
+       3942,
+       348
+      ],
+      [
+       0,
+       404,
+       3911,
+       550
+      ],
+      [
+       0,
+       606,
+       2498,
+       752
+      ]
+     ],
+     "words": "Experienced organizers applying lessons from other successful campaigns to surface widespread anxieties about advancing AI, coordinate and grow public engagement/activism, and catalyze a movement that is impossible to ignore."
+    },
+    "date": "Dec. 2024",
+    "size": 0.62,
+    "words": "The call, up to $5 million. One idea on its list:"
+   },
+   {
+    "colors": [
+     "#3b4a5e",
+     "#a9b2bf"
+    ],
+    "date": "By 2025",
+    "note": "Dark: from this call. Light: other rounds, two from before 2025.",
+    "parts": [
+     {
+      "dark": true,
+      "dollars": 500000.0,
+      "name": "Economic Security Project"
+     },
+     {
+      "dark": true,
+      "dollars": 500000.0,
+      "name": "Eko"
+     },
+     {
+      "dark": true,
+      "dollars": 498114.0,
+      "name": "Young People's Alliance"
+     },
+     {
+      "dark": true,
+      "dollars": 200000.0,
+      "name": "Pause AI"
+     },
+     {
+      "dark": true,
+      "dollars": 100000.0,
+      "name": "Evitable"
+     },
+     {
+      "dark": false,
+      "dollars": 1661750.0,
+      "name": "OpenMined"
+     },
+     {
+      "dark": false,
+      "dollars": 550000.0,
+      "name": "Institute for Family Studies"
+     },
+     {
+      "dark": false,
+      "dollars": 500000.0,
+      "name": "Center for Humane Technology"
+     },
+     {
+      "dark": false,
+      "dollars": 250000.0,
+      "name": "Encode"
+     },
+     {
+      "dark": false,
+      "dollars": 174000.0,
+      "name": "Faith Matters"
+     }
+    ],
+    "words": "The grants: $4.9 million for 10 later signers"
+   },
+   {
+    "cut": {
+     "cut": "CUT_place",
+     "marks": [
+      [
+       1827,
+       516,
+       4538,
+       713
+      ]
+     ],
+     "rows": [
+      [
+       0,
+       0,
+       6388,
+       386
+      ],
+      [
+       1827,
+       516,
+       4538,
+       713
+      ]
+     ],
+     "words": "The Pro-Human AI Declaration New Orleans, Jan 26-28, 2026"
+    },
+    "date": "Jan. 2026",
+    "size": 0.27,
+    "words": "The hotel: about 90 people, left and right"
+   },
+   {
+    "cut": {
+     "cut": "CUT_stage",
+     "marks": [
+      [
+       5,
+       0,
+       2607,
+       130
+      ]
+     ],
+     "rows": [
+      [
+       0,
+       0,
+       3757,
+       130
+      ],
+      [
+       0,
+       186,
+       3621,
+       316
+      ]
+     ],
+     "words": "Bannon, who took the stage directly after Sanders, called AI the defining issue of our time and laid out a nationalist approach to the technology."
+    },
+    "date": "Sept. 2026",
+    "size": 0.66,
+    "words": "The stage: Bernie Sanders, then Steve Bannon"
+   },
+   {
+    "cut": {
+     "cut": "CUT_now",
+     "marks": [
+      [
+       5,
+       0,
+       2406,
+       144
+      ]
+     ],
+     "rows": [
+      [
+       0,
+       0,
+       3559,
+       144
+      ],
+      [
+       0,
+       200,
+       3656,
+       344
+      ],
+      [
+       0,
+       400,
+       2748,
+       544
+      ]
+     ],
+     "words": "We’re building a pro-human movement for commonsense regulation to keep AI safe and under our control, kicking off with a national ad campaign airing in the US."
+    },
+    "date": "Dec. 2026",
+    "size": 0.62,
+    "words": "The institute’s website"
+   }
+  ],
+  "title": [
+   "The left-right movement against the AI",
+   "companies had a call for proposals."
+  ],
+  "title_size": 128,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2412,
+    247
+   ],
+   "text": "The left-right movement against the AI"
+  },
+  {
+   "box": [
+    130,
+    281,
+    2201,
+    402
+   ],
+   "text": "companies had a call for proposals."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    1894,
+    3635
+   ],
+   "text": "Sources: its own pages, the declaration, The Verge, NPR."
+  },
+  {
+   "box": [
+    130,
+    3473,
+    2801,
+    3541
+   ],
+   "text": "amounts. Sanders didn’t sign. The institute says it takes no money from AI companies."
+  },
+  {
+   "box": [
+    130,
+    3380,
+    2656,
+    3447
+   ],
+   "text": "have no grant page of their own there. The sums are the institute’s recommended"
+  },
+  {
+   "box": [
+    130,
+    3286,
+    2749,
+    3354
+   ],
+   "text": "No page we found ties a grant to a signature. 291 of the 302 organizations on the list"
+  },
+  {
+   "box": [
+    130,
+    484,
+    2342,
+    546
+   ],
+   "text": "Four steps of one nonprofit, the Future of Life Institute, and its own word for it:"
+  },
+  {
+   "box": [
+    230,
+    606,
+    760,
+    688
+   ],
+   "text": "Dec. 2024"
+  },
+  {
+   "box": [
+    890,
+    616,
+    2382,
+    693
+   ],
+   "text": "The call, up to $5 million. One idea on its list:"
+  },
+  {
+   "box": [
+    230,
+    1331,
+    674,
+    1437
+   ],
+   "text": "By 2025"
+  },
+  {
+   "box": [
+    890,
+    1342,
+    2334,
+    1420
+   ],
+   "text": "The grants: $4.9 million for 10 later signers"
+  },
+  {
+   "box": [
+    230,
+    1602,
+    1782,
+    1658
+   ],
+   "text": "Dark: from this call. Light: other rounds, two from before 2025."
+  },
+  {
+   "box": [
+    230,
+    1725,
+    737,
+    1808
+   ],
+   "text": "Jan. 2026"
+  },
+  {
+   "box": [
+    890,
+    1744,
+    2266,
+    1814
+   ],
+   "text": "The hotel: about 90 people, left and right"
+  },
+  {
+   "box": [
+    230,
+    2177,
+    798,
+    2284
+   ],
+   "text": "Sept. 2026"
+  },
+  {
+   "box": [
+    890,
+    2197,
+    2463,
+    2267
+   ],
+   "text": "The stage: Bernie Sanders, then Steve Bannon"
+  },
+  {
+   "box": [
+    230,
+    2647,
+    759,
+    2730
+   ],
+   "text": "Dec. 2026"
+  },
+  {
+   "box": [
+    890,
+    2666,
+    1659,
+    2721
+   ],
+   "text": "The institute’s website"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    230,
+    726,
+    2870,
+    1256
+   ],
+   "name": "the print CUT_call"
+  },
+  {
+   "box": [
+    230,
+    1452,
+    498,
+    1572
+   ],
+   "name": "a part of the bar, Economic Security Project"
+  },
+  {
+   "box": [
+    498,
+    1452,
+    765,
+    1572
+   ],
+   "name": "a part of the bar, Eko"
+  },
+  {
+   "box": [
+    765,
+    1452,
+    1032,
+    1572
+   ],
+   "name": "a part of the bar, Young People's Alliance"
+  },
+  {
+   "box": [
+    1032,
+    1452,
+    1139,
+    1572
+   ],
+   "name": "a part of the bar, Pause AI"
+  },
+  {
+   "box": [
+    1139,
+    1452,
+    1192,
+    1572
+   ],
+   "name": "a part of the bar, Evitable"
+  },
+  {
+   "box": [
+    1192,
+    1452,
+    2081,
+    1572
+   ],
+   "name": "a part of the bar, OpenMined"
+  },
+  {
+   "box": [
+    2081,
+    1452,
+    2376,
+    1572
+   ],
+   "name": "a part of the bar, Institute for Family Studies"
+  },
+  {
+   "box": [
+    2376,
+    1452,
+    2643,
+    1572
+   ],
+   "name": "a part of the bar, Center for Humane Technology"
+  },
+  {
+   "box": [
+    2643,
+    1452,
+    2777,
+    1572
+   ],
+   "name": "a part of the bar, Encode"
+  },
+  {
+   "box": [
+    2777,
+    1452,
+    2870,
+    1572
+   ],
+   "name": "a part of the bar, Faith Matters"
+  },
+  {
+   "box": [
+    230,
+    1846,
+    2870,
+    2103
+   ],
+   "name": "the print CUT_place"
+  },
+  {
+   "box": [
+    230,
+    2299,
+    2870,
+    2572
+   ],
+   "name": "the print CUT_stage"
+  },
+  {
+   "box": [
+    230,
+    2768,
+    2870,
+    3169
+   ],
+   "name": "the print CUT_now"
+  },
+  {
+   "box": [
+    136,
+    626,
+    185,
+    2717
+   ],
+   "name": "the line of the steps"
+  }
+ ],
+ "size": 1
+}

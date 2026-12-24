@@ -65,6 +65,7 @@ Grants to organizations that work on AI safety and AI policy, taken from the gra
 
 ## Future of Life Institute
 
+- [The Future of Life Institute offered grants, and one idea on its list was to "catalyze a movement that is impossible to ignore". A year later it called about 90 people to a hotel in New Orleans, and at least 10 of the groups that signed the declaration from there had been picked for its grants before](figures/the_pro_human_declaration_the_call_the_grants_and_the_hotel/) · The call for proposals in its own words, the 14 projects, the grants to groups that signed ($4,933,864 before the meeting), all 302 names on the list of organizations, and what the institute's page showed three days after the declaration came out. No page that we found ties a grant to a signature, and 291 of the 302 have no grant page of their own there.
 - [Joseph Gordon-Levitt asked Utah's lawmakers for an AI law. The year before, a group that lobbies for such laws had given $1,000,000 to a nonprofit that Gordon-Levitt runs](figures/gordon_levitt_and_the_future_of_life_institute/) · Two tax returns side by side, the testimony of January 27, 2026, the minutes that name the group beside the actor, and where the institute is named and where not: under 12 of 14 videos of the podcast since November 25, 2026, in none of the 63 posts of the newsletter. The money went to the nonprofit and not to the actor, who takes no pay from it.
 
 ## FTX Future Fund
