@@ -1,0 +1,14 @@
+id	source_id	who	words
+Q1	S5	the memo to the bill of 2023, under the name of Alex Bores	Voters have a right to know when political and election-related advertising is using AI-created images, video, and audio
+Q2	S5	the bill of 2023, what an ad would have to say	This political communication was created with the assistance of artificial intelligence
+Q3	S5	the bill of 2023, what it covers	any form of media including text, image, video or sound fully or partially created or modified through the use of artificial intelligence algorithms
+Q4	S6	the memo to the law signed on December 19, 2026	To require companies providing synthetic content creations systems providers to apply provenance data to synthetic content produced by a generative artificial intelligence system
+Q5	S12	Google, on what a mark means	If a SynthID watermark is detected, it means all or part of the image or video was created or edited by Google's AI models.
+Q6	S12	Google, on the parts of a film	This doesn't mean it was detected in all parts of that portion of the video.
+Q7	S11	the election commission's rule on ads by outside groups	not made in cooperation, consultation, or concert with, or at the request or suggestion of, a candidate
+Q8	S14	New York's rule for political ads, the words it asks for	This (image, video, or audio) has been manipulated
+Q9	S13	the memo to his bill of May 15, 2024	recognizes and corrects the significant constitutional and practical issues that have been raised regarding the current Al law
+Q10	the_check/1_the_whole_ad.txt	Google's Gemini app, on the whole ad	The visuals in this video were edited or generated with Google AI, specifically between 0:00 and 0:12, where SynthID was detected. No SynthID was detected in the audio.
+Q11	the_check/2_the_crowd.txt	Google's Gemini app, on the crowd	most or all of this image was generated or edited with Google AI, based on a detected SynthID watermark.
+Q12	the_check/1_the_whole_ad.txt	Google's Gemini app, a caution	Treat provenance signals as one data point alongside trusted reporting and ad disclosures.
+Q13	the_check/2_the_crowd.txt	Google's Gemini app, a caution	it's best to treat watermark detection as one signal alongside other context.

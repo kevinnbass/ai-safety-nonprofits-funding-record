@@ -1,0 +1,9 @@
+What was checked: one picture out of the ad, the_check/crowd.png
+SHA-256 of the file: 8f6bbe9ebab30fad3ee7cd354784bf7631ad6ffd5153f919b0f99b7538090264
+Who answered: Google's Gemini app
+Who asked: the owner of this repository, December 24, 2026, answer copied at 7:42 AM Central time
+The answer, whole:
+---
+Yes—most or all of this image was generated or edited with Google AI, based on a detected SynthID watermark.
+
+There are also a few visual clues suggesting it isn't an authentic photograph, such as the blank blue basketball jersey with no team name or number, slightly warped hands and faces in the crowd, and phone screens displaying inconsistent angles of the man. As always, it's best to treat watermark detection as one signal alongside other context.

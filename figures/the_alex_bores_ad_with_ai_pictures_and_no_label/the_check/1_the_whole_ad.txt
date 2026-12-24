@@ -1,0 +1,11 @@
+What was checked: the whole ad, 30 seconds
+SHA-256 of the file: 8462d2edfa9b255d7878240022a58cf70dd17b91e0892f4640b269593b00f4dd
+Who answered: Google's Gemini app
+Who asked: the owner of this repository, December 24, 2026, answer copied at 7:41 AM Central time
+The answer, whole:
+---
+The visuals in this video were edited or generated with Google AI, specifically between 0:00 and 0:12, where SynthID was detected. No SynthID was detected in the audio.
+
+Because SynthID is only detectable from Google AI here, you can also check for SynthID signals from other participating organizations and partners at synthid.com. For more information on AI verification and SynthID, see support.google.com/gemini?p=verify_ai.
+
+As for whether it's a "real video," it functions as a real campaign spot—the disclaimer identifies it as an ad for Alex Bores for Congress paid for by Jobs and Democracy PAC—though it mixes AI-generated or AI-edited opening visuals with documentary/stock-style clips and campaign imagery. Treat provenance signals as one data point alongside trusted reporting and ad disclosures.

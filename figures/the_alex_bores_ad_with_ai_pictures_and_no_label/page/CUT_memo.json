@@ -1,0 +1,89 @@
+{
+ "sha256": "a1f6014fe4724d979165e0a32af8e4a1f07a8ff45c441c4712c3e3adb9135dc4",
+ "left_out_after": 0,
+ "box": null,
+ "document": "New York State Assembly, bill A7106-B of 2023, the memo",
+ "words": "SPONSOR: Bores Voters have a right to know when poli- tical and election-related advertising is using AI-created images, video, and audio;",
+ "marked_words": "Bores Voters have a right to know",
+ "marks": [
+  [
+   737,
+   0,
+   1162,
+   150
+  ],
+  [
+   2689,
+   304,
+   4904,
+   454
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1167,
+   150
+  ],
+  [
+   2684,
+   304,
+   5804,
+   454
+  ],
+  [
+   0,
+   498,
+   5397,
+   648
+  ],
+  [
+   0,
+   692,
+   1411,
+   842
+  ]
+ ],
+ "row_words": [
+  "SPONSOR: Bores",
+  "Voters have a right to know when poli-",
+  "tical and election-related advertising is using AI-created images,",
+  "video, and audio;"
+ ],
+ "places": [
+  [
+   65,
+   679,
+   1232,
+   829
+  ],
+  [
+   2749,
+   7982,
+   5869,
+   8132
+  ],
+  [
+   65,
+   8185,
+   5462,
+   8335
+  ],
+  [
+   65,
+   8388,
+   1476,
+   8538
+  ]
+ ],
+ "address": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A07106&term=2023&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+ "page_sha256": "7e63345fa05bb755519048f3904efeeb5f0281dea3c03d01ef055af93ed87750",
+ "how": "whole words of whole lines as the page shows them, each at its place in the line, nothing set anew; between the first and the second line the page has more",
+ "seen": "2026-12-24T13:48:18Z",
+ "paper": [
+  238,
+  238,
+  238
+ ]
+}

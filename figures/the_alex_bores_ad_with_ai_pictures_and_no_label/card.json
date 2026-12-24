@@ -1,0 +1,313 @@
+{
+ "card": {
+  "answer": {
+   "line": "Google’s own check of the crowd picture, Dec. 24, 2026:",
+   "rows": [
+    "“most or all of this image was generated",
+    "or edited with Google AI”"
+   ]
+  },
+  "foot": [
+   "A super PAC made the ad, Jobs and Democracy PAC, not Bores, and it isn’t allowed to",
+   "plan its ads with him. Most of its money is from Public First Action, which",
+   "Anthropic funds. None of his bills bound this ad. Google’s check of the whole ad",
+   "found the mark in the first 12 seconds. Bores himself is in the ad from second 10",
+   "on, and nobody says that AI made him. Anthropic announced $20 million for Public",
+   "First Action on Feb. 12, 2026, and another $20 million on July 21. No filing says",
+   "whose money the group passed on."
+  ],
+  "high": 3750,
+  "kind": "nolabel",
+  "said": {
+   "cut": "CUT_memo",
+   "gone": 0,
+   "line": "The memo to Bores’s own bill of 2023:",
+   "marks": [
+    [
+     737,
+     0,
+     1162,
+     150
+    ],
+    [
+     2689,
+     304,
+     4904,
+     454
+    ]
+   ],
+   "rows": [
+    [
+     0,
+     0,
+     1167,
+     150
+    ],
+    [
+     2684,
+     304,
+     5804,
+     454
+    ],
+    [
+     0,
+     498,
+     5397,
+     648
+    ],
+    [
+     0,
+     692,
+     1411,
+     842
+    ]
+   ],
+   "words": "SPONSOR: Bores Voters have a right to know when poli- tical and election-related advertising is using AI-created images, video, and audio;"
+  },
+  "size": 0.455,
+  "title": [
+   "This political ad for Alex Bores",
+   "has AI pictures and doesn’t say so."
+  ],
+  "title_size": 162,
+  "two": [
+   {
+    "box": [
+     245,
+     68,
+     1054,
+     708
+    ],
+    "cut": "CUT_beach",
+    "line": "Public First Action’s own ad, Feb. 2026:",
+    "ring": [
+     518,
+     628,
+     762,
+     696
+    ],
+    "says": "It says so.",
+    "why": "The label: “AI GENERATED IMAGERY”",
+    "words": "AI GENERATED IMAGERY"
+   },
+   {
+    "box": [
+     258,
+     72,
+     890,
+     572
+    ],
+    "cut": "CUT_crowd",
+    "line": "A super PAC’s ad for Bores, June 2026:",
+    "ring": null,
+    "says": "It doesn’t.",
+    "why": "The man isn’t Alex Bores.",
+    "words": "CHAMPS!"
+   }
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2379,
+    278
+   ],
+   "text": "This political ad for Alex Bores"
+  },
+  {
+   "box": [
+    130,
+    312,
+    2695,
+    465
+   ],
+   "text": "has AI pictures and doesn’t say so."
+  },
+  {
+   "box": [
+    130,
+    3568,
+    1243,
+    3635
+   ],
+   "text": "whose money the group passed on."
+  },
+  {
+   "box": [
+    130,
+    3467,
+    2564,
+    3542
+   ],
+   "text": "First Action on Feb. 12, 2026, and another $20 million on July 21. No filing says"
+  },
+  {
+   "box": [
+    130,
+    3366,
+    2703,
+    3441
+   ],
+   "text": "on, and nobody says that AI made him. Anthropic announced $20 million for Public"
+  },
+  {
+   "box": [
+    130,
+    3286,
+    2605,
+    3340
+   ],
+   "text": "found the mark in the first 12 seconds. Bores himself is in the ad from second 10"
+  },
+  {
+   "box": [
+    130,
+    3192,
+    2602,
+    3260
+   ],
+   "text": "Anthropic funds. None of his bills bound this ad. Google’s check of the whole ad"
+  },
+  {
+   "box": [
+    130,
+    3099,
+    2385,
+    3166
+   ],
+   "text": "plan its ads with him. Most of its money is from Public First Action, which"
+  },
+  {
+   "box": [
+    130,
+    3005,
+    2802,
+    3073
+   ],
+   "text": "A super PAC made the ad, Jobs and Democracy PAC, not Bores, and it isn’t allowed to"
+  },
+  {
+   "box": [
+    130,
+    547,
+    1312,
+    605
+   ],
+   "text": "Public First Action’s own ad, Feb. 2026:"
+  },
+  {
+   "box": [
+    130,
+    1719,
+    1437,
+    1777
+   ],
+   "text": "The label: “AI GENERATED IMAGERY”"
+  },
+  {
+   "box": [
+    130,
+    1817,
+    891,
+    1976
+   ],
+   "text": "It says so."
+  },
+  {
+   "box": [
+    1530,
+    547,
+    2707,
+    609
+   ],
+   "text": "A super PAC’s ad for Bores, June 2026:"
+  },
+  {
+   "box": [
+    1530,
+    1719,
+    2408,
+    1776
+   ],
+   "text": "The man isn’t Alex Bores."
+  },
+  {
+   "box": [
+    1530,
+    1811,
+    2329,
+    1940
+   ],
+   "text": "It doesn’t."
+  },
+  {
+   "box": [
+    130,
+    2013,
+    1980,
+    2080
+   ],
+   "text": "Google’s own check of the crowd picture, Dec. 24, 2026:"
+  },
+  {
+   "box": [
+    130,
+    2101,
+    2550,
+    2227
+   ],
+   "text": "“most or all of this image was generated"
+  },
+  {
+   "box": [
+    130,
+    2247,
+    1680,
+    2373
+   ],
+   "text": "or edited with Google AI”"
+  },
+  {
+   "box": [
+    130,
+    2433,
+    1387,
+    2488
+   ],
+   "text": "The memo to Bores’s own bill of 2023:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    627,
+    1470,
+    1687
+   ],
+   "name": "the picture with the label"
+  },
+  {
+   "box": [
+    1530,
+    627,
+    2870,
+    1687
+   ],
+   "name": "the picture without a label"
+  },
+  {
+   "box": [
+    130,
+    2515,
+    2870,
+    2958
+   ],
+   "name": "the print"
+  }
+ ],
+ "size": 1
+}
