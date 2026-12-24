@@ -1,0 +1,50 @@
+{
+ "sha256": "d6aa94255670f630c4e3fbb2b93785b5b79e03206dfb20ef5c2fddc4c8fae9f4",
+ "box": null,
+ "document": "Utah H.B. 286 of 2026, first substitute, page 4, line 99",
+ "words": "\"Covered risk\" means a catastrophic risk or a child safety risk.",
+ "marked_words": "catastrophic risk child safety risk.",
+ "marks": [
+  [
+   2098,
+   0,
+   3547,
+   205
+  ],
+  [
+   3957,
+   0,
+   5419,
+   205
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   5421,
+   205
+  ]
+ ],
+ "row_words": [
+  "\"Covered risk\" means a catastrophic risk or a child safety risk."
+ ],
+ "places": [
+  [
+   1640,
+   2443,
+   7061,
+   2648
+  ]
+ ],
+ "address": "https://le.utah.gov/Session/2026/bills/introduced/HB0286S01.pdf",
+ "page_sha256": "35a23f9034ee1b1bf243af5b65fe553812d2587f774e44365a4a1400b175b224",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew. The PDF names the font Times and doesn't carry it, so the letters are this computer's own Times (Nimbus Roman)",
+ "page": 4,
+ "left_out_after": null,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "card": {
+  "title": [
+   "One bill said what a chatbot may not",
+   "do with a child. The billboards were",
+   "for the other one."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "H.B. 286 would have made the biggest AI companies publish a plan to protect children",
+   "and keep to it. The parents' group behind the billboards spoke for both bills. The",
+   "only reason that the White House gave: H.B. 286 goes against its AI agenda. Both",
+   "bills died in March 2026. Sources: the two bills at le.utah.gov, the White House's",
+   "memo of Feb. 12, 2026, The Salt Lake Tribune, Axios at ifstudies.org."
+  ]
+ },
+ "picture": {
+  "kind": "twobills",
+  "table": "the_votes",
+  "tables": [
+   "the_votes"
+  ],
+  "high": 3310,
+  "title_size": 142,
+  "heads": [
+   {
+    "name": "H.B. 438",
+    "under": "the chatbot bill, as the House passed it"
+   },
+   {
+    "name": "H.B. 286",
+    "under": "the billboards' bill, on the biggest AI models"
+   }
+  ],
+  "rows": [
+   {
+    "line": "What it says a chatbot may not do with a child:",
+    "tall": 560,
+    "sides": [
+     {
+      "big": [],
+      "size": 0,
+      "small": [
+       "give it sexual material,",
+       "encourage it to drink or take drugs,",
+       "encourage it to have sex,",
+       "encourage it to harm itself,",
+       "or to break the law"
+      ]
+     },
+     {
+      "big": [
+       "nothing"
+      ],
+      "size": 250,
+      "small": []
+     }
+    ]
+   },
+   {
+    "line": "Utah's House, on the floor:",
+    "tall": 230,
+    "vote": [
+     [
+      "2026-02-20",
+      "House",
+      "68 to 1"
+     ],
+     [
+      "2026-03-06",
+      "House",
+      "no vote on the floor"
+     ]
+    ],
+    "sides": [
+     {
+      "big": [
+       "68 to 1"
+      ],
+      "size": 190,
+      "small": []
+     },
+     {
+      "big": [
+       "no floor vote"
+      ],
+      "size": 150,
+      "small": []
+     }
+    ]
+   },
+   {
+    "line": "The White House:",
+    "tall": 250,
+    "sides": [
+     {
+      "big": [
+       "\"didn't have a problem with\""
+      ],
+      "size": 92,
+      "small": [
+       "that one, says Utah's governor"
+      ]
+     },
+     {
+      "big": [
+       "\"an unfixable bill\""
+      ],
+      "size": 130,
+      "small": [
+       "in a memo of one sentence"
+      ]
+     }
+    ]
+   }
+  ],
+  "print": {
+   "line": "One line of the other bill:",
+   "cut": "CUT_line99"
+  },
+  "size": 0.49
+ }
+}

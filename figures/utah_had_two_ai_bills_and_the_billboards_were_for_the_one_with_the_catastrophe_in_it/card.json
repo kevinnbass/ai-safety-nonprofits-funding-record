@@ -1,0 +1,490 @@
+{
+ "card": {
+  "foot": [
+   "H.B. 286 would have made the biggest AI companies publish a plan to protect children",
+   "and keep to it. The parents’ group behind the billboards spoke for both bills. The",
+   "only reason that the White House gave: H.B. 286 goes against its AI agenda. Both",
+   "bills died in March 2026. Sources: the two bills at le.utah.gov, the White House’s",
+   "memo of Feb. 12, 2026, The Salt Lake Tribune, Axios at ifstudies.org."
+  ],
+  "heads": [
+   {
+    "name": "H.B. 438",
+    "under": "the chatbot bill, as the House passed it"
+   },
+   {
+    "name": "H.B. 286",
+    "under": "the billboards’ bill, on the biggest AI models"
+   }
+  ],
+  "high": 3310,
+  "kind": "twobills",
+  "printed": {
+   "cut": "CUT_line99",
+   "line": "One line of the other bill:",
+   "marks": [
+    [
+     2098,
+     0,
+     3547,
+     205
+    ],
+    [
+     3957,
+     0,
+     5419,
+     205
+    ]
+   ],
+   "words": "“Covered risk” means a catastrophic risk or a child safety risk."
+  },
+  "rows": [
+   {
+    "line": "What it says a chatbot may not do with a child:",
+    "sides": [
+     {
+      "big": [],
+      "size": 0,
+      "small": [
+       "give it sexual material,",
+       "encourage it to drink or take drugs,",
+       "encourage it to have sex,",
+       "encourage it to harm itself,",
+       "or to break the law"
+      ]
+     },
+     {
+      "big": [
+       "nothing"
+      ],
+      "size": 250,
+      "small": []
+     }
+    ],
+    "tall": 560
+   },
+   {
+    "line": "Utah’s House, on the floor:",
+    "sides": [
+     {
+      "big": [
+       "68 to 1"
+      ],
+      "size": 190,
+      "small": []
+     },
+     {
+      "big": [
+       "no floor vote"
+      ],
+      "size": 150,
+      "small": []
+     }
+    ],
+    "tall": 230
+   },
+   {
+    "line": "The White House:",
+    "sides": [
+     {
+      "big": [
+       "“didn’t have a problem with”"
+      ],
+      "size": 92,
+      "small": [
+       "that one, says Utah’s governor"
+      ]
+     },
+     {
+      "big": [
+       "“an unfixable bill”"
+      ],
+      "size": 130,
+      "small": [
+       "in a memo of one sentence"
+      ]
+     }
+    ],
+    "tall": 250
+   }
+  ],
+  "size": 0.49,
+  "title": [
+   "One bill said what a chatbot may not",
+   "do with a child. The billboards were",
+   "for the other one."
+  ],
+  "title_size": 142,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2492,
+    259
+   ],
+   "text": "One bill said what a chatbot may not"
+  },
+  {
+   "box": [
+    130,
+    293,
+    2420,
+    399
+   ],
+   "text": "do with a child. The billboards were"
+  },
+  {
+   "box": [
+    130,
+    460,
+    1254,
+    566
+   ],
+   "text": "for the other one."
+  },
+  {
+   "box": [
+    130,
+    3127,
+    2252,
+    3195
+   ],
+   "text": "memo of Feb. 12, 2026, The Salt Lake Tribune, Axios at ifstudies.org."
+  },
+  {
+   "box": [
+    130,
+    3033,
+    2599,
+    3101
+   ],
+   "text": "bills died in March 2026. Sources: the two bills at le.utah.gov, the White House’s"
+  },
+  {
+   "box": [
+    130,
+    2939,
+    2664,
+    3007
+   ],
+   "text": "only reason that the White House gave: H.B. 286 goes against its AI agenda. Both"
+  },
+  {
+   "box": [
+    130,
+    2846,
+    2606,
+    2913
+   ],
+   "text": "and keep to it. The parents’ group behind the billboards spoke for both bills. The"
+  },
+  {
+   "box": [
+    130,
+    2752,
+    2814,
+    2820
+   ],
+   "text": "H.B. 286 would have made the biggest AI companies publish a plan to protect children"
+  },
+  {
+   "box": [
+    174,
+    693,
+    730,
+    789
+   ],
+   "text": "H.B. 438"
+  },
+  {
+   "box": [
+    174,
+    819,
+    1178,
+    875
+   ],
+   "text": "the chatbot bill, as the House passed it"
+  },
+  {
+   "box": [
+    1559,
+    691,
+    2115,
+    790
+   ],
+   "text": "H.B. 286"
+  },
+  {
+   "box": [
+    1559,
+    819,
+    2680,
+    875
+   ],
+   "text": "the billboards’ bill, on the biggest AI models"
+  },
+  {
+   "box": [
+    130,
+    953,
+    1534,
+    1015
+   ],
+   "text": "What it says a chatbot may not do with a child:"
+  },
+  {
+   "box": [
+    174,
+    1079,
+    896,
+    1150
+   ],
+   "text": "give it sexual material,"
+  },
+  {
+   "box": [
+    174,
+    1177,
+    1320,
+    1248
+   ],
+   "text": "encourage it to drink or take drugs,"
+  },
+  {
+   "box": [
+    174,
+    1275,
+    993,
+    1346
+   ],
+   "text": "encourage it to have sex,"
+  },
+  {
+   "box": [
+    174,
+    1373,
+    1043,
+    1444
+   ],
+   "text": "encourage it to harm itself,"
+  },
+  {
+   "box": [
+    174,
+    1471,
+    785,
+    1527
+   ],
+   "text": "or to break the law"
+  },
+  {
+   "box": [
+    1559,
+    1197,
+    2509,
+    1442
+   ],
+   "text": "nothing"
+  },
+  {
+   "box": [
+    130,
+    1643,
+    921,
+    1701
+   ],
+   "text": "Utah’s House, on the floor:"
+  },
+  {
+   "box": [
+    174,
+    1749,
+    821,
+    1893
+   ],
+   "text": "68 to 1"
+  },
+  {
+   "box": [
+    1559,
+    1766,
+    2461,
+    1880
+   ],
+   "text": "no floor vote"
+  },
+  {
+   "box": [
+    130,
+    2003,
+    670,
+    2052
+   ],
+   "text": "The White House:"
+  },
+  {
+   "box": [
+    174,
+    2122,
+    1428,
+    2212
+   ],
+   "text": "“didn’t have a problem with”"
+  },
+  {
+   "box": [
+    174,
+    2221,
+    979,
+    2280
+   ],
+   "text": "that one, says Utah’s governor"
+  },
+  {
+   "box": [
+    1559,
+    2105,
+    2673,
+    2205
+   ],
+   "text": "“an unfixable bill”"
+  },
+  {
+   "box": [
+    1559,
+    2240,
+    2289,
+    2287
+   ],
+   "text": "in a memo of one sentence"
+  },
+  {
+   "box": [
+    130,
+    2383,
+    864,
+    2433
+   ],
+   "text": "One line of the other bill:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    657,
+    1485,
+    897
+   ],
+   "holds": [
+    "H.B. 438",
+    "the chatbot bill, as the House passed it"
+   ],
+   "name": "the head H.B. 438"
+  },
+  {
+   "box": [
+    1515,
+    657,
+    2870,
+    897
+   ],
+   "holds": [
+    "H.B. 286",
+    "the billboards’ bill, on the biggest AI models"
+   ],
+   "name": "the head H.B. 286"
+  },
+  {
+   "box": [
+    130,
+    1027,
+    1485,
+    1587
+   ],
+   "holds": [
+    "give it sexual material,",
+    "encourage it to drink or take drugs,",
+    "encourage it to have sex,",
+    "encourage it to harm itself,",
+    "or to break the law"
+   ],
+   "name": "What it says a chatbot may not do with a child: H.B. 438"
+  },
+  {
+   "box": [
+    1515,
+    1027,
+    2870,
+    1587
+   ],
+   "holds": [
+    "nothing"
+   ],
+   "name": "What it says a chatbot may not do with a child: H.B. 286"
+  },
+  {
+   "box": [
+    130,
+    1717,
+    1485,
+    1947
+   ],
+   "holds": [
+    "68 to 1"
+   ],
+   "name": "Utah’s House, on the floor: H.B. 438"
+  },
+  {
+   "box": [
+    1515,
+    1717,
+    2870,
+    1947
+   ],
+   "holds": [
+    "no floor vote"
+   ],
+   "name": "Utah’s House, on the floor: H.B. 286"
+  },
+  {
+   "box": [
+    130,
+    2077,
+    1485,
+    2327
+   ],
+   "holds": [
+    "“didn’t have a problem with”",
+    "that one, says Utah’s governor"
+   ],
+   "name": "The White House: H.B. 438"
+  },
+  {
+   "box": [
+    1515,
+    2077,
+    2870,
+    2327
+   ],
+   "holds": [
+    "“an unfixable bill”",
+    "in a memo of one sentence"
+   ],
+   "name": "The White House: H.B. 286"
+  },
+  {
+   "box": [
+    130,
+    2457,
+    2870,
+    2645
+   ],
+   "name": "the print"
+  }
+ ],
+ "size": 1
+}

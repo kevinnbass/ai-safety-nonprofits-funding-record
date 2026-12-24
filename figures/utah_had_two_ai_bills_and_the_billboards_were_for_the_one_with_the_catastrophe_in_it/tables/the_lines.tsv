@@ -1,0 +1,18 @@
+only_on	from_line	to_line	lines	what
+catastrophes	60	63	4	what a "catastrophic loss" is
+catastrophes	64	80	17	what a "catastrophic risk" is
+children	81	82	2	what a "child protection plan" is
+children	83	87	5	what a "child safety incident" is
+children	88	93	6	what a "child safety risk" is
+children	94	98	5	which chatbots are covered
+catastrophes	100	112	13	what a "critical safety incident" is
+children	136	136	1	what a minor is
+catastrophes	141	142	2	what a "public safety plan" is
+catastrophes	144	177	34	the public safety plan
+children	178	202	25	the child protection plan
+children	205	214	10	the summary of the risks for children
+catastrophes	215	224	10	the summary of the catastrophic risks
+catastrophes	230	232	3	no false statements on the public safety plan
+children	233	236	4	no false statements on the child protection plan
+catastrophes	264	267	4	an incident with danger to life, within 24 hours
+catastrophes	268	275	8	reports on catastrophic risks to the state

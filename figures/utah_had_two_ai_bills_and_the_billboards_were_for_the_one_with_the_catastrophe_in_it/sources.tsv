@@ -1,0 +1,22 @@
+source_id	what	address	saved	sha256_of_the_saved_file
+S1	Utah H.B. 286 (2026), Artificial Intelligence Transparency Amendments, first substitute	https://le.utah.gov/Session/2026/bills/introduced/HB0286S01.pdf	2026-12-10	35a23f9034ee1b1bf243af5b65fe553812d2587f774e44365a4a1400b175b224
+S2	Utah H.B. 438 (2026), Artificial Intelligence Amendments, first substitute, as the House passed it	https://le.utah.gov/Session/2026/bills/introduced/HB0438S01.pdf	2026-12-24	fc7326a51fbaf15a9999f7f250ca80976228bb32b05b7beaa1f4d26b7728b498
+S3	Utah H.B. 438 (2026), fifth substitute, as the Senate voted on it	https://le.utah.gov/Session/2026/bills/introduced/HB0438S05.pdf	2026-12-24	5e520e02f5a1d77ebceae3c877c9a8d1f93789d22d2378af24604b85e9fb89ab
+S4	The legislature's record of H.B. 286	https://le.utah.gov/data/2026GS/HB0286.json	2026-12-10	26915e34765943259ae37f571d34754182e529596ba41631070a20e44b5f1873
+S5	The legislature's record of H.B. 438	https://le.utah.gov/data/2026GS/HB0438.json	2026-12-24	10410d587856d260a81ee830f42913c96a5d7bb8fe83b77545f5381fa1e3058c
+S6	The White House Office of Intergovernmental Affairs, memo of February 12, 2026 (copy put up by public radio)	https://npr.brightspotcdn.com/ec/0f/705bb8ed45d99cda638364fea73f/ut-hb286-opposition-white-house.pdf	2026-12-24	4195a00b7bb5b2f6e18ec86094bb4390338989b67bb286fbf47f5d9cc9ee44b6
+S7	The Salt Lake Tribune, April 1, 2026	https://www.sltrib.com/news/politics/2026/04/01/artificial-intelligence-white/	2026-12-24	c33efce7ca40fdf7ea2428c865accff76e055d91e3844be9c7a83890b4abc297
+S8	Deseret News, March 3, 2026	https://www.deseret.com/politics/2026/03/03/trump-white-house-pressures-utah-lawmakers-to-back-off-ai-transparency-law-as-parents-call-for-state-regulations/	2026-12-24	4930f59aed876af4d88694a88c6f76063fe2751c2f6e880c854742f7c4344378
+S9	Deseret News, February 17, 2026	https://www.deseret.com/politics/2026/02/17/utah-legislature-responds-to-trump-administration-letter-targeting-state-regulations-for-artificial-intelligence/	2026-12-24	d84945a45821ceb17b4912dee7a2969fb2ad38ea9490b1da984490511c57c47f
+S10	Mashable, December 11, 2026	https://me.mashable.com/tech-industry/79156/ads-turn-chatbot-transcripts-with-kids-into-alarming-videos	2026-12-24	358525b5853816d1bed2a6abe20459198baa57cc3e4f7b6e950d56c96019567b
+S11	Newsweek, December 2026	https://www.newsweek.com/ai-chatbots-kids-dystopian-ad-child-safety-regulation-12828953	2026-12-24	c2408f55f3c39325a1bdd8077133863e3d24bd5b3f70be747ac1111c2443e3ea
+S12	Utah House Economic Development and Workforce Services Committee, minutes of January 27, 2026	https://le.utah.gov/interim/2026/html/00000663.htm	2026-12-10	96e2bfcbb30fb087d1fd643fd61d2848a5b6bc861bae540bf80d0207c69a0623
+S13	Financial Times, reprinted by To Vima, December 2026	https://www.tovima.com/financial-times/the-people-who-really-write-the-rules-on-ai/	2026-12-24	9a6820bed9be9d9668d393efbd8379f0fe770a136e85e82f768a64b796855699
+S14	Transparency Coalition, bill guide on H.B. 286, February 12, 2026	https://www.transparencycoalition.ai/news/tcai-bill-guide-utahs-hb-286-the-ai-transparency-act	2026-12-24	4cd6842f4aa258e3c5756fcc3943995c64fecf6a99cbca0cd50cde6709922e83
+S15	Institute for Family Studies, with the opening of a report by Axios of February 26, 2026	https://ifstudies.org/in-the-news/utah-billboards-call-out-david-sacks-over-ai-bill	2026-12-24	b50ca5987e3ef6611d462487e380dfb48c317b1a8e5df764cfa08c146a3e7166
+S16	Dario Amodei, post on X, December 6, 2026	https://x.com/DarioAmodei/status/2129813875638100084	2026-12-07	3159a2d91c3fba1ad5a767524d8d8e3d56d05c82988dbd5ae9ab96c5fc4a91e0
+S17	NoTrack, its front page	https://notrack.ai/	2026-12-24	c8033cd50afd579cc15ed2a8a7296597cf6b5cdfc0746d89600a12644945ff04
+S18	NoTrack, its terms, last updated November 22, 2026	https://notrack.ai/terms	2026-12-24	4c3046167ce3eebc3a5d87db82cd273fd2cb70bc3473d33c44bf2dbc90f66cbe
+S19	California SB 53 (2025), Transparency in Frontier Artificial Intelligence Act, as signed	https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53	2026-12-23	458aaf1b155ed0dd37914062e3b101fccbf5e1e5408e32b2921bfd31e8354e85
+S20	California SB 243 (2025), companion chatbots, as signed	https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB243	2026-12-23	8c35c58d53931bf699090b3a55c508220a7e2ed7feed98f2db54cae99f72542a
+S21	Anthropic, "Anthropic is endorsing SB 53", September 8, 2025	https://www.anthropic.com/news/anthropic-is-endorsing-sb-53	2026-11-25	ad3aeca3d54ce02a0f0d710bf995f67cc3184130574aec210d4bc1a74d044af4
