@@ -1,0 +1,70 @@
+{
+ "sha256": "b5bc0f1e01e4d7086ee68f481a49b3bd70429a73665cd2c5c062e7037d474a01",
+ "box": null,
+ "document": "Public First Action, release of February 12, 2026",
+ "words": "Bryson Gillette , Democratic consulting firm. Bryson Gillette is led by Bill Burton, spokesperson for Barack Obama's first presidential campaign and first term in the White House.",
+ "marked_words": "led by Bill Burton,",
+ "marks": [
+  [
+   130,
+   186,
+   1157,
+   316
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3350,
+   130
+  ],
+  [
+   0,
+   186,
+   3281,
+   316
+  ],
+  [
+   0,
+   372,
+   3085,
+   502
+  ]
+ ],
+ "row_words": [
+  "Bryson Gillette , Democratic consulting firm. Bryson Gillette",
+  "is led by Bill Burton, spokesperson for Barack Obama's first",
+  "presidential campaign and first term in the White House."
+ ],
+ "places": [
+  [
+   66,
+   74,
+   3416,
+   204
+  ],
+  [
+   66,
+   266,
+   3347,
+   396
+  ],
+  [
+   66,
+   458,
+   3151,
+   588
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://publicfirstaction.us/news/public-first-action-and-defending-our-values-pac-launch-first-ads-supporting-responsible-ai-regulation",
+ "page_sha256": "f1bdc9918b90084e3e3b4ab139b000e45cf04d1603c07a2afeb5d6dc176973cd",
+ "how": "whole lines of the saved page as it shows them in a narrow window, nothing set anew",
+ "seen": "2026-12-24T14:37:11Z",
+ "paper": [
+  246,
+  247,
+  249
+ ]
+}

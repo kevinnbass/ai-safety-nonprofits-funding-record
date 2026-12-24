@@ -1,0 +1,263 @@
+{
+ "card": {
+  "foot": [
+   "In 2011 Burton co-founded a super PAC that named its donors and a nonprofit that",
+   "didn’t have to. He said so openly, didn’t like the rules and wanted others. We found",
+   "nothing that says he had a hand in how Public First Action is set up. It had both",
+   "parts before it named his firm. One of its super PACs has paid the firm $19 million",
+   "this year, nearly all of it for ads. Anthropic announced $20 million for Public First",
+   "Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money",
+   "can’t be used to influence elections."
+  ],
+  "high": 3690,
+  "kind": "thenandnow",
+  "times": [
+   {
+    "head": "2010, Bill Burton, deputy press secretary under Barack Obama",
+    "prints": [
+     {
+      "cut": "CUT_burton",
+      "label": "On Air Force One, asked about Karl Rove’s political groups:",
+      "marks": [
+       [
+        1233,
+        0,
+        1937,
+        128
+       ],
+       [
+        805,
+        552,
+        2475,
+        680
+       ]
+      ],
+      "size": 0.96,
+      "words": "MR. BURTON: Unless a bright light is shined on the shadowy activity of these outside groups, people aren’t going to know the facts, which is that with their complete lack of transparency, lord knows who’s participated in these races."
+     }
+    ]
+   },
+   {
+    "head": "2026, Public First Action, a nonprofit with three super PACs",
+    "prints": [
+     {
+      "cut": "CUT_team",
+      "label": "On February 12 it names members of its “political and advisory team”:",
+      "marks": [
+       [
+        130,
+        186,
+        1157,
+        316
+       ]
+      ],
+      "size": 0.76,
+      "words": "Bryson Gillette , Democratic consulting firm. Bryson Gillette is led by Bill Burton, spokesperson for Barack Obama’s first presidential campaign and first term in the White House."
+     },
+     {
+      "cut": "CUT_abc",
+      "label": "On April 2 its spokesperson says about the donors:",
+      "marks": [
+       [
+        1246,
+        0,
+        3032,
+        151
+       ]
+      ],
+      "size": 0.78,
+      "words": "“Public First Action doesn’t disclose its donors,” Rivera-Rodriguez told ABC News."
+     }
+    ]
+   }
+  ],
+  "title": [
+   "He wanted “a bright light” on groups like this.",
+   "This year one of them put his firm on its team."
+  ],
+  "title_size": 122,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2652,
+    240
+   ],
+   "text": "He wanted “a bright light” on groups like this."
+  },
+  {
+   "box": [
+    130,
+    274,
+    2684,
+    389
+   ],
+   "text": "This year one of them put his firm on its team."
+  },
+  {
+   "box": [
+    130,
+    3522,
+    1243,
+    3575
+   ],
+   "text": "can’t be used to influence elections."
+  },
+  {
+   "box": [
+    130,
+    3421,
+    2656,
+    3496
+   ],
+   "text": "Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money"
+  },
+  {
+   "box": [
+    130,
+    3320,
+    2601,
+    3395
+   ],
+   "text": "this year, nearly all of it for ads. Anthropic announced $20 million for Public First"
+  },
+  {
+   "box": [
+    130,
+    3219,
+    2644,
+    3294
+   ],
+   "text": "parts before it named his firm. One of its super PACs has paid the firm $19 million"
+  },
+  {
+   "box": [
+    130,
+    3126,
+    2573,
+    3193
+   ],
+   "text": "nothing that says he had a hand in how Public First Action is set up. It had both"
+  },
+  {
+   "box": [
+    130,
+    3033,
+    2677,
+    3100
+   ],
+   "text": "didn’t have to. He said so openly, didn’t like the rules and wanted others. We found"
+  },
+  {
+   "box": [
+    130,
+    2939,
+    2685,
+    3007
+   ],
+   "text": "In 2011 Burton co-founded a super PAC that named its donors and a nonprofit that"
+  },
+  {
+   "box": [
+    166,
+    482,
+    1990,
+    542
+   ],
+   "text": "2010, Bill Burton, deputy press secretary under Barack Obama"
+  },
+  {
+   "box": [
+    130,
+    609,
+    1734,
+    665
+   ],
+   "text": "On Air Force One, asked about Karl Rove’s political groups:"
+  },
+  {
+   "box": [
+    166,
+    1691,
+    1907,
+    1751
+   ],
+   "text": "2026, Public First Action, a nonprofit with three super PACs"
+  },
+  {
+   "box": [
+    130,
+    1818,
+    2040,
+    1874
+   ],
+   "text": "On February 12 it names members of its “political and advisory team”:"
+  },
+  {
+   "box": [
+    130,
+    2402,
+    1527,
+    2458
+   ],
+   "text": "On April 2 its spokesperson says about the donors:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    453,
+    2870,
+    561
+   ],
+   "holds": [
+    "2010, Bill Burton, deputy press secretary under Barack Obama"
+   ],
+   "name": "the head 2010, Bill Burton, deputy press secretary under Barack Obama"
+  },
+  {
+   "box": [
+    130,
+    683,
+    2870,
+    1592
+   ],
+   "name": "the print CUT_burton"
+  },
+  {
+   "box": [
+    130,
+    1662,
+    2870,
+    1770
+   ],
+   "holds": [
+    "2026, Public First Action, a nonprofit with three super PACs"
+   ],
+   "name": "the head 2026, Public First Action, a nonprofit with three super PACs"
+  },
+  {
+   "box": [
+    130,
+    1892,
+    2870,
+    2354
+   ],
+   "name": "the print CUT_team"
+  },
+  {
+   "box": [
+    130,
+    2476,
+    2870,
+    2835
+   ],
+   "name": "the print CUT_abc"
+  }
+ ],
+ "size": 1
+}

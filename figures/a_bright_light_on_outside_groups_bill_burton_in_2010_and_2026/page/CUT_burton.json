@@ -1,0 +1,102 @@
+{
+ "sha256": "105b744e57842be175ff201db4a11d18781637c8ad67aec93b20ad6b3eae6ef2",
+ "box": null,
+ "document": "The White House, press gaggle by deputy press secretary Bill Burton, October 15, 2010",
+ "words": "MR. BURTON: Unless a bright light is shined on the shadowy activity of these outside groups, people aren’t going to know the facts, which is that with their complete lack of transparency, lord knows who’s participated in these races.",
+ "marked_words": "a bright light complete lack of transparency,",
+ "marks": [
+  [
+   1233,
+   0,
+   1937,
+   128
+  ],
+  [
+   805,
+   552,
+   2475,
+   680
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2628,
+   128
+  ],
+  [
+   0,
+   184,
+   2485,
+   312
+  ],
+  [
+   0,
+   368,
+   2539,
+   496
+  ],
+  [
+   0,
+   552,
+   2492,
+   680
+  ],
+  [
+   0,
+   736,
+   2461,
+   864
+  ]
+ ],
+ "row_words": [
+  "MR. BURTON: Unless a bright light is shined on",
+  "the shadowy activity of these outside groups,",
+  "people aren’t going to know the facts, which is",
+  "that with their complete lack of transparency,",
+  "lord knows who’s participated in these races."
+ ],
+ "places": [
+  [
+   56,
+   58,
+   2684,
+   186
+  ],
+  [
+   56,
+   250,
+   2541,
+   378
+  ],
+  [
+   56,
+   442,
+   2595,
+   570
+  ],
+  [
+   56,
+   634,
+   2548,
+   762
+  ],
+  [
+   56,
+   826,
+   2517,
+   954
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://obamawhitehouse.archives.gov/the-press-office/2010/10/15/press-gaggle-deputy-press-secretary-bill-burton-en-route-philadelphia-pe",
+ "page_sha256": "41a8bb7408a9519c2822d7d398fe74674d27de6342f071f88f84a8a7e2a6aaa0",
+ "how": "whole lines of the saved page as it shows them in a narrow window, nothing set anew",
+ "seen": "2026-12-24T18:31:06Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
