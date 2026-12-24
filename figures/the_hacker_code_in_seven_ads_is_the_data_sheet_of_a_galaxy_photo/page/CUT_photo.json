@@ -1,0 +1,16 @@
+{
+ "sha256": "bfeddcbe5decf2314301180d8eadb68214a4fabafacd01674efb335e023038e5",
+ "left_out_after": null,
+ "box": [
+  1722,
+  1237,
+  2102,
+  1617
+ ],
+ "marks": [],
+ "document": "Hubble's public archive, its own picture of photo U5780205R",
+ "words": "",
+ "address": "https://archive.stsci.edu/missions/hst/public/u578/u5780205r/u5780205r_drw.jpg",
+ "page_sha256": "576aab7aba70b2fd80b4f5e74a2b29ee4c464b789c957e8b6a9fc6192889ec02",
+ "how": "a piece of the archive's own picture, nothing changed"
+}

@@ -1,0 +1,46 @@
+{
+ "card": {
+  "title": [
+   "This scary hacker code is the",
+   "data sheet of a galaxy photo."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "It's a joke and not an accusation. Scenes like this one can be bought ready-made.",
+   "Seven ads of the group have it, and they are the group's own. HST is the Hubble",
+   "Space Telescope. The rings and the yellow are ours. Anthropic announced $20 million",
+   "for Public First Action on Feb. 12, 2026, and another $20 million on July 21. No",
+   "filing says whose money paid for the ads. Photo: NASA and STScI."
+  ]
+ },
+ "picture": {
+  "kind": "skycode",
+  "table": "the_lines",
+  "tables": [
+   "the_lines"
+  ],
+  "high": 3750,
+  "title_size": 180,
+  "scene": "CUT_scene",
+  "scene_line": "Ad by Public First Action, the group that Anthropic funds:",
+  "code": "CUT_code",
+  "code_line": "The code, enlarged:",
+  "sky": "CUT_photo",
+  "sky_line": "Hubble's photo with that number:",
+  "says": [
+   "Astronomers",
+   "call the galaxy"
+  ],
+  "name": "\"Eye of Sauron\"",
+  "number": "CUT_number",
+  "target": "CUT_target",
+  "day": "CUT_day",
+  "page_line": "The telescope's public archive, its page on the photo:",
+  "sizes": [
+   0.5,
+   0.6,
+   0.6
+  ]
+ }
+}

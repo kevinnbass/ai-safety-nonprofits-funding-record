@@ -1,0 +1,44 @@
+{
+ "sha256": "6df02d8f9d6c3ea7f7834a21fb845a20060bb93cbb537086f6290bd62a8d4574",
+ "left_out_after": null,
+ "box": null,
+ "document": "Hubble's public archive, its page on photo U5780205R",
+ "words": "Observation Date: Feb 20 1999 7:03PM",
+ "marked_words": "Feb 20 1999",
+ "marks": [
+  [
+   1043,
+   0,
+   1701,
+   103
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2163,
+   103
+  ]
+ ],
+ "row_words": [
+  "Observation Date: Feb 20 1999 7:03PM"
+ ],
+ "places": [
+  [
+   74,
+   54,
+   2237,
+   157
+  ]
+ ],
+ "address": "https://archive.stsci.edu/cgi-bin/mastpreview?mission=hst&dataid=U5780205R",
+ "page_sha256": "4faa82f038dd97e3604aacd0d1a90f6ddba7df3ed68a76567ae19ec37bc21a7c",
+ "how": "one whole line as the page shows it, nothing set anew",
+ "seen": "2026-12-24T13:41:04Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

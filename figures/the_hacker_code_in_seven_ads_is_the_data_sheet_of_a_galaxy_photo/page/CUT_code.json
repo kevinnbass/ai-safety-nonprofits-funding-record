@@ -1,0 +1,31 @@
+{
+ "sha256": "b84875d86b9a83c8f44e198639a1dd29b6945dcda212dc1abbce0e6ca9fefd79",
+ "left_out_after": null,
+ "box": [
+  193,
+  71,
+  403,
+  183
+ ],
+ "rings": [
+  [
+   304,
+   73,
+   375,
+   92
+  ],
+  [
+   239,
+   163,
+   371,
+   181
+  ]
+ ],
+ "marks": [],
+ "frame": 488,
+ "document": "the same frame, the code",
+ "words": "u5780205r ... the HST graph table",
+ "address": "https://www.youtube.com/watch?v=04IQfiDu76I",
+ "page_sha256": "f596bca4ff5eccdb2525176670e7af38022719151221594a34f2994c34d018ee",
+ "how": "a piece of the same frame, only larger"
+}

@@ -1,0 +1,292 @@
+{
+ "card": {
+  "code": {
+   "box": [
+    193,
+    71,
+    403,
+    183
+   ],
+   "cut": "CUT_code",
+   "line": "The code, enlarged:",
+   "rings": [
+    [
+     304,
+     73,
+     375,
+     92
+    ],
+    [
+     239,
+     163,
+     371,
+     181
+    ]
+   ],
+   "words": [
+    "u5780205r",
+    "the HST graph table"
+   ]
+  },
+  "foot": [
+   "It’s a joke and not an accusation. Scenes like this one can be bought ready-made.",
+   "Seven ads of the group have it, and they are the group’s own. HST is the Hubble",
+   "Space Telescope. The rings and the yellow are ours. Anthropic announced $20 million",
+   "for Public First Action on Feb. 12, 2026, and another $20 million on July 21. No",
+   "filing says whose money paid for the ads. Photo: NASA and STScI."
+  ],
+  "high": 3750,
+  "kind": "skycode",
+  "page": {
+   "line": "The telescope’s public archive, its page on the photo:",
+   "lines": [
+    {
+     "cut": "CUT_number",
+     "marks": [
+      [
+       1331,
+       0,
+       2615,
+       196
+      ]
+     ],
+     "words": "Preview for U5780205R"
+    },
+    {
+     "cut": "CUT_target",
+     "marks": [
+      [
+       789,
+       0,
+       1334,
+       126
+      ]
+     ],
+     "words": "Target Name: NGC4151"
+    },
+    {
+     "cut": "CUT_day",
+     "marks": [
+      [
+       1043,
+       0,
+       1701,
+       103
+      ]
+     ],
+     "words": "Observation Date: Feb 20 1999 7:03PM"
+    }
+   ],
+   "sizes": [
+    0.5,
+    0.6,
+    0.6
+   ]
+  },
+  "scene": {
+   "cut": "CUT_scene",
+   "line": "Ad by Public First Action, the group that Anthropic funds:",
+   "ring": [
+    190,
+    66,
+    408,
+    184
+   ],
+   "words": "TO KEEP THE MOST ADVANCED AI AWAY FROM THEM"
+  },
+  "sky": {
+   "cut": "CUT_photo",
+   "line": "Hubble’s photo with that number:",
+   "name": [
+    "“Eye of",
+    "Sauron”"
+   ],
+   "says": [
+    "Astronomers",
+    "call the galaxy"
+   ]
+  },
+  "title": [
+   "This scary hacker code is the",
+   "data sheet of a galaxy photo."
+  ],
+  "title_size": 180,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2536,
+    294
+   ],
+   "text": "This scary hacker code is the"
+  },
+  {
+   "box": [
+    130,
+    328,
+    2514,
+    497
+   ],
+   "text": "data sheet of a galaxy photo."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    2189,
+    3635
+   ],
+   "text": "filing says whose money paid for the ads. Photo: NASA and STScI."
+  },
+  {
+   "box": [
+    130,
+    3466,
+    2553,
+    3541
+   ],
+   "text": "for Public First Action on Feb. 12, 2026, and another $20 million on July 21. No"
+  },
+  {
+   "box": [
+    130,
+    3365,
+    2800,
+    3440
+   ],
+   "text": "Space Telescope. The rings and the yellow are ours. Anthropic announced $20 million"
+  },
+  {
+   "box": [
+    130,
+    3271,
+    2609,
+    3339
+   ],
+   "text": "Seven ads of the group have it, and they are the group’s own. HST is the Hubble"
+  },
+  {
+   "box": [
+    130,
+    3177,
+    2662,
+    3245
+   ],
+   "text": "It’s a joke and not an accusation. Scenes like this one can be bought ready-made."
+  },
+  {
+   "box": [
+    130,
+    579,
+    2067,
+    649
+   ],
+   "text": "Ad by Public First Action, the group that Anthropic funds:"
+  },
+  {
+   "box": [
+    130,
+    1883,
+    799,
+    1953
+   ],
+   "text": "The code, enlarged:"
+  },
+  {
+   "box": [
+    1530,
+    1883,
+    2659,
+    1952
+   ],
+   "text": "Hubble’s photo with that number:"
+  },
+  {
+   "box": [
+    2295,
+    2073,
+    2663,
+    2122
+   ],
+   "text": "Astronomers"
+  },
+  {
+   "box": [
+    2295,
+    2157,
+    2703,
+    2219
+   ],
+   "text": "call the galaxy"
+  },
+  {
+   "box": [
+    2295,
+    2287,
+    2825,
+    2433
+   ],
+   "text": "“Eye of"
+  },
+  {
+   "box": [
+    2295,
+    2447,
+    2872,
+    2562
+   ],
+   "text": "Sauron”"
+  },
+  {
+   "box": [
+    130,
+    2746,
+    1923,
+    2816
+   ],
+   "text": "The telescope’s public archive, its page on the photo:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    667,
+    2870,
+    1823
+   ],
+   "name": "the scene"
+  },
+  {
+   "box": [
+    130,
+    1971,
+    1470,
+    2686
+   ],
+   "name": "the code"
+  },
+  {
+   "box": [
+    1530,
+    1971,
+    2245,
+    2686
+   ],
+   "name": "the photo"
+  },
+  {
+   "box": [
+    130,
+    2834,
+    2870,
+    3074
+   ],
+   "name": "the archive's page"
+  }
+ ],
+ "size": 1
+}

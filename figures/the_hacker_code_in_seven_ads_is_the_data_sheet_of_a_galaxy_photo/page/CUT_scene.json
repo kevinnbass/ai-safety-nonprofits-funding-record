@@ -1,0 +1,23 @@
+{
+ "sha256": "349df6e41834c509e4e4486c30460267b8d4d3e59b56ca2ab1438f6e2bd329ae",
+ "left_out_after": null,
+ "box": [
+  0,
+  0,
+  1280,
+  540
+ ],
+ "ring": [
+  190,
+  66,
+  408,
+  184
+ ],
+ "marks": [],
+ "frame": 488,
+ "document": "Public First Action, the ad Moolenaar is Fighting",
+ "words": "TO KEEP THE MOST ADVANCED AI AWAY FROM THEM",
+ "address": "https://www.youtube.com/watch?v=04IQfiDu76I",
+ "page_sha256": "f596bca4ff5eccdb2525176670e7af38022719151221594a34f2994c34d018ee",
+ "how": "the upper part of one frame of the film, 1280 by 720, nothing changed; ring: the box around the code"
+}

@@ -1,0 +1,44 @@
+{
+ "sha256": "11e92a4e83a213ffb3581c7920b34ad5e29c32e9b67e7935276ada709ac9e633",
+ "left_out_after": null,
+ "box": null,
+ "document": "Hubble's public archive, its page on photo U5780205R",
+ "words": "Preview for U5780205R",
+ "marked_words": "U5780205R",
+ "marks": [
+  [
+   1331,
+   0,
+   2615,
+   196
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2630,
+   196
+  ]
+ ],
+ "row_words": [
+  "Preview for U5780205R"
+ ],
+ "places": [
+  [
+   10,
+   85,
+   2640,
+   281
+  ]
+ ],
+ "address": "https://archive.stsci.edu/cgi-bin/mastpreview?mission=hst&dataid=U5780205R",
+ "page_sha256": "4faa82f038dd97e3604aacd0d1a90f6ddba7df3ed68a76567ae19ec37bc21a7c",
+ "how": "one whole line as the page shows it, nothing set anew",
+ "seen": "2026-12-24T13:41:03Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

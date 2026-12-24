@@ -1,0 +1,44 @@
+{
+ "sha256": "786f7276977fbd5e63dbd0e15b95e5f48ae34ef1a0515aee7041eb2db2aad0c4",
+ "left_out_after": null,
+ "box": null,
+ "document": "Hubble's public archive, its page on photo U5780205R",
+ "words": "Target Name: NGC4151",
+ "marked_words": "NGC4151",
+ "marks": [
+  [
+   789,
+   0,
+   1334,
+   126
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1351,
+   126
+  ]
+ ],
+ "row_words": [
+  "Target Name: NGC4151"
+ ],
+ "places": [
+  [
+   73,
+   58,
+   1424,
+   184
+  ]
+ ],
+ "address": "https://archive.stsci.edu/cgi-bin/mastpreview?mission=hst&dataid=U5780205R",
+ "page_sha256": "4faa82f038dd97e3604aacd0d1a90f6ddba7df3ed68a76567ae19ec37bc21a7c",
+ "how": "one whole line as the page shows it, nothing set anew",
+ "seen": "2026-12-24T13:41:03Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

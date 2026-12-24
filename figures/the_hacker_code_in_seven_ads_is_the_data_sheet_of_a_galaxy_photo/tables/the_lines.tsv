@@ -1,0 +1,17 @@
+in_the_ad	in_the_file_of_this_photo	the_same	in_the_file_of_the_next_photo	the_same_there
+UCH3CJTM=	UCH3CJTM= -88.3028 / TEC cold junction #3 temperature (Celsius)	the name	UCH3CJTM= -88.3028 / TEC cold junction #3 temperature (Celsius)	the name
+UBAY3TMP=	UBAY3TMP= 13.2302 / bay 3 A1 temperature (deg C)	the name	UBAY3TMP= 13.2302 / bay 3 A1 temperature (deg C)	the name
+BLEVCORR= 'COMPLETE'	BLEVCORR= 'COMPLETE' / Do bias level correction	yes	BLEVCORR= 'COMPLETE' / Do bias level correction	yes
+FLATCORR= 'SKIPPED ' / Do flat field correction	FLATCORR= 'COMPLETE' / Do flat field correction	no	FLATCORR= 'COMPLETE' / Do flat field correction	no
+BLEVFILE= 'ucal$u5780205r.x0h	BLEVFILE= 'ucal$u5780205r.x0h ' / Engineering file with extended register da	yes	BLEVFILE= 'ucal$u5780206r.x0h ' / Engineering file with extended register da	no
+DARKFILE= 'uref$j2g1549cu.r3h'	DARKFILE= 'uref$j2g1549cu.r3h' / name of the dark reference file	yes	DARKFILE= 'uref$j2g1549cu.r3h' / name of the dark reference file	yes
+SHADFILE= 'uref$e371355eu.r5h'	SHADFILE= 'uref$e371355eu.r5h' / name of the reference file for shutter sha	yes	SHADFILE= 'uref$e371355iu.r5h' / name of the reference file for shutter sha	no
+GRAPHTAB= 'mtab$n9i1408hm_tmg.fits' / the HST graph table	GRAPHTAB= 'mtab$t2605492m_tmg.fits' / the HST graph table	no	GRAPHTAB= 'mtab$t2605492m_tmg.fits' / the HST graph table	no
+UZERO = 0.0 / Zero point for output image	UZERO = 0.0 / Zero point for output image	yes	UZERO = 0.0 / Zero point for output image	yes
+DEC_SUN = -1.086675160382E+01	DEC_SUN = -1.086675160382E+01 / declination of the sun (deg)	yes	DEC_SUN = -1.086475410429E+01 / declination of the sun (deg)	no
+STDCFFP = '0x5569' / st dcf fill pattern (hex)	STDCFFP = '0x5569' / st dcf fill pattern (hex)	yes	STDCFFP = '0x5569' / st dcf fill pattern (hex)	yes
+DARKTIME= 3.000000000000E+02 / Dark time (seconds)	DARKTIME= 3.000000000000E+02 / Dark time (seconds)	yes	DARKTIME= 3.000000000000E+02 / Dark time (seconds)	yes
+PSTPTIME= '1999.051:19:16:37 '	PSTPTIME= '1999.051:19:16:37 ' / predicted obs. stop time (yyyy.ddd:hh:mm:ss)	yes	PSTPTIME= '1999.051:19:21:37 ' / predicted obs. stop time (yyyy.ddd:hh:mm:ss)	no
+SUN_ALT = -31.523479	SUN_ALT = -31.523479 / altitude of the sun above Earth's limb	yes	SUN_ALT = -4.193944 / altitude of the sun above Earth's limb	no
+HISTORY PEDIGREE=INFLIGHT 29/08/98 - 21/08/99	HISTORY PEDIGREE=INFLIGHT 29/08/98 - 21/08/99	yes	HISTORY PEDIGREE=INFLIGHT 29/08/98 - 21/08/99	yes
+HISTORY PEDIGREE=INFLIGHT 16/02/1999 - 16/02/1999	HISTORY PEDIGREE=INFLIGHT 16/02/1999 - 16/02/1999	yes	HISTORY PEDIGREE=INFLIGHT 16/02/1999 - 16/02/1999	yes
