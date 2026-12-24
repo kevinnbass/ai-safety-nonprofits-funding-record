@@ -1,0 +1,6 @@
+source_id	what	address	saved	sha256_of_the_saved_file
+S1	AI Futures Project, "AI 2040: Plan A", the PDF, Appendix Z on pages 72 and 73	https://ai-2040.com/AI-2040.pdf	2026-12-24	1f88c4d9847e4481118982400f25a5ced67a173dcfd049e914aefca6c2058924
+S2	"Incentivizing safety work; additional notes", linked from page 73 of the plan, saved as plain text	https://docs.google.com/document/d/1sR-O1saeB-LPUz2WIpc3BfnjJDzCNUgfShAayp-ApE8/edit	2026-12-24	e11ac69d208d6c4840aae622fa90640b73a6ecc550e02bcf4afda785cc01f8dd
+S3	AI Futures Project, "About"	https://www.aifutures.org/about	2026-12-24	01bbb1e4e72072ba69bdaf8c4267c7cdd34c4e8dc0f700d2d5703bcaef068e77
+S4	U.S. Treasury, Monthly Treasury Statement of September 2026, table 1, the year to date	https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_1?filter=record_date:eq:2026-09-30&page%5Bsize%5D=100	2026-12-24	fc023e9d11849fc19022458c3ace0829738d2a6e256f5db3667e82e8c1b1cf9e
+S5	the same notes as a PDF, for the print on the card	https://docs.google.com/document/d/1sR-O1saeB-LPUz2WIpc3BfnjJDzCNUgfShAayp-ApE8/export?format=pdf	2026-12-24	ca358bb93b30b1e949d5ef3ee173e5e2e70ae6192962bd39295c4423d45c6aec

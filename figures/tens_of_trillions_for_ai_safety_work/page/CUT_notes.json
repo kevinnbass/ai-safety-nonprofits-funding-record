@@ -1,0 +1,76 @@
+{
+ "sha256": "e0a0786f07f7e14cefd985311cc7f80dc84689a8c46d9d1215c70895408667fa",
+ "box": null,
+ "document": "the notes that Appendix Z of AI 2040 links to, page 1 of the PDF that Google Docs gives out",
+ "words": "As part of this, work that demonstrates that proceeding with AI is much more dangerous than we otherwise would have thought should receive very strong compensation.",
+ "marked_words": "much more dangerous than we otherwise would have thought very strong compensation.",
+ "marks": [
+  [
+   1883,
+   266,
+   7311,
+   462
+  ],
+  [
+   1333,
+   532,
+   3681,
+   728
+  ]
+ ],
+ "rows": [
+  [
+   3541,
+   0,
+   7335,
+   196
+  ],
+  [
+   0,
+   266,
+   7313,
+   462
+  ],
+  [
+   0,
+   532,
+   3684,
+   728
+  ]
+ ],
+ "row_words": [
+  "As part of this, work that demonstrates that",
+  "proceeding with AI is much more dangerous than we otherwise would have thought",
+  "should receive very strong compensation."
+ ],
+ "places": [
+  [
+   5469,
+   8330,
+   9263,
+   8526
+  ],
+  [
+   1928,
+   8600,
+   9241,
+   8796
+  ],
+  [
+   1928,
+   8870,
+   5612,
+   9066
+  ]
+ ],
+ "address": "https://docs.google.com/document/d/1sR-O1saeB-LPUz2WIpc3BfnjJDzCNUgfShAayp-ApE8/export?format=pdf",
+ "page_sha256": "ca358bb93b30b1e949d5ef3ee173e5e2e70ae6192962bd39295c4423d45c6aec",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 1,
+ "left_out_after": null,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

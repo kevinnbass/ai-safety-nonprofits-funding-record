@@ -1,0 +1,62 @@
+{
+ "card": {
+  "title": [
+   "The people behind AI 2027",
+   "want \"tens of trillions\" to go",
+   "into AI safety work."
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "The bar shows $20 trillion, the arrows stand for more. The plan is a recommendation,",
+   "not a bill. In its story the economy explodes, and Washington takes in $180 trillion",
+   "in 2034. Some narrower kinds of openness could be good, it says. With poor judgment,",
+   "it warns, the money \"could massively corrupt the epistemics of the field\". Sources:",
+   "AI 2040, page 72 with side note 5, the notes it links to, and the U.S. Treasury."
+  ]
+ },
+ "picture": {
+  "kind": "openend",
+  "table": "the_sums",
+  "tables": [
+   "the_sums"
+  ],
+  "high": 3750,
+  "title_size": 180,
+  "what": "what",
+  "result": "dollars",
+  "wide": 2080,
+  "prints": [
+   {
+    "cut": "CUT_sum",
+    "size": 0.41,
+    "line": "AI 2040, their plan, page 72:"
+   },
+   {
+    "cut": "CUT_notes",
+    "size": 0.36,
+    "line": "Work that lowers the risk gets a pool of prizes. Then, in the plan's notes:"
+   }
+  ],
+  "bars_line": "How much that is:",
+  "bars": [
+   {
+    "row": "safety work by the mid-2030s, in the plan",
+    "big": "\"tens of trillions\"",
+    "under": "The page doesn't say if that's per year or in total.",
+    "open": true
+   },
+   {
+    "row": "spent by the U.S. government in fiscal 2026, in fact",
+    "big": "$7.4 trillion",
+    "under": "Everything that Washington spent in fiscal 2026"
+   }
+  ],
+  "last_line": "Should the funders be more open about how they decide?",
+  "last": [
+   "\"by default we wouldn't",
+   "recommend pushing for this\""
+  ],
+  "last_size": 150
+ }
+}

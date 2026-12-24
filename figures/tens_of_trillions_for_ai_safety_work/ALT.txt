@@ -1,0 +1,10 @@
+The people behind AI 2027 want “tens of trillions” to go into AI safety work.
+AI 2040, their plan, page 72: “The total amount of funding should be very large, as in, tens of trillions of dollars by the mid-2030s.”
+How much that is: “tens of trillions”, The page doesn’t say if that’s per year or in total. $7.4 trillion, Everything that Washington spent in fiscal 2026.
+Work that lowers the risk gets a pool of prizes. Then, in the plan’s notes: “As part of this, work that demonstrates that proceeding with AI is much more dangerous than we otherwise would have thought should receive very strong compensation.”
+Should the funders be more open about how they decide? “by default we wouldn’t recommend pushing for this”
+The bar shows $20 trillion, the arrows stand for more. The plan is a recommendation,
+not a bill. In its story the economy explodes, and Washington takes in $180 trillion
+in 2034. Some narrower kinds of openness could be good, it says. With poor judgment,
+it warns, the money “could massively corrupt the epistemics of the field”. Sources:
+AI 2040, page 72 with side note 5, the notes it links to, and the U.S. Treasury.

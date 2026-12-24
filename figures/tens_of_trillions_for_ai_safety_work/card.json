@@ -1,0 +1,299 @@
+{
+ "card": {
+  "bars": [
+   {
+    "big": "“tens of trillions”",
+    "dollars": 20000000000000.0,
+    "open": true,
+    "under": "The page doesn’t say if that’s per year or in total."
+   },
+   {
+    "big": "$7.4 trillion",
+    "dollars": 7395799983313.23,
+    "open": false,
+    "under": "Everything that Washington spent in fiscal 2026"
+   }
+  ],
+  "bars_line": "How much that is:",
+  "foot": [
+   "The bar shows $20 trillion, the arrows stand for more. The plan is a recommendation,",
+   "not a bill. In its story the economy explodes, and Washington takes in $180 trillion",
+   "in 2034. Some narrower kinds of openness could be good, it says. With poor judgment,",
+   "it warns, the money “could massively corrupt the epistemics of the field”. Sources:",
+   "AI 2040, page 72 with side note 5, the notes it links to, and the U.S. Treasury."
+  ],
+  "high": 3750,
+  "kind": "openend",
+  "last": [
+   "“by default we wouldn’t",
+   "recommend pushing for this”"
+  ],
+  "last_line": "Should the funders be more open about how they decide?",
+  "last_size": 150,
+  "prints": [
+   {
+    "cut": "CUT_sum",
+    "line": "AI 2040, their plan, page 72:",
+    "marks": [
+     [
+      4564,
+      0,
+      6403,
+      209
+     ],
+     [
+      2,
+      279,
+      295,
+      488
+     ]
+    ],
+    "size": 0.41,
+    "words": "The total amount of funding should be very large, as in, tens of trillions of dollars by the mid-2030s."
+   },
+   {
+    "cut": "CUT_notes",
+    "line": "Work that lowers the risk gets a pool of prizes. Then, in the plan’s notes:",
+    "marks": [
+     [
+      1883,
+      266,
+      7311,
+      462
+     ],
+     [
+      1333,
+      532,
+      3681,
+      728
+     ]
+    ],
+    "size": 0.36,
+    "words": "As part of this, work that demonstrates that proceeding with AI is much more dangerous than we otherwise would have thought should receive very strong compensation."
+   }
+  ],
+  "title": [
+   "The people behind AI 2027",
+   "want “tens of trillions” to go",
+   "into AI safety work."
+  ],
+  "title_size": 180,
+  "under": "",
+  "wide": 2080
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2349,
+    295
+   ],
+   "text": "The people behind AI 2027"
+  },
+  {
+   "box": [
+    130,
+    329,
+    2427,
+    499
+   ],
+   "text": "want “tens of trillions” to go"
+  },
+  {
+   "box": [
+    130,
+    533,
+    1729,
+    702
+   ],
+   "text": "into AI safety work."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    2510,
+    3635
+   ],
+   "text": "AI 2040, page 72 with side note 5, the notes it links to, and the U.S. Treasury."
+  },
+  {
+   "box": [
+    130,
+    3473,
+    2662,
+    3541
+   ],
+   "text": "it warns, the money “could massively corrupt the epistemics of the field”. Sources:"
+  },
+  {
+   "box": [
+    130,
+    3379,
+    2834,
+    3447
+   ],
+   "text": "in 2034. Some narrower kinds of openness could be good, it says. With poor judgment,"
+  },
+  {
+   "box": [
+    130,
+    3278,
+    2645,
+    3353
+   ],
+   "text": "not a bill. In its story the economy explodes, and Washington takes in $180 trillion"
+  },
+  {
+   "box": [
+    130,
+    3177,
+    2768,
+    3252
+   ],
+   "text": "The bar shows $20 trillion, the arrows stand for more. The plan is a recommendation,"
+  },
+  {
+   "box": [
+    130,
+    803,
+    1105,
+    874
+   ],
+   "text": "AI 2040, their plan, page 72:"
+  },
+  {
+   "box": [
+    130,
+    1273,
+    756,
+    1329
+   ],
+   "text": "How much that is:"
+  },
+  {
+   "box": [
+    180,
+    1389,
+    1416,
+    1504
+   ],
+   "text": "“tens of trillions”"
+  },
+  {
+   "box": [
+    130,
+    1576,
+    1507,
+    1638
+   ],
+   "text": "The page doesn’t say if that’s per year or in total."
+  },
+  {
+   "box": [
+    943,
+    1690,
+    1815,
+    1830
+   ],
+   "text": "$7.4 trillion"
+  },
+  {
+   "box": [
+    130,
+    1885,
+    1498,
+    1948
+   ],
+   "text": "Everything that Washington spent in fiscal 2026"
+  },
+  {
+   "box": [
+    130,
+    2024,
+    2606,
+    2096
+   ],
+   "text": "Work that lowers the risk gets a pool of prizes. Then, in the plan’s notes:"
+  },
+  {
+   "box": [
+    130,
+    2557,
+    2149,
+    2627
+   ],
+   "text": "Should the funders be more open about how they decide?"
+  },
+  {
+   "box": [
+    130,
+    2670,
+    1829,
+    2818
+   ],
+   "text": "“by default we wouldn’t"
+  },
+  {
+   "box": [
+    130,
+    2838,
+    2220,
+    2986
+   ],
+   "text": "recommend pushing for this”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    898,
+    2870,
+    1182
+   ],
+   "name": "the print CUT_sum"
+  },
+  {
+   "box": [
+    130,
+    1368,
+    2210,
+    1548
+   ],
+   "holds": [
+    "“tens of trillions”"
+   ],
+   "name": "the bar “tens of trillions”"
+  },
+  {
+   "box": [
+    2226,
+    1368,
+    2868,
+    1548
+   ],
+   "name": "the open end"
+  },
+  {
+   "box": [
+    130,
+    1678,
+    899,
+    1858
+   ],
+   "name": "the bar $7.4 trillion"
+  },
+  {
+   "box": [
+    130,
+    2120,
+    2870,
+    2466
+   ],
+   "name": "the print CUT_notes"
+  }
+ ],
+ "size": 1
+}

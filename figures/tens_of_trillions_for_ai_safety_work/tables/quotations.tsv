@@ -1,0 +1,18 @@
+id	source_id	page	who	words
+Q1	S1	72	AI 2040, Appendix Z	We want to heavily incentivize high-quality safety research (both financially and by ensuring doing this work is desirable/high status).
+Q2	S1	72	AI 2040, Appendix Z	The total amount of funding should be very large, as in, tens of trillions of dollars by the mid-2030s.
+Q3	S1	72	AI 2040, Appendix Z, side note 4	Public money could be allocated across funders based on the safety field's views about which have the best track record and expertise.
+Q4	S1	72	AI 2040, Appendix Z	It might help if most funding decisions are made by people who spend (or used to spend) much of their time doing direct safety work rather than by dedicated grantmakers.
+Q5	S1	72	AI 2040, Appendix Z	If funders have poor judgment, worse safety work might end up better funded, incentivizing researchers to do that work. In the extreme, these incentives could massively corrupt the epistemics of the field. Unfortunately, we're not aware of great institutional mechanisms for solving this (other than generally trying to use reasonable funding models).
+Q6	S1	72	AI 2040, Appendix Z, side note 5	You might hope that transparency by funders would help with this, but it seems unclear to us if increased transparency or legibility about funding decisions would be helpful, and by default we wouldn't recommend pushing for this. Some narrower types of transparency could be robustly good.
+Q7	S1	10	AI 2040, the four principles	Make almost all AI research fully visible to the public.
+Q8	S2		the notes that Appendix Z links to	This document contains some rough notes based on some initial thinking on this topic.
+Q9	S2		the notes that Appendix Z links to	As part of this, work that demonstrates that proceeding with AI is much more dangerous than we otherwise would have thought should receive very strong compensation.
+Q10	S2		the notes that Appendix Z links to	there could be a pool of retrospective prizes distributed in proportion to the aggregate risk reduction attributed to each method
+Q11	S2		the notes that Appendix Z links to, footnote 3	Funding 5 million safety researchers with an average salary of $150k per year would only cost $0.75 trillion, which is highly affordable, especially towards the end of the deal.
+Q12	S2		the notes that Appendix Z links to	Industry funding for safety work could distort epistemics among safety researchers, so it's important there are other reliable funders and that third-party risk assessors use other funding.
+Q13	S1	17	AI 2040, the year 2032	In 2034, when the AIs and robots will be even more capable and valuable, the permits generate $180T.
+Q14	S1	18	AI 2040, side note 48	The numbers in this paragraph are all based on our economics model, which we are uncertain about.
+Q15	S1	19	AI 2040, the year 2033	So governments, nonprofits, and private actors apply some of their new wealth to hardening the world against these threats: on the order of $1T/year, or 0.2% of the world economy.
+Q16	S1	2	AI 2040, the foreword	Plan A is primarily a recommendation, not a prediction.
+Q17	S3		AI Futures Project, "About"	Our funding comes primarily from the Survival and Flourishing Fund and a major individual donor, along with other smaller charitable donations and grants.

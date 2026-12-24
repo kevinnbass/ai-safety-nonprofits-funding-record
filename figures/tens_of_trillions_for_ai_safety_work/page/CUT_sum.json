@@ -1,0 +1,63 @@
+{
+ "sha256": "f9bae92ea86dc27aee55e7d8168c7d7f2edcb70ceaf8ca972bc66259218df589",
+ "box": null,
+ "document": "AI 2040: Plan A, the PDF, page 72, Appendix Z",
+ "words": "The total amount of funding should be very large, as in, tens of trillions of dollars by the mid-2030s.",
+ "marked_words": "tens of trillions of dollars",
+ "marks": [
+  [
+   4564,
+   0,
+   6403,
+   209
+  ],
+  [
+   2,
+   279,
+   295,
+   488
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   6405,
+   209
+  ],
+  [
+   0,
+   279,
+   1777,
+   488
+  ]
+ ],
+ "row_words": [
+  "The total amount of funding should be very large, as in, tens of trillions of dol-",
+  "lars by the mid-2030s."
+ ],
+ "places": [
+  [
+   753,
+   8637,
+   7158,
+   8846
+  ],
+  [
+   753,
+   8893,
+   2530,
+   9102
+  ]
+ ],
+ "address": "https://ai-2040.com/AI-2040.pdf",
+ "page_sha256": "1f88c4d9847e4481118982400f25a5ced67a173dcfd049e914aefca6c2058924",
+ "how": "whole words of whole lines of the PDF, each at its place in the line, rendered at 1296 dots an inch, nothing set anew",
+ "page": 72,
+ "left_out_after": null,
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
