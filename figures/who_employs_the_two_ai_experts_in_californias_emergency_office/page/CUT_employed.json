@@ -1,0 +1,135 @@
+{
+ "sha256": "ef3fd42676155bce2c8ad908349e50e082c6e21e52b547aba90aa4159faaea9a",
+ "box": null,
+ "document": "California Council on Science and Technology (CCST), release of August 19, 2026",
+ "words": "AI Science Advisors are formally employed by CCST and placed in their respective agencies through a memorandum of understanding, ensuring an independent scientific perspective while enabling full integration within agency leadership teams.",
+ "marked_words": "formally employed by CCST",
+ "marks": [
+  [
+   5,
+   315,
+   3452,
+   604
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2925,
+   289
+  ],
+  [
+   0,
+   315,
+   4008,
+   604
+  ],
+  [
+   0,
+   630,
+   4366,
+   919
+  ],
+  [
+   0,
+   945,
+   3492,
+   1234
+  ],
+  [
+   0,
+   1260,
+   3548,
+   1549
+  ],
+  [
+   0,
+   1575,
+   4340,
+   1864
+  ],
+  [
+   0,
+   1890,
+   3805,
+   2179
+  ],
+  [
+   0,
+   2205,
+   4095,
+   2494
+  ]
+ ],
+ "row_words": [
+  "AI Science Advisors are",
+  "formally employed by CCST and",
+  "placed in their respective agencies",
+  "through a memorandum of",
+  "understanding, ensuring an",
+  "independent scientific perspective",
+  "while enabling full integration",
+  "within agency leadership teams."
+ ],
+ "places": [
+  [
+   1378,
+   113,
+   4303,
+   402
+  ],
+  [
+   66,
+   543,
+   4074,
+   832
+  ],
+  [
+   66,
+   973,
+   4432,
+   1262
+  ],
+  [
+   66,
+   1403,
+   3558,
+   1692
+  ],
+  [
+   66,
+   1833,
+   3614,
+   2122
+  ],
+  [
+   66,
+   2263,
+   4406,
+   2552
+  ],
+  [
+   66,
+   2693,
+   3871,
+   2982
+  ],
+  [
+   66,
+   3123,
+   4161,
+   3412
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://ccst.us/ccst-places-a-new-ai-science-advisor/",
+ "page_sha256": "776f93df510aece54c8989257aac2ea2a6f13c17c039a8835365277e99c1dd25",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T21:34:09Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

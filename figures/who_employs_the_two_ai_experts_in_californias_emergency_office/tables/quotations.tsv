@@ -1,0 +1,48 @@
+id	source_id	who	words
+Q1	S1	California Council on Science and Technology	The CCST AI Science Residency Program is made possible by philanthropic contributions including donations from Omidyar Network and Ralston Family Fund, in direct collaboration with placement agencies.
+Q2	S7	California Council on Science and Technology	AI Academy and Residency Program made possible by philanthropic contributions including Omidyar Network, Kapor Foundation, and Ralston Family Fund in collaboration with placement agencies.
+Q3	S4	California Council on Science and Technology	are formally employed by CCST and placed in their respective agencies through a memorandum of understanding, ensuring an independent scientific perspective while enabling full integration within agency leadership teams
+Q4	S3	California Council on Science and Technology	The advisors began their residencies in June 2026.
+Q5	S15	Omidyar Network	Omidyar Network, alongside Ford Foundation and Nathan Cummings Foundation, recently purchased just under 50,000 shares of Anthropic stock that were made available for sale as part of FTX's bankruptcy proceedings.
+Q6	S13	the law	a frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the Office of Emergency Services within 15 days of discovering the critical safety incident
+Q7	S13	the law	a summary of any assessment of catastrophic risk resulting from internal use of its frontier models every three months or pursuant to another reasonable schedule specified by the large frontier developer
+Q8	S13	the law	are exempt from the California Public Records Act
+Q9	S13	the law	to only personnel with a specific need to know the information
+Q10	S5	California Council on Science and Technology	Advise on frontier AI critical safety incident reporting and review
+Q11	S5	California Council on Science and Technology	We expect the salary range to be between $190,000 and $220,000 annually, dependent on expertise and experience.
+Q12	S3	one of the two experts	At Cal OES, I look forward to working with frontier developers in reviewing assessments of risk from their internal use of frontier models.
+Q13	S3	the commander	will help us collect, analyze, and respond to evolving AI risks and safety incidents.
+Q14	S3	California Council on Science and Technology	also assisted with third-party evaluations, including a review of a developer's report assessing sabotage risk from AI agents
+Q15	S3	the commander	meaningfully strengthen our capacity
+Q16	S4	California Council on Science and Technology	joins Cal OES from METR
+Q17	S4	California Council on Science and Technology	are now leading the recruitment and selection process for up to two Senior AI Fellows at Cal OES to support their technical work, together with the CCST AI Science Residency Program team.
+Q18	S6	California Council on Science and Technology	This position will be formally employed by CCST and placed in Cal OES on a full-time basis via a formal memorandum of understanding between CCST and the placement office.
+Q19	S6	California Council on Science and Technology	with an opportunity for extension pending funding availability and programmatic need
+Q20	S6	California Council on Science and Technology	We expect the salary range to be between $120,000 and $150,000 annually, dependent on expertise and experience.
+Q21	S6	California Council on Science and Technology	The Senior AI Fellow shall abide by Cal OES' Incompatible Activities Statement and all associated Personnel Policies.
+Q22	S16	METR	previously partnered with OpenAI, Anthropic, Google DeepMind, Meta and Amazon to pilot frontier risk assessments
+Q23	S17	METR	Anthropic shared an unredacted version of their Sabotage Risk Report and other materials with us for our review.
+Q24	S17	METR	We find that there are multiple places where we have issues with the strength of reasoning and analysis.
+Q25	S17	METR	Overall, we agree with Anthropic that the risk of catastrophic outcomes that are substantially enabled by Claude Opus 4.6's misaligned actions is very low but not negligible.
+Q26	S16	METR	METR cannot accept donations made by or at the direction of frontier AI company employees.
+Q27	S16	METR	METR has not accepted funding from AI companies, though we make use of significant free tokens, which we use for evaluations, research, and engineering
+Q28	S19	Assembly Budget Committee	Approves $618,000 General Fund and two positions in 2026-27 and ongoing
+Q29	S20	Governor's Office of Emergency Services	analyze critical AI-related incident submissions
+Q30	S20	Governor's Office of Emergency Services	$6,031.00 - $7,547.00 per Month
+Q31	S7	California Council on Science and Technology	Placement is in partnership with the Gordon and Betty Moore Foundation.
+Q32	S7	California Council on Science and Technology	Beginning Fall 2026, CCST will place a Science Advisor on Emerging Technologies with a joint appointment to the Governor's Office of Business and Economic Development (GO-Biz) and the Labor and Workforce Development Agency
+Q33	S10	California Council on Science and Technology	is funded through generous support from the State of California and philanthropic donors
+Q34	S31	S.D. Bechtel, Jr. Foundation	FUNDS TO SUPPORT TWO CCST SCIENCE FELLOWS TO WORK WITH STATE AGENCIES ON A RANGE OF ISSUES RELATED TO WATER RESOURCES AND WATER RESOURCE MANAGEMENT
+Q35	S12	California Council on Science and Technology	to request CCST to undertake a study on the long-term viability of natural gas storage facilities in California
+Q36	S11	California Council on Science and Technology	CCST's work is funded by philanthropy, individual donors, the State of California, government contracts, and contributions from Institutional Partners.
+Q37	S23	State of California	to sustain the California Science and Technology Policy Fellowships program. This funding may be used as an endowment.
+Q38	S10	California Council on Science and Technology	All funds accepted by CCST, regardless of their source, are subject to stringent conditions to ensure that these funds do not influence the scope, objectivity, study methods, study group membership, or placement of the CCST Science Fellows.
+Q39	S21	Carnegie Endowment, 13 authors	Fellowship programs, such as the California Council on Science & Technology's Policy Fellows program, can perform similar functions.
+Q40	S21	Carnegie Endowment, 13 authors	Such programs play critical roles backstopping expertise at the state level, but they do not provide the permanent, in-house technical capacity that sustained oversight requires.
+Q41	S21	Carnegie Endowment	is now AI science advisor at the California Governor's Office of Emergency Services
+Q42	S29	Anthropic	the California bill that governs powerful AI systems built by frontier AI developers like Anthropic
+Q43	S32	Fair Political Practices Commission	To the extent that the fellow makes or participates in making governmental decisions, the position must be designated in the agency's conflict-of-interest code.
+Q44	S32	Fair Political Practices Commission	this income must be reported by the fellow as a governmental employee or consultant and potentially disqualifies the fellow from making, participating in making, or influencing any agency decision that may foreseeably have a material effect on the organization as a source of income.
+Q45	S33	Fair Political Practices Commission	the use of any fellows supplied to the Legislature by CCST does not constitute a gift to any legislator
+Q46	S12	California Council on Science and Technology	CCST was established in 1988 by a unanimous vote of the California Legislature
+Q47	S3	California Council on Science and Technology	which has placed more than 200 PhD-level scientists in the legislative and executive branch

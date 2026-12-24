@@ -1,0 +1,109 @@
+{
+ "card": {
+  "title": [
+   "The two AI experts in California's emergency office",
+   "aren't employed by California."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "The two experts advise and don't decide, and the council says openly who employs",
+   "them and who the donors are. It doesn't say how much each donor gave. The council",
+   "gets public money for its work, too. We found none for the two, but the agreement",
+   "isn't public. Omidyar Network was one of three buyers of just under 50,000 shares,",
+   "and nobody has said if it still has its part. It was also on the list of supporters",
+   "of the law that makes the companies report. No paper says that a donor chose",
+   "anybody. METR is a group that tests AI models, Anthropic's among them. Sources: the",
+   "council (ccst.us), omidyar.com, metr.org, California Legislature."
+  ]
+ },
+ "picture": {
+  "kind": "fourcorners",
+  "table": "the_four_ties",
+  "tables": [
+   "the_four_ties"
+  ],
+  "high": 3750,
+  "title_size": 110,
+  "columns": {
+   "from": "from",
+   "to": "to",
+   "source": "source_id"
+  },
+  "boxes": {
+   "donor": {
+    "name_in_the_table": "Omidyar Network",
+    "name": [
+     "Omidyar Network"
+    ],
+    "under": [
+     "one of the donors that",
+     "the council names"
+    ]
+   },
+   "council": {
+    "name_in_the_table": "California Council on Science and Technology",
+    "name": [
+     "California Council on",
+     "Science and Technology"
+    ],
+    "under": [
+     "a nonprofit"
+    ]
+   },
+   "company": {
+    "name_in_the_table": "Anthropic",
+    "name": [
+     "Anthropic"
+    ],
+    "under": [
+     "makes the AI model Claude"
+    ]
+   },
+   "office": {
+    "name_in_the_table": "Governor's Office of Emergency Services",
+    "name": [
+     "Governor's Office of",
+     "Emergency Services"
+    ],
+    "under": [
+     "gets the companies' reports"
+    ]
+   }
+  },
+  "ties": {
+   "top": [
+    "gave money to"
+   ],
+   "right": [
+    "employs two experts",
+    "and places them in"
+   ],
+   "bottom": [
+    "has to report",
+    "dangerous",
+    "incidents to"
+   ],
+   "left": [
+    "in 2024 bought",
+    "shares of"
+   ]
+  },
+  "two": [
+   "two AI experts,",
+   "both worked at METR"
+  ],
+  "prints": [
+   {
+    "cut": "CUT_employed",
+    "size": 0.28,
+    "over": "The council on August 19, 2026:"
+   },
+   {
+    "cut": "CUT_donors",
+    "size": 0.28,
+    "over": "The council on who pays for it:"
+   }
+  ]
+ }
+}

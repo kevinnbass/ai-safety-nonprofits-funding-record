@@ -1,0 +1,483 @@
+{
+ "card": {
+  "boxes": {
+   "company": {
+    "name": [
+     "Anthropic"
+    ],
+    "under": [
+     "makes the AI model Claude"
+    ]
+   },
+   "council": {
+    "name": [
+     "California Council on",
+     "Science and Technology"
+    ],
+    "under": [
+     "a nonprofit"
+    ]
+   },
+   "donor": {
+    "name": [
+     "Omidyar Network"
+    ],
+    "under": [
+     "one of the donors that",
+     "the council names"
+    ]
+   },
+   "office": {
+    "name": [
+     "Governor’s Office of",
+     "Emergency Services"
+    ],
+    "under": [
+     "gets the companies’ reports"
+    ]
+   }
+  },
+  "foot": [
+   "The two experts advise and don’t decide, and the council says openly who employs",
+   "them and who the donors are. It doesn’t say how much each donor gave. The council",
+   "gets public money for its work, too. We found none for the two, but the agreement",
+   "isn’t public. Omidyar Network was one of three buyers of just under 50,000 shares,",
+   "and nobody has said if it still has its part. It was also on the list of supporters",
+   "of the law that makes the companies report. No paper says that a donor chose",
+   "anybody. METR is a group that tests AI models, Anthropic’s among them. Sources: the",
+   "council (ccst.us), omidyar.com, metr.org, California Legislature."
+  ],
+  "high": 3750,
+  "kind": "fourcorners",
+  "prints": [
+   {
+    "cut": "CUT_employed",
+    "marks": [
+     [
+      5,
+      315,
+      3452,
+      604
+     ]
+    ],
+    "over": "The council on August 19, 2026:",
+    "size": 0.28,
+    "words": "AI Science Advisors are formally employed by CCST and placed in their respective agencies through a memorandum of understanding, ensuring an independent scientific perspective while enabling full integration within agency leadership teams."
+   },
+   {
+    "cut": "CUT_donors",
+    "marks": [
+     [
+      2999,
+      942,
+      4285,
+      1230
+     ],
+     [
+      5,
+      1256,
+      4512,
+      1544
+     ],
+     [
+      5,
+      1570,
+      1618,
+      1858
+     ]
+    ],
+    "over": "The council on who pays for it:",
+    "size": 0.28,
+    "words": "The CCST AI Science Residency Program is made possible by philanthropic contributions including donations from Omidyar Network and Ralston Family Fund, in direct collaboration with placement agencies."
+   }
+  ],
+  "ties": {
+   "bottom": [
+    "has to report",
+    "dangerous",
+    "incidents to"
+   ],
+   "left": [
+    "in 2024 bought",
+    "shares of"
+   ],
+   "right": [
+    "employs two experts",
+    "and places them in"
+   ],
+   "top": [
+    "gave money to"
+   ]
+  },
+  "title": [
+   "The two AI experts in California’s emergency office",
+   "aren’t employed by California."
+  ],
+  "title_size": 110,
+  "two": [
+   "two AI experts,",
+   "both worked at METR"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2697,
+    230
+   ],
+   "text": "The two AI experts in California’s emergency office"
+  },
+  {
+   "box": [
+    130,
+    264,
+    1636,
+    368
+   ],
+   "text": "aren’t employed by California."
+  },
+  {
+   "box": [
+    130,
+    3564,
+    2067,
+    3635
+   ],
+   "text": "council (ccst.us), omidyar.com, metr.org, California Legislature."
+  },
+  {
+   "box": [
+    130,
+    3470,
+    2799,
+    3538
+   ],
+   "text": "anybody. METR is a group that tests AI models, Anthropic’s among them. Sources: the"
+  },
+  {
+   "box": [
+    130,
+    3377,
+    2566,
+    3444
+   ],
+   "text": "of the law that makes the companies report. No paper says that a donor chose"
+  },
+  {
+   "box": [
+    130,
+    3284,
+    2483,
+    3351
+   ],
+   "text": "and nobody has said if it still has its part. It was also on the list of supporters"
+  },
+  {
+   "box": [
+    130,
+    3190,
+    2706,
+    3258
+   ],
+   "text": "isn’t public. Omidyar Network was one of three buyers of just under 50,000 shares,"
+  },
+  {
+   "box": [
+    130,
+    3097,
+    2675,
+    3164
+   ],
+   "text": "gets public money for its work, too. We found none for the two, but the agreement"
+  },
+  {
+   "box": [
+    130,
+    3004,
+    2770,
+    3071
+   ],
+   "text": "them and who the donors are. It doesn’t say how much each donor gave. The council"
+  },
+  {
+   "box": [
+    130,
+    2911,
+    2723,
+    2978
+   ],
+   "text": "The two experts advise and don’t decide, and the council says openly who employs"
+  },
+  {
+   "box": [
+    178,
+    482,
+    863,
+    561
+   ],
+   "text": "Omidyar Network"
+  },
+  {
+   "box": [
+    178,
+    580,
+    810,
+    629
+   ],
+   "text": "one of the donors that"
+  },
+  {
+   "box": [
+    178,
+    656,
+    700,
+    705
+   ],
+   "text": "the council names"
+  },
+  {
+   "box": [
+    1858,
+    482,
+    2664,
+    545
+   ],
+   "text": "California Council on"
+  },
+  {
+   "box": [
+    1858,
+    578,
+    2802,
+    658
+   ],
+   "text": "Science and Technology"
+  },
+  {
+   "box": [
+    1858,
+    676,
+    2166,
+    738
+   ],
+   "text": "a nonprofit"
+  },
+  {
+   "box": [
+    178,
+    1182,
+    564,
+    1261
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    178,
+    1279,
+    965,
+    1329
+   ],
+   "text": "makes the AI model Claude"
+  },
+  {
+   "box": [
+    1858,
+    1182,
+    2630,
+    1245
+   ],
+   "text": "Governor’s Office of"
+  },
+  {
+   "box": [
+    1858,
+    1278,
+    2657,
+    1358
+   ],
+   "text": "Emergency Services"
+  },
+  {
+   "box": [
+    1858,
+    1376,
+    2653,
+    1438
+   ],
+   "text": "gets the companies’ reports"
+  },
+  {
+   "box": [
+    2078,
+    1529,
+    2563,
+    1594
+   ],
+   "text": "two AI experts,"
+  },
+  {
+   "box": [
+    2078,
+    1609,
+    2773,
+    1661
+   ],
+   "text": "both worked at METR"
+  },
+  {
+   "box": [
+    1257,
+    511,
+    1743,
+    574
+   ],
+   "text": "gave money to"
+  },
+  {
+   "box": [
+    1288,
+    1043,
+    1713,
+    1110
+   ],
+   "text": "has to report"
+  },
+  {
+   "box": [
+    1322,
+    1125,
+    1678,
+    1192
+   ],
+   "text": "dangerous"
+  },
+  {
+   "box": [
+    1305,
+    1207,
+    1695,
+    1260
+   ],
+   "text": "incidents to"
+  },
+  {
+   "box": [
+    360,
+    900,
+    869,
+    967
+   ],
+   "text": "in 2024 bought"
+  },
+  {
+   "box": [
+    360,
+    982,
+    668,
+    1035
+   ],
+   "text": "shares of"
+  },
+  {
+   "box": [
+    2040,
+    900,
+    2733,
+    967
+   ],
+   "text": "employs two experts"
+  },
+  {
+   "box": [
+    2040,
+    982,
+    2662,
+    1049
+   ],
+   "text": "and places them in"
+  },
+  {
+   "box": [
+    130,
+    1804,
+    1097,
+    1866
+   ],
+   "text": "The council on August 19, 2026:"
+  },
+  {
+   "box": [
+    1530,
+    1804,
+    2451,
+    1866
+   ],
+   "text": "The council on who pays for it:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    432,
+    1190,
+    802
+   ],
+   "name": "the box Omidyar Network",
+   "under": true
+  },
+  {
+   "box": [
+    1810,
+    432,
+    2870,
+    802
+   ],
+   "name": "the box California Council on Science and Technology",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1132,
+    1190,
+    1502
+   ],
+   "name": "the box Anthropic",
+   "under": true
+  },
+  {
+   "box": [
+    1810,
+    1132,
+    2870,
+    1722
+   ],
+   "name": "the box Governor’s Office of Emergency Services",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1890,
+    1470,
+    2652
+   ],
+   "name": "the print CUT_employed"
+  },
+  {
+   "box": [
+    1530,
+    1890,
+    2870,
+    2652
+   ],
+   "name": "the print CUT_donors"
+  }
+ ],
+ "size": 1
+}
