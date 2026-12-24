@@ -1,0 +1,287 @@
+{
+ "card": {
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. It says the money can’t be used to influence an",
+   "election. No filing says whose money Public First Action gave them."
+  ],
+  "foot_size": 66,
+  "gave": [
+   [
+    "Public First PAC",
+    "$1 million"
+   ],
+   [
+    "Jobs and Democracy PAC",
+    "$15.4 million"
+   ],
+   [
+    "Defending Our Values PAC",
+    "$7.9 million"
+   ]
+  ],
+  "high": 3740,
+  "kind": "independent",
+  "menu": {
+   "cut": "CUT_menu",
+   "lines": [
+    {
+     "goes_to": "buy.stripe.com",
+     "letters": [
+      228,
+      858,
+      979,
+      1014
+     ],
+     "row": [
+      84,
+      756,
+      1884,
+      1116
+     ],
+     "words": "Public First Action"
+    },
+    {
+     "goes_to": "secure.anedot.com",
+     "letters": [
+      228,
+      1218,
+      877,
+      1374
+     ],
+     "row": [
+      84,
+      1116,
+      1884,
+      1476
+     ],
+     "words": "Public First PAC"
+    },
+    {
+     "goes_to": "secure.actblue.com",
+     "letters": [
+      228,
+      1578,
+      1314,
+      1734
+     ],
+     "row": [
+      84,
+      1476,
+      1884,
+      1836
+     ],
+     "words": "Jobs and Democracy PAC"
+    },
+    {
+     "goes_to": "secure.anedot.com",
+     "letters": [
+      228,
+      1938,
+      1354,
+      2094
+     ],
+     "row": [
+      84,
+      1836,
+      1884,
+      2196
+     ],
+     "words": "Defending Our Values PAC"
+    }
+   ],
+   "who": "The donate button on its home page, December 24, 2026:",
+   "wide": 1540
+  },
+  "money": [
+   "What it gave them,",
+   "85 cents of every dollar",
+   "they got from outside:"
+  ],
+  "title": [
+   "“Independent,” says the group.",
+   "Now press its donate button."
+  ],
+  "title_size": 200,
+  "under": "",
+  "word": {
+   "cut": "CUT_word",
+   "marks": [
+    [
+     7,
+     482,
+     2742,
+     629
+    ]
+   ],
+   "rows": [
+    [
+     0,
+     0,
+     4628,
+     154
+    ],
+    [
+     0,
+     240,
+     4654,
+     392
+    ],
+    [
+     0,
+     480,
+     4363,
+     632
+    ],
+    [
+     0,
+     720,
+     4615,
+     872
+    ]
+   ],
+   "who": "Public First Action in The Intercept, May 18, 2026:",
+   "words": "“Public First Action did not establish Jobs and Democracy PAC, Public First PAC, or Defending Our Values PAC, all of which are independent from Public First Action and were established separately,” said the spokesperson, Anthony Rivera-Rodriguez."
+  }
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2855,
+    307
+   ],
+   "text": "“Independent,” says the group."
+  },
+  {
+   "box": [
+    130,
+    341,
+    2676,
+    522
+   ],
+   "text": "Now press its donate button."
+  },
+  {
+   "box": [
+    130,
+    3563,
+    2047,
+    3625
+   ],
+   "text": "election. No filing says whose money Public First Action gave them."
+  },
+  {
+   "box": [
+    130,
+    3467,
+    2353,
+    3537
+   ],
+   "text": "another $20 million on July 21. It says the money can’t be used to influence an"
+  },
+  {
+   "box": [
+    130,
+    3371,
+    2332,
+    3441
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and"
+  },
+  {
+   "box": [
+    130,
+    632,
+    2032,
+    711
+   ],
+   "text": "Public First Action in The Intercept, May 18, 2026:"
+  },
+  {
+   "box": [
+    130,
+    1404,
+    2344,
+    1484
+   ],
+   "text": "The donate button on its home page, December 24, 2026:"
+  },
+  {
+   "box": [
+    1754,
+    2456,
+    2593,
+    2613
+   ],
+   "text": "$1 million"
+  },
+  {
+   "box": [
+    1754,
+    2737,
+    2859,
+    2894
+   ],
+   "text": "$15.4 million"
+  },
+  {
+   "box": [
+    1754,
+    3019,
+    2748,
+    3176
+   ],
+   "text": "$7.9 million"
+  },
+  {
+   "box": [
+    1754,
+    1540,
+    2644,
+    1638
+   ],
+   "text": "What it gave them,"
+  },
+  {
+   "box": [
+    1754,
+    1676,
+    2865,
+    1773
+   ],
+   "text": "85 cents of every dollar"
+  },
+  {
+   "box": [
+    1754,
+    1812,
+    2799,
+    1910
+   ],
+   "text": "they got from outside:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    747,
+    2870,
+    1312
+   ],
+   "name": "the print CUT_word"
+  },
+  {
+   "box": [
+    130,
+    1520,
+    1670,
+    3304
+   ],
+   "name": "the print CUT_menu"
+  }
+ ],
+ "size": 1
+}

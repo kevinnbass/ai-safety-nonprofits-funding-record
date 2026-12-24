@@ -1,0 +1,75 @@
+{
+ "sha256": "792910173dbccc70dcc420e711ad78d9e9b7ab05e3f775947cdbbb7ad4c7b9cf",
+ "document": "Public First Action, home page, 'Contribute Now' pressed",
+ "words": "Contribute Now Public First Action Public First PAC Jobs and Democracy PAC Defending Our Values PAC",
+ "lines": [
+  {
+   "words": "Public First Action",
+   "goes_to": "buy.stripe.com",
+   "row": [
+    84,
+    756,
+    1884,
+    1116
+   ],
+   "letters": [
+    228,
+    858,
+    979,
+    1014
+   ]
+  },
+  {
+   "words": "Public First PAC",
+   "goes_to": "secure.anedot.com",
+   "row": [
+    84,
+    1116,
+    1884,
+    1476
+   ],
+   "letters": [
+    228,
+    1218,
+    877,
+    1374
+   ]
+  },
+  {
+   "words": "Jobs and Democracy PAC",
+   "goes_to": "secure.actblue.com",
+   "row": [
+    84,
+    1476,
+    1884,
+    1836
+   ],
+   "letters": [
+    228,
+    1578,
+    1314,
+    1734
+   ]
+  },
+  {
+   "words": "Defending Our Values PAC",
+   "goes_to": "secure.anedot.com",
+   "row": [
+    84,
+    1836,
+    1884,
+    2196
+   ],
+   "letters": [
+    228,
+    1938,
+    1354,
+    2094
+   ]
+  }
+ ],
+ "address": "https://publicfirstaction.us/",
+ "page_sha256": "7690e921c2aa951e5acc43b6fc9ae5e0e9a846704feaf83a25b5c7dedead126c",
+ "seen": "2026-12-24T06:04:19Z",
+ "how": "the page's own picture after a click on the button, nothing set anew"
+}

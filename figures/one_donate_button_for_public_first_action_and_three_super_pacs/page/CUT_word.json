@@ -1,0 +1,56 @@
+{
+ "sha256": "e9bf4ae56292b58d8e610cff6918e48c26e8cb984722d73c8ebb7b0743bc0b69",
+ "document": "The Intercept, May 18, 2026",
+ "box": [
+  62,
+  94,
+  4716,
+  966
+ ],
+ "words": "“Public First Action did not establish Jobs and Democracy PAC, Public First PAC, or Defending Our Values PAC, all of which are independent from Public First Action and were established separately,” said the spokesperson, Anthony Rivera-Rodriguez.",
+ "marked_words": "independent from Public First Action",
+ "marks": [
+  [
+   7,
+   482,
+   2742,
+   629
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4628,
+   154
+  ],
+  [
+   0,
+   240,
+   4654,
+   392
+  ],
+  [
+   0,
+   480,
+   4363,
+   632
+  ],
+  [
+   0,
+   720,
+   4615,
+   872
+  ]
+ ],
+ "row_words": [
+  "“Public First Action did not establish Jobs and Democracy PAC,",
+  "Public First PAC, or Defending Our Values PAC, all of which are",
+  "independent from Public First Action and were established",
+  "separately,” said the spokesperson, Anthony Rivera-Rodriguez."
+ ],
+ "address": "https://theintercept.com/2026/05/18/super-pac-election-spending-midterms-aipac-ai-crypto/",
+ "page_sha256": "7981fe5f4817b2483186f56404707748c39c0652bcfd97ab16eda587f3c3aa7b",
+ "seen": "2026-12-24T06:05:28Z",
+ "how": "the article's own words in a narrow window, from the saved page"
+}

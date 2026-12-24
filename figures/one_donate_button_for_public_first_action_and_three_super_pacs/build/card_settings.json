@@ -1,0 +1,40 @@
+{
+ "card": {
+  "title": [
+   "“Independent,” says the group.",
+   "Now press its donate button."
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. It says the money can't be used to influence an",
+   "election. No filing says whose money Public First Action gave them."
+  ]
+ },
+ "picture": {
+  "kind": "independent",
+  "table": "the_money",
+  "tables": [
+   "the_money",
+   "quotations"
+  ],
+  "high": 3740,
+  "title_size": 200,
+  "word": {
+   "row": "Q1",
+   "cut": "CUT_word",
+   "who": "Public First Action in The Intercept, May 18, 2026:"
+  },
+  "menu": {
+   "cut": "CUT_menu",
+   "who": "The donate button on its home page, December 24, 2026:",
+   "wide": 1540
+  },
+  "money": [
+   "What it gave them,",
+   "85 cents of every dollar",
+   "they got from outside:"
+  ]
+ }
+}
