@@ -1,0 +1,70 @@
+{
+ "sha256": "5fb8acf43723744d3547370f7c86645b639216b7e37af119fb92764a3f324422",
+ "box": null,
+ "document": "The Cognitive Revolution, September 25, 2026, the show’s transcript, mark 1:36:39",
+ "words": "And so, yeah, I think it is also just very likely that a lot of people are gonna make a ton of money solving some of the most important AI safety problems.",
+ "marked_words": "make a ton of money",
+ "marks": [
+  [
+   911,
+   156,
+   2010,
+   286
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2979,
+   130
+  ],
+  [
+   0,
+   156,
+   3053,
+   286
+  ],
+  [
+   0,
+   312,
+   1845,
+   442
+  ]
+ ],
+ "row_words": [
+  "And so, yeah, I think it is also just very likely that a lot of",
+  "people are gonna make a ton of money solving some of the",
+  "most important AI safety problems."
+ ],
+ "places": [
+  [
+   50,
+   4514,
+   3029,
+   4644
+  ],
+  [
+   50,
+   4658,
+   3103,
+   4788
+  ],
+  [
+   50,
+   4802,
+   1895,
+   4932
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.cognitiverevolution.ai/zero-to-one-in-ai-safety-halcyon-s-mike-mccormick-on-launching-30-new-orgs-the-founder-bottleneck/",
+ "page_sha256": "f1796d185d7756c37b84e7c1ddbd5a417d62b626d656bf94b84319409e79a5a1",
+ "how": "one whole sentence, whole lines of the saved page in a narrow window, in the browser's own type because the page was opened offline, nothing set anew",
+ "seen": "2026-12-24T15:22:56Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

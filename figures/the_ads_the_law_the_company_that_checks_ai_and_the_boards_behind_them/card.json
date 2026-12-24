@@ -1,0 +1,624 @@
+{
+ "card": {
+  "arrow": 2,
+  "foot": [
+   "Fathom sponsored California’s law on AI checkers, signed Sept. 9, 2026. The law is",
+   "voluntary and asks checkers to be independent. No document says that AIUC asked for",
+   "it or wants the state’s stamp. AVERI is an institute that calls for AI audits.",
+   "Boards: tax returns for 2024 and 2025, averi.org. Sources: Fathom,",
+   "halcyonfutures.org, SiliconANGLE, The Cognitive Revolution, Sept. 25, 2026."
+  ],
+  "groups": [
+   {
+    "head": "The ads",
+    "name": "Seismic Foundation"
+   },
+   {
+    "head": "The law",
+    "name": "Fathom"
+   },
+   {
+    "head": "The backer",
+    "name": "Halcyon Futures"
+   },
+   {
+    "head": "The audits",
+    "name": "AVERI"
+   }
+  ],
+  "high": 3560,
+  "kind": "boardgrid",
+  "line": "The boards of four groups, by their tax returns and AVERI’s own page:",
+  "people": [
+   {
+    "name": "Max Henderson",
+    "seats": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "name": "Kellie Liket",
+    "seats": [
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "name": "Mike McCormick",
+    "seats": [
+     true,
+     false,
+     true,
+     true
+    ]
+   }
+  ],
+  "prints": [
+   {
+    "cut": "CUT_law",
+    "line": "Halcyon’s CEO on Fathom, “an organization we helped start”:",
+    "marks": [
+     [
+      691,
+      0,
+      1772,
+      130
+     ],
+     [
+      5,
+      312,
+      2637,
+      442
+     ]
+    ],
+    "words": "And can you get state laws passed that basically say, we need these independent verification organizations, and then that gives the mandate for people to start those organizations."
+   },
+   {
+    "cut": "CUT_money",
+    "line": "And later in the same talk, on work in AI safety:",
+    "marks": [
+     [
+      911,
+      156,
+      2010,
+      286
+     ]
+    ],
+    "words": "And so, yeah, I think it is also just very likely that a lot of people are gonna make a ton of money solving some of the most important AI safety problems."
+   }
+  ],
+  "seat_says": "on the board",
+  "size": 0.74,
+  "strip": [
+   "AIUC",
+   "sells audits, standards and insurance for AI. It’s in Halcyon’s portfolio.",
+   "In September it raised $40 million “to begin auditing frontier AI models”."
+  ],
+  "title": [
+   "One group paid for ads on AI and kids.",
+   "One sponsored a law on AI checkers.",
+   "One backed a company that checks AI.",
+   "Two people sat on all three boards."
+  ],
+  "title_size": 142,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2595,
+    260
+   ],
+   "text": "One group paid for ads on AI and kids."
+  },
+  {
+   "box": [
+    130,
+    294,
+    2528,
+    428
+   ],
+   "text": "One sponsored a law on AI checkers."
+  },
+  {
+   "box": [
+    130,
+    462,
+    2664,
+    596
+   ],
+   "text": "One backed a company that checks AI."
+  },
+  {
+   "box": [
+    130,
+    630,
+    2393,
+    762
+   ],
+   "text": "Two people sat on all three boards."
+  },
+  {
+   "box": [
+    130,
+    3377,
+    2505,
+    3445
+   ],
+   "text": "halcyonfutures.org, SiliconANGLE, The Cognitive Revolution, Sept. 25, 2026."
+  },
+  {
+   "box": [
+    130,
+    3283,
+    2203,
+    3351
+   ],
+   "text": "Boards: tax returns for 2024 and 2025, averi.org. Sources: Fathom,"
+  },
+  {
+   "box": [
+    130,
+    3190,
+    2358,
+    3257
+   ],
+   "text": "it or wants the state’s stamp. AVERI is an institute that calls for AI audits."
+  },
+  {
+   "box": [
+    130,
+    3096,
+    2854,
+    3164
+   ],
+   "text": "voluntary and asks checkers to be independent. No document says that AIUC asked for"
+  },
+  {
+   "box": [
+    130,
+    3002,
+    2699,
+    3070
+   ],
+   "text": "Fathom sponsored California’s law on AI checkers, signed Sept. 9, 2026. The law is"
+  },
+  {
+   "box": [
+    130,
+    841,
+    2108,
+    903
+   ],
+   "text": "The boards of four groups, by their tax returns and AVERI’s own page:"
+  },
+  {
+   "box": [
+    930,
+    955,
+    1194,
+    1008
+   ],
+   "text": "The ads"
+  },
+  {
+   "box": [
+    930,
+    1035,
+    1357,
+    1074
+   ],
+   "text": "Seismic Foundation"
+  },
+  {
+   "box": [
+    1420,
+    955,
+    1680,
+    1008
+   ],
+   "text": "The law"
+  },
+  {
+   "box": [
+    1420,
+    1036,
+    1585,
+    1074
+   ],
+   "text": "Fathom"
+  },
+  {
+   "box": [
+    1910,
+    955,
+    2283,
+    1008
+   ],
+   "text": "The backer"
+  },
+  {
+   "box": [
+    1910,
+    1036,
+    2261,
+    1083
+   ],
+   "text": "Halcyon Futures"
+  },
+  {
+   "box": [
+    2400,
+    955,
+    2750,
+    1008
+   ],
+   "text": "The audits"
+  },
+  {
+   "box": [
+    2400,
+    1036,
+    2533,
+    1073
+   ],
+   "text": "AVERI"
+  },
+  {
+   "box": [
+    130,
+    1134,
+    656,
+    1190
+   ],
+   "text": "Max Henderson"
+  },
+  {
+   "box": [
+    1011,
+    1142,
+    1319,
+    1184
+   ],
+   "text": "on the board"
+  },
+  {
+   "box": [
+    1501,
+    1142,
+    1809,
+    1184
+   ],
+   "text": "on the board"
+  },
+  {
+   "box": [
+    1991,
+    1142,
+    2299,
+    1184
+   ],
+   "text": "on the board"
+  },
+  {
+   "box": [
+    2481,
+    1142,
+    2789,
+    1184
+   ],
+   "text": "on the board"
+  },
+  {
+   "box": [
+    130,
+    1264,
+    480,
+    1320
+   ],
+   "text": "Kellie Liket"
+  },
+  {
+   "box": [
+    1011,
+    1272,
+    1319,
+    1314
+   ],
+   "text": "on the board"
+  },
+  {
+   "box": [
+    1501,
+    1272,
+    1809,
+    1314
+   ],
+   "text": "on the board"
+  },
+  {
+   "box": [
+    1991,
+    1272,
+    2299,
+    1314
+   ],
+   "text": "on the board"
+  },
+  {
+   "box": [
+    130,
+    1393,
+    693,
+    1450
+   ],
+   "text": "Mike McCormick"
+  },
+  {
+   "box": [
+    1011,
+    1402,
+    1319,
+    1444
+   ],
+   "text": "on the board"
+  },
+  {
+   "box": [
+    1991,
+    1402,
+    2299,
+    1444
+   ],
+   "text": "on the board"
+  },
+  {
+   "box": [
+    2481,
+    1402,
+    2789,
+    1444
+   ],
+   "text": "on the board"
+  },
+  {
+   "box": [
+    178,
+    1604,
+    641,
+    1733
+   ],
+   "text": "AIUC"
+  },
+  {
+   "box": [
+    697,
+    1614,
+    2580,
+    1674
+   ],
+   "text": "sells audits, standards and insurance for AI. It’s in Halcyon’s portfolio."
+  },
+  {
+   "box": [
+    697,
+    1689,
+    2666,
+    1756
+   ],
+   "text": "In September it raised $40 million “to begin auditing frontier AI models”."
+  },
+  {
+   "box": [
+    130,
+    1863,
+    1968,
+    1925
+   ],
+   "text": "Halcyon’s CEO on Fathom, “an organization we helped start”:"
+  },
+  {
+   "box": [
+    130,
+    2392,
+    1543,
+    2454
+   ],
+   "text": "And later in the same talk, on work in AI safety:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    930,
+    1107,
+    1400,
+    1219
+   ],
+   "holds": [
+    "on the board"
+   ],
+   "name": "Max Henderson at Seismic Foundation",
+   "seat": true
+  },
+  {
+   "box": [
+    1420,
+    1107,
+    1890,
+    1219
+   ],
+   "holds": [
+    "on the board"
+   ],
+   "name": "Max Henderson at Fathom",
+   "seat": true
+  },
+  {
+   "box": [
+    1910,
+    1107,
+    2380,
+    1219
+   ],
+   "holds": [
+    "on the board"
+   ],
+   "name": "Max Henderson at Halcyon Futures",
+   "seat": true
+  },
+  {
+   "box": [
+    2400,
+    1107,
+    2870,
+    1219
+   ],
+   "holds": [
+    "on the board"
+   ],
+   "name": "Max Henderson at AVERI",
+   "seat": true
+  },
+  {
+   "box": [
+    930,
+    1237,
+    1400,
+    1349
+   ],
+   "holds": [
+    "on the board"
+   ],
+   "name": "Kellie Liket at Seismic Foundation",
+   "seat": true
+  },
+  {
+   "box": [
+    1420,
+    1237,
+    1890,
+    1349
+   ],
+   "holds": [
+    "on the board"
+   ],
+   "name": "Kellie Liket at Fathom",
+   "seat": true
+  },
+  {
+   "box": [
+    1910,
+    1237,
+    2380,
+    1349
+   ],
+   "holds": [
+    "on the board"
+   ],
+   "name": "Kellie Liket at Halcyon Futures",
+   "seat": true
+  },
+  {
+   "box": [
+    2400,
+    1237,
+    2870,
+    1349
+   ],
+   "holds": [],
+   "name": "Kellie Liket at AVERI",
+   "seat": false
+  },
+  {
+   "box": [
+    930,
+    1367,
+    1400,
+    1479
+   ],
+   "holds": [
+    "on the board"
+   ],
+   "name": "Mike McCormick at Seismic Foundation",
+   "seat": true
+  },
+  {
+   "box": [
+    1420,
+    1367,
+    1890,
+    1479
+   ],
+   "holds": [],
+   "name": "Mike McCormick at Fathom",
+   "seat": false
+  },
+  {
+   "box": [
+    1910,
+    1367,
+    2380,
+    1479
+   ],
+   "holds": [
+    "on the board"
+   ],
+   "name": "Mike McCormick at Halcyon Futures",
+   "seat": true
+  },
+  {
+   "box": [
+    2400,
+    1367,
+    2870,
+    1479
+   ],
+   "holds": [
+    "on the board"
+   ],
+   "name": "Mike McCormick at AVERI",
+   "seat": true
+  },
+  {
+   "box": [
+    130,
+    1567,
+    2870,
+    1787
+   ],
+   "holds": [
+    "AIUC",
+    "sells audits, standards and insurance for AI. It’s in Halcyon’s portfolio.",
+    "In September it raised $40 million “to begin auditing frontier AI models”."
+   ],
+   "name": "the strip"
+  },
+  {
+   "box": [
+    130,
+    1939,
+    2870,
+    2326
+   ],
+   "name": "the print CUT_law"
+  },
+  {
+   "box": [
+    130,
+    2468,
+    2870,
+    2855
+   ],
+   "name": "the print CUT_money"
+  }
+ ],
+ "size": 1
+}

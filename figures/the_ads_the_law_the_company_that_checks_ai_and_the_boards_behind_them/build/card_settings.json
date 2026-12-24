@@ -1,0 +1,70 @@
+{
+ "card": {
+  "title": [
+   "One group paid for ads on AI and kids.",
+   "One sponsored a law on AI checkers.",
+   "One backed a company that checks AI.",
+   "Two people sat on all three boards."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Fathom sponsored California's law on AI checkers, signed Sept. 9, 2026. The law is",
+   "voluntary and asks checkers to be independent. No document says that AIUC asked for",
+   "it or wants the state's stamp. AVERI is an institute that calls for AI audits.",
+   "Boards: tax returns for 2024 and 2025, averi.org. Sources: Fathom,",
+   "halcyonfutures.org, SiliconANGLE, The Cognitive Revolution, Sept. 25, 2026."
+  ]
+ },
+ "picture": {
+  "kind": "boardgrid",
+  "table": "the_boards",
+  "tables": [
+   "the_boards"
+  ],
+  "high": 3560,
+  "title_size": 142,
+  "line": "The boards of four groups, by their tax returns and AVERI's own page:",
+  "people": [
+   "Max Henderson",
+   "Kellie Liket",
+   "Mike McCormick"
+  ],
+  "groups": [
+   {
+    "head": "The ads",
+    "name": "Seismic Foundation"
+   },
+   {
+    "head": "The law",
+    "name": "Fathom"
+   },
+   {
+    "head": "The backer",
+    "name": "Halcyon Futures"
+   },
+   {
+    "head": "The audits",
+    "name": "AVERI"
+   }
+  ],
+  "seat_says": "on the board",
+  "backer": "Halcyon Futures",
+  "strip": [
+   "AIUC",
+   "sells audits, standards and insurance for AI. It's in Halcyon's portfolio.",
+   "In September it raised $40 million \"to begin auditing frontier AI models\"."
+  ],
+  "prints": [
+   {
+    "line": "Halcyon's CEO on Fathom, \"an organization we helped start\":",
+    "cut": "CUT_law"
+   },
+   {
+    "line": "And later in the same talk, on work in AI safety:",
+    "cut": "CUT_money"
+   }
+  ],
+  "size": 0.74
+ }
+}

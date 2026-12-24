@@ -1,0 +1,26 @@
+id	source_id	who	words
+Q1	S1	Mike McCormick at 1:27:04	And can you get state laws passed that basically say, we need these independent verification organizations, and then that gives the mandate for people to start those organizations.
+Q2	S1	the sentence before	an organization we helped start called Fathom, which is pushing forward this model of independent verification organizations
+Q3	S1	at 1:36:39, on work in AI safety	I think it is also just very likely that a lot of people are gonna make a ton of money solving some of the most important AI safety problems.
+Q4	S1	the next sentence	And then you could talk about, like, the incentives there and, like, is that even a good thing?
+Q5	S1	at 10:07, on AIUC	another company, that we supported very early, also made grants to, founders before there even was a company
+Q6	S1	at 1:19:36, on the Seismic Foundation	So we helped start an organization called the Seismic Foundation
+Q7	S1	the host, Nathan Labenz, at 4:02	one of the behind the scenes movers and shakers
+Q8	S1	at 4:53, on Halcyon	part nonprofit and grant making organization, and then we are part venture capital funds
+Q9	S1	at 1:36:39	I'm not super interested in import you know, supporting people where that's their primary motivation
+Q10	S2	Halcyon's home page	Halcyon is a grant-maker, incubator and investment firm.
+Q11	S9	Fathom, August 31, 2026	Fathom has developed and championed the IVO model at the heart of SB 813.
+Q12	S14	AIUC, September 15, 2026	Sam, Dario, and Elon all called for frontier AI audits.
+Q13	S14	AIUC, September 15, 2026	The capital will help extend our audits, standards and insurance from agents to frontier models
+Q14	S17	Rune Kvist of AIUC, September 23, 2026	No new laws or regulators needed.
+Q15	S16	Insurance Journal, July 25, 2025	including Ben Mann, co-founder of Anthropic
+Q16	S15	SiliconANGLE, September 15, 2026	Kvist was Anthropic PBC's first product hire.
+Q17	S18	the release of December 10, 2026, its first rule	Requiring accredited, independent evaluators to certify chatbots
+Q18	S19	the Salt Lake Tribune, December 16, 2026	the Seismic Foundation, which paid for the ads
+Q19	S8	Miles Brundage of AVERI	AVERI's funding comes from Halcyon Futures, Fathom, Coefficient Giving, Geoff Ralston, Craig Falls, Good Forever Foundation, AI Underwriting Company, Sympatico Ventures, and several non-executive employees and alums of frontier AI companies. No donor makes up a majority of our funding.
+Q20	S20	MLex, September 2026	Both companies backed California's SB 813 and AB 1405 as well.
+Q21	S21	Fathom's website	We do not take donations from corporations, including frontier labs
+Q22	S22	Crowell & Moring, October 1, 2026	The laws do not require AI developers, deployers, or operators to obtain an audit
+Q23	S10	SB 813, section 8898.4(b)	is relevant to, but not conclusive of, the action
+Q24	S23	AB 1405, the second law in California, section 11549.83(f)(1)(A)	shall not conduct a covered AI audit if the auditor has a financial, business, employment, or other interest or relationship that would reasonably be expected to impair the auditor's independence or objectivity
+Q25	S22	Crowell & Moring on the governor's order of September 18, 2026	No later than May 1, 2027: The Agency must complete and publicly post IVO application requirements, procedures, and designation criteria.

@@ -1,0 +1,76 @@
+{
+ "sha256": "dd240c34a9ab18520dcfd34a33d5ff01c3d890ac3d99ad4e66b21b61e909a89a",
+ "box": null,
+ "document": "The Cognitive Revolution, September 25, 2026, the show’s transcript, mark 1:27:04",
+ "words": "And can you get state laws passed that basically say, we need these independent verification organizations, and then that gives the mandate for people to start those organizations.",
+ "marked_words": "get state laws passed the mandate for people to start those organizations.",
+ "marks": [
+  [
+   691,
+   0,
+   1772,
+   130
+  ],
+  [
+   5,
+   312,
+   2637,
+   442
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3169,
+   130
+  ],
+  [
+   0,
+   156,
+   3317,
+   286
+  ],
+  [
+   0,
+   312,
+   2642,
+   442
+  ]
+ ],
+ "row_words": [
+  "And can you get state laws passed that basically say, we need",
+  "these independent verification organizations, and then that gives",
+  "the mandate for people to start those organizations."
+ ],
+ "places": [
+  [
+   50,
+   2498,
+   3219,
+   2628
+  ],
+  [
+   50,
+   2642,
+   3367,
+   2772
+  ],
+  [
+   50,
+   2786,
+   2692,
+   2916
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.cognitiverevolution.ai/zero-to-one-in-ai-safety-halcyon-s-mike-mccormick-on-launching-30-new-orgs-the-founder-bottleneck/",
+ "page_sha256": "f1796d185d7756c37b84e7c1ddbd5a417d62b626d656bf94b84319409e79a5a1",
+ "how": "one whole sentence, whole lines of the saved page in a narrow window, in the browser's own type because the page was opened offline, nothing set anew",
+ "seen": "2026-12-24T15:22:56Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
