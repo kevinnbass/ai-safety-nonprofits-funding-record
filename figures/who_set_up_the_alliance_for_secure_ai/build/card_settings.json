@@ -1,0 +1,89 @@
+{
+ "card": {
+  "title": [
+   "“The Alliance for Secure AI is",
+   "an organization that I started”"
+  ],
+  "under": "Brendan Steinhauser on Texas radio, January 28, 2026",
+  "foot_size": 60,
+  "foot": [
+   "The form of Future Tech Insights Inc., the group's legal name, August 20 to December 31, 2024,",
+   "as the IRS's own style sheet shows it. Open Philanthropy is called Coefficient Giving now."
+  ]
+ },
+ "picture": {
+  "kind": "firstreturn",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "the_board"
+  ],
+  "said": "Q2",
+  "year": "2024",
+  "high": 3400,
+  "title_size": 236,
+  "heading": "Its first tax return, 2024:",
+  "parts": [
+   {
+    "cut": "CUT_address",
+    "reads": [
+     "182 HOWARD STREET 225"
+    ],
+    "beside": [
+     "The mailing address of",
+     "Open Philanthropy, the charity",
+     "of Facebook co-founder",
+     "Dustin Moskovitz."
+    ]
+   },
+   {
+    "cut": "CUT_officers",
+    "reads": [
+     "JASON SCHUKRAFT 1.00 0",
+     "PRESIDENT/TREASURER",
+     "MOLLY KOVITE 1.00 0",
+     "SECRETARY",
+     "PAGE HEDLEY 1.00 0",
+     "DIRECTOR",
+     "MIKE LEVINE 1.00 0",
+     "DIRECTOR",
+     "BRENDAN STEINHAUSER 1.00 0",
+     "CHIEF EXECUTIVE OFFICER"
+    ],
+    "pairs": true,
+    "beside": [
+     "Its president worked at",
+     "Open Philanthropy."
+    ],
+    "low": [
+     "Brendan Steinhauser is on the list, too,",
+     "as chief executive. All five have",
+     "one hour a week and no pay."
+    ]
+   },
+   {
+    "cut": "CUT_money",
+    "reads": [
+     "Contributions, gifts, grants, and similar amounts received",
+     "100,000"
+    ],
+    "beside": [
+     "$100,000 from the Open",
+     "Philanthropy Action Fund.",
+     "That's every dollar."
+    ]
+   },
+   {
+    "cut": "CUT_work",
+    "reads": [
+     "ENGAGED IN STRATEGIC PLANNING FOR 2025.",
+     "SET UP INITIAL OPERATIONS.",
+     "BEGAN RESEARCH ON HIRING A TEAM."
+    ],
+    "beside": [
+     "What it did that year."
+    ]
+   }
+  ]
+ }
+}

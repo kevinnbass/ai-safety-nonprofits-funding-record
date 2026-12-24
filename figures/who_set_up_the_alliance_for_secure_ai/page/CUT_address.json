@@ -1,0 +1,37 @@
+{
+ "sha256": "15c0768cf87afff60e6bd40f13da5c0b803455b25966e5cd3577e7153d759665",
+ "document": "Future Tech Insights Inc., Form 990-EZ for August 20 to December 31, 2024",
+ "box": [
+  2211,
+  132,
+  3768,
+  264
+ ],
+ "words": "182 HOWARD STREET 225",
+ "marked_words": "182 HOWARD STREET 225",
+ "marks": [
+  [
+   11,
+   0,
+   1546,
+   132
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1557,
+   132
+  ]
+ ],
+ "row_words": [
+  "182 HOWARD STREET 225"
+ ],
+ "address": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05B.zip",
+ "page_sha256": "e101edae661bd47b2074332a69d0edb47d13b0473506632d6215ab61dc7263d0",
+ "return_sha256": "ee17d958312a2a48dd1afd7eb7f8f7b1ff535d93ae564c5988411b566050e127",
+ "sheet_sha256": "d9d47b48d15a01beaa4194e33cdd6fba357db7bc92ee8ea93657caa805c1ede5",
+ "seen": "2026-12-24T05:22:19Z",
+ "how": "the e-filed return shown by the IRS's own style sheet for the form, 16 times"
+}

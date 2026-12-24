@@ -1,0 +1,106 @@
+{
+ "sha256": "1c68bc696bd9ed49b75056cf38056d9fe48f6e465adef21185e8114808fcd438",
+ "document": "Future Tech Insights Inc., Form 990-EZ for August 20 to December 31, 2024",
+ "box": [
+  75,
+  91,
+  1878,
+  1866
+ ],
+ "words": "JASON SCHUKRAFT PRESIDENT/TREASURER 1.00 0 0 0 MOLLY KOVITE SECRETARY 1.00 0 0 0 PAGE HEDLEY DIRECTOR 1.00 0 0 0 MIKE LEVINE DIRECTOR 1.00 0 0 0 BRENDAN STEINHAUSER CHIEF EXECUTIVE OFFICER 1.00 0",
+ "marked_words": "JASON SCHUKRAFT | PRESIDENT/TREASURER",
+ "marks": [
+  [
+   7,
+   0,
+   766,
+   85
+  ],
+  [
+   7,
+   181,
+   943,
+   264
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1803,
+   85
+  ],
+  [
+   0,
+   181,
+   950,
+   264
+  ],
+  [
+   0,
+   380,
+   1803,
+   465
+  ],
+  [
+   0,
+   560,
+   486,
+   644
+  ],
+  [
+   0,
+   750,
+   1803,
+   836
+  ],
+  [
+   0,
+   931,
+   429,
+   1016
+  ],
+  [
+   0,
+   1130,
+   1803,
+   1215
+  ],
+  [
+   0,
+   1311,
+   429,
+   1394
+  ],
+  [
+   0,
+   1510,
+   1803,
+   1595
+  ],
+  [
+   0,
+   1691,
+   1079,
+   1775
+  ]
+ ],
+ "row_words": [
+  "JASON SCHUKRAFT 1.00 0",
+  "PRESIDENT/TREASURER",
+  "MOLLY KOVITE 1.00 0",
+  "SECRETARY",
+  "PAGE HEDLEY 1.00 0",
+  "DIRECTOR",
+  "MIKE LEVINE 1.00 0",
+  "DIRECTOR",
+  "BRENDAN STEINHAUSER 1.00 0",
+  "CHIEF EXECUTIVE OFFICER"
+ ],
+ "address": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05B.zip",
+ "page_sha256": "e101edae661bd47b2074332a69d0edb47d13b0473506632d6215ab61dc7263d0",
+ "return_sha256": "ee17d958312a2a48dd1afd7eb7f8f7b1ff535d93ae564c5988411b566050e127",
+ "sheet_sha256": "d9d47b48d15a01beaa4194e33cdd6fba357db7bc92ee8ea93657caa805c1ede5",
+ "seen": "2026-12-24T05:22:19Z",
+ "how": "the e-filed return shown by the IRS's own style sheet for the form, 10 times"
+}

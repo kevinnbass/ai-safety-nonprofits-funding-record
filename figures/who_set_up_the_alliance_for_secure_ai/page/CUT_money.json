@@ -1,0 +1,44 @@
+{
+ "sha256": "40f37950adcb58d634e6d529353702876cdcfcf24d77c05d723902e237f914e0",
+ "document": "Future Tech Insights Inc., Form 990-EZ for August 20 to December 31, 2024",
+ "box": [
+  556,
+  79,
+  7124,
+  195
+ ],
+ "words": "Contributions, gifts, grants, and similar amounts received .................... 1 100,000",
+ "marked_words": "100,000",
+ "marks": [
+  [
+   6242,
+   4,
+   6561,
+   110
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2173,
+   116
+  ],
+  [
+   6235,
+   4,
+   6568,
+   110
+  ]
+ ],
+ "row_words": [
+  "Contributions, gifts, grants, and similar amounts received",
+  "100,000"
+ ],
+ "address": "https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_05B.zip",
+ "page_sha256": "e101edae661bd47b2074332a69d0edb47d13b0473506632d6215ab61dc7263d0",
+ "return_sha256": "ee17d958312a2a48dd1afd7eb7f8f7b1ff535d93ae564c5988411b566050e127",
+ "sheet_sha256": "d9d47b48d15a01beaa4194e33cdd6fba357db7bc92ee8ea93657caa805c1ede5",
+ "seen": "2026-12-24T05:22:19Z",
+ "how": "the e-filed return shown by the IRS's own style sheet for the form, 10 times"
+}

@@ -1,0 +1,440 @@
+{
+ "card": {
+  "foot": [
+   "The form of Future Tech Insights Inc., the group’s legal name, August 20 to December 31, 2024,",
+   "as the IRS’s own style sheet shows it. Open Philanthropy is called Coefficient Giving now."
+  ],
+  "foot_size": 60,
+  "heading": "Its first tax return, 2024:",
+  "high": 3400,
+  "kind": "firstreturn",
+  "parts": [
+   {
+    "beside": [
+     "The mailing address of",
+     "Open Philanthropy, the charity",
+     "of Facebook co-founder",
+     "Dustin Moskovitz."
+    ],
+    "cut": "CUT_address",
+    "low": [],
+    "marks": [
+     [
+      11,
+      0,
+      1546,
+      132
+     ]
+    ],
+    "pairs": false,
+    "reads": [
+     "182 HOWARD STREET 225"
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1557,
+      132
+     ]
+    ]
+   },
+   {
+    "beside": [
+     "Its president worked at",
+     "Open Philanthropy."
+    ],
+    "cut": "CUT_officers",
+    "low": [
+     "Brendan Steinhauser is on the list, too,",
+     "as chief executive. All five have",
+     "one hour a week and no pay."
+    ],
+    "marks": [
+     [
+      7,
+      0,
+      766,
+      85
+     ],
+     [
+      7,
+      181,
+      943,
+      264
+     ]
+    ],
+    "pairs": true,
+    "reads": [
+     "JASON SCHUKRAFT 1.00 0",
+     "PRESIDENT/TREASURER",
+     "MOLLY KOVITE 1.00 0",
+     "SECRETARY",
+     "PAGE HEDLEY 1.00 0",
+     "DIRECTOR",
+     "MIKE LEVINE 1.00 0",
+     "DIRECTOR",
+     "BRENDAN STEINHAUSER 1.00 0",
+     "CHIEF EXECUTIVE OFFICER"
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1803,
+      85
+     ],
+     [
+      0,
+      181,
+      950,
+      264
+     ],
+     [
+      0,
+      380,
+      1803,
+      465
+     ],
+     [
+      0,
+      560,
+      486,
+      644
+     ],
+     [
+      0,
+      750,
+      1803,
+      836
+     ],
+     [
+      0,
+      931,
+      429,
+      1016
+     ],
+     [
+      0,
+      1130,
+      1803,
+      1215
+     ],
+     [
+      0,
+      1311,
+      429,
+      1394
+     ],
+     [
+      0,
+      1510,
+      1803,
+      1595
+     ],
+     [
+      0,
+      1691,
+      1079,
+      1775
+     ]
+    ]
+   },
+   {
+    "beside": [
+     "$100,000 from the Open",
+     "Philanthropy Action Fund.",
+     "That’s every dollar."
+    ],
+    "cut": "CUT_money",
+    "low": [],
+    "marks": [
+     [
+      6242,
+      4,
+      6561,
+      110
+     ]
+    ],
+    "pairs": false,
+    "reads": [
+     "Contributions, gifts, grants, and similar amounts received",
+     "100,000"
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2173,
+      116
+     ],
+     [
+      6235,
+      4,
+      6568,
+      110
+     ]
+    ]
+   },
+   {
+    "beside": [
+     "What it did that year."
+    ],
+    "cut": "CUT_work",
+    "low": [],
+    "marks": [
+     [
+      3369,
+      0,
+      5114,
+      99
+     ]
+    ],
+    "pairs": false,
+    "reads": [
+     "ENGAGED IN STRATEGIC PLANNING FOR 2025.",
+     "SET UP INITIAL OPERATIONS.",
+     "BEGAN RESEARCH ON HIRING A TEAM."
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2060,
+      99
+     ],
+     [
+      2060,
+      0,
+      3365,
+      99
+     ],
+     [
+      3365,
+      0,
+      5121,
+      99
+     ]
+    ]
+   }
+  ],
+  "title": [
+   "“The Alliance for Secure AI is",
+   "an organization that I started”"
+  ],
+  "title_size": 236,
+  "under": "Brendan Steinhauser on Texas radio, January 28, 2026"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2783,
+    276
+   ],
+   "text": "“The Alliance for Secure AI is"
+  },
+  {
+   "box": [
+    130,
+    310,
+    2860,
+    498
+   ],
+   "text": "an organization that I started”"
+  },
+  {
+   "box": [
+    130,
+    546,
+    2593,
+    644
+   ],
+   "text": "Brendan Steinhauser on Texas radio, January 28, 2026"
+  },
+  {
+   "box": [
+    130,
+    3228,
+    2429,
+    3285
+   ],
+   "text": "as the IRS’s own style sheet shows it. Open Philanthropy is called Coefficient Giving now."
+  },
+  {
+   "box": [
+    130,
+    3145,
+    2596,
+    3202
+   ],
+   "text": "The form of Future Tech Insights Inc., the group’s legal name, August 20 to December 31, 2024,"
+  },
+  {
+   "box": [
+    130,
+    740,
+    1580,
+    857
+   ],
+   "text": "Its first tax return, 2024:"
+  },
+  {
+   "box": [
+    1764,
+    950,
+    2511,
+    1021
+   ],
+   "text": "The mailing address of"
+  },
+  {
+   "box": [
+    1764,
+    1045,
+    2759,
+    1116
+   ],
+   "text": "Open Philanthropy, the charity"
+  },
+  {
+   "box": [
+    1764,
+    1142,
+    2562,
+    1198
+   ],
+   "text": "of Facebook co-founder"
+  },
+  {
+   "box": [
+    1764,
+    1238,
+    2347,
+    1294
+   ],
+   "text": "Dustin Moskovitz."
+  },
+  {
+   "box": [
+    1764,
+    1392,
+    2511,
+    1462
+   ],
+   "text": "Its president worked at"
+  },
+  {
+   "box": [
+    1764,
+    1487,
+    2388,
+    1558
+   ],
+   "text": "Open Philanthropy."
+  },
+  {
+   "box": [
+    1764,
+    2069,
+    2822,
+    2125
+   ],
+   "text": "Brendan Steinhauser is on the list, too,"
+  },
+  {
+   "box": [
+    1764,
+    2151,
+    2621,
+    2199
+   ],
+   "text": "as chief executive. All five have"
+  },
+  {
+   "box": [
+    1764,
+    2233,
+    2557,
+    2293
+   ],
+   "text": "one hour a week and no pay."
+  },
+  {
+   "box": [
+    1764,
+    2368,
+    2582,
+    2447
+   ],
+   "text": "$100,000 from the Open"
+  },
+  {
+   "box": [
+    1764,
+    2473,
+    2606,
+    2543
+   ],
+   "text": "Philanthropy Action Fund."
+  },
+  {
+   "box": [
+    1764,
+    2569,
+    2373,
+    2639
+   ],
+   "text": "That’s every dollar."
+  },
+  {
+   "box": [
+    1764,
+    2854,
+    2441,
+    2924
+   ],
+   "text": "What it did that year."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    919,
+    1690,
+    1323
+   ],
+   "name": "the print CUT_address"
+  },
+  {
+   "box": [
+    130,
+    1367,
+    1690,
+    2302
+   ],
+   "name": "the print CUT_officers"
+  },
+  {
+   "box": [
+    130,
+    2346,
+    1690,
+    2654
+   ],
+   "name": "the print CUT_money"
+  },
+  {
+   "box": [
+    130,
+    2698,
+    1690,
+    3064
+   ],
+   "name": "the print CUT_work"
+  }
+ ],
+ "size": 1
+}
