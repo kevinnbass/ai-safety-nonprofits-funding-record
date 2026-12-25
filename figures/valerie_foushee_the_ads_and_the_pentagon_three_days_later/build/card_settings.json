@@ -1,0 +1,81 @@
+{
+ "card": {
+  "title": [
+   "A super PAC paid $1,621,658 for ads for",
+   "Valerie Foushee. Three days after the last million",
+   "she slammed the Pentagon over Anthropic."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another",
+   "$20 million on July 21. It says that its money can't be used to influence elections. No",
+   "filing says whose money Public First Action passed on. Foushee, a Democrat from",
+   "North Carolina, was on AI before the ads. In the same statement she scolds Anthropic,",
+   "too. Others in Congress stood up for Anthropic that week, too, without ads from this",
+   "super PAC. Her amendment didn't get a vote."
+  ]
+ },
+ "picture": {
+  "kind": "daysofboxes",
+  "table": "the_ads",
+  "tables": [
+   "the_ads",
+   "who_gave"
+  ],
+  "high": 3510,
+  "title_size": 96,
+  "all": {
+   "day": "February 19 to 23",
+   "more": "2026: ads for her, $1,621,658, one box is $100,000",
+   "rest": "The other five payments, $621,658",
+   "last": "The last million, paid on February 23"
+  },
+  "last": {
+   "day": "February 23, 2026",
+   "dollars": "$1,000,000.00"
+  },
+  "middle": [
+   "February 23",
+   "Three lines of that day in the super PAC's report"
+  ],
+  "one_day": [
+   {
+    "say": "$1.5 million in from Public First Action",
+    "from": "Public First Action, a nonprofit",
+    "in": "$1,500,000.00",
+    "color": "#7b8798"
+   },
+   {
+    "say": "$100,000 in from a researcher at Anthropic, as a private person",
+    "from": "does research at Anthropic",
+    "in": "$100,000.00",
+    "color": "#dd9474"
+   },
+   {
+    "say": "$1 million out for ads for Foushee",
+    "out": "$1,000,000.00",
+    "color": "#31736b"
+   }
+  ],
+  "later": [
+   {
+    "day": "February 26",
+    "more": "The headline from her office",
+    "print": [
+     "CUT_headline",
+     0.384
+    ]
+   },
+   {
+    "day": "June 23",
+    "more": "Her amendment to the defense bill: no money for",
+    "open": true,
+    "print": [
+     "CUT_ban",
+     0.78
+    ]
+   }
+  ]
+ }
+}

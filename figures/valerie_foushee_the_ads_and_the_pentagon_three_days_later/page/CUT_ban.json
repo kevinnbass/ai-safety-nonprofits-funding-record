@@ -1,0 +1,81 @@
+{
+ "sha256": "9c177bb0d129acd82262924a4c8fe8582cbdd08491927709821fd85e6f19470e",
+ "box": null,
+ "document": "Amendment of Valerie Foushee to Rules Committee Print 119-33, June 23, 2026, page 5",
+ "words": "(1) an artificial intelligence system used for any domestic surveillance activities that would require a warrant under the Fourth Amendment",
+ "marked_words": "any domestic surveillance activities that would require a warrant",
+ "marks": [
+  [
+   2082,
+   0,
+   2262,
+   111
+  ],
+  [
+   5,
+   137,
+   2486,
+   248
+  ],
+  [
+   5,
+   274,
+   385,
+   385
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2267,
+   111
+  ],
+  [
+   0,
+   137,
+   2491,
+   248
+  ],
+  [
+   0,
+   274,
+   1885,
+   385
+  ]
+ ],
+ "row_words": [
+  "(1) an artificial intelligence system used for any",
+  "domestic surveillance activities that would require a",
+  "warrant under the Fourth Amendment"
+ ],
+ "places": [
+  [
+   290,
+   31,
+   2557,
+   142
+  ],
+  [
+   66,
+   239,
+   2557,
+   350
+  ],
+  [
+   66,
+   447,
+   1951,
+   558
+  ]
+ ],
+ "address": "https://amendments-rules.house.gov/amendments/FOUSHE_076_xml260623155943662.pdf",
+ "page_sha256": "7913c60f0d06f41f42c8478bacb3fe30c62ade508dbcab7393d5660243867822",
+ "how": "lines of the amendment's own page, nothing set anew, the numbers of the lines are left out",
+ "seen": "2026-12-25T15:16:08Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

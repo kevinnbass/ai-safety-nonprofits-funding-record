@@ -1,0 +1,770 @@
+{
+ "card": {
+  "all": {
+   "day": "February 19 to 23",
+   "last": "The last million, paid on February 23",
+   "more": "2026: ads for her, $1,621,658, one box is $100,000",
+   "rest": "The other five payments, $621,658"
+  },
+  "cents": [
+   62165836,
+   100000000
+  ],
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another",
+   "$20 million on July 21. It says that its money can’t be used to influence elections. No",
+   "filing says whose money Public First Action passed on. Foushee, a Democrat from",
+   "North Carolina, was on AI before the ads. In the same statement she scolds Anthropic,",
+   "too. Others in Congress stood up for Anthropic that week, too, without ads from this",
+   "super PAC. Her amendment didn’t get a vote."
+  ],
+  "high": 3510,
+  "kind": "daysofboxes",
+  "later": [
+   {
+    "cut": "CUT_headline",
+    "day": "February 26",
+    "inside": "",
+    "marks": [
+     [
+      2866,
+      0,
+      6926,
+      248
+     ],
+     [
+      5,
+      274,
+      1140,
+      522
+     ]
+    ],
+    "more": "The headline from her office",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.384,
+    "words": "AI Commission Co-Chair Foushee Slams Pentagon Pressure on Anthropic Over Mass Surveillance and Autonomous Weapons, Raises Alarm over Safety Rollbacks"
+   },
+   {
+    "cut": "CUT_ban",
+    "day": "June 23",
+    "inside": "[...]",
+    "marks": [
+     [
+      2082,
+      0,
+      2262,
+      111
+     ],
+     [
+      5,
+      137,
+      2486,
+      248
+     ],
+     [
+      5,
+      274,
+      385,
+      385
+     ]
+    ],
+    "more": "Her amendment to the defense bill: no money for",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.78,
+    "words": "(1) an artificial intelligence system used for any domestic surveillance activities that would require a warrant under the Fourth Amendment"
+   }
+  ],
+  "middle": [
+   "February 23",
+   "Three lines of that day in the super PAC’s report"
+  ],
+  "one_day": [
+   {
+    "boxes": 15,
+    "color": "#7b8798",
+    "say": "$1.5 million in from Public First Action"
+   },
+   {
+    "boxes": 1,
+    "color": "#dd9474",
+    "say": "$100,000 in from a researcher at Anthropic, as a private person"
+   },
+   {
+    "boxes": 10,
+    "color": "#31736b",
+    "say": "$1 million out for ads for Foushee"
+   }
+  ],
+  "title": [
+   "A super PAC paid $1,621,658 for ads for",
+   "Valerie Foushee. Three days after the last million",
+   "she slammed the Pentagon over Anthropic."
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1859,
+    226
+   ],
+   "text": "A super PAC paid $1,621,658 for ads for"
+  },
+  {
+   "box": [
+    130,
+    260,
+    2260,
+    351
+   ],
+   "text": "Valerie Foushee. Three days after the last million"
+  },
+  {
+   "box": [
+    130,
+    385,
+    2033,
+    476
+   ],
+   "text": "she slammed the Pentagon over Anthropic."
+  },
+  {
+   "box": [
+    130,
+    3327,
+    1534,
+    3395
+   ],
+   "text": "super PAC. Her amendment didn’t get a vote."
+  },
+  {
+   "box": [
+    130,
+    3233,
+    2730,
+    3301
+   ],
+   "text": "too. Others in Congress stood up for Anthropic that week, too, without ads from this"
+  },
+  {
+   "box": [
+    130,
+    3139,
+    2806,
+    3207
+   ],
+   "text": "North Carolina, was on AI before the ads. In the same statement she scolds Anthropic,"
+  },
+  {
+   "box": [
+    130,
+    3046,
+    2673,
+    3113
+   ],
+   "text": "filing says whose money Public First Action passed on. Foushee, a Democrat from"
+  },
+  {
+   "box": [
+    130,
+    2945,
+    2736,
+    3020
+   ],
+   "text": "$20 million on July 21. It says that its money can’t be used to influence elections. No"
+  },
+  {
+   "box": [
+    130,
+    2844,
+    2790,
+    2919
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another"
+  },
+  {
+   "box": [
+    130,
+    572,
+    1107,
+    684
+   ],
+   "text": "February 19 to 23"
+  },
+  {
+   "box": [
+    1652,
+    606,
+    2870,
+    662
+   ],
+   "text": "2026: ads for her, $1,621,658, one box is $100,000"
+  },
+  {
+   "box": [
+    130,
+    804,
+    943,
+    861
+   ],
+   "text": "The other five payments, $621,658"
+  },
+  {
+   "box": [
+    1175,
+    810,
+    2070,
+    861
+   ],
+   "text": "The last million, paid on February 23"
+  },
+  {
+   "box": [
+    130,
+    934,
+    799,
+    1046
+   ],
+   "text": "February 23"
+  },
+  {
+   "box": [
+    1719,
+    974,
+    2870,
+    1028
+   ],
+   "text": "Three lines of that day in the super PAC’s report"
+  },
+  {
+   "box": [
+    130,
+    1057,
+    1198,
+    1117
+   ],
+   "text": "$1.5 million in from Public First Action"
+  },
+  {
+   "box": [
+    130,
+    1255,
+    1931,
+    1321
+   ],
+   "text": "$100,000 in from a researcher at Anthropic, as a private person"
+  },
+  {
+   "box": [
+    130,
+    1453,
+    1070,
+    1513
+   ],
+   "text": "$1 million out for ads for Foushee"
+  },
+  {
+   "box": [
+    130,
+    1698,
+    799,
+    1810
+   ],
+   "text": "February 26"
+  },
+  {
+   "box": [
+    2188,
+    1739,
+    2870,
+    1781
+   ],
+   "text": "The headline from her office"
+  },
+  {
+   "box": [
+    130,
+    2254,
+    551,
+    2339
+   ],
+   "text": "June 23"
+  },
+  {
+   "box": [
+    1684,
+    2291,
+    2870,
+    2344
+   ],
+   "text": "Her amendment to the defense bill: no money for"
+  },
+  {
+   "box": [
+    1658,
+    2647,
+    1718,
+    2690
+   ],
+   "text": "[...]"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    540,
+    2870,
+    546
+   ],
+   "name": "the line February 19 to 23"
+  },
+  {
+   "box": [
+    130,
+    696,
+    282,
+    786
+   ],
+   "name": "the box 1"
+  },
+  {
+   "box": [
+    292,
+    696,
+    444,
+    786
+   ],
+   "name": "the box 2"
+  },
+  {
+   "box": [
+    454,
+    696,
+    606,
+    786
+   ],
+   "name": "the box 3"
+  },
+  {
+   "box": [
+    616,
+    696,
+    768,
+    786
+   ],
+   "name": "the box 4"
+  },
+  {
+   "box": [
+    778,
+    696,
+    930,
+    786
+   ],
+   "name": "the box 5"
+  },
+  {
+   "box": [
+    940,
+    696,
+    1092,
+    786
+   ],
+   "name": "the box 6"
+  },
+  {
+   "box": [
+    1102,
+    696,
+    1135,
+    786
+   ],
+   "name": "the box 7"
+  },
+  {
+   "box": [
+    1175,
+    696,
+    1327,
+    786
+   ],
+   "name": "the last box 1"
+  },
+  {
+   "box": [
+    1337,
+    696,
+    1489,
+    786
+   ],
+   "name": "the last box 2"
+  },
+  {
+   "box": [
+    1499,
+    696,
+    1651,
+    786
+   ],
+   "name": "the last box 3"
+  },
+  {
+   "box": [
+    1661,
+    696,
+    1813,
+    786
+   ],
+   "name": "the last box 4"
+  },
+  {
+   "box": [
+    1823,
+    696,
+    1975,
+    786
+   ],
+   "name": "the last box 5"
+  },
+  {
+   "box": [
+    1985,
+    696,
+    2137,
+    786
+   ],
+   "name": "the last box 6"
+  },
+  {
+   "box": [
+    2147,
+    696,
+    2299,
+    786
+   ],
+   "name": "the last box 7"
+  },
+  {
+   "box": [
+    2309,
+    696,
+    2461,
+    786
+   ],
+   "name": "the last box 8"
+  },
+  {
+   "box": [
+    2471,
+    696,
+    2623,
+    786
+   ],
+   "name": "the last box 9"
+  },
+  {
+   "box": [
+    2633,
+    696,
+    2785,
+    786
+   ],
+   "name": "the last box 10"
+  },
+  {
+   "box": [
+    130,
+    902,
+    2870,
+    908
+   ],
+   "name": "the line February 23"
+  },
+  {
+   "box": [
+    130,
+    1132,
+    282,
+    1222
+   ],
+   "name": "the row 1 box 1"
+  },
+  {
+   "box": [
+    292,
+    1132,
+    444,
+    1222
+   ],
+   "name": "the row 1 box 2"
+  },
+  {
+   "box": [
+    454,
+    1132,
+    606,
+    1222
+   ],
+   "name": "the row 1 box 3"
+  },
+  {
+   "box": [
+    616,
+    1132,
+    768,
+    1222
+   ],
+   "name": "the row 1 box 4"
+  },
+  {
+   "box": [
+    778,
+    1132,
+    930,
+    1222
+   ],
+   "name": "the row 1 box 5"
+  },
+  {
+   "box": [
+    940,
+    1132,
+    1092,
+    1222
+   ],
+   "name": "the row 1 box 6"
+  },
+  {
+   "box": [
+    1102,
+    1132,
+    1254,
+    1222
+   ],
+   "name": "the row 1 box 7"
+  },
+  {
+   "box": [
+    1264,
+    1132,
+    1416,
+    1222
+   ],
+   "name": "the row 1 box 8"
+  },
+  {
+   "box": [
+    1426,
+    1132,
+    1578,
+    1222
+   ],
+   "name": "the row 1 box 9"
+  },
+  {
+   "box": [
+    1588,
+    1132,
+    1740,
+    1222
+   ],
+   "name": "the row 1 box 10"
+  },
+  {
+   "box": [
+    1750,
+    1132,
+    1902,
+    1222
+   ],
+   "name": "the row 1 box 11"
+  },
+  {
+   "box": [
+    1912,
+    1132,
+    2064,
+    1222
+   ],
+   "name": "the row 1 box 12"
+  },
+  {
+   "box": [
+    2074,
+    1132,
+    2226,
+    1222
+   ],
+   "name": "the row 1 box 13"
+  },
+  {
+   "box": [
+    2236,
+    1132,
+    2388,
+    1222
+   ],
+   "name": "the row 1 box 14"
+  },
+  {
+   "box": [
+    2398,
+    1132,
+    2550,
+    1222
+   ],
+   "name": "the row 1 box 15"
+  },
+  {
+   "box": [
+    130,
+    1330,
+    282,
+    1420
+   ],
+   "name": "the row 2 box 1"
+  },
+  {
+   "box": [
+    130,
+    1528,
+    282,
+    1618
+   ],
+   "name": "the row 3 box 1"
+  },
+  {
+   "box": [
+    292,
+    1528,
+    444,
+    1618
+   ],
+   "name": "the row 3 box 2"
+  },
+  {
+   "box": [
+    454,
+    1528,
+    606,
+    1618
+   ],
+   "name": "the row 3 box 3"
+  },
+  {
+   "box": [
+    616,
+    1528,
+    768,
+    1618
+   ],
+   "name": "the row 3 box 4"
+  },
+  {
+   "box": [
+    778,
+    1528,
+    930,
+    1618
+   ],
+   "name": "the row 3 box 5"
+  },
+  {
+   "box": [
+    940,
+    1528,
+    1092,
+    1618
+   ],
+   "name": "the row 3 box 6"
+  },
+  {
+   "box": [
+    1102,
+    1528,
+    1254,
+    1618
+   ],
+   "name": "the row 3 box 7"
+  },
+  {
+   "box": [
+    1264,
+    1528,
+    1416,
+    1618
+   ],
+   "name": "the row 3 box 8"
+  },
+  {
+   "box": [
+    1426,
+    1528,
+    1578,
+    1618
+   ],
+   "name": "the row 3 box 9"
+  },
+  {
+   "box": [
+    1588,
+    1528,
+    1740,
+    1618
+   ],
+   "name": "the row 3 box 10"
+  },
+  {
+   "box": [
+    130,
+    1666,
+    2870,
+    1672
+   ],
+   "name": "the line February 26"
+  },
+  {
+   "box": [
+    130,
+    1822,
+    2870,
+    2184
+   ],
+   "name": "the print CUT_headline"
+  },
+  {
+   "box": [
+    130,
+    2218,
+    2870,
+    2224
+   ],
+   "name": "the line June 23"
+  },
+  {
+   "box": [
+    130,
+    2374,
+    2870,
+    2730
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_ban"
+  }
+ ],
+ "size": 1
+}
