@@ -114,6 +114,8 @@ The Boston Globe wrote on [August 28, 2026](https://www.bostonglobe.com/2026/08/
 | [November 16, 2026](https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2026-reports.zip) | The last gifts from people at Anthropic to any of the eight in the file |
 | [January 5, 2027](https://malegislature.gov/Laws/Constitution) | The last day of the session |
 
+Corrected on Dec. 25, 2026: LIMITS.md said that small gifts under $50 aren't in the files by name. Very many are, a campaign just doesn't have to list them. The counts of any sum on this page have them in, and no number changed.
+
 ## Check it
 
 ```sh
