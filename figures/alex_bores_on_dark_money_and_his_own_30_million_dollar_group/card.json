@@ -1,0 +1,361 @@
+{
+ "card": {
+  "ask": {
+   "dollars": 34055.0,
+   "number": "$34,055",
+   "what": "What he asks his supporters for in an email"
+  },
+  "day": "June 10, 2026",
+  "foot": [
+   "A candidate can’t steer a super PAC, and nothing shows that he knew of the gift. The",
+   "report with it came out after the vote of June 23. The people against him have a",
+   "nonprofit like that, too. Anthropic announced $20 million for Public First Action on",
+   "Feb. 12, 2026, and another $20 million on July 21. It says that its money can’t be used to",
+   "influence elections. No filing says whose money the $3,285,000 was."
+  ],
+  "gift": {
+   "dollars": 3285000.0,
+   "number": "$3,285,000",
+   "what": "What the biggest super PAC on his side gets on that day",
+   "who": "Jobs and Democracy PAC, from Public First Action, line SA17.4532 of its report"
+  },
+  "high": 3150,
+  "kind": "oneday",
+  "mail": "His email on the money against him",
+  "missing": "On the money for him the email says nothing",
+  "over": "What super PACs had spent by that day",
+  "prints": [
+   {
+    "cut": "CUT_ask",
+    "marks": [
+     [
+      478,
+      0,
+      1518,
+      131
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.71,
+    "words": "We have $34,055 left to raise by midnight on Friday."
+   },
+   {
+    "cut": "CUT_dark",
+    "marks": [
+     [
+      1015,
+      0,
+      2217,
+      131
+     ],
+     [
+      1642,
+      157,
+      3181,
+      288
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.71,
+    "words": "as of last week, the dark money super PAC spend against me is up to $6.3 million. That’s an obscene amount of money."
+   }
+  ],
+  "spent": [
+   {
+    "dollars": 9225166.54,
+    "words": "$9.2 million for him"
+   },
+   {
+    "dollars": 6681220.3,
+    "words": "$6.7 million against him"
+   }
+  ],
+  "times": "96 times as much",
+  "title": [
+   "On June 10 Alex Bores asked his supporters for another",
+   "$34,055. On that same day the biggest super PAC on his",
+   "side got $3,285,000 from a nonprofit that doesn’t name",
+   "its donors."
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2571,
+    217
+   ],
+   "text": "On June 10 Alex Bores asked his supporters for another"
+  },
+  {
+   "box": [
+    130,
+    251,
+    2609,
+    352
+   ],
+   "text": "$34,055. On that same day the biggest super PAC on his"
+  },
+  {
+   "box": [
+    130,
+    386,
+    2586,
+    487
+   ],
+   "text": "side got $3,285,000 from a nonprofit that doesn’t name"
+  },
+  {
+   "box": [
+    130,
+    521,
+    594,
+    593
+   ],
+   "text": "its donors."
+  },
+  {
+   "box": [
+    130,
+    2960,
+    2281,
+    3035
+   ],
+   "text": "influence elections. No filing says whose money the $3,285,000 was."
+  },
+  {
+   "box": [
+    130,
+    2859,
+    2855,
+    2934
+   ],
+   "text": "Feb. 12, 2026, and another $20 million on July 21. It says that its money can’t be used to"
+  },
+  {
+   "box": [
+    130,
+    2758,
+    2655,
+    2833
+   ],
+   "text": "nonprofit like that, too. Anthropic announced $20 million for Public First Action on"
+  },
+  {
+   "box": [
+    130,
+    2664,
+    2605,
+    2732
+   ],
+   "text": "report with it came out after the vote of June 23. The people against him have a"
+  },
+  {
+   "box": [
+    130,
+    2570,
+    2761,
+    2638
+   ],
+   "text": "A candidate can’t steer a super PAC, and nothing shows that he knew of the gift. The"
+  },
+  {
+   "box": [
+    130,
+    686,
+    840,
+    783
+   ],
+   "text": "June 10, 2026"
+  },
+  {
+   "box": [
+    130,
+    811,
+    757,
+    960
+   ],
+   "text": "$34,055"
+  },
+  {
+   "box": [
+    1090,
+    879,
+    2313,
+    938
+   ],
+   "text": "What he asks his supporters for in an email"
+  },
+  {
+   "box": [
+    130,
+    1308,
+    992,
+    1457
+   ],
+   "text": "$3,285,000"
+  },
+  {
+   "box": [
+    1090,
+    1376,
+    2682,
+    1435
+   ],
+   "text": "What the biggest super PAC on his side gets on that day"
+  },
+  {
+   "box": [
+    2325,
+    1495,
+    2830,
+    1542
+   ],
+   "text": "96 times as much"
+  },
+  {
+   "box": [
+    130,
+    1590,
+    1822,
+    1638
+   ],
+   "text": "Jobs and Democracy PAC, from Public First Action, line SA17.4532 of its report"
+  },
+  {
+   "box": [
+    130,
+    1716,
+    1257,
+    1775
+   ],
+   "text": "What super PACs had spent by that day"
+  },
+  {
+   "box": [
+    170,
+    1814,
+    715,
+    1874
+   ],
+   "text": "$9.2 million for him"
+  },
+  {
+   "box": [
+    170,
+    1940,
+    842,
+    2006
+   ],
+   "text": "$6.7 million against him"
+  },
+  {
+   "box": [
+    130,
+    2053,
+    899,
+    2100
+   ],
+   "text": "His email on the money against him"
+  },
+  {
+   "box": [
+    130,
+    2409,
+    1273,
+    2462
+   ],
+   "text": "On the money for him the email says nothing"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    657,
+    2870,
+    663
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    967,
+    158,
+    1077
+   ],
+   "name": "the bar of his email",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1101,
+    2870,
+    1254
+   ],
+   "name": "the print CUT_ask"
+  },
+  {
+   "box": [
+    130,
+    1464,
+    2870,
+    1574
+   ],
+   "name": "the bar of the gift",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1676,
+    2870,
+    1682
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1790,
+    2870,
+    1900
+   ],
+   "name": "the side 1",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1916,
+    2114,
+    2026
+   ],
+   "name": "the side 2",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2112,
+    2870,
+    2376
+   ],
+   "name": "the print CUT_dark"
+  }
+ ],
+ "size": 1
+}

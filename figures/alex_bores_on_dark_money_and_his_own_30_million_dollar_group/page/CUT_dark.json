@@ -1,0 +1,62 @@
+{
+ "sha256": "33fc2eab1950425481015b2ddd3b4786a7f1d67922787cfe28501146cf790bf7",
+ "box": null,
+ "document": "Alex Bores for NY, email of June 10, 2026, 3:44 PM, in the Archive of Political Emails",
+ "words": "as of last week, the dark money super PAC spend against me is up to $6.3 million. That’s an obscene amount of money.",
+ "marked_words": "dark money super PAC an obscene amount of money.",
+ "marks": [
+  [
+   1015,
+   0,
+   2217,
+   131
+  ],
+  [
+   1642,
+   157,
+   3181,
+   288
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2947,
+   131
+  ],
+  [
+   0,
+   157,
+   3186,
+   288
+  ]
+ ],
+ "row_words": [
+  "as of last week, the dark money super PAC spend against",
+  "me is up to $6.3 million. That’s an obscene amount of money."
+ ],
+ "places": [
+  [
+   341,
+   48,
+   3288,
+   179
+  ],
+  [
+   50,
+   192,
+   3236,
+   323
+  ]
+ ],
+ "address": "https://politicalemails.org/messages/2283960",
+ "page_sha256": "5349438912ba63d53cffd515e91023d397b658cc2a70fb8d49960375697f1acd",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:19:46Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "sha256": "c4f54f8e25f2f173334d238a82f6d0646bdb692f6f4e8f9c11ca75acb7177f87",
+ "box": null,
+ "document": "Alex Bores for NY, email of June 10, 2026, 3:44 PM, in the Archive of Political Emails",
+ "words": "We have $34,055 left to raise by midnight on Friday.",
+ "marked_words": "$34,055 left to raise",
+ "marks": [
+  [
+   478,
+   0,
+   1518,
+   131
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2727,
+   131
+  ]
+ ],
+ "row_words": [
+  "We have $34,055 left to raise by midnight on Friday."
+ ],
+ "places": [
+  [
+   332,
+   48,
+   3059,
+   179
+  ]
+ ],
+ "address": "https://politicalemails.org/messages/2283960",
+ "page_sha256": "5349438912ba63d53cffd515e91023d397b658cc2a70fb8d49960375697f1acd",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:19:44Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

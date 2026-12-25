@@ -1,0 +1,20 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Alex Bores for NY, email of June 10, 2026, 3:44 PM, in the Archive of Political Emails	https://politicalemails.org/messages/2283960	email_20260610.html	2026-12-25	5349438912ba63d53cffd515e91023d397b658cc2a70fb8d49960375697f1acd
+S2	Every ad for and against Alex Bores, 226 lines out of the reports to the Federal Election Commission, our public table	https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/alex_bores_ads_for_and_against/tables/every_ad.tsv	every_ad.tsv	2026-12-25	7ff07276601cb4e9c608cbdb84e613eda93c4984edf16d267e1fdde7475cafea
+S3	Every gift to Jobs and Democracy PAC through November 23, 2026, our public table	https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/where_jobs_and_democracy_pac_got_its_money/tables/gifts.tsv	gifts.tsv	2026-12-25	73ddbe2daf66945b1bf8338a23b2f936fc78ef96234605b30d6c8b2711626463
+S4	Jobs and Democracy PAC, report 2056821 to the Federal Election Commission, June 4 to June 30, 2026, as raw data	https://docquery.fec.gov/dcdev/posted/2056821.fec	2056821.fec	2026-12-25	ecf75fa49e66289769c1412b84e2d14418d05adf117a21d7034724ced0b46a34
+S5	New York Editorial Board, interview with Alex Bores of May 7, 2026, published May 13, 2026	https://nyeditorialboard.substack.com/p/alex-bores-on-housing-ai-regulation	nyeb.html	2026-12-25	fbafbaa467fbf9e23897b4d3ef621492ee220ac056ad44e157f827a93d095d01
+S6	NOTUS in The Washington Sun, on the filings of January 30, 2026	https://www.washingtonsun.com/money/ai-super-pac-fundraising-midterms-democrats-republicans	notus.html	2026-12-25	fa800d2de6c10bc10a646cdbc9a6e7ebdaccf76e09e1ba4f9246812438d58ead
+S7	Transformer, April 23, 2026	https://www.transformernews.ai/p/ai-safety-pacs-should-be-more-transparent-public-first-action	tr_pac.html	2026-12-25	0348975291c753940a4c7d0884f44d223af189bb324bfa4e2e730cf539ad6a36
+S8	Anthropic, February 12, 2026	https://www.anthropic.com/news/donate-public-first-action	anth_pfa.html	2026-12-25	5621cb02ca5325e936b18f4780db7313e0760b5f2f90b853f94e5ccc467f3a2e
+S9	Anthropic, July 21, 2026	https://www.anthropic.com/news/donation-public-first-action	anth_pfa2.html	2026-12-25	2a363d0559764755b028e830d9a9a80e39fcdea1a5eb17b0ef26eee111c8579c
+S10	Who Decides, release of September 15, 2026	https://whodecides.org/press/who-decides-launches	wd_5.html	2026-12-25	58d9c23b9e5525dad9b83f91488a61bb8bf77fde2310b4e2ad8406b0fd2e22f2
+S11	Who Decides, front page	https://whodecides.org/	wd_1.html	2026-12-25	fb8e70304bee51d93f6f05f7d223db9864723ccc90ea7fbaecd09eba45ee85c6
+S12	Who Decides, team	https://whodecides.org/team	wd_2.html	2026-12-25	4e8b163f9003a801350f1981e14ecd311bccdbabd00a199ba565c49f1e76838c
+S13	Who Decides, press page	https://whodecides.org/press	wd_3.html	2026-12-25	ab24899028c8c6cec960e13a42fe2346b37d2b173c445a331ac63b0d7580c05d
+S14	Who Decides, jobs	https://whodecides.org/jobs	wd_4.html	2026-12-25	b63ac17a4591d682b4d4dc10fb37b07b08ece59b017f74e2ebe08e34939c0d7f
+S15	Who Decides, privacy policy	https://whodecides.org/privacy	wd_6.html	2026-12-25	e293ffd1f6eef3b6a15add3e40dc5a3f4066ab15d3a0dc9fd35a25b7bc7d046c
+S16	Who Decides, list of its pages	https://whodecides.org/sitemap.xml	wd_sitemap.xml	2026-12-25	e3bc9b866865a6a17b757fee76a9aacd034e03db969c68b1f54ed814faa8a40b
+S17	AI Weekly, September 15, 2026	https://aiweekly.co/alerts/ny-assemblyman-alex-bores-launches-who-decides-ai-policy-nonprofit-with-10m	aiweekly.html	2026-12-25	1543cdb80e5165afb8a0273d624f09645966bfc324c835d32169a2da6bd7564c
+S18	Transformer, December 1, 2026	https://2028.transformernews.ai/democrats-ai-strategy-2028-ai-safety-csaip-who-decides-tomorrow-together/	tr2028.html	2026-12-25	3be10b79ebdc48317e48353154180735ae15f18590754aeac0f535436c3cc297
+S19	Campaign Legal Center, complaint to the Federal Election Commission of May 5, 2026	https://campaignlegal.org/sites/default/files/2026-05/AISubvendorComplaintFinal%20%281%29.pdf	clc.pdf	2026-12-25	e20c138ad86d11a0d6fd78a3528831a465d38b3297d27084f10800df2a2e4bbb
