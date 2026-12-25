@@ -1,0 +1,75 @@
+{
+ "sha256": "6d2def637b13edf8aca79944e438c294f7982805d5ba2a7aa24049c607ef1edf",
+ "box": null,
+ "document": "Joe Carlsmith, transcript of his talk at Yale Law School in March 2026, on his website since April 9, 2026",
+ "words": "these documents are written by a very small number of people, obviously with input from lots of people across the organization,",
+ "marked_words": "written by a very small number of people,",
+ "marks": [
+  [
+   1075,
+   0,
+   2694,
+   133
+  ],
+  [
+   5,
+   159,
+   533,
+   292
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2699,
+   133
+  ],
+  [
+   0,
+   159,
+   2991,
+   292
+  ],
+  [
+   0,
+   318,
+   884,
+   451
+  ]
+ ],
+ "row_words": [
+  "these documents are written by a very small number",
+  "of people, obviously with input from lots of people across",
+  "the organization,"
+ ],
+ "places": [
+  [
+   342,
+   47,
+   3041,
+   180
+  ],
+  [
+   66,
+   252,
+   3057,
+   385
+  ],
+  [
+   66,
+   457,
+   950,
+   590
+  ]
+ ],
+ "address": "https://joecarlsmith.com/2026/04/09/video-and-transcript-of-talk-on-writing-ai-constitutions",
+ "page_sha256": "078328dd116e7f91b1c64dfa46a004569ce4fdef4310e288d75c2f5786261cfa",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:01:38Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

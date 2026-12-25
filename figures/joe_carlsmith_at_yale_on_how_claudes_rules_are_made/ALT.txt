@@ -1,0 +1,10 @@
+How does an AI get its character and its values? The man who led the writing of Claude’s new rules: “we are flying by the seat of our pants.”
+Joe Carlsmith of Anthropic, March 2026. In a talk at Yale Law School, from the transcript on his own website: I also think, as I said, we are flying by the seat of our pants. We are making choices very rapidly in a very rapidly evolving environment on the basis of scanty, underdeveloped, often non-public evidence. And this is not remotely acceptable as a mechanism of creating the behavior and values of beings that could in principle play an outsized role in influencing the trajectory of the development of life on earth.
+And right behind it: This is not acceptable.
+On the rules for these AIs: these documents are written by a very small number of people, obviously with input from lots of people across the organization,
+On how they decide at Anthropic: It’s pretty informal.
+On what goes into the AI besides the rules: And so there’s a bunch of the chain going into the model that the public is not in a position to supervise.
+He speaks only for himself, and he’s proud of the rules in many ways. He didn’t say
+whether “we” is Anthropic alone or everybody who makes AI. How they decide is
+mostly what you’d expect at a private company, he said. He then led the writing of the
+next version of the rules, out since December 21, 2026.

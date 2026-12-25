@@ -1,0 +1,56 @@
+{
+ "sha256": "fe2918886726d17ba68600d6d075ab60b30461d5e57930d1b008180d5a7b9587",
+ "box": null,
+ "document": "Joe Carlsmith, transcript of his talk at Yale Law School in March 2026, on his website since April 9, 2026",
+ "words": "And so there’s a bunch of the chain going into the model that the public is not in a position to supervise.",
+ "marked_words": "the public is not in a position to supervise.",
+ "marks": [
+  [
+   229,
+   158,
+   2410,
+   290
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2930,
+   132
+  ],
+  [
+   0,
+   158,
+   2415,
+   290
+  ]
+ ],
+ "row_words": [
+  "And so there’s a bunch of the chain going into the model",
+  "that the public is not in a position to supervise."
+ ],
+ "places": [
+  [
+   66,
+   47,
+   2996,
+   179
+  ],
+  [
+   66,
+   252,
+   2481,
+   384
+  ]
+ ],
+ "address": "https://joecarlsmith.com/2026/04/09/video-and-transcript-of-talk-on-writing-ai-constitutions",
+ "page_sha256": "078328dd116e7f91b1c64dfa46a004569ce4fdef4310e288d75c2f5786261cfa",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:01:38Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

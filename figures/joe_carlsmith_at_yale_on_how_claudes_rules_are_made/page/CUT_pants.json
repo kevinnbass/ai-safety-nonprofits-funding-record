@@ -1,0 +1,127 @@
+{
+ "sha256": "de67d982387a55fe0b8b9a88438cc1dc88e0b1cb2362c1d40ec40890185aabeb",
+ "box": null,
+ "document": "Joe Carlsmith, transcript of his talk at Yale Law School in March 2026, on his website since April 9, 2026",
+ "words": "I also think, as I said, we are flying by the seat of our pants. We are making choices very rapidly in a very rapidly evolving environment on the basis of scanty, underdeveloped, often non-public evidence. And this is not remotely acceptable as a mechanism of creating the behavior and values of beings that could in principle play an outsized role in influencing the trajectory of the development of life on earth.",
+ "marked_words": "we are flying by the seat of our pants.",
+ "marks": [
+  [
+   1128,
+   0,
+   2740,
+   134
+  ],
+  [
+   5,
+   160,
+   323,
+   294
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2745,
+   134
+  ],
+  [
+   0,
+   160,
+   3074,
+   294
+  ],
+  [
+   0,
+   320,
+   3192,
+   454
+  ],
+  [
+   0,
+   480,
+   3229,
+   614
+  ],
+  [
+   0,
+   640,
+   3168,
+   774
+  ],
+  [
+   0,
+   800,
+   3182,
+   934
+  ],
+  [
+   0,
+   960,
+   2358,
+   1094
+  ]
+ ],
+ "row_words": [
+  "I also think, as I said, we are flying by the seat of our",
+  "pants. We are making choices very rapidly in a very rapidly",
+  "evolving environment on the basis of scanty, underdeveloped,",
+  "often non-public evidence. And this is not remotely acceptable",
+  "as a mechanism of creating the behavior and values of beings",
+  "that could in principle play an outsized role in influencing the",
+  "trajectory of the development of life on earth."
+ ],
+ "places": [
+  [
+   393,
+   45,
+   3138,
+   179
+  ],
+  [
+   66,
+   250,
+   3140,
+   384
+  ],
+  [
+   66,
+   455,
+   3258,
+   589
+  ],
+  [
+   66,
+   659,
+   3295,
+   793
+  ],
+  [
+   66,
+   864,
+   3234,
+   998
+  ],
+  [
+   66,
+   1069,
+   3248,
+   1203
+  ],
+  [
+   66,
+   1273,
+   2424,
+   1407
+  ]
+ ],
+ "address": "https://joecarlsmith.com/2026/04/09/video-and-transcript-of-talk-on-writing-ai-constitutions",
+ "page_sha256": "078328dd116e7f91b1c64dfa46a004569ce4fdef4310e288d75c2f5786261cfa",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:01:39Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

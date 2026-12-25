@@ -1,0 +1,319 @@
+{
+ "card": {
+  "foot": [
+   "He speaks only for himself, and he’s proud of the rules in many ways. He didn’t say",
+   "whether “we” is Anthropic alone or everybody who makes AI. How they decide is",
+   "mostly what you’d expect at a private company, he said. He then led the writing of the",
+   "next version of the rules, out since December 21, 2026."
+  ],
+  "high": 3500,
+  "kind": "stackedprints",
+  "sheets": [
+   {
+    "color": "#dd9474",
+    "cut": "CUT_pants",
+    "line": true,
+    "marks": [
+     [
+      1128,
+      0,
+      2740,
+      134
+     ],
+     [
+      5,
+      160,
+      323,
+      294
+     ]
+    ],
+    "more": "In a talk at Yale Law School, from the transcript on his own website",
+    "over": "Joe Carlsmith of Anthropic, March 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.72,
+    "words": "I also think, as I said, we are flying by the seat of our pants. We are making choices very rapidly in a very rapidly evolving environment on the basis of scanty, underdeveloped, often non-public evidence. And this is not remotely acceptable as a mechanism of creating the behavior and values of beings that could in principle play an outsized role in influencing the trajectory of the development of life on earth."
+   },
+   {
+    "color": "#dd9474",
+    "cut": "CUT_not",
+    "line": false,
+    "marks": [
+     [
+      5,
+      0,
+      1165,
+      127
+     ]
+    ],
+    "more": "And right behind it",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.72,
+    "words": "This is not acceptable."
+   },
+   {
+    "color": "#dd9474",
+    "cut": "CUT_few",
+    "line": false,
+    "marks": [
+     [
+      1075,
+      0,
+      2694,
+      133
+     ],
+     [
+      5,
+      159,
+      533,
+      292
+     ]
+    ],
+    "more": "On the rules for these AIs",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.72,
+    "words": "these documents are written by a very small number of people, obviously with input from lots of people across the organization,"
+   },
+   {
+    "color": "#dd9474",
+    "cut": "CUT_informal",
+    "line": false,
+    "marks": [
+     [
+      201,
+      0,
+      1020,
+      128
+     ]
+    ],
+    "more": "On how they decide at Anthropic",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.72,
+    "words": "It’s pretty informal."
+   },
+   {
+    "color": "#dd9474",
+    "cut": "CUT_public",
+    "line": false,
+    "marks": [
+     [
+      229,
+      158,
+      2410,
+      290
+     ]
+    ],
+    "more": "On what goes into the AI besides the rules",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.72,
+    "words": "And so there’s a bunch of the chain going into the model that the public is not in a position to supervise."
+   }
+  ],
+  "title": [
+   "How does an AI get its character and its values?",
+   "The man who led the writing of Claude’s new rules:",
+   "“we are flying by the seat of our pants.”"
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2239,
+    216
+   ],
+   "text": "How does an AI get its character and its values?"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2362,
+    342
+   ],
+   "text": "The man who led the writing of Claude’s new rules:"
+  },
+  {
+   "box": [
+    130,
+    376,
+    1854,
+    467
+   ],
+   "text": "“we are flying by the seat of our pants.”"
+  },
+  {
+   "box": [
+    130,
+    3322,
+    1838,
+    3385
+   ],
+   "text": "next version of the rules, out since December 21, 2026."
+  },
+  {
+   "box": [
+    130,
+    3229,
+    2786,
+    3296
+   ],
+   "text": "mostly what you’d expect at a private company, he said. He then led the writing of the"
+  },
+  {
+   "box": [
+    130,
+    3136,
+    2631,
+    3203
+   ],
+   "text": "whether “we” is Anthropic alone or everybody who makes AI. How they decide is"
+  },
+  {
+   "box": [
+    130,
+    3043,
+    2680,
+    3110
+   ],
+   "text": "He speaks only for himself, and he’s proud of the rules in many ways. He didn’t say"
+  },
+  {
+   "box": [
+    130,
+    569,
+    1275,
+    628
+   ],
+   "text": "Joe Carlsmith of Anthropic, March 2026"
+  },
+  {
+   "box": [
+    130,
+    641,
+    1567,
+    689
+   ],
+   "text": "In a talk at Yale Law School, from the transcript on his own website"
+  },
+  {
+   "box": [
+    130,
+    1596,
+    528,
+    1643
+   ],
+   "text": "And right behind it"
+  },
+  {
+   "box": [
+    130,
+    1852,
+    678,
+    1891
+   ],
+   "text": "On the rules for these AIs"
+  },
+  {
+   "box": [
+    130,
+    2343,
+    842,
+    2391
+   ],
+   "text": "On how they decide at Anthropic"
+  },
+  {
+   "box": [
+    130,
+    2601,
+    1043,
+    2649
+   ],
+   "text": "On what goes into the AI besides the rules"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    531,
+    2870,
+    537
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    703,
+    2870,
+    1547
+   ],
+   "name": "the print CUT_pants"
+  },
+  {
+   "box": [
+    130,
+    1657,
+    2870,
+    1804
+   ],
+   "name": "the print CUT_not"
+  },
+  {
+   "box": [
+    130,
+    1914,
+    2870,
+    2295
+   ],
+   "name": "the print CUT_few"
+  },
+  {
+   "box": [
+    130,
+    2405,
+    2870,
+    2553
+   ],
+   "name": "the print CUT_informal"
+  },
+  {
+   "box": [
+    130,
+    2663,
+    2870,
+    2928
+   ],
+   "name": "the print CUT_public"
+  }
+ ],
+ "size": 1
+}

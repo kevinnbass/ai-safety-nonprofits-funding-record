@@ -1,0 +1,4 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Joe Carlsmith, video and transcript of his talk at Yale Law School in March 2026, on his website since April 9, 2026	https://joecarlsmith.com/2026/04/09/video-and-transcript-of-talk-on-writing-ai-constitutions	carlsmith_yale_talk.html	2026-12-25	078328dd116e7f91b1c64dfa46a004569ce4fdef4310e288d75c2f5786261cfa
+S2	Anthropic, Claude's constitution, version of December 2026, with the acknowledgments	https://www.anthropic.com/constitution	constitution_web_dec25.html	2026-12-25	2b0a90ced92902bcbe51c092eba6842a0218bf5dff4e6c7598546bdc5cd81b2e
+S3	Joe Carlsmith, front page of his website	https://joecarlsmith.com/	carlsmith_home.html	2026-12-25	c8b0d537cf84b70bb98a27d984292d175dc3f3cff038351b8f39f448bb3e07ea

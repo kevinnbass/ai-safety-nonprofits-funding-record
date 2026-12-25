@@ -1,0 +1,43 @@
+{
+ "sha256": "8386c8c916d627f1f2693571c74dfb7907c7b3d7c3c771e789edb2e15d1c3e80",
+ "box": null,
+ "document": "Joe Carlsmith, transcript of his talk at Yale Law School in March 2026, on his website since April 9, 2026",
+ "words": "This is not acceptable.",
+ "marked_words": "This is not acceptable.",
+ "marks": [
+  [
+   5,
+   0,
+   1165,
+   127
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1170,
+   127
+  ]
+ ],
+ "row_words": [
+  "This is not acceptable."
+ ],
+ "places": [
+  [
+   66,
+   46,
+   1236,
+   173
+  ]
+ ],
+ "address": "https://joecarlsmith.com/2026/04/09/video-and-transcript-of-talk-on-writing-ai-constitutions",
+ "page_sha256": "078328dd116e7f91b1c64dfa46a004569ce4fdef4310e288d75c2f5786261cfa",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:01:38Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

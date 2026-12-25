@@ -1,0 +1,83 @@
+{
+ "card": {
+  "title": [
+   "How does an AI get its character and its values?",
+   "The man who led the writing of Claude's new rules:",
+   "\"we are flying by the seat of our pants.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "He speaks only for himself, and he's proud of the rules in many ways. He didn't say",
+   "whether \"we\" is Anthropic alone or everybody who makes AI. How they decide is",
+   "mostly what you'd expect at a private company, he said. He then led the writing of the",
+   "next version of the rules, out since December 21, 2026."
+  ]
+ },
+ "picture": {
+  "kind": "stackedprints",
+  "table": "what_he_said",
+  "tables": [
+   "what_he_said"
+  ],
+  "high": 3500,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "March 2026",
+    "over": "Joe Carlsmith of Anthropic, March 2026",
+    "more": "In a talk at Yale Law School, from the transcript on his own website",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_pants",
+     0.72
+    ]
+   },
+   {
+    "day": "March 2026",
+    "over": "",
+    "more": "And right behind it",
+    "line": false,
+    "color": "#dd9474",
+    "print": [
+     "CUT_not",
+     0.72
+    ]
+   },
+   {
+    "day": "March 2026",
+    "over": "",
+    "more": "On the rules for these AIs",
+    "line": false,
+    "color": "#dd9474",
+    "print": [
+     "CUT_few",
+     0.72
+    ]
+   },
+   {
+    "day": "March 2026",
+    "over": "",
+    "more": "On how they decide at Anthropic",
+    "line": false,
+    "color": "#dd9474",
+    "print": [
+     "CUT_informal",
+     0.72
+    ]
+   },
+   {
+    "day": "March 2026",
+    "over": "",
+    "more": "On what goes into the AI besides the rules",
+    "line": false,
+    "color": "#dd9474",
+    "print": [
+     "CUT_public",
+     0.72
+    ]
+   }
+  ]
+ }
+}
