@@ -1,0 +1,9 @@
+The head of a company that tests AI told the Senate to make AI companies use monitors. His company sells one. His testimony doesn’t say so.
+Marius Hobbhahn to the Senate, Sept. 30, 2026: AI companies should have to use monitors. [...] be monitored by at least one, preferably multiple, control mechanisms, And let outside testers work inside them. First, require the adoption of embedded evaluations,
+His company, Apollo Research: It sells one, called Watcher. It is a real-time AI agent monitor that blocks dangerous actions Six of its people do that, and they get paid. a team of six from Apollo Research will work within OpenAI for four months,
+How often his written testimony has the word, in any form: “monitor” 5, “Watcher” 0, “sell” 0, “customer” 0
+His own company, in an essay on its website in 2023: “A potential incentive of an auditing organization is to lobby for more regulation rather than good regulation.”
+Watcher is on his company’s website for everybody to see, and in the Senate he named
+no product. He did write that his company builds things against AI that deceives us. The
+monitors he asked for are for the AI companies’ own models. The essay of 2023 goes
+on that there are too few rules for AI, so more would probably do good for now.

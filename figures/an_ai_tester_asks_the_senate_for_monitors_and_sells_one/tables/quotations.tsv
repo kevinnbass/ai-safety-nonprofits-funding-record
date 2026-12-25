@@ -1,0 +1,20 @@
+id	source_id	who	page	words
+Q1	S1	Marius Hobbhahn, written testimony	6	First, require the adoption of embedded evaluations, a new testing regime, and apply them where they matter most. In embedded evaluations, qualified independent third parties conduct novel alignment testing with employee-equivalent access throughout the entire AI model creation process, from early development through internal and external deployment.
+Q2	S1	Marius Hobbhahn, written testimony	7	To establish the functionality of these control mechanisms, monitors should be red-teamed and tested by a qualified external third party.
+Q3	S1	Marius Hobbhahn, written testimony	7	evaluations and deployment be monitored by at least one, preferably multiple, control mechanisms, such as online and offline monitors
+Q4	S1	Marius Hobbhahn, written testimony	1	I am the Chief Executive Officer of Apollo Research, a United States Public Benefit Corporation
+Q5	S1	Marius Hobbhahn, written testimony	1	My company and I research, assess, and continuously work to design and build robust mitigations against AI models that knowingly deceive humans to accomplish their own goals
+Q6	S2	Marius Hobbhahn	-	Second, require better monitoring and control. All model activity and training, testing, and deployment should be monitored. Additionally, independent experts should verify the robustness of these monitoring systems.
+Q7	S2	Senator Josh Hawley	-	We would love to have regulation," they're now saying, except for they want to write all the regulations. I'd just like to say to all of those proposals, no, no, no.
+Q8	S3	Apollo Research	-	We therefore think that frontier AI safety is going to be a large market. We actively intend to build out and shape this market.
+Q9	S3	Apollo Research	-	We're standing up a separate product team to build AGI safety products starting with AI agent monitoring.
+Q10	S3	Apollo Research	-	it will be hard to serve this demand at scale as a non-profit
+Q11	S4	Apollo Research	-	Watcher discovers every agent, including shadow AI, and flags or blocks risky actions without burying your security team in alerts.
+Q12	S5	Apollo Research	-	Watcher is free to sign up for and runs on Apollo's cloud.
+Q13	S6	Apollo Research	-	The new Watcher Live is now available. It is a real-time AI agent monitor that blocks dangerous actions to prevent data leaks, repo deletions, or prod outages.
+Q14	S6	Apollo Research	-	Install the free version or book a tech demo for Enterprise.
+Q15	S7	Apollo Research	-	a team of six from Apollo Research will work within OpenAI for four months, assessing the alignment of models throughout training, evaluations, and internal deployment with scoped rules of access
+Q16	S8	Artiverse	-	Apollo Research and Goodfire receive financial compensation, but OpenAI says payment does not depend on evaluation results.
+Q17	S8	OpenAI, quoted by Artiverse	-	We do not believe that accepting financial compensation prevents assessors from maintaining independence
+Q18	S9	Apollo Research in 2023	-	A potential incentive of an auditing organization is to lobby for more regulation rather than good regulation. We think currently, however, there is a large undersupply of regulation in AI and so this is likely to be a net positive for the foreseeable future.
+Q19	S3	Apollo Research	-	Our first mission director is Daniel Kokotajlo.

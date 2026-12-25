@@ -1,0 +1,43 @@
+{
+ "sha256": "8754d547959ae147e7b008189cd56b3188288a16cbfb9f275dc1d12cd25ae1e8",
+ "box": null,
+ "document": "Marius Hobbhahn, written testimony, September 30, 2026, page 6",
+ "words": "First, require the adoption of embedded evaluations,",
+ "marked_words": "embedded evaluations,",
+ "marks": [
+  [
+   1263,
+   0,
+   2282,
+   96
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2287,
+   96
+  ]
+ ],
+ "row_words": [
+  "First, require the adoption of embedded evaluations,"
+ ],
+ "places": [
+  [
+   66,
+   56,
+   2353,
+   152
+  ]
+ ],
+ "address": "https://www.hsgac.senate.gov/subcommittees/dmdcc/hearings/rogue-ai-securing-the-homeland-against-ai-agent-attacks/marius-hobbhahn-testimony/",
+ "page_sha256": "e87ef9ce0714f72cc6571a9fe163391a6bfad526c3452c00247a1b7afc610ec7",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside it in its first and last line is left out",
+ "seen": "2026-12-25T12:21:33Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

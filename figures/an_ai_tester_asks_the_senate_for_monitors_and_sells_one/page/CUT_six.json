@@ -1,0 +1,56 @@
+{
+ "sha256": "70cf1564cbb4c25cbbcb258b6ab27a8982d5f76e3d79bcbf362514cfc544a884",
+ "box": null,
+ "document": "Apollo Research, A Pilot Towards Embedded Evaluations, November 16, 2026",
+ "words": "a team of six from Apollo Research will work within OpenAI for four months,",
+ "marked_words": "will work within OpenAI",
+ "marks": [
+  [
+   5,
+   167,
+   1380,
+   308
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2058,
+   141
+  ],
+  [
+   0,
+   167,
+   2328,
+   308
+  ]
+ ],
+ "row_words": [
+  "a team of six from Apollo Research",
+  "will work within OpenAI for four months,"
+ ],
+ "places": [
+  [
+   1196,
+   66,
+   3254,
+   207
+  ],
+  [
+   66,
+   277,
+   2394,
+   418
+  ]
+ ],
+ "address": "https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations",
+ "page_sha256": "1224a5fcb7afeb5455affff20e81ca042c5a3c71ca7db417ce9a1908f080ed3e",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:21:44Z",
+ "paper": [
+  245,
+  245,
+  245
+ ]
+}

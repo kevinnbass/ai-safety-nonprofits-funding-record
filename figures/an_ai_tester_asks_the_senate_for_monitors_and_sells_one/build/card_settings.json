@@ -1,0 +1,72 @@
+{
+ "card": {
+  "title": [
+   "The head of a company that tests AI told the Senate to",
+   "make AI companies use monitors. His company sells one.",
+   "His testimony doesn't say so."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Watcher is on his company's website for everybody to see, and in the Senate he named",
+   "no product. He did write that his company builds things against AI that deceives us. The",
+   "monitors he asked for are for the AI companies' own models. The essay of 2023 goes",
+   "on that there are too few rules for AI, so more would probably do good for now."
+  ]
+ },
+ "picture": {
+  "kind": "toldandsells",
+  "table": "the_search",
+  "tables": [
+   "the_search"
+  ],
+  "high": 2650,
+  "title_size": 98,
+  "heads": [
+   "Marius Hobbhahn to the Senate, Sept. 30, 2026",
+   "His company, Apollo Research"
+  ],
+  "cells": [
+   [
+    {
+     "label": "AI companies should have to use monitors",
+     "cut": "CUT_monitor",
+     "size": 0.72,
+     "hole": 54
+    },
+    {
+     "label": "It sells one, called Watcher",
+     "cut": "CUT_watcher",
+     "size": 0.56,
+     "hole": 0
+    }
+   ],
+   [
+    {
+     "label": "And let outside testers work inside them",
+     "cut": "CUT_testers",
+     "size": 0.55,
+     "hole": 0
+    },
+    {
+     "label": "Six of its people do that, and they get paid",
+     "cut": "CUT_six",
+     "size": 0.5,
+     "hole": 0
+    }
+   ]
+  ],
+  "count_head": "How often his written testimony has the word, in any form",
+  "counted": [
+   "monitor",
+   "Watcher",
+   "sell",
+   "customer"
+  ],
+  "over": "His own company, in an essay on its website in 2023:",
+  "quote": [
+   "\"A potential incentive of an auditing organization is to",
+   "lobby for more regulation rather than good regulation.\""
+  ]
+ }
+}

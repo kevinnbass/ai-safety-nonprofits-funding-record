@@ -1,0 +1,56 @@
+{
+ "sha256": "57945c72e486c2b5730d8715e9639a84c838e7f9238937a7f838882bb8dfc11c",
+ "box": null,
+ "document": "Apollo Research, Announcing Watcher Live, September 2026",
+ "words": "It is a real-time AI agent monitor that blocks dangerous actions",
+ "marked_words": "real-time AI agent monitor",
+ "marks": [
+  [
+   303,
+   0,
+   1694,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1931,
+   128
+  ],
+  [
+   0,
+   154,
+   1404,
+   282
+  ]
+ ],
+ "row_words": [
+  "It is a real-time AI agent monitor that",
+  "blocks dangerous actions"
+ ],
+ "places": [
+  [
+   66,
+   63,
+   1997,
+   191
+  ],
+  [
+   66,
+   281,
+   1470,
+   409
+  ]
+ ],
+ "address": "https://watcher.apolloresearch.ai/blog/announcing-watcher-live/",
+ "page_sha256": "46595c745c1d6b654e7a2c6795ba046df22d0c536195f5b4a47b173514b0c7c2",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:21:43Z",
+ "paper": [
+  250,
+  250,
+  250
+ ]
+}

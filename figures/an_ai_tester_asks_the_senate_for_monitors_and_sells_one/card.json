@@ -1,0 +1,464 @@
+{
+ "card": {
+  "cells": [
+   [
+    {
+     "cut": "CUT_monitor",
+     "hole": 54,
+     "label": "AI companies should have to use monitors",
+     "marks": [
+      [
+       875,
+       0,
+       1380,
+       97
+      ],
+      [
+       5,
+       123,
+       843,
+       220
+      ]
+     ],
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "size": 0.72,
+     "words": "[...] be monitored by at least one, preferably multiple, control mechanisms,"
+    },
+    {
+     "cut": "CUT_watcher",
+     "hole": 0,
+     "label": "It sells one, called Watcher",
+     "marks": [
+      [
+       303,
+       0,
+       1694,
+       128
+      ]
+     ],
+     "paper": [
+      250,
+      250,
+      250
+     ],
+     "size": 0.56,
+     "words": "It is a real-time AI agent monitor that blocks dangerous actions"
+    }
+   ],
+   [
+    {
+     "cut": "CUT_testers",
+     "hole": 0,
+     "label": "And let outside testers work inside them",
+     "marks": [
+      [
+       1263,
+       0,
+       2282,
+       96
+      ]
+     ],
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "size": 0.55,
+     "words": "First, require the adoption of embedded evaluations,"
+    },
+    {
+     "cut": "CUT_six",
+     "hole": 0,
+     "label": "Six of its people do that, and they get paid",
+     "marks": [
+      [
+       5,
+       167,
+       1380,
+       308
+      ]
+     ],
+     "paper": [
+      245,
+      245,
+      245
+     ],
+     "size": 0.5,
+     "words": "a team of six from Apollo Research will work within OpenAI for four months,"
+    }
+   ]
+  ],
+  "count_head": "How often his written testimony has the word, in any form",
+  "counted": [
+   [
+    "5",
+    "“monitor”"
+   ],
+   [
+    "0",
+    "“Watcher”"
+   ],
+   [
+    "0",
+    "“sell”"
+   ],
+   [
+    "0",
+    "“customer”"
+   ]
+  ],
+  "foot": [
+   "Watcher is on his company’s website for everybody to see, and in the Senate he named",
+   "no product. He did write that his company builds things against AI that deceives us. The",
+   "monitors he asked for are for the AI companies’ own models. The essay of 2023 goes",
+   "on that there are too few rules for AI, so more would probably do good for now."
+  ],
+  "heads": [
+   "Marius Hobbhahn to the Senate, Sept. 30, 2026",
+   "His company, Apollo Research"
+  ],
+  "high": 2650,
+  "kind": "toldandsells",
+  "over": "His own company, in an essay on its website in 2023:",
+  "quote": [
+   "“A potential incentive of an auditing organization is to",
+   "lobby for more regulation rather than good regulation.”"
+  ],
+  "title": [
+   "The head of a company that tests AI told the Senate to",
+   "make AI companies use monitors. His company sells one.",
+   "His testimony doesn’t say so."
+  ],
+  "title_size": 98,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2574,
+    218
+   ],
+   "text": "The head of a company that tests AI told the Senate to"
+  },
+  {
+   "box": [
+    130,
+    252,
+    2694,
+    345
+   ],
+   "text": "make AI companies use monitors. His company sells one."
+  },
+  {
+   "box": [
+    130,
+    379,
+    1440,
+    472
+   ],
+   "text": "His testimony doesn’t say so."
+  },
+  {
+   "box": [
+    130,
+    2468,
+    2569,
+    2535
+   ],
+   "text": "on that there are too few rules for AI, so more would probably do good for now."
+  },
+  {
+   "box": [
+    130,
+    2374,
+    2784,
+    2442
+   ],
+   "text": "monitors he asked for are for the AI companies’ own models. The essay of 2023 goes"
+  },
+  {
+   "box": [
+    130,
+    2281,
+    2854,
+    2348
+   ],
+   "text": "no product. He did write that his company builds things against AI that deceives us. The"
+  },
+  {
+   "box": [
+    130,
+    2187,
+    2845,
+    2255
+   ],
+   "text": "Watcher is on his company’s website for everybody to see, and in the Senate he named"
+  },
+  {
+   "box": [
+    166,
+    579,
+    1340,
+    630
+   ],
+   "text": "Marius Hobbhahn to the Senate, Sept. 30, 2026"
+  },
+  {
+   "box": [
+    1566,
+    579,
+    2315,
+    630
+   ],
+   "text": "His company, Apollo Research"
+  },
+  {
+   "box": [
+    130,
+    699,
+    1257,
+    754
+   ],
+   "text": "AI companies should have to use monitors"
+  },
+  {
+   "box": [
+    166,
+    818,
+    226,
+    861
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    1530,
+    699,
+    2239,
+    751
+   ],
+   "text": "It sells one, called Watcher"
+  },
+  {
+   "box": [
+    130,
+    1045,
+    1206,
+    1089
+   ],
+   "text": "And let outside testers work inside them"
+  },
+  {
+   "box": [
+    1530,
+    1045,
+    2642,
+    1100
+   ],
+   "text": "Six of its people do that, and they get paid"
+  },
+  {
+   "box": [
+    130,
+    1412,
+    1714,
+    1468
+   ],
+   "text": "How often his written testimony has the word, in any form"
+  },
+  {
+   "box": [
+    130,
+    1493,
+    254,
+    1636
+   ],
+   "text": "5"
+  },
+  {
+   "box": [
+    282,
+    1584,
+    531,
+    1631
+   ],
+   "text": "“monitor”"
+  },
+  {
+   "box": [
+    815,
+    1495,
+    939,
+    1636
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    967,
+    1584,
+    1236,
+    1631
+   ],
+   "text": "“Watcher”"
+  },
+  {
+   "box": [
+    1500,
+    1495,
+    1624,
+    1636
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    1652,
+    1584,
+    1780,
+    1631
+   ],
+   "text": "“sell”"
+  },
+  {
+   "box": [
+    2185,
+    1495,
+    2309,
+    1636
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    2337,
+    1584,
+    2631,
+    1631
+   ],
+   "text": "“customer”"
+  },
+  {
+   "box": [
+    174,
+    1731,
+    1461,
+    1786
+   ],
+   "text": "His own company, in an essay on its website in 2023:"
+  },
+  {
+   "box": [
+    170,
+    1812,
+    2757,
+    1913
+   ],
+   "text": "“A potential incentive of an auditing organization is to"
+  },
+  {
+   "box": [
+    169,
+    1930,
+    2805,
+    2031
+   ],
+   "text": "lobby for more regulation rather than good regulation.”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    540,
+    1470,
+    660
+   ],
+   "holds": [
+    "Marius Hobbhahn to the Senate, Sept. 30, 2026"
+   ],
+   "name": "the head Marius Hobbhahn to the Senate, Sept. 30, 2026"
+  },
+  {
+   "box": [
+    1530,
+    540,
+    2870,
+    660
+   ],
+   "holds": [
+    "His company, Apollo Research"
+   ],
+   "name": "the head His company, Apollo Research"
+  },
+  {
+   "box": [
+    130,
+    768,
+    1470,
+    990
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_monitor"
+  },
+  {
+   "box": [
+    1530,
+    768,
+    2870,
+    990
+   ],
+   "name": "the print CUT_watcher"
+  },
+  {
+   "box": [
+    130,
+    1114,
+    1470,
+    1332
+   ],
+   "name": "the print CUT_testers"
+  },
+  {
+   "box": [
+    1530,
+    1114,
+    2870,
+    1332
+   ],
+   "name": "the print CUT_six"
+  },
+  {
+   "box": [
+    130,
+    1372,
+    2870,
+    1378
+   ],
+   "name": "the line"
+  },
+  {
+   "box": [
+    130,
+    1688,
+    2870,
+    2048
+   ],
+   "holds": [
+    "His own company, in an essay on its website in 2023:",
+    "“A potential incentive of an auditing organization is to",
+    "lobby for more regulation rather than good regulation.”"
+   ],
+   "name": "the band"
+  }
+ ],
+ "size": 1
+}

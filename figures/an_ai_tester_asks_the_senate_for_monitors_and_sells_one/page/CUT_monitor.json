@@ -1,0 +1,62 @@
+{
+ "sha256": "dbb3430f16b560ad0063510afa417ce5796d830ff5cd699b743948d3abd1ae6b",
+ "box": null,
+ "document": "Marius Hobbhahn, written testimony, September 30, 2026, page 7",
+ "words": "be monitored by at least one, preferably multiple, control mechanisms,",
+ "marked_words": "at least one, preferably multiple,",
+ "marks": [
+  [
+   875,
+   0,
+   1380,
+   97
+  ],
+  [
+   5,
+   123,
+   843,
+   220
+  ]
+ ],
+ "rows": [
+  [
+   170,
+   0,
+   1385,
+   97
+  ],
+  [
+   0,
+   123,
+   1739,
+   220
+  ]
+ ],
+ "row_words": [
+  "be monitored by at least one,",
+  "preferably multiple, control mechanisms,"
+ ],
+ "places": [
+  [
+   2299,
+   57,
+   3514,
+   154
+  ],
+  [
+   66,
+   203,
+   1805,
+   300
+  ]
+ ],
+ "address": "https://www.hsgac.senate.gov/subcommittees/dmdcc/hearings/rogue-ai-securing-the-homeland-against-ai-agent-attacks/marius-hobbhahn-testimony/",
+ "page_sha256": "e87ef9ce0714f72cc6571a9fe163391a6bfad526c3452c00247a1b7afc610ec7",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside it in its first and last line is left out",
+ "seen": "2026-12-25T12:21:32Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
