@@ -1,0 +1,24 @@
+id	source_id	who	page	words
+Q1	S1	the form	-	covered executive branch official
+Q2	S1	Secure AI Project	-	Chief of Staff, Center for AI Standards & Innovation, NIST, Commerce Dept(6/2025-6/2026)
+Q3	S1	Secure AI Project	-	Senior Policy Advisor, Center for AI Standards & Innovation, NIST, Commerce Dept (8/2024-6/2025);Policy Advisor, Int'l Trade Admin, Commerce Dept (7/23-8/24)
+Q4	S1	Secure AI Project	-	Legislation pertaining to the frontier AI industry (FRONTIER Act, MATCH Act, CATS Risk Act, etc.)
+Q5	S1	Secure AI Project	-	Andrew Kane Date 10/9/2026
+Q6	S3	Secure AI Project	-	previously served as Chief of Staff and Head of International Engagement at the Center for AI Standards and Innovation in NIST
+Q7	S3	Secure AI Project	-	and has held various digital policy roles at the U.S. Department of State, the Information Technology Industry Council, and the U.S. House of Representatives.
+Q8	S2	Secure AI Project	-	(draft) Senators Thune-Klobuchar AI Safety bill; provisions related to artificial intelligence (AI)
+Q9	S4	National Institute of Standards and Technology	-	Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)
+Q10	S4	National Institute of Standards and Technology	-	Establish voluntary agreements with private sector SI developers and evaluators, and lead unclassified evaluations of SI capabilities that may pose risks to national security.
+Q11	S4	National Institute of Standards and Technology	-	In conducting these evaluations, CAISSI will focus on demonstrable risks, such as cybersecurity, biosecurity, and chemical weapons.
+Q12	S5	Secure AI Project	-	Establishing Federal Leadership on Frontier AI Safety and Security
+Q13	S5	Secure AI Project	-	The government should have the authority to create minimum safety and security standards that all AI companies must follow.
+Q14	S5	Secure AI Project	-	Instead, we believe the government should assign an evaluator to each covered company for a variety of specified functions (for example, evaluating biological risk or loss-of-control risk), based upon which evaluator is the most qualified for that function.
+Q15	S5	Secure AI Project	-	Order to require a developer to implement a corrective action or cease an activity that is creating risk.
+Q16	S5	Secure AI Project	-	We think a government agency should set some limits on how much faster this process can go, unless and until regulations are in place which would provide a high degree of assurance of safety.
+Q17	S6	Secure AI Project	-	Congress should fund an agency to hire additional staff to issue and enforce technical rules and authorize and expand technical AI bodies like CAISSI.
+Q18	S6	Secure AI Project	-	The rules could reference existing and emerging standards and regulations, including those devised by NIST, CAISSI, and private standards bodies, and be updated as best practices change.
+Q19	S7	Secure AI Project	-	Thanks in part to our work and the work of many others, they are now required to publish such protocols and to follow them if they operate in California, Illinois, or New York.
+Q20	S7	Secure AI Project	-	We do not accept corporate funding or funds from foreign governments.
+Q21	S8	United States Code	-	any communication to or appearance before any officer or employee of the department or agency in which such person served within 1 year before such termination
+Q22	S9	National Institute of Standards and Technology	-	agreements that enable formal collaboration on AI safety research, testing and evaluation with both Anthropic and OpenAI
+Q23	S10	Concordia	-	Head of Beneficial Deployments at Anthropic

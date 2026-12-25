@@ -1,0 +1,516 @@
+{
+ "card": {
+  "foot": [
+   "Kane’s report is on a draft Senate bill and doesn’t mention the office. The group’s plan",
+   "names it as an example and doesn’t say that it gets new powers. All of this is public, he",
+   "signed the form himself, and the group says that it takes no money from companies.",
+   "The form gives the months and not the days."
+  ],
+  "gap": [
+   "less than",
+   "4 months"
+  ],
+  "high": 3360,
+  "kind": "careerstrip",
+  "months": [
+   "Aug. 2024",
+   "June 2025",
+   "June 2026",
+   "Sept. 30"
+  ],
+  "next": [
+   "Lobbyist",
+   26.0,
+   29
+  ],
+  "over": "Andrew Kane’s jobs since August 2024, by the form that he signed as a lobbyist:",
+  "posts": [
+   [
+    "Senior Policy Advisor",
+    "the AI testing office",
+    0,
+    10.5,
+    "#7b8798"
+   ],
+   [
+    "Chief of Staff",
+    "the AI testing office",
+    10.5,
+    22.5,
+    "#3b4a5e"
+   ]
+  ],
+  "prints": [
+   {
+    "base": 0,
+    "cut": "CUT_form",
+    "head": [
+     "His form, signed on October 9, line 10"
+    ],
+    "last": [
+     0,
+     0,
+     3232,
+     528
+    ],
+    "marks": [
+     [
+      18,
+      20,
+      2089,
+      140
+     ],
+     [
+      18,
+      140,
+      880,
+      260
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.78,
+    "tail": 0,
+    "words": "Chief of Staff, Center for AI Standards & Innovation, NIST, Commerce Dept(6/2025-6/2026); Senior Policy Advisor, Center for AI Standards & Innovation, NIST, Commerce Dept (8/2024-6/2025); Policy Advisor, Int’l Trade Admin, Commerce Dept (7/23-8/24)"
+   },
+   {
+    "base": 0,
+    "cut": "CUT_report",
+    "head": [
+     "The group’s report for the summer, he’s the only lobbyist on it",
+     "Secure AI Project, $20,000, the House and the Senate"
+    ],
+    "last": [
+     0,
+     0,
+     2320,
+     304
+    ],
+    "marks": [
+     [
+      1345,
+      30,
+      1914,
+      150
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 1.0,
+    "tail": 0,
+    "words": "(draft) Senators Thune-Klobuchar AI Safety bill; provisions related to artificial intelligence (AI)"
+   },
+   {
+    "base": 0,
+    "cut": "CUT_wants",
+    "head": [
+     "What the group wants from Congress, December 4",
+     "CAISSI is the short name of the office that he came from"
+    ],
+    "last": [
+     0,
+     308,
+     1242,
+     436
+    ],
+    "marks": [
+     [
+      1830,
+      154,
+      3628,
+      282
+     ],
+     [
+      5,
+      308,
+      1237,
+      436
+     ]
+    ],
+    "paper": [
+     243,
+     243,
+     235
+    ],
+    "size": 0.7,
+    "tail": 0,
+    "words": "Congress should fund an agency to hire additional staff to issue and enforce technical rules and authorize and expand technical AI bodies like CAISSI."
+   }
+  ],
+  "title": [
+   "The government has an office that tests AI. Its chief of staff",
+   "left in June, and by fall he was a lobbyist. The group he",
+   "lobbies for wants Congress to expand that office."
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2736,
+    216
+   ],
+   "text": "The government has an office that tests AI. Its chief of staff"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2514,
+    341
+   ],
+   "text": "left in June, and by fall he was a lobbyist. The group he"
+  },
+  {
+   "box": [
+    130,
+    375,
+    2296,
+    467
+   ],
+   "text": "lobbies for wants Congress to expand that office."
+  },
+  {
+   "box": [
+    130,
+    3178,
+    1521,
+    3245
+   ],
+   "text": "The form gives the months and not the days."
+  },
+  {
+   "box": [
+    130,
+    3085,
+    2735,
+    3152
+   ],
+   "text": "signed the form himself, and the group says that it takes no money from companies."
+  },
+  {
+   "box": [
+    130,
+    2992,
+    2814,
+    3059
+   ],
+   "text": "names it as an example and doesn’t say that it gets new powers. All of this is public, he"
+  },
+  {
+   "box": [
+    130,
+    2898,
+    2768,
+    2966
+   ],
+   "text": "Kane’s report is on a draft Senate bill and doesn’t mention the office. The group’s plan"
+  },
+  {
+   "box": [
+    129,
+    535,
+    2405,
+    594
+   ],
+   "text": "Andrew Kane’s jobs since August 2024, by the form that he signed as a lobbyist:"
+  },
+  {
+   "box": [
+    166,
+    683,
+    889,
+    752
+   ],
+   "text": "Senior Policy Advisor"
+  },
+  {
+   "box": [
+    166,
+    770,
+    652,
+    825
+   ],
+   "text": "the AI testing office"
+  },
+  {
+   "box": [
+    1158,
+    683,
+    1612,
+    739
+   ],
+   "text": "Chief of Staff"
+  },
+  {
+   "box": [
+    1158,
+    770,
+    1644,
+    825
+   ],
+   "text": "the AI testing office"
+  },
+  {
+   "box": [
+    2309,
+    690,
+    2533,
+    734
+   ],
+   "text": "less than"
+  },
+  {
+   "box": [
+    2301,
+    758,
+    2541,
+    802
+   ],
+   "text": "4 months"
+  },
+  {
+   "box": [
+    2611,
+    723,
+    2852,
+    779
+   ],
+   "text": "Lobbyist"
+  },
+  {
+   "box": [
+    130,
+    906,
+    377,
+    958
+   ],
+   "text": "Aug. 2024"
+  },
+  {
+   "box": [
+    994,
+    906,
+    1249,
+    948
+   ],
+   "text": "June 2025"
+  },
+  {
+   "box": [
+    2128,
+    906,
+    2384,
+    948
+   ],
+   "text": "June 2026"
+  },
+  {
+   "box": [
+    2487,
+    906,
+    2687,
+    958
+   ],
+   "text": "Sept. 30"
+  },
+  {
+   "box": [
+    130,
+    1031,
+    1180,
+    1090
+   ],
+   "text": "His form, signed on October 9, line 10"
+  },
+  {
+   "box": [
+    130,
+    1665,
+    1864,
+    1724
+   ],
+   "text": "The group’s report for the summer, he’s the only lobbyist on it"
+  },
+  {
+   "box": [
+    130,
+    1735,
+    1446,
+    1795
+   ],
+   "text": "Secure AI Project, $20,000, the House and the Senate"
+  },
+  {
+   "box": [
+    130,
+    2261,
+    1581,
+    2320
+   ],
+   "text": "What the group wants from Congress, December 4"
+  },
+  {
+   "box": [
+    130,
+    2337,
+    1495,
+    2380
+   ],
+   "text": "CAISSI is the short name of the office that he came from"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    133,
+    621,
+    1119,
+    871
+   ],
+   "holds": [
+    "Senior Policy Advisor",
+    "the AI testing office"
+   ],
+   "name": "the post Senior Policy Advisor"
+  },
+  {
+   "box": [
+    1125,
+    621,
+    2253,
+    871
+   ],
+   "holds": [
+    "Chief of Staff",
+    "the AI testing office"
+   ],
+   "name": "the post Chief of Staff"
+  },
+  {
+   "box": [
+    2590,
+    621,
+    2870,
+    871
+   ],
+   "holds": [
+    "Lobbyist"
+   ],
+   "name": "the next post"
+  },
+  {
+   "box": [
+    128,
+    871,
+    132,
+    895
+   ],
+   "name": "the month Aug. 2024",
+   "under": true
+  },
+  {
+   "box": [
+    1120,
+    871,
+    1124,
+    895
+   ],
+   "name": "the month June 2025",
+   "under": true
+  },
+  {
+   "box": [
+    2254,
+    871,
+    2258,
+    895
+   ],
+   "name": "the month June 2026",
+   "under": true
+  },
+  {
+   "box": [
+    2585,
+    871,
+    2589,
+    895
+   ],
+   "name": "the month Sept. 30",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    997,
+    2870,
+    1003
+   ],
+   "name": "the line CUT_form"
+  },
+  {
+   "box": [
+    130,
+    1103,
+    2870,
+    1587
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_form"
+  },
+  {
+   "box": [
+    130,
+    1631,
+    2870,
+    1637
+   ],
+   "name": "the line CUT_report"
+  },
+  {
+   "box": [
+    130,
+    1807,
+    2870,
+    2183
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_report"
+  },
+  {
+   "box": [
+    130,
+    2227,
+    2870,
+    2233
+   ],
+   "name": "the line CUT_wants"
+  },
+  {
+   "box": [
+    130,
+    2403,
+    2870,
+    2780
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_wants"
+  }
+ ],
+ "size": 1
+}

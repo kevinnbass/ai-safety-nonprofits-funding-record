@@ -1,0 +1,84 @@
+{
+ "card": {
+  "title": [
+   "The government has an office that tests AI. Its chief of staff",
+   "left in June, and by fall he was a lobbyist. The group he",
+   "lobbies for wants Congress to expand that office."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Kane's report is on a draft Senate bill and doesn't mention the office. The group's plan",
+   "names it as an example and doesn't say that it gets new powers. All of this is public, he",
+   "signed the form himself, and the group says that it takes no money from companies.",
+   "The form gives the months and not the days."
+  ]
+ },
+ "picture": {
+  "kind": "careerstrip",
+  "table": "his_jobs",
+  "tables": [
+   "his_jobs"
+  ],
+  "where": "the AI testing office",
+  "high": 3360,
+  "title_size": 96,
+  "over": "Andrew Kane's jobs since August 2024, by the form that he signed as a lobbyist:",
+  "posts": [
+   [
+    "Senior Policy Advisor",
+    "the AI testing office",
+    "#7b8798"
+   ],
+   [
+    "Chief of Staff",
+    "the AI testing office",
+    "#3b4a5e"
+   ]
+  ],
+  "gap": [
+   "less than",
+   "4 months"
+  ],
+  "next": "Lobbyist",
+  "then": "9/30/2026",
+  "all": 29,
+  "months": [
+   "Aug. 2024",
+   "June 2025",
+   "June 2026",
+   "Sept. 30"
+  ],
+  "prints": [
+   [
+    "CUT_form",
+    0.78,
+    0,
+    0,
+    [
+     "His form, signed on October 9, line 10"
+    ]
+   ],
+   [
+    "CUT_report",
+    1.0,
+    0,
+    0,
+    [
+     "The group's report for the summer, he's the only lobbyist on it",
+     "Secure AI Project, $20,000, the House and the Senate"
+    ]
+   ],
+   [
+    "CUT_wants",
+    0.7,
+    0,
+    0,
+    [
+     "What the group wants from Congress, December 4",
+     "CAISSI is the short name of the office that he came from"
+    ]
+   ]
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "sha256": "faa9b16306480e1b26dfc2e0c0e58854dade9a8398606527b0e9538f2b42622c",
+ "box": null,
+ "document": "Secure AI Project Inc., lobbying registration (LD-1), in force since September 30, 2026, line 10, Andrew Kane",
+ "words": "Chief of Staff, Center for AI Standards & Innovation, NIST, Commerce Dept(6/2025-6/2026); Senior Policy Advisor, Center for AI Standards & Innovation, NIST, Commerce Dept (8/2024-6/2025); Policy Advisor, Int'l Trade Admin, Commerce Dept (7/23-8/24)",
+ "marked_words": "Chief of Staff, Center for AI Standards & Innovation, Dept(6/2025-6/2026);",
+ "mark_list": [
+  "Chief of Staff, Center for AI Standards & Innovation,",
+  "Dept(6/2025-6/2026);"
+ ],
+ "marks": [
+  [
+   18,
+   20,
+   2089,
+   140
+  ],
+  [
+   18,
+   140,
+   880,
+   260
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3232,
+   528
+  ]
+ ],
+ "row_words": [
+  "Chief of Staff, Center for AI Standards & Innovation, NIST, Commerce Dept(6/2025-6/2026); Senior Policy Advisor, Center for AI Standards & Innovation, NIST, Commerce Dept (8/2024-6/2025); Policy Advisor, Int'l Trade Admin, Commerce Dept (7/23-8/24)"
+ ],
+ "places": [
+  [
+   16,
+   16,
+   3248,
+   544
+  ]
+ ],
+ "address": "https://lda.gov/filings/public/filing/11156344-0c6e-4ca3-90a0-bb311af8cb68/print/",
+ "page_sha256": "9310c08631dd610e520f5c6649f88e6fa19d7605f7d6e7ac56c99e462f5d405d",
+ "how": "a box of the form with its own ruled lines, as a browser shows the saved page, nothing set anew",
+ "seen": "2026-12-25T13:37:45Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

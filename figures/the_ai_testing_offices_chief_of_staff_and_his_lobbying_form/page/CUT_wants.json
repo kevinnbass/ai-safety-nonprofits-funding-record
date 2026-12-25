@@ -1,0 +1,75 @@
+{
+ "sha256": "80421901513a79001a374dfca108715197e4d1ce5eb88ed203459178ee9747e3",
+ "box": null,
+ "document": "Secure AI Project, page on minimum safety standards, last updated December 4, 2026",
+ "words": "Congress should fund an agency to hire additional staff to issue and enforce technical rules and authorize and expand technical AI bodies like CAISSI.",
+ "marked_words": "authorize and expand technical AI bodies like CAISSI.",
+ "marks": [
+  [
+   1830,
+   154,
+   3628,
+   282
+  ],
+  [
+   5,
+   308,
+   1237,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3631,
+   128
+  ],
+  [
+   0,
+   154,
+   3633,
+   282
+  ],
+  [
+   0,
+   308,
+   1242,
+   436
+  ]
+ ],
+ "row_words": [
+  "Congress should fund an agency to hire additional staff to issue",
+  "and enforce technical rules and authorize and expand technical",
+  "AI bodies like CAISSI."
+ ],
+ "places": [
+  [
+   66,
+   76,
+   3697,
+   204
+  ],
+  [
+   66,
+   268,
+   3699,
+   396
+  ],
+  [
+   66,
+   460,
+   1308,
+   588
+  ]
+ ],
+ "address": "https://secureaiproject.org/federal-policy/minimum-safety-standards/",
+ "page_sha256": "2d7dccb08345685c95ffa2e01208ec8f5bae6aee0162ddf5c7db941b50d3f19e",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:35:51Z",
+ "paper": [
+  243,
+  243,
+  235
+ ]
+}

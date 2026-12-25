@@ -1,0 +1,46 @@
+{
+ "sha256": "fb8f5677683b7645414e721dccf395bd2216e00be045de2878d6a9d9b77cffe5",
+ "box": null,
+ "document": "Secure AI Project Inc., lobbying report (LD-2) for the third quarter of 2026, line 16",
+ "words": "(draft) Senators Thune-Klobuchar AI Safety bill; provisions related to artificial intelligence (AI)",
+ "marked_words": "AI Safety bill;",
+ "mark_list": [
+  "AI Safety bill;"
+ ],
+ "marks": [
+  [
+   1345,
+   30,
+   1914,
+   150
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2320,
+   304
+  ]
+ ],
+ "row_words": [
+  "(draft) Senators Thune-Klobuchar AI Safety bill; provisions related to artificial intelligence (AI)"
+ ],
+ "places": [
+  [
+   0,
+   0,
+   2320,
+   304
+  ]
+ ],
+ "address": "https://lda.gov/filings/public/filing/ef0ff9f0-fc3e-4c0e-a9a2-144f507ba576/print/",
+ "page_sha256": "fa82d117707fbbacdaeff61939a0a88b6e99210b6b814d017943d9864a0b4be5",
+ "how": "a box of the form with its own ruled lines, as a browser shows the saved page, nothing set anew",
+ "seen": "2026-12-25T13:38:10Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
