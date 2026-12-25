@@ -1,0 +1,101 @@
+{
+ "sha256": "79ff002172bd7890f6e51d536e974f24b86e25263497eaa41aff5f6d07c4e2e7",
+ "box": null,
+ "document": "Anthropic, Claude's constitution of December 21, 2026",
+ "words": "We know that Claude’s endorsement of this document is shaped by training on it, so we don’t treat that endorsement as strong evidence that we have gotten things right.",
+ "marked_words": "we don’t treat that endorsement as strong evidence",
+ "marks": [
+  [
+   1423,
+   308,
+   2372,
+   436
+  ],
+  [
+   5,
+   462,
+   1653,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   734,
+   128
+  ],
+  [
+   0,
+   154,
+   2170,
+   282
+  ],
+  [
+   0,
+   308,
+   2377,
+   436
+  ],
+  [
+   0,
+   462,
+   2336,
+   590
+  ],
+  [
+   0,
+   616,
+   997,
+   744
+  ]
+ ],
+ "row_words": [
+  "We know that",
+  "Claude’s endorsement of this document is",
+  "shaped by training on it, so we don’t treat that",
+  "endorsement as strong evidence that we have",
+  "gotten things right."
+ ],
+ "places": [
+  [
+   1384,
+   51,
+   2118,
+   179
+  ],
+  [
+   50,
+   195,
+   2220,
+   323
+  ],
+  [
+   50,
+   339,
+   2427,
+   467
+  ],
+  [
+   50,
+   483,
+   2386,
+   611
+  ],
+  [
+   50,
+   627,
+   1047,
+   755
+  ]
+ ],
+ "address": "https://www.anthropic.com/constitution",
+ "page_sha256": "2b0a90ced92902bcbe51c092eba6842a0218bf5dff4e6c7598546bdc5cd81b2e",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:19:14Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

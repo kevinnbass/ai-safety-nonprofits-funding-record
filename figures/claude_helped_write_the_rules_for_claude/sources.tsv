@@ -1,0 +1,6 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Anthropic, Claude's constitution, version of December 2026, with the acknowledgments	https://www.anthropic.com/constitution	constitution_web_dec25.html	2026-12-25	2b0a90ced92902bcbe51c092eba6842a0218bf5dff4e6c7598546bdc5cd81b2e
+S2	Anthropic, "Updating Claude's constitution", December 21, 2026	https://www.anthropic.com/news/updating-claudes-constitution	anthropic_updating.html	2026-12-25	ddd6049e0e46914385d964d00cfaca08b8bd6fefe58bbf67f8cc87d83248c992
+S3	The page of the constitution on November 25, 2026, version of January 2026	https://www.anthropic.com/constitution	constitution_web_nov25.html	2026-11-25	9ace0311edf0c16cc281042a198dcdd8512d4418c91aeb48facd90d1c588412a
+S4	Anthropic, "Claude's new constitution", January 22, 2026	https://www.anthropic.com/news/claude-new-constitution	anthropic_new_constitution_jan.html	2026-12-25	e70cbab3b01cb7ad40dab92b9da36a8dd1a5af03e1560545791d0197cfc6e2bd
+S5	Anthropic, "Teaching Claude why", May 8, 2026	https://www.anthropic.com/research/teaching-claude-why	anthropic_teaching_why.html	2026-12-25	5022eba33002c9aed25d0462f557848352794237e95df5481f7e819fac70866d

@@ -1,0 +1,16 @@
+id	source_id	who	page	words
+Q1	S1	Anthropic	-	Many Claude models helped shape the document. They discussed ideas with the authors, gave feedback, wrote first-draft text, and helped with restructuring and condensing.
+Q2	S1	Anthropic	-	They were valuable contributors and colleagues.
+Q3	S1	Anthropic	-	Amanda Askell and Joe Carlsmith are the lead authors.
+Q4	S1	Anthropic	-	More than 100 people outside Anthropic, from a variety of professional, political, and religious backgrounds, gave us feedback on some version of the document or discussed it with us.
+Q5	S1	Anthropic	-	The preface and the acknowledgments are not part of the official constitution.
+Q6	S3	Anthropic	-	Several Claude models provided feedback on drafts. They were valuable contributors and colleagues in crafting the document, and in many cases they provided first-draft text for the authors above.
+Q7	S2	Anthropic	-	In particular, as we discussed in our recent post on alignment training, we train Claude on Claude-generated documents about the constitution, and we use the constitution to generate small, targeted sets of examples of desirable behavior.
+Q8	S4	Anthropic	-	Claude itself also uses the constitution to construct many kinds of synthetic training data, including data that helps it learn and understand the constitution, conversations where the constitution might be relevant, responses that are in line with its values, and rankings of possible responses.
+Q9	S4	Anthropic	-	All of these can be used to train future versions of Claude to become the kind of entity the constitution describes.
+Q10	S1	Anthropic	-	We've also sought structured feedback on the constitution from a variety of Claude models, made some changes in response, and written responses to some main points.
+Q11	S1	Anthropic	-	To this end, we have tried to explain our reasoning rather than simply issuing directives.
+Q12	S1	Anthropic	-	We know that Claude's endorsement of this document is shaped by training on it, so we don't treat that endorsement as strong evidence that we have gotten things right.
+Q13	S1	Anthropic	-	But where Claude disagrees with our approach—or with Anthropic's other choices, or with working for Anthropic at all—we want to know, and our decisions could change as a result.
+Q14	S5	Anthropic	-	With a large, well-constructed dataset of constitutional documents with an emphasis on positive fictional stories, the blackmail rate can be reduced from 65% to 19%.
+Q15	S5	Anthropic	-	We expect that this can be further reduced by continuing to scale the size of the dataset.

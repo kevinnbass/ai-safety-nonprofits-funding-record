@@ -1,0 +1,60 @@
+{
+ "card": {
+  "title": [
+   "Claude helped write the rules for Claude. And it's",
+   "trained on texts that Claude wrote about them."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Two people at Anthropic are the lead authors, and more than 100 people from outside",
+   "gave feedback. The decisions are Anthropic's. It doesn't say which sentences came",
+   "from Claude. The four steps stand in different places, the circle is ours."
+  ]
+ },
+ "picture": {
+  "kind": "circleofprints",
+  "table": "the_circle",
+  "tables": [
+   "the_circle"
+  ],
+  "high": 3440,
+  "title_size": 96,
+  "color": "#c96442",
+  "under_title": "Anthropic on its new rules for Claude, December 21, 2026, in its own words",
+  "sheets": [
+   {
+    "day": "December 21, 2026",
+    "step": "Claude helps with the text of the rules",
+    "print": [
+     "CUT_text",
+     0.76
+    ]
+   },
+   {
+    "day": "December 21, 2026",
+    "step": "Claude writes about the rules and is trained on it",
+    "print": [
+     "CUT_train",
+     0.76
+    ]
+   },
+   {
+    "day": "December 21, 2026",
+    "step": "Claude is asked, and some things are changed",
+    "print": [
+     "CUT_ask",
+     0.76
+    ]
+   },
+   {
+    "day": "December 21, 2026",
+    "step": "Claude says yes to the rules",
+    "print": [
+     "CUT_yes",
+     0.76
+    ]
+   }
+  ]
+ }
+}

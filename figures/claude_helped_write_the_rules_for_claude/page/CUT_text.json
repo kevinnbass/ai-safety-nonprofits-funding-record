@@ -1,0 +1,88 @@
+{
+ "sha256": "95d1333d1079f36c49af27205c61bd4f5bdd11af8ef38867c0b3f54d48e12c4c",
+ "box": null,
+ "document": "Anthropic, Claude's constitution of December 21, 2026, acknowledgments",
+ "words": "Many Claude models helped shape the document. They discussed ideas with the authors, gave feedback, wrote first-draft text, and helped with restructuring and condensing.",
+ "marked_words": "wrote first-draft text, and helped with restructuring and condensing.",
+ "marks": [
+  [
+   5,
+   308,
+   2626,
+   436
+  ],
+  [
+   5,
+   462,
+   853,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2575,
+   128
+  ],
+  [
+   0,
+   154,
+   2795,
+   282
+  ],
+  [
+   0,
+   308,
+   2631,
+   436
+  ],
+  [
+   0,
+   462,
+   858,
+   590
+  ]
+ ],
+ "row_words": [
+  "Many Claude models helped shape the document.",
+  "They discussed ideas with the authors, gave feedback,",
+  "wrote first-draft text, and helped with restructuring",
+  "and condensing."
+ ],
+ "places": [
+  [
+   50,
+   48,
+   2625,
+   176
+  ],
+  [
+   50,
+   192,
+   2845,
+   320
+  ],
+  [
+   50,
+   336,
+   2681,
+   464
+  ],
+  [
+   50,
+   480,
+   908,
+   608
+  ]
+ ],
+ "address": "https://www.anthropic.com/constitution",
+ "page_sha256": "2b0a90ced92902bcbe51c092eba6842a0218bf5dff4e6c7598546bdc5cd81b2e",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:13:59Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

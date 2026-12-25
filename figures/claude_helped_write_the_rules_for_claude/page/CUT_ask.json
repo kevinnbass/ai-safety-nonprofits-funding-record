@@ -1,0 +1,82 @@
+{
+ "sha256": "428e57ad49598ed7dd6ae8b91519cf6c22942905c3d07a316f136990107647e8",
+ "box": null,
+ "document": "Anthropic, Claude's constitution of December 21, 2026",
+ "words": "We’ve also sought structured feedback on the constitution from a variety of Claude models, made some changes in response, and written responses to some main points.",
+ "marked_words": "made some changes in response,",
+ "marks": [
+  [
+   5,
+   308,
+   1688,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2354,
+   128
+  ],
+  [
+   0,
+   154,
+   2354,
+   282
+  ],
+  [
+   0,
+   308,
+   2304,
+   436
+  ],
+  [
+   0,
+   462,
+   1622,
+   590
+  ]
+ ],
+ "row_words": [
+  "We’ve also sought structured feedback on the",
+  "constitution from a variety of Claude models,",
+  "made some changes in response, and written",
+  "responses to some main points."
+ ],
+ "places": [
+  [
+   66,
+   49,
+   2420,
+   177
+  ],
+  [
+   66,
+   193,
+   2420,
+   321
+  ],
+  [
+   66,
+   337,
+   2370,
+   465
+  ],
+  [
+   66,
+   481,
+   1688,
+   609
+  ]
+ ],
+ "address": "https://www.anthropic.com/constitution",
+ "page_sha256": "2b0a90ced92902bcbe51c092eba6842a0218bf5dff4e6c7598546bdc5cd81b2e",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:14:00Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

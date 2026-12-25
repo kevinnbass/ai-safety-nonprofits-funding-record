@@ -1,0 +1,393 @@
+{
+ "card": {
+  "color": "#c96442",
+  "foot": [
+   "Two people at Anthropic are the lead authors, and more than 100 people from outside",
+   "gave feedback. The decisions are Anthropic’s. It doesn’t say which sentences came",
+   "from Claude. The four steps stand in different places, the circle is ours."
+  ],
+  "high": 3440,
+  "kind": "circleofprints",
+  "sheets": [
+   {
+    "cut": "CUT_text",
+    "marks": [
+     [
+      5,
+      308,
+      2626,
+      436
+     ],
+     [
+      5,
+      462,
+      853,
+      590
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.76,
+    "step": "Claude helps with the text of the rules",
+    "words": "Many Claude models helped shape the document. They discussed ideas with the authors, gave feedback, wrote first-draft text, and helped with restructuring and condensing."
+   },
+   {
+    "cut": "CUT_train",
+    "marks": [
+     [
+      5,
+      0,
+      1926,
+      127
+     ],
+     [
+      5,
+      153,
+      1749,
+      280
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.76,
+    "step": "Claude writes about the rules and is trained on it",
+    "words": "we train Claude on Claude-generated documents about the constitution,"
+   },
+   {
+    "cut": "CUT_ask",
+    "marks": [
+     [
+      5,
+      308,
+      1688,
+      436
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.76,
+    "step": "Claude is asked, and some things are changed",
+    "words": "We’ve also sought structured feedback on the constitution from a variety of Claude models, made some changes in response, and written responses to some main points."
+   },
+   {
+    "cut": "CUT_yes",
+    "marks": [
+     [
+      1423,
+      308,
+      2372,
+      436
+     ],
+     [
+      5,
+      462,
+      1653,
+      590
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.76,
+    "step": "Claude says yes to the rules",
+    "words": "We know that Claude’s endorsement of this document is shaped by training on it, so we don’t treat that endorsement as strong evidence that we have gotten things right."
+   }
+  ],
+  "title": [
+   "Claude helped write the rules for Claude. And it’s",
+   "trained on texts that Claude wrote about them."
+  ],
+  "title_size": 96,
+  "under": "",
+  "under_title": "Anthropic on its new rules for Claude, December 21, 2026, in its own words"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2273,
+    217
+   ],
+   "text": "Claude helped write the rules for Claude. And it’s"
+  },
+  {
+   "box": [
+    130,
+    251,
+    2188,
+    324
+   ],
+   "text": "trained on texts that Claude wrote about them."
+  },
+  {
+   "box": [
+    130,
+    3257,
+    2320,
+    3325
+   ],
+   "text": "from Claude. The four steps stand in different places, the circle is ours."
+  },
+  {
+   "box": [
+    130,
+    3164,
+    2715,
+    3231
+   ],
+   "text": "gave feedback. The decisions are Anthropic’s. It doesn’t say which sentences came"
+  },
+  {
+   "box": [
+    130,
+    3070,
+    2786,
+    3138
+   ],
+   "text": "Two people at Anthropic are the lead authors, and more than 100 people from outside"
+  },
+  {
+   "box": [
+    130,
+    420,
+    1747,
+    468
+   ],
+   "text": "Anthropic on its new rules for Claude, December 21, 2026, in its own words"
+  },
+  {
+   "box": [
+    172,
+    518,
+    196,
+    564
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    290,
+    520,
+    1333,
+    576
+   ],
+   "text": "Claude helps with the text of the rules"
+  },
+  {
+   "box": [
+    165,
+    1172,
+    202,
+    1218
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    290,
+    1174,
+    1619,
+    1219
+   ],
+   "text": "Claude writes about the rules and is trained on it"
+  },
+  {
+   "box": [
+    165,
+    1591,
+    203,
+    1638
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    290,
+    1593,
+    1563,
+    1649
+   ],
+   "text": "Claude is asked, and some things are changed"
+  },
+  {
+   "box": [
+    164,
+    2245,
+    205,
+    2291
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    290,
+    2247,
+    1059,
+    2303
+   ],
+   "text": "Claude says yes to the rules"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    388,
+    2870,
+    394
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    488,
+    238,
+    596
+   ],
+   "holds": [
+    "1"
+   ],
+   "name": "the step 1"
+  },
+  {
+   "box": [
+    290,
+    604,
+    2710,
+    1108
+   ],
+   "name": "the print CUT_text"
+  },
+  {
+   "box": [
+    130,
+    1142,
+    238,
+    1250
+   ],
+   "holds": [
+    "2"
+   ],
+   "name": "the step 2"
+  },
+  {
+   "box": [
+    290,
+    1258,
+    2710,
+    1527
+   ],
+   "name": "the print CUT_train"
+  },
+  {
+   "box": [
+    130,
+    1561,
+    238,
+    1669
+   ],
+   "holds": [
+    "3"
+   ],
+   "name": "the step 3"
+  },
+  {
+   "box": [
+    290,
+    1677,
+    2710,
+    2181
+   ],
+   "name": "the print CUT_ask"
+  },
+  {
+   "box": [
+    130,
+    2215,
+    238,
+    2323
+   ],
+   "holds": [
+    "4"
+   ],
+   "name": "the step 4"
+  },
+  {
+   "box": [
+    290,
+    2331,
+    2710,
+    2952
+   ],
+   "name": "the print CUT_yes"
+  },
+  {
+   "box": [
+    156,
+    610,
+    213,
+    1133
+   ],
+   "name": "the way 1"
+  },
+  {
+   "box": [
+    156,
+    1264,
+    213,
+    1552
+   ],
+   "name": "the way 2"
+  },
+  {
+   "box": [
+    156,
+    1683,
+    213,
+    2206
+   ],
+   "name": "the way 3"
+  },
+  {
+   "box": [
+    2724,
+    828,
+    2815,
+    2646
+   ],
+   "name": "the way back",
+   "points": [
+    [
+     2724,
+     2641
+    ],
+    [
+     2810,
+     2641
+    ],
+    [
+     2810,
+     856
+    ],
+    [
+     2724,
+     856
+    ]
+   ]
+  }
+ ],
+ "size": 1
+}

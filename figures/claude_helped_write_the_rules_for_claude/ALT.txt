@@ -1,0 +1,9 @@
+Claude helped write the rules for Claude. And it’s trained on texts that Claude wrote about them.
+Anthropic on its new rules for Claude, December 21, 2026, in its own words.
+1. Claude helps with the text of the rules: Many Claude models helped shape the document. They discussed ideas with the authors, gave feedback, wrote first-draft text, and helped with restructuring and condensing.
+2. Claude writes about the rules and is trained on it: we train Claude on Claude-generated documents about the constitution,
+3. Claude is asked, and some things are changed: We’ve also sought structured feedback on the constitution from a variety of Claude models, made some changes in response, and written responses to some main points.
+4. Claude says yes to the rules: We know that Claude’s endorsement of this document is shaped by training on it, so we don’t treat that endorsement as strong evidence that we have gotten things right.
+Two people at Anthropic are the lead authors, and more than 100 people from outside
+gave feedback. The decisions are Anthropic’s. It doesn’t say which sentences came
+from Claude. The four steps stand in different places, the circle is ours.

@@ -1,0 +1,62 @@
+{
+ "sha256": "29f754db347c8c601747f3d863eeb398459abc96385edcefb8caa23a6adc5a0a",
+ "box": null,
+ "document": "Anthropic, Updating Claude's constitution, December 21, 2026",
+ "words": "we train Claude on Claude-generated documents about the constitution,",
+ "marked_words": "we train Claude on Claude-generated documents about the constitution,",
+ "marks": [
+  [
+   5,
+   0,
+   1926,
+   127
+  ],
+  [
+   5,
+   153,
+   1749,
+   280
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1931,
+   127
+  ],
+  [
+   0,
+   153,
+   1754,
+   280
+  ]
+ ],
+ "row_words": [
+  "we train Claude on Claude-generated",
+  "documents about the constitution,"
+ ],
+ "places": [
+  [
+   512,
+   47,
+   2443,
+   174
+  ],
+  [
+   50,
+   191,
+   1804,
+   318
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/updating-claudes-constitution",
+ "page_sha256": "ddd6049e0e46914385d964d00cfaca08b8bd6fefe58bbf67f8cc87d83248c992",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:17:39Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
