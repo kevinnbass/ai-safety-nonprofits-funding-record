@@ -1,0 +1,62 @@
+{
+ "sha256": "25139747ce3fa9595747d6c730dd0b89575a638d8b7ec0db00aa868b772061b9",
+ "box": null,
+ "document": "80,000 Hours, podcast no. 258 with Luke Muehlhauser, October 29, 2026, the show's own print of the talk",
+ "words": "sometimes it’ll be like an $80 million grant covering two or three years of work, and it took us like five to 15 hours to check in.",
+ "marked_words": "an $80 million grant five to 15 hours to check in.",
+ "marks": [
+  [
+   1178,
+   0,
+   2236,
+   131
+  ],
+  [
+   2148,
+   157,
+   3597,
+   288
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2945,
+   131
+  ],
+  [
+   0,
+   157,
+   3602,
+   288
+  ]
+ ],
+ "row_words": [
+  "sometimes it’ll be like an $80 million grant covering two",
+  "or three years of work, and it took us like five to 15 hours to check in."
+ ],
+ "places": [
+  [
+   910,
+   49,
+   3855,
+   180
+  ],
+  [
+   50,
+   193,
+   3652,
+   324
+  ]
+ ],
+ "address": "https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/",
+ "page_sha256": "7073fa2bee30e16f3a6fffe80715423036585a8d904818a1efd95fad93b77a0a",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:02:59Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

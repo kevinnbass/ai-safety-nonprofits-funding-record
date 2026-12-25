@@ -1,0 +1,43 @@
+{
+ "sha256": "d2dc878e8eb0b48c300714bf204cb497e7cf1b701082647bdef1b90ec1b4cf03",
+ "box": null,
+ "document": "Coefficient Giving, We're Urgently Scaling Our Work on AI and Biosecurity, September 9, 2026",
+ "words": "the grant was approved 12 days after we had the first conversation.",
+ "marked_words": "12 days after",
+ "marks": [
+  [
+   1228,
+   0,
+   1905,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3442,
+   128
+  ]
+ ],
+ "row_words": [
+  "the grant was approved 12 days after we had the first conversation."
+ ],
+ "places": [
+  [
+   526,
+   51,
+   3968,
+   179
+  ]
+ ],
+ "address": "https://coefficientgiving.org/research/were-urgently-scaling-our-work-on-ai-and-biosecurity/",
+ "page_sha256": "40afdea2ceb13db861301c13ed1b8ac16e9b216e6651069c66eb1de27f6c8070",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:02:39Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

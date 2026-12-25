@@ -1,0 +1,85 @@
+{
+ "card": {
+  "title": [
+   "The biggest funder of AI safety can renew a grant",
+   "for $80 million after five to 15 hours of checking in.",
+   "And the foundation behind it doesn't know most of the grants",
+   "until they're on the website, said one of the funder's",
+   "managing directors."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The $80 million was an example, no group is named with it. The 12 days aren't the work",
+   "that went into it, and the $10 million is a first grant. As a rule new groups go through",
+   "calls, advisers and a written report. Most of the money comes from Good Ventures, the",
+   "foundation of Dustin Moskovitz and Cari Tuna. It's private money."
+  ]
+ },
+ "picture": {
+  "kind": "hoursanddays",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3295,
+  "title_size": 96,
+  "waits": [
+   {
+    "money": "$80",
+    "who": "For a group that it has paid before and knows well",
+    "label": "Five to 15 hours of checking in, one box is one hour",
+    "boxes": [
+     5,
+     15
+    ],
+    "says": "five to 15 hours to check in",
+    "source": "Luke Muehlhauser, a managing director of Coefficient Giving, the funder, on the 80,000 Hours podcast, October 2026",
+    "from": "Q5"
+   },
+   {
+    "money": "$10",
+    "who": "For somebody new, to start an institute",
+    "label": "12 days from the first talk to the yes, one box is one day",
+    "boxes": [
+     12,
+     12
+    ],
+    "says": "12 days after",
+    "source": "Coefficient Giving on its website, September 9, 2026",
+    "from": "Q18"
+   }
+  ],
+  "asked": "And the foundation behind it?",
+  "who": [
+   "The funder's website in November: whoever gives the money",
+   "Muehlhauser on the main foundation behind it"
+  ],
+  "prints": [
+   [
+    "CUT_hours",
+    0.71,
+    1,
+    100
+   ],
+   [
+    "CUT_days",
+    0.71,
+    1,
+    98
+   ],
+   [
+    "CUT_rule",
+    0.69,
+    0,
+    99
+   ],
+   [
+    "CUT_know",
+    0.565,
+    0,
+    97
+   ]
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "sha256": "db69aef577981a2840a81f0eb919a84d88a99c86858446754e08b6244189caf1",
+ "box": null,
+ "document": "Coefficient Giving, Grantmaking Process, copy of November 24, 2026",
+ "words": "conducts its own due diligence and formally approves the grant.",
+ "marked_words": "formally approves the grant.",
+ "marks": [
+  [
+   5,
+   154,
+   1471,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1821,
+   128
+  ],
+  [
+   0,
+   154,
+   1476,
+   282
+  ]
+ ],
+ "row_words": [
+  "conducts its own due diligence and",
+  "formally approves the grant."
+ ],
+ "places": [
+  [
+   66,
+   50,
+   1887,
+   178
+  ],
+  [
+   66,
+   194,
+   1542,
+   322
+  ]
+ ],
+ "address": "https://coefficientgiving.org/our-approach/grantmaking-process/",
+ "page_sha256": "a84e1bc969148ede54b95dfba7ec52a10eee20a801e1c771b8a5579fd8964eb3",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:02:35Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
