@@ -1,0 +1,56 @@
+{
+ "sha256": "2a5ef82daf5f23fad49d876d2ce953421521c1a34fa222d7c533cb8463f00b38",
+ "box": null,
+ "document": "Joe Carlsmith, On restraining AI development for the sake of safety, March 19, 2026",
+ "words": "the powers vested in a given restraint regime will be extremely ripe for abuse.",
+ "marked_words": "extremely ripe for abuse.",
+ "marks": [
+  [
+   1228,
+   156,
+   2523,
+   286
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1480,
+   130
+  ],
+  [
+   0,
+   156,
+   2528,
+   286
+  ]
+ ],
+ "row_words": [
+  "the powers vested in a given",
+  "restraint regime will be extremely ripe for abuse."
+ ],
+ "places": [
+  [
+   1733,
+   50,
+   3213,
+   180
+  ],
+  [
+   66,
+   255,
+   2594,
+   385
+  ]
+ ],
+ "address": "https://joecarlsmith.com/2026/03/19/on-restraining-ai-development-for-the-sake-of-safety",
+ "page_sha256": "2eeb24dab7099015629ecede6a0ab3e3d750baaec046a8c984123448407900b0",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:01:39Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "sha256": "1a7e44534216bb587b6d80e7d67a8a1113a9e19b014bbfd7946d0dd808e4f710",
+ "box": null,
+ "document": "Joe Carlsmith, On restraining AI development for the sake of safety, March 19, 2026",
+ "words": "the required surveillance apparatus (even modulo AI-powered privacy preservation) quickly becomes extremely scary in itself",
+ "marked_words": "quickly becomes extremely scary in itself",
+ "marks": [
+  [
+   2511,
+   159,
+   2911,
+   292
+  ],
+  [
+   5,
+   318,
+   1734,
+   451
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1814,
+   133
+  ],
+  [
+   0,
+   159,
+   2916,
+   292
+  ],
+  [
+   0,
+   318,
+   1739,
+   451
+  ]
+ ],
+ "row_words": [
+  "the required surveillance apparatus",
+  "(even modulo AI-powered privacy preservation) quickly",
+  "becomes extremely scary in itself"
+ ],
+ "places": [
+  [
+   1175,
+   45,
+   2989,
+   178
+  ],
+  [
+   66,
+   250,
+   2982,
+   383
+  ],
+  [
+   66,
+   455,
+   1805,
+   588
+  ]
+ ],
+ "address": "https://joecarlsmith.com/2026/03/19/on-restraining-ai-development-for-the-sake-of-safety",
+ "page_sha256": "2eeb24dab7099015629ecede6a0ab3e3d750baaec046a8c984123448407900b0",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:01:39Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "card": {
+  "title": [
+   "A man at Anthropic on the power to slow AI down:",
+   "people could use it \"to pursue their self interest",
+   "or their ideological agendas under the guise of safety.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Carlsmith writes only for himself. He's for slowing AI down if it has to be, and he thinks",
+   "that most people who ask for it are sincere. Rules for new technology at home worry",
+   "him less, and he'd want some himself. He wrote this eight months before Amodei's",
+   "essay. Amodei wrote that he doesn't want to stop AI."
+  ]
+ },
+ "picture": {
+  "kind": "stackedprints",
+  "table": "what_he_wrote",
+  "tables": [
+   "what_he_wrote"
+  ],
+  "high": 3400,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "March 19, 2026",
+    "over": "Joe Carlsmith of Anthropic, March 19, 2026",
+    "more": "In an essay on his own website, on the rules that would slow AI down",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_ripe",
+     0.74
+    ]
+   },
+   {
+    "day": "March 19, 2026",
+    "over": "",
+    "more": "What such abuse can look like",
+    "line": false,
+    "color": "#dd9474",
+    "print": [
+     "CUT_guise",
+     0.74
+    ]
+   },
+   {
+    "day": "March 19, 2026",
+    "over": "",
+    "more": "On what it takes to be sure that nobody works on it in secret",
+    "line": false,
+    "color": "#dd9474",
+    "print": [
+     "CUT_watch",
+     0.74
+    ]
+   },
+   {
+    "day": "November 30, 2026",
+    "over": "Dario Amodei, the CEO of Anthropic, November 30, 2026",
+    "more": "",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_block",
+     0.74
+    ]
+   }
+  ]
+ }
+}

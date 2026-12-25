@@ -1,0 +1,5 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Joe Carlsmith, "On restraining AI development for the sake of safety", March 19, 2026	https://joecarlsmith.com/2026/03/19/on-restraining-ai-development-for-the-sake-of-safety	carlsmith_restraining.html	2026-12-25	2eeb24dab7099015629ecede6a0ab3e3d750baaec046a8c984123448407900b0
+S2	Dario Amodei, "We Must Pace the Frontier, Part 2", November 30, 2026	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	amodei_part2.html	2026-12-25	e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222
+S3	Anthropic, Claude's constitution, version of December 2026, with the acknowledgments	https://www.anthropic.com/constitution	constitution_web_dec25.html	2026-12-25	2b0a90ced92902bcbe51c092eba6842a0218bf5dff4e6c7598546bdc5cd81b2e
+S4	Joe Carlsmith, front page of his website	https://joecarlsmith.com/	carlsmith_home.html	2026-12-25	c8b0d537cf84b70bb98a27d984292d175dc3f3cff038351b8f39f448bb3e07ea

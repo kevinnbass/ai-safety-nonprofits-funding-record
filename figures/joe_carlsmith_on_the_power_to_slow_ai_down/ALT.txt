@@ -1,0 +1,9 @@
+A man at Anthropic on the power to slow AI down: people could use it “to pursue their self interest or their ideological agendas under the guise of safety.”
+Joe Carlsmith of Anthropic, March 19, 2026. In an essay on his own website, on the rules that would slow AI down: the powers vested in a given restraint regime will be extremely ripe for abuse.
+What such abuse can look like: the actors so empowered using the relevant power to pursue their self interest or their ideological agendas under the guise of safety,
+On what it takes to be sure that nobody works on it in secret: the required surveillance apparatus (even modulo AI-powered privacy preservation) quickly becomes extremely scary in itself
+Dario Amodei, the CEO of Anthropic, November 30, 2026. The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public, although such decisions should be subject to a well-defined administrative process to avoid arbitrary, secretive judgement calls.
+Carlsmith writes only for himself. He’s for slowing AI down if it has to be, and he thinks
+that most people who ask for it are sincere. Rules for new technology at home worry
+him less, and he’d want some himself. He wrote this eight months before Amodei’s
+essay. Amodei wrote that he doesn’t want to stop AI.

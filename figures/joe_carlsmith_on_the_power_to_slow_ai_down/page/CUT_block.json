@@ -1,0 +1,108 @@
+{
+ "sha256": "4a8d86a7ae1228376a25e7af6153488824524b885ea0af466b4e364ba35efe75",
+ "box": null,
+ "document": "Dario Amodei, We Must Pace the Frontier, Part 2, November 30, 2026",
+ "words": "The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public, although such decisions should be subject to a well-defined administrative process to avoid arbitrary, secretive judgement calls.",
+ "marked_words": "The government should have the ability to block",
+ "marks": [
+  [
+   5,
+   0,
+   2506,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2511,
+   128
+  ],
+  [
+   0,
+   154,
+   2734,
+   282
+  ],
+  [
+   0,
+   308,
+   3275,
+   436
+  ],
+  [
+   0,
+   462,
+   3453,
+   590
+  ],
+  [
+   0,
+   616,
+   3178,
+   744
+  ],
+  [
+   0,
+   770,
+   293,
+   898
+  ]
+ ],
+ "row_words": [
+  "The government should have the ability to block",
+  "both commercial model releases and internal frontier",
+  "training/deployments if they present an unacceptable risk to the",
+  "public, although such decisions should be subject to a well-defined",
+  "administrative process to avoid arbitrary, secretive judgement",
+  "calls."
+ ],
+ "places": [
+  [
+   807,
+   46,
+   3318,
+   174
+  ],
+  [
+   66,
+   190,
+   2800,
+   318
+  ],
+  [
+   66,
+   334,
+   3341,
+   462
+  ],
+  [
+   66,
+   478,
+   3519,
+   606
+  ],
+  [
+   66,
+   622,
+   3244,
+   750
+  ],
+  [
+   66,
+   766,
+   359,
+   894
+  ]
+ ],
+ "address": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+ "page_sha256": "e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:03:05Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
