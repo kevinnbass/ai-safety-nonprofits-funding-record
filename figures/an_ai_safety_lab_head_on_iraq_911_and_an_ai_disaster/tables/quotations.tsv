@@ -1,0 +1,28 @@
+id	source_id	who	page	words
+Q1	S1	Buck Shlegeris	-	Before 9/11, Bush wasn't paying that much attention to foreign policy, and the admin didn't really do much on it, and none of those factions were dominant.
+Q2	S1	Buck Shlegeris	-	There's no way they would have invaded Iraq.
+Q3	S1	Buck Shlegeris	-	Bush and America were scared and vengeful.
+Q4	S1	Buck Shlegeris	-	Bush kept asking about whether there's plausibly a connection between 9/11 and Iraq. There wasn't.
+Q5	S1	Buck Shlegeris	-	And the people who had already wanted to invade Iraq now found it easier to argue for it, by noting that it's dangerous to have a state sponsor of terrorism that's known to make WMDs.
+Q6	S1	Buck Shlegeris	-	Many people in the admin, and then in the public, believed Iraq had WMDs. This was false.
+Q7	S1	Buck Shlegeris	-	A shocking event led to the dominance of a political faction that previously had just been one of several competing factions, because that faction's basic vibe (that we should make use of American hegemony, and that rogue states are a threat to national security) was roughly supported by the event.
+Q8	S1	Buck Shlegeris	-	The response was substantially driven by elite judgements rather than popular judgement. Invading Iraq wasn't called for by the American population until the admin started advocating for it; it was just vaguely related, semi-justifiable, and popular among a particular set of elites.
+Q9	S1	Buck Shlegeris	-	The response was incompetently executed and had awful consequences.
+Q10	S1	Buck Shlegeris	-	So to spell out some possibilities this implies about AI
+Q11	S1	Buck Shlegeris	-	If there's some non-existential AI catastrophe (even on the scale of 9/11), it might open a policy window to responses that seem extreme and that aren't just direct obvious responses to the literal bad thing that occurred.
+Q12	S1	Buck Shlegeris	-	E.g. maybe an extreme misuse event could empower people who are mostly worried about an intelligence explosion and AI takeover.
+Q13	S1	Buck Shlegeris	-	Those factions might make bad policy decisions or execute terribly on them.
+Q14	S2	Buck Shlegeris	-	I have been worried about AI takeover since I was 16, and working to prevent it since I was 23.
+Q15	S2	Buck Shlegeris	-	I think there is about a one in three chance that within the next year, AI companies will build superintelligence: that is, AI that is much smarter than humans in every way.
+Q16	S2	Buck Shlegeris	-	I am not sure what strategy is best. My best guess is that I should try to slow AI development and also try to reduce the probability that the superintelligent AIs are misaligned if they are produced soon.
+Q17	S3	Dario Amodei	-	Two things have convinced me.
+Q18	S3	Dario Amodei	-	It's easy to dismiss this incident because no one was hurt and the economic damage was minimal, but in my opinion, a swarm that possessed greater capabilities but a similar level of misalignment could have caused catastrophic damage.
+Q19	S3	Dario Amodei	-	Similar, though less severe, incidents have happened across the industry, including at Anthropic, and I believe it's incumbent on every frontier AI company to act as if OAI-HF had happened to them.
+Q20	S4	Dario Amodei	-	The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public, although such decisions should be subject to a well-defined administrative process to avoid arbitrary, secretive judgement calls.
+Q21	S5	Luke Muehlhauser	-	Now, with shorter timelines, my attitude is more like whatever warning shots we're going to get that create more political will are going to happen very soon.
+Q22	S5	Luke Muehlhauser	-	So instead of pushing on what we can get done with the political will we have now and trying to create more political will, just prepare to make maximal use of those warning shots and maximal use of those very-soon-coming Overton shifts.
+Q23	S5	Luke Muehlhauser	-	The responses to these different possible warning shots might be productive or they might be counterproductive. We'd like to try to be prepared to help steer it towards more productive responses than unproductive ones.
+Q24	S5	Luke Muehlhauser	-	One is obviously specific policy options: having policy options ready to go for different kinds of scenarios.
+Q25	S5	Luke Muehlhauser	-	That's actually the hardest one, because it's very dependent on what exactly is the shape of the political will that's going to happen
+Q26	S5	Luisa Rodriguez, the host	-	We recorded this with Luke in August — after OpenAI's first disclosure about the Hugging Face hacking incident, but before METR and Redwood Research published their independent investigation.
+Q27	S7	Redwood Research	-	We collaborate with governments and advise AI companies including Google DeepMind and Anthropic on practices for assessing and mitigating risks from misaligned AI agents.

@@ -1,0 +1,76 @@
+{
+ "card": {
+  "title": [
+   "After 9/11 came the Iraq War. After an AI disaster, those",
+   "who fear an AI takeover might get their way like that, the",
+   "head of an AI safety lab wrote. He's one of them himself."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Shlegeris names nobody and says \"might\" and \"maybe.\" He thinks that the danger is",
+   "real, and today he wants to slow AI down. The podcast wasn't about his lab or his essay,",
+   "and there the talk was of steering toward good answers. The money is what was",
+   "committed, not what was paid so far, and nothing says that it had to do with the essay."
+  ]
+ },
+ "picture": {
+  "kind": "twoshocks",
+  "table": "the_three_steps",
+  "tables": [
+   "the_three_steps"
+  ],
+  "high": 2899,
+  "title_size": 98,
+  "who": "Buck Shlegeris, CEO of Redwood Research, in his essay of July 10, 2025",
+  "columns": [
+   "Iraq",
+   "AI"
+  ],
+  "steps": [
+   {
+    "step": "Before",
+    "iraq": "the people who had already wanted to invade Iraq",
+    "ai": "people who are mostly worried about an intelligence explosion and AI takeover"
+   },
+   {
+    "step": "The shock",
+    "iraq": "Then 9/11 happened.",
+    "ai": "some non-existential AI catastrophe (even on the scale of 9/11)"
+   },
+   {
+    "step": "After",
+    "iraq": "The response was incompetently executed and had awful consequences.",
+    "ai": "Those factions might make bad policy decisions or execute terribly on them."
+   }
+  ],
+  "money": "A big funder of his lab, Coefficient Giving, has committed in five grants",
+  "grants": [
+   [
+    "November 22, 2021",
+    9420000
+   ],
+   [
+    "August 4, 2022",
+    10700000
+   ],
+   [
+    "June 6, 2023",
+    5300000
+   ],
+   [
+    "May 18, 2025",
+    1100000
+   ],
+   [
+    "November 18, 2025",
+    72894603
+   ]
+  ],
+  "total": "$99.4 million",
+  "said": "Luke Muehlhauser of that funder, on a podcast of October 2026, on the next AI scares:",
+  "print": "CUT_plan",
+  "size": 0.66,
+  "tail": 70
+ }
+}

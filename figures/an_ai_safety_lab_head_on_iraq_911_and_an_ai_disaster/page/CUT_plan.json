@@ -1,0 +1,43 @@
+{
+ "sha256": "6135649da73e12fad78d211684e5279d440ab9be687d31c57d46aa45344ddd31",
+ "box": null,
+ "document": "80,000 Hours Podcast with Luke Muehlhauser, October 29, 2026, transcript",
+ "words": "just prepare to make maximal use of those warning shots",
+ "marked_words": "maximal use of those warning shots",
+ "marks": [
+  [
+   1078,
+   0,
+   2932,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2937,
+   128
+  ]
+ ],
+ "row_words": [
+  "just prepare to make maximal use of those warning shots"
+ ],
+ "places": [
+  [
+   1397,
+   49,
+   4334,
+   177
+  ]
+ ],
+ "address": "https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/",
+ "page_sha256": "1861dcd9b5e1972c15babe9462df1d54f50427e22ef460852ded006c1b9804d4",
+ "how": "the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:03:49Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
