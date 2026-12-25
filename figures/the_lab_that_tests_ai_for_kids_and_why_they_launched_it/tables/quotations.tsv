@@ -1,0 +1,28 @@
+id	source_id	who	page	words
+Q1	S6	the group	-	an independent research and testing organization dedicated to ensuring the AI that children use is safe and developmentally appropriate
+Q2	S6	the group	-	modeled on independent crash-test ratings that show consumers whether cars are safe
+Q3	S6	the group	-	Industry-related funders include Anthropic, the OpenAI Foundation, and Pinterest.
+Q4	S6	James P. Steyer	-	AI is reshaping childhood and adolescence, yet we are making critical decisions about children's futures without the evidence we need to ensure it's safe and in their interest
+Q5	S6	Daniela Amodei	-	Like so many parents, I think about the impact this technology will have on young people and how important it is that we get it right.
+Q6	S7	the group	-	applauded Anthropic CEO Dario Amodei today for calling for a slow down in the development of AI
+Q7	S7	James P. Steyer	-	Dario Amodei is right. Period.
+Q8	S7	James P. Steyer	-	We must slow down the development of AI and make it safe for everyone.
+Q9	S7	James P. Steyer	-	This is not just an issue for kids and families, although they are certainly most at risk. This is an issue that affects all of humanity and calls for immediate global action. Again, safety is paramount.
+Q10	S7	James P. Steyer	-	Common Sense Media recently launched the first-ever Youth AI Safety Institute because we wholeheartedly agree that the runaway pace of development of AI poses an existential threat to us all and we must come together now to slow it down.
+Q11	S7	James P. Steyer	-	This is about humanity and our children and grandchildren's future.
+Q12	S10	Dario Amodei	-	We must slow the pace at which we improve the capabilities of AI models.
+Q13	S9	Bruce Reed	-	Safe AI is going to make adoption easier, it's going to make progress easier. It's not going to slow down this technology. And I think the mistake the companies are making again is that most Americans look at AI through the lens of social media, and so that concerns them deeply.
+Q14	S9	Bruce Reed	-	Well, the Institute is not going to do advocacy. It's just going to play it straight and provide evidence and ratings of how this stuff works and the impact it has. So that's the Institute's mission. I think we will continue at Common Sense to push as hard as we can for strong guardrails on AI companions and other forms.
+Q15	S9	Bruce Reed	-	The companies have no say in the tests and the results, in what gets published
+Q16	S9	Tech Policy Press	-	potentially calling for outright bans in schools
+Q17	S2	the lab	-	funded by both philanthropy and industry, including the makers of some of the technologies we evaluate
+Q18	S2	the lab	-	Anthropic's AI assistant for adults has meaningful safety strengths
+Q19	S2	the lab	-	Teens should not use Claude for mental health or emotional support.
+Q20	S2	the lab	-	restrict Claude to users age 18 and older
+Q21	S2	the lab	-	Anthropic has rolled back its flagship safety commitment
+Q22	S2	the lab	-	The core promise is gone.
+Q23	S3	the lab	-	for all children under 18
+Q24	S3	the lab	-	We tested more than 4,000 prompts before and after the Teen mode launch
+Q25	S4	the lab	-	Some of our funders make AI products that we test.
+Q26	S5	the lab	-	No funder or evaluated company has a role in the Institute's methods, analysis, findings, or publication decisions.
+Q27	S8	the group	-	Siegel will be the first dedicated leader of the Institute, which launched in May.

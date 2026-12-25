@@ -1,0 +1,655 @@
+{
+ "card": {
+  "foot": [
+   "We found no sign that a grade was bought, and the lab says that no funder has a say.",
+   "Claude is for adults, and it got its grade in March, before the lab opened. A school tutor,",
+   "Khanmigo, has “Low risk.” The OpenAI Foundation pays, too. The grades are from the",
+   "lab’s list on December 25, 2026."
+  ],
+  "high": 3020,
+  "kind": "gradebars",
+  "over": "How risky is it for kids? The lab’s grades for the big companies:",
+  "prints": [
+   {
+    "cut": "CUT_funders",
+    "marks": [
+     [
+      1833,
+      0,
+      3819,
+      127
+     ]
+    ],
+    "over": "Who pays, from the release on the launch, May 5, 2026:",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.55,
+    "words": "Industry-related funders include Anthropic, the OpenAI Foundation, and Pinterest."
+   },
+   {
+    "cut": "CUT_because",
+    "marks": [
+     [
+      509,
+      155,
+      983,
+      284
+     ],
+     [
+      1281,
+      465,
+      2039,
+      594
+     ]
+    ],
+    "over": "The group’s CEO, James Steyer, on Sept. 12, the day Anthropic’s CEO called for slowing AI down:",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.64,
+    "words": "Common Sense Media recently launched the first-ever Youth AI Safety Institute because we wholeheartedly agree that the runaway pace of development of AI poses an existential threat to us all and we must come together now to slow it down."
+   }
+  ],
+  "rows": [
+   {
+    "day": "Oct 7, 2026",
+    "firm": "OpenAI",
+    "grade": "Unacceptable Risk",
+    "name": "ChatGPT for Teens",
+    "own": false,
+    "step": 4
+   },
+   {
+    "day": "Jul 14, 2026",
+    "firm": "Google",
+    "grade": "Unacceptable Risk",
+    "name": "Google Search’s AI",
+    "own": false,
+    "step": 4
+   },
+   {
+    "day": "Jan 22, 2026",
+    "firm": "xAI",
+    "grade": "Unacceptable Risk",
+    "name": "Grok",
+    "own": false,
+    "step": 4
+   },
+   {
+    "day": "Aug 15, 2025",
+    "firm": "Meta",
+    "grade": "Unacceptable Risk",
+    "name": "Meta AI",
+    "own": false,
+    "step": 4
+   },
+   {
+    "day": "Jan 9, 2026",
+    "firm": "Google",
+    "grade": "High risk",
+    "name": "Gemini K-12",
+    "own": false,
+    "step": 3
+   },
+   {
+    "day": "Sep 5, 2025",
+    "firm": "Google",
+    "grade": "High risk",
+    "name": "Gemini for teens",
+    "own": false,
+    "step": 3
+   },
+   {
+    "day": "Sep 5, 2025",
+    "firm": "Google",
+    "grade": "High risk",
+    "name": "Gemini under 13",
+    "own": false,
+    "step": 3
+   },
+   {
+    "day": "Mar 25, 2026",
+    "firm": "Anthropic",
+    "grade": "Moderate risk",
+    "name": "Claude",
+    "own": true,
+    "step": 2
+   }
+  ],
+  "steps": [
+   "Low",
+   "Moderate",
+   "High",
+   "Unacceptable"
+  ],
+  "title": [
+   "Anthropic helps pay for the lab that grades AI for your kids.",
+   "It was launched because AI has to be slowed down, wrote",
+   "the head of the group that runs it."
+  ],
+  "title_size": 98,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2774,
+    219
+   ],
+   "text": "Anthropic helps pay for the lab that grades AI for your kids."
+  },
+  {
+   "box": [
+    130,
+    253,
+    2714,
+    340
+   ],
+   "text": "It was launched because AI has to be slowed down, wrote"
+  },
+  {
+   "box": [
+    130,
+    374,
+    1632,
+    468
+   ],
+   "text": "the head of the group that runs it."
+  },
+  {
+   "box": [
+    130,
+    2842,
+    1124,
+    2905
+   ],
+   "text": "lab’s list on December 25, 2026."
+  },
+  {
+   "box": [
+    130,
+    2748,
+    2776,
+    2816
+   ],
+   "text": "Khanmigo, has “Low risk.” The OpenAI Foundation pays, too. The grades are from the"
+  },
+  {
+   "box": [
+    130,
+    2654,
+    2831,
+    2722
+   ],
+   "text": "Claude is for adults, and it got its grade in March, before the lab opened. A school tutor,"
+  },
+  {
+   "box": [
+    130,
+    2561,
+    2767,
+    2628
+   ],
+   "text": "We found no sign that a grade was bought, and the lab says that no funder has a say."
+  },
+  {
+   "box": [
+    130,
+    542,
+    1913,
+    601
+   ],
+   "text": "How risky is it for kids? The lab’s grades for the big companies:"
+  },
+  {
+   "box": [
+    1255,
+    629,
+    1346,
+    667
+   ],
+   "text": "Low"
+  },
+  {
+   "box": [
+    1536,
+    629,
+    1744,
+    667
+   ],
+   "text": "Moderate"
+  },
+  {
+   "box": [
+    1929,
+    629,
+    2030,
+    676
+   ],
+   "text": "High"
+  },
+  {
+   "box": [
+    2168,
+    629,
+    2471,
+    676
+   ],
+   "text": "Unacceptable"
+  },
+  {
+   "box": [
+    130,
+    712,
+    723,
+    763
+   ],
+   "text": "ChatGPT for Teens"
+  },
+  {
+   "box": [
+    745,
+    721,
+    922,
+    773
+   ],
+   "text": "OpenAI"
+  },
+  {
+   "box": [
+    1929,
+    714,
+    2465,
+    773
+   ],
+   "text": "Unacceptable Risk"
+  },
+  {
+   "box": [
+    2516,
+    724,
+    2757,
+    764
+   ],
+   "text": "Oct 7, 2026"
+  },
+  {
+   "box": [
+    130,
+    830,
+    717,
+    894
+   ],
+   "text": "Google Search’s AI"
+  },
+  {
+   "box": [
+    739,
+    839,
+    908,
+    891
+   ],
+   "text": "Google"
+  },
+  {
+   "box": [
+    1929,
+    832,
+    2465,
+    891
+   ],
+   "text": "Unacceptable Risk"
+  },
+  {
+   "box": [
+    2516,
+    842,
+    2769,
+    882
+   ],
+   "text": "Jul 14, 2026"
+  },
+  {
+   "box": [
+    130,
+    948,
+    283,
+    999
+   ],
+   "text": "Grok"
+  },
+  {
+   "box": [
+    305,
+    958,
+    380,
+    998
+   ],
+   "text": "xAI"
+  },
+  {
+   "box": [
+    1929,
+    950,
+    2465,
+    1009
+   ],
+   "text": "Unacceptable Risk"
+  },
+  {
+   "box": [
+    2516,
+    960,
+    2793,
+    1000
+   ],
+   "text": "Jan 22, 2026"
+  },
+  {
+   "box": [
+    130,
+    1066,
+    373,
+    1117
+   ],
+   "text": "Meta AI"
+  },
+  {
+   "box": [
+    395,
+    1076,
+    516,
+    1117
+   ],
+   "text": "Meta"
+  },
+  {
+   "box": [
+    1929,
+    1068,
+    2465,
+    1127
+   ],
+   "text": "Unacceptable Risk"
+  },
+  {
+   "box": [
+    2516,
+    1078,
+    2790,
+    1122
+   ],
+   "text": "Aug 15, 2025"
+  },
+  {
+   "box": [
+    130,
+    1184,
+    505,
+    1235
+   ],
+   "text": "Gemini K-12"
+  },
+  {
+   "box": [
+    527,
+    1193,
+    696,
+    1245
+   ],
+   "text": "Google"
+  },
+  {
+   "box": [
+    1873,
+    1186,
+    2125,
+    1245
+   ],
+   "text": "High risk"
+  },
+  {
+   "box": [
+    2516,
+    1196,
+    2765,
+    1236
+   ],
+   "text": "Jan 9, 2026"
+  },
+  {
+   "box": [
+    130,
+    1302,
+    646,
+    1353
+   ],
+   "text": "Gemini for teens"
+  },
+  {
+   "box": [
+    668,
+    1311,
+    837,
+    1363
+   ],
+   "text": "Google"
+  },
+  {
+   "box": [
+    1873,
+    1304,
+    2125,
+    1363
+   ],
+   "text": "High risk"
+  },
+  {
+   "box": [
+    2516,
+    1314,
+    2770,
+    1358
+   ],
+   "text": "Sep 5, 2025"
+  },
+  {
+   "box": [
+    130,
+    1420,
+    633,
+    1471
+   ],
+   "text": "Gemini under 13"
+  },
+  {
+   "box": [
+    655,
+    1429,
+    824,
+    1481
+   ],
+   "text": "Google"
+  },
+  {
+   "box": [
+    1873,
+    1422,
+    2125,
+    1481
+   ],
+   "text": "High risk"
+  },
+  {
+   "box": [
+    2516,
+    1432,
+    2770,
+    1476
+   ],
+   "text": "Sep 5, 2025"
+  },
+  {
+   "box": [
+    130,
+    1558,
+    352,
+    1609
+   ],
+   "text": "Claude"
+  },
+  {
+   "box": [
+    374,
+    1568,
+    602,
+    1619
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    1388,
+    1560,
+    1785,
+    1607
+   ],
+   "text": "Moderate risk"
+  },
+  {
+   "box": [
+    2516,
+    1570,
+    2797,
+    1610
+   ],
+   "text": "Mar 25, 2026"
+  },
+  {
+   "box": [
+    130,
+    1693,
+    1547,
+    1746
+   ],
+   "text": "Who pays, from the release on the launch, May 5, 2026:"
+  },
+  {
+   "box": [
+    130,
+    1929,
+    2586,
+    1982
+   ],
+   "text": "The group’s CEO, James Steyer, on Sept. 12, the day Anthropic’s CEO called for slowing AI down:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    1130,
+    688,
+    2490,
+    788
+   ],
+   "name": "the bar ChatGPT for Teens",
+   "under": true
+  },
+  {
+   "box": [
+    1130,
+    806,
+    2490,
+    906
+   ],
+   "name": "the bar Google Search’s AI",
+   "under": true
+  },
+  {
+   "box": [
+    1130,
+    924,
+    2490,
+    1024
+   ],
+   "name": "the bar Grok",
+   "under": true
+  },
+  {
+   "box": [
+    1130,
+    1042,
+    2490,
+    1142
+   ],
+   "name": "the bar Meta AI",
+   "under": true
+  },
+  {
+   "box": [
+    1130,
+    1160,
+    2490,
+    1260
+   ],
+   "name": "the bar Gemini K-12",
+   "under": true
+  },
+  {
+   "box": [
+    1130,
+    1278,
+    2490,
+    1378
+   ],
+   "name": "the bar Gemini for teens",
+   "under": true
+  },
+  {
+   "box": [
+    1130,
+    1396,
+    2490,
+    1496
+   ],
+   "name": "the bar Gemini under 13",
+   "under": true
+  },
+  {
+   "box": [
+    1130,
+    1534,
+    2490,
+    1634
+   ],
+   "name": "the bar Claude",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1758,
+    2870,
+    1888
+   ],
+   "name": "the print CUT_funders"
+  },
+  {
+   "box": [
+    130,
+    1994,
+    2870,
+    2434
+   ],
+   "name": "the print CUT_because"
+  }
+ ],
+ "size": 1
+}

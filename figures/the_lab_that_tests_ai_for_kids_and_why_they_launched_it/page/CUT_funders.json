@@ -1,0 +1,43 @@
+{
+ "sha256": "364634346b92d4d3c502553ffcbd51b8a8663dd6e03332a8630151f2639c27a4",
+ "box": null,
+ "document": "Common Sense Media, release of May 5, 2026",
+ "words": "Industry-related funders include Anthropic, the OpenAI Foundation, and Pinterest.",
+ "marked_words": "Anthropic, the OpenAI Foundation,",
+ "marks": [
+  [
+   1833,
+   0,
+   3819,
+   127
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4631,
+   127
+  ]
+ ],
+ "row_words": [
+  "Industry-related funders include Anthropic, the OpenAI Foundation, and Pinterest."
+ ],
+ "places": [
+  [
+   1157,
+   75,
+   5788,
+   202
+  ]
+ ],
+ "address": "https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-launches-youth-ai-safety-institute",
+ "page_sha256": "84c73dcdf43a0b4a63202f9eecc98a3408a12cb13246d6926fc79132aad660ab",
+ "how": "as a browser shows the saved page, nothing set anew",
+ "seen": "2026-12-25T11:46:22Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

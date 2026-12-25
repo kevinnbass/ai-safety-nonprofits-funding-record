@@ -1,0 +1,88 @@
+{
+ "sha256": "45efcda329605e914fdfa78c9ff03332cffabebf7eb6ee30c244cd6986729b41",
+ "box": null,
+ "document": "Common Sense Media, statement of James P. Steyer, September 12, 2026",
+ "words": "Common Sense Media recently launched the first-ever Youth AI Safety Institute because we wholeheartedly agree that the runaway pace of development of AI poses an existential threat to us all and we must come together now to slow it down.",
+ "marked_words": "because slow it down.",
+ "marks": [
+  [
+   509,
+   155,
+   983,
+   284
+  ],
+  [
+   1281,
+   465,
+   2039,
+   594
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3956,
+   129
+  ],
+  [
+   0,
+   155,
+   3857,
+   284
+  ],
+  [
+   0,
+   310,
+   3772,
+   439
+  ],
+  [
+   0,
+   465,
+   2044,
+   594
+  ]
+ ],
+ "row_words": [
+  "Common Sense Media recently launched the first-ever Youth AI Safety",
+  "Institute because we wholeheartedly agree that the runaway pace of",
+  "development of AI poses an existential threat to us all and we must",
+  "come together now to slow it down."
+ ],
+ "places": [
+  [
+   66,
+   75,
+   4022,
+   204
+  ],
+  [
+   66,
+   267,
+   3923,
+   396
+  ],
+  [
+   66,
+   459,
+   3838,
+   588
+  ],
+  [
+   66,
+   651,
+   2110,
+   780
+  ]
+ ],
+ "address": "https://about.commonsensemedia.org/press-room/statements/common-sense-media-ceo-james-p-steyer-applauds-anthropics-call-to-slow-down-ai-development",
+ "page_sha256": "6d6a7ad3b9dd8093e0f8750ccc44312d7624e9847bb0faa99ec2fe158385818d",
+ "how": "as a browser shows the saved page, nothing set anew",
+ "seen": "2026-12-25T11:47:17Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

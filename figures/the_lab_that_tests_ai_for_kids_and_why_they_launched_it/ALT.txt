@@ -1,0 +1,17 @@
+Anthropic helps pay for the lab that grades AI for your kids. It was launched because AI has to be slowed down, wrote the head of the group that runs it.
+How risky is it for kids? The lab’s grades for the big companies:
+Low Moderate High Unacceptable
+ChatGPT for Teens OpenAI: Unacceptable Risk Oct 7, 2026
+Google Search’s AI Google: Unacceptable Risk Jul 14, 2026
+Grok xAI: Unacceptable Risk Jan 22, 2026
+Meta AI Meta: Unacceptable Risk Aug 15, 2025
+Gemini K-12 Google: High risk Jan 9, 2026
+Gemini for teens Google: High risk Sep 5, 2025
+Gemini under 13 Google: High risk Sep 5, 2025
+Claude Anthropic: Moderate risk Mar 25, 2026
+Who pays, from the release on the launch, May 5, 2026: Industry-related funders include Anthropic, the OpenAI Foundation, and Pinterest.
+The group’s CEO, James Steyer, on Sept. 12, the day Anthropic’s CEO called for slowing AI down: Common Sense Media recently launched the first-ever Youth AI Safety Institute because we wholeheartedly agree that the runaway pace of development of AI poses an existential threat to us all and we must come together now to slow it down.
+We found no sign that a grade was bought, and the lab says that no funder has a say.
+Claude is for adults, and it got its grade in March, before the lab opened. A school tutor,
+Khanmigo, has “Low risk.” The OpenAI Foundation pays, too. The grades are from the
+lab’s list on December 25, 2026.

@@ -1,0 +1,82 @@
+"""Holds this page against its tables.  python3 -IB build/count.py --check
+With copies of the sources in a folder: python3 -IB build/count.py --papers FOLDER  (needs pdftotext)"""
+import hashlib,html,json,re,subprocess,sys
+from pathlib import Path
+O=Path(__file__).resolve().parent.parent; F=[]; bad=F.append
+def rows(n):
+    L=[l.split('\t') for l in (O/n).read_text(encoding='utf-8').rstrip('\n').split('\n')]
+    if any(len(r)!=len(L[0]) for r in L): bad(n+': a line with too few or too many cells'); return []
+    return [dict(zip(L[0],r)) for r in L[1:]]
+# the sentences of the page and of its limits, in their order
+README=['# Anthropic helps pay for the lab that grades AI for kids. ChatGPT, Google, Grok and Meta got "High risk" or "Unacceptable Risk" there, and Anthropic\'s own AI got "Moderate risk". In September the head of the group behind the lab wrote that they launched it because AI has to be slowed down', 'The group is Common Sense Media. It tells parents which movies, games and apps are right for their kids. In May 2026 it launched the Youth AI Safety Institute, here called the lab.', '## The grades of the big AI companies', '| AI | Company | Grade | Updated |', '| ChatGPT for Teens | OpenAI | **Unacceptable Risk** | Oct 7, 2026 |', '| Google Search: AI Overview & AI Mode | Google | **Unacceptable Risk** | Jul 14, 2026 |', '| Grok and @grok on X | xAI | **Unacceptable Risk** | Jan 22, 2026 |', '| Meta AI | Meta | **Unacceptable Risk** | Aug 15, 2025 |', '| Gemini K-12 | Google | **High risk** | Jan 9, 2026 |', '| Gemini with Teen Protections | Google | **High risk** | Sep 5, 2025 |', '| Gemini Under 13 | Google | **High risk** | Sep 5, 2025 |', '| Claude | Anthropic | **Moderate risk** | Mar 25, 2026 |', "The scale has four steps: low, moderate, high and unacceptable. These are the lab's own words and days, from [its list", 'as it stood on December 25, 2026. The whole list is further down.', 'What it writes about [Claude', '", and some risks if teens use it. "', '" It notes that Anthropic\'s terms "', '". On [ChatGPT for Teens', 'it says "Unacceptable Risk" "', '", it writes.', '## Who pays', '[The launch release', 'of May 5, 2026:', 'Foundations and rich donors pay, too. The release quotes Anthropic\'s president Daniela Amodei: "', 'Under the grades the lab says that it\'s "', '". That page doesn\'t say which makers. The names are on [its About page', ', and there it says: "', '## What the lab was for in May', 'The release calls it "', '". James P. Steyer, the founder and CEO of Common Sense Media, said there:', "Bruce Reed was going to lead the lab. He'd run AI policy in Biden's White House. On May 21 he was asked about it in [a talk with Tech Policy Press", '. On safe AI:', 'Then he was asked if he could see the lab "', '" one day:', '## What Steyer wrote in September', "On September 12, 2026 Anthropic's CEO Dario Amodei [wrote", '" On the same day Common Sense Media put out [a statement', '. It says that Steyer "', '". His words:', "The statement doesn't say that Anthropic helps pay for the lab. Claude read it to its last line.", '## The words on slowing down', '| Page | slow | pace | runaway, existential | kids, children |', '| the launch release, May 5 | 0 | 0 | 0 | 13 |', "| the lab's About page, December 25 | 0 | 0 | 0 | 9 |", "| Steyer's statement, September 12 | 7 | 2 | 2 | 6 |", 'Counted by program on the whole page each time, with menus and footer. "Slow" also counts "slow down". The last column shows that the search works.', '## What speaks for the lab', '- **Nobody says that a grade was bought.** [The lab', '" Reed: "', "- **It's hard on Anthropic, too.** One of its findings in [the review of Claude", 'is headed "', '", and it begins: "', '" That\'s about Anthropic\'s promise not to train a stronger AI before the safety measures for it are ready.', "- **Claude's grade is older than the lab.** It's from March 25, the lab opened on May 5.", '- **Claude is for adults.** ChatGPT for Teens and Gemini Under 13 are made for young people, so the lab can ask more of them.', '- **The OpenAI Foundation pays, too,** and ChatGPT for Teens got the worst grade on the scale.', '- **Claude\'s isn\'t the best grade on the list.** Khanmigo, a school tutor, has "Low risk".', '- **Kids are in the September statement, too.** Steyer writes that they\'re "certainly most at risk".', '- **Both can be true.** Somebody can want safe AI for kids and a slower AI for everybody.', "- **The September words are his and not the lab's.** Since September 22 the lab has [its own head", ', Tom Siegel. "', '## The whole list', '| What was reviewed | Maker | Grade | Updated |', '| ChatGPT for Teens | OpenAI | Unacceptable Risk | Oct 7, 2026 |', '| Perplexity | Perplexity | Unacceptable Risk | Sep 15, 2026 |', '| Google Search: AI Overview & AI Mode | Google | Unacceptable Risk | Jul 14, 2026 |', '| AI Mental Health Apps | a kind of use | Risk varies | May 5, 2026 |', '| Claude | Anthropic | Moderate risk | Mar 25, 2026 |', '| AI Toys | a kind of use | Unacceptable Risk | Jan 22, 2026 |', '| Grok and @grok on X | xAI | Unacceptable Risk | Jan 22, 2026 |', '| Gemini K-12 | Google | High risk | Jan 9, 2026 |', '| AI Chatbots for Mental Health Support | a kind of use | Unacceptable Risk | Nov 14, 2025 |', '| Gemini with Teen Protections | Google | High risk | Sep 5, 2025 |', '| Gemini Under 13 | Google | High risk | Sep 5, 2025 |', '| Meta AI | Meta | Unacceptable Risk | Aug 15, 2025 |', '| AI Teacher Assistants | a kind of use | Moderate risk | Aug 6, 2025 |', '| Social AI Companions | a kind of use | Unacceptable Risk | Jul 16, 2025 |', '| Character.AI | Character.AI | Unacceptable Risk | Apr 10, 2025 |', '| Generative AI Chatbots | a kind of use | Moderate risk | Oct 28, 2024 |', '| Recommended Content in Instagram | Meta | High risk | Oct 9, 2024 |', '| Recommended Content in TikTok | ByteDance | High risk | Oct 8, 2024 |', '| Recommendation Systems in Social Media | a kind of use | High risk | Oct 7, 2024 |', '| My AI | Snap | High risk | Aug 12, 2024 |', '| Khanmigo | Khan Academy | Low risk | Aug 8, 2024 |', '| Stable Diffusion | Stability AI | High risk | Aug 6, 2024 |', '"A kind of use" means that the lab reviewed a sort of AI and not one product.', '- **The tables:** [the big companies', ", [the lab's whole list", ', [the words', ', [every quotation', '- **The sources:** [sources.tsv', ', with addresses and SHA-256.', '- **What this page does not show:** [LIMITS.md', '> **Who wrote this.** Claude, which is made by Anthropic, read these pages and wrote this. So the AI with the "Moderate risk" wrote the page about its own grade. Please open the lab\'s list yourself.', '## Check it', 'python3 -IB build/count.py --check', 'python3 -I data/recount.py FOLDER', "The first program holds this page against its tables. Its last line is `count: PASS`. `--papers FOLDER` looks up every quotation in your own copies of the sources. The second one reads the lab's list again out of the same folder and counts the words again. Its last line is `recount: PASS`."]
+LIMITS=['# What this page does not show', '- **That a grade was bought or softened.** We found nothing that says so, and the lab says that no funder has a say.', '- **That Anthropic asked for the statement,** wrote it or knew of it before.', "- **How much Anthropic gave, and since when.** The pages name it as a funder and give no sum. It's named for the first time in the release of May 5, 2026, as far as we've seen.", '- **That the lab itself campaigns for slowing AI down.** Its own pages speak of kids. The sentence is from the head of the group that runs it.', '- **That Reed broke a promise.** He spoke about the lab, and said in the same answer that the group goes on pushing for rules on AI companions.', "- **That the grades can be compared one to one.** They're from different months, and some of these AIs are made for kids and Claude isn't.", "- **That Claude is safe for kids.** The lab says that teens shouldn't use it for mental health or emotional support.", "- **Anything on the tests themselves.** We didn't do them again."]
+# who says each quotation, in which source, on which page, and the first 12 signs of the SHA-256 of its words
+PLACES=[('S6', 'the group', '-', 'e1816000bd99'), ('S6', 'the group', '-', 'bb4ea1bec171'), ('S6', 'the group', '-', '8176bb7b3aab'), ('S6', 'James P. Steyer', '-', '10433dd11fc8'), ('S6', 'Daniela Amodei', '-', '44c80af1e080'), ('S7', 'the group', '-', 'ce708729f142'), ('S7', 'James P. Steyer', '-', '240935aa8dee'), ('S7', 'James P. Steyer', '-', '2d2c6c32e8bc'), ('S7', 'James P. Steyer', '-', '6c8500329b92'), ('S7', 'James P. Steyer', '-', '34810745367f'), ('S7', 'James P. Steyer', '-', 'd0030ab597f5'), ('S10', 'Dario Amodei', '-', '2c74cd71afef'), ('S9', 'Bruce Reed', '-', '0457e7de4afd'), ('S9', 'Bruce Reed', '-', 'eabd4301c689'), ('S9', 'Bruce Reed', '-', '84e191a6bdb2'), ('S9', 'Tech Policy Press', '-', '6a16a75e40b9'), ('S2', 'the lab', '-', '3d240d1aa3a2'), ('S2', 'the lab', '-', 'f62721e36053'), ('S2', 'the lab', '-', '563434b25ec0'), ('S2', 'the lab', '-', 'e44d76f412f4'), ('S2', 'the lab', '-', 'c316e85ebaac'), ('S2', 'the lab', '-', 'b1f512df1b29'), ('S3', 'the lab', '-', '1ef60ab3d950'), ('S3', 'the lab', '-', '9e0ab9e64fb6'), ('S4', 'the lab', '-', '981bc31f0219'), ('S5', 'the lab', '-', 'e8ad46c27694'), ('S8', 'the group', '-', '79d3278fcc1d')]
+# the other tables, cell by cell, and the columns that stand on the page
+TABLES={'the_big_companies.tsv': [('ChatGPT for Teens', 'OpenAI', 'Unacceptable Risk', 'Oct 7, 2026'), ('Google Search: AI Overview & AI Mode', 'Google', 'Unacceptable Risk', 'Jul 14, 2026'), ('Grok and @grok on X', 'xAI', 'Unacceptable Risk', 'Jan 22, 2026'), ('Meta AI', 'Meta', 'Unacceptable Risk', 'Aug 15, 2025'), ('Gemini K-12', 'Google', 'High risk', 'Jan 9, 2026'), ('Gemini with Teen Protections', 'Google', 'High risk', 'Sep 5, 2025'), ('Gemini Under 13', 'Google', 'High risk', 'Sep 5, 2025'), ('Claude', 'Anthropic', 'Moderate risk', 'Mar 25, 2026')], 'the_labs_list.tsv': [('ChatGPT for Teens', 'OpenAI', 'Unacceptable Risk', 'Oct 7, 2026'), ('Perplexity', 'Perplexity', 'Unacceptable Risk', 'Sep 15, 2026'), ('Google Search: AI Overview & AI Mode', 'Google', 'Unacceptable Risk', 'Jul 14, 2026'), ('AI Mental Health Apps', 'a kind of use', 'Risk varies', 'May 5, 2026'), ('Claude', 'Anthropic', 'Moderate risk', 'Mar 25, 2026'), ('AI Toys', 'a kind of use', 'Unacceptable Risk', 'Jan 22, 2026'), ('Grok and @grok on X', 'xAI', 'Unacceptable Risk', 'Jan 22, 2026'), ('Gemini K-12', 'Google', 'High risk', 'Jan 9, 2026'), ('AI Chatbots for Mental Health Support', 'a kind of use', 'Unacceptable Risk', 'Nov 14, 2025'), ('Gemini with Teen Protections', 'Google', 'High risk', 'Sep 5, 2025'), ('Gemini Under 13', 'Google', 'High risk', 'Sep 5, 2025'), ('Meta AI', 'Meta', 'Unacceptable Risk', 'Aug 15, 2025'), ('AI Teacher Assistants', 'a kind of use', 'Moderate risk', 'Aug 6, 2025'), ('Social AI Companions', 'a kind of use', 'Unacceptable Risk', 'Jul 16, 2025'), ('Character.AI', 'Character.AI', 'Unacceptable Risk', 'Apr 10, 2025'), ('Generative AI Chatbots', 'a kind of use', 'Moderate risk', 'Oct 28, 2024'), ('Recommended Content in Instagram', 'Meta', 'High risk', 'Oct 9, 2024'), ('Recommended Content in TikTok', 'ByteDance', 'High risk', 'Oct 8, 2024'), ('Recommendation Systems in Social Media', 'a kind of use', 'High risk', 'Oct 7, 2024'), ('My AI', 'Snap', 'High risk', 'Aug 12, 2024'), ('Khanmigo', 'Khan Academy', 'Low risk', 'Aug 8, 2024'), ('Stable Diffusion', 'Stability AI', 'High risk', 'Aug 6, 2024')], 'the_words.tsv': [('the launch release, May 5', 'S6', '0', '0', '0', '13'), ("the lab's About page, December 25", 'S4', '0', '0', '0', '9'), ("Steyer's statement, September 12", 'S7', '7', '2', '2', '6')]}
+SHOWN={'the_big_companies.tsv': ['ai', 'company', 'grade', 'updated'], 'the_labs_list.tsv': ['what', 'maker', 'grade', 'updated'], 'the_words.tsv': ['page', 'slow', 'pace', 'runaway_or_existential', 'kids_or_children']}
+# files with their hashes
+DATA={'data/recount.py': '7380bdd818279b9ecc8dbf5647dcd3f3fa549c8a672233084897f2866afa3b88'}
+S=rows('sources.tsv'); Q=rows('tables/quotations.tsv'); T,LI=((O/n).read_text(encoding='utf-8') for n in('README.md','LIMITS.md')); Y=T+LI; AD={z['source_id']:z['address'] for z in S}
+fix=str.maketrans({'\u2019':"'",'\u2018':"'",'\u201c':'"','\u201d':'"'}); norm=lambda t:re.sub(r'[\W_]+','',t.translate(fix)).lower()
+for name,t,W in(('README.md',T,README),('LIMITS.md',LI,LIMITS)):
+    p=0
+    for w in W:
+        q=t.find(w,p)
+        if q<0: bad(name+': missing or out of order: '+w[:90])
+        else: p=q+len(w)
+try:
+    if [z['source_id'] for z in S]!=[f'S{i+1}' for i in range(10)] or [z['id'] for z in Q]!=[f'Q{i+1}' for i in range(27)] or any(z['source_id'] not in AD for z in Q): bad('ids')
+    if [(z['source_id'],z['who'],z['page'],hashlib.sha256(z['words'].encode()).hexdigest()[:12]) for z in Q]!=PLACES: bad('who, the page, or the words of a quotation')
+    for n,W in TABLES.items():
+        G=rows('tables/'+n)
+        if [tuple(r.values()) for r in G]!=W: bad('tables/'+n)
+        for r in G:
+            for c in SHOWN[n]:
+                if norm(r[c]) not in norm(Y): bad('tables/'+n+': not on the page: '+r[c][:60])
+    if sorted(p.name for p in (O/'tables').iterdir())!=sorted(list(TABLES)+['quotations.tsv']): bad('the list of tables')
+    for n,x in DATA.items():
+        if hashlib.sha256((O/n).read_bytes()).hexdigest()!=x: bad('changed: '+n)
+    pass
+except (KeyError,ValueError,IndexError,TypeError,StopIteration,OSError) as x: bad('a cell: '+repr(x)[:90])
+for z in Q:
+    if z['words'] not in Y: bad(z['id']+' does not stand on the page')
+for z in S:
+    if z['address']!='-' and '('+z['address']+')' not in Y: bad('source without a link: '+z['source_id'])
+    if not re.fullmatch('[0-9a-f]{64}',z['sha256_of_the_saved_file']): bad('hash of '+z['source_id'])
+for a in re.findall(r'\]\(([^)\s]+)\)',Y):
+    if a.startswith('http'):
+        if a not in AD.values() and a not in []: bad('address '+a)
+    elif a!='CARD.png' and not (O/a).exists(): bad('no file '+a)
+if '--papers' in sys.argv:
+    have={hashlib.sha256(p.read_bytes()).hexdigest():p for p in Path(sys.argv[sys.argv.index('--papers')+1]).rglob('*') if p.is_file()}; G={z['source_id']:have.get(z['sha256_of_the_saved_file']) for z in S}
+    for i,p in G.items():
+        if not p: bad('no copy of '+i)
+    if all(G.values()):
+     try:
+        def read(i):  # {page: text}; '-' is the whole paper
+            b=G[i].read_bytes()
+            if b[:4]==b'%PDF':
+                r=subprocess.run(['pdftotext','-raw',str(G[i]),'-'],capture_output=True,check=True).stdout.decode('utf-8','replace').split('\f')
+                d={str(k+1):norm(x) for k,x in enumerate(r)}; d['-']=norm(''.join(r)); return d
+            t=b.decode('utf-8','replace')
+            if b[:1]==b'{':
+                out=[]
+                def walk(o):
+                    if isinstance(o,dict): [out.append(v) if k=='text' and isinstance(v,str) else walk(v) for k,v in o.items()]
+                    elif isinstance(o,list): [walk(v) for v in o]
+                walk(json.loads(t)); return {'-':norm(' '.join(out))}
+            s=re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',re.sub(r'(?is)<(script|style)\b.*?</\1>',' ',t)))); d={'-':norm(s)}
+            m=[(x.start(),x[1]) for x in re.finditer(r'(\d{1,3}) Table of Contents',s)]
+            if len(m)>200:  # the prospectus: a page's number stands before the page
+                for k,(a,q) in enumerate(m): d[q]=d.get(q,'')+norm(s[a:m[k+1][0] if k+1<len(m) else None])
+            return d
+        R={i:read(i) for i in G}
+        for z in Q:
+            d=R[z['source_id']]; a=z['page'].split('-') if z['page']!='-' else ['-']; where=''.join(d.get(str(k),'') for k in range(int(a[0]),int(a[-1])+1)) if a[0].isdigit() else d['-']
+            if norm(z['words']) not in where: bad(z['id']+' is not in the copy of '+z['source_id']+' as the table says')
+        print(len(Q),'quotations looked up in',len(S),'papers')
+     except (KeyError,ValueError,TypeError,IndexError,AttributeError,OSError,subprocess.SubprocessError) as x: bad('a paper: '+repr(x)[:120])
+print(len(Q),'quotations,',len(TABLES),'other tables,',len(S),'sources')
+for x in F[:30]: print('FAULT',x)
+print('count: FAIL' if F else 'count: PASS'); sys.exit(1 if F else 0)

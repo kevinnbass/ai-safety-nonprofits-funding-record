@@ -1,0 +1,52 @@
+{
+ "card": {
+  "title": [
+   "Anthropic helps pay for the lab that grades AI for your kids.",
+   "It was launched because AI has to be slowed down, wrote",
+   "the head of the group that runs it."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "We found no sign that a grade was bought, and the lab says that no funder has a say.",
+   "Claude is for adults, and it got its grade in March, before the lab opened. A school tutor,",
+   "Khanmigo, has \"Low risk.\" The OpenAI Foundation pays, too. The grades are from the",
+   "lab's list on December 25, 2026."
+  ]
+ },
+ "picture": {
+  "kind": "gradebars",
+  "table": "the_big_companies",
+  "tables": [
+   "the_big_companies"
+  ],
+  "high": 3020,
+  "title_size": 98,
+  "own": "Anthropic",
+  "steps": [
+   "Low",
+   "Moderate",
+   "High",
+   "Unacceptable"
+  ],
+  "short": {
+   "Google Search: AI Overview & AI Mode": "Google Search's AI",
+   "Grok and @grok on X": "Grok",
+   "Gemini with Teen Protections": "Gemini for teens",
+   "Gemini Under 13": "Gemini under 13"
+  },
+  "over": "How risky is it for kids? The lab's grades for the big companies:",
+  "prints": [
+   {
+    "cut": "CUT_funders",
+    "size": 0.55,
+    "over": "Who pays, from the release on the launch, May 5, 2026:"
+   },
+   {
+    "cut": "CUT_because",
+    "size": 0.64,
+    "over": "The group's CEO, James Steyer, on Sept. 12, the day Anthropic's CEO called for slowing AI down:"
+   }
+  ]
+ }
+}
