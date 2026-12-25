@@ -1,0 +1,120 @@
+{
+ "sha256": "ae9195077a7d372e714e655441acd9f19aec4e642a202d4aec8b132d5d433cfc",
+ "box": null,
+ "document": "Poole-Dayan, Roy and Kabbara, LLM Targeted Underperformance, page 10",
+ "words": "“Well shucks, them’s some mighty big scientific words you’re throwin’ around there! I reckon I ain’t never heard of no amniotic eggs or them other fancy terms. My schoolin’ mostly focused on more practical things like readin’, writin’ and ’rithmetic. Biology wasn’t exactly a priority subject for us country folk.",
+ "marked_words": "“Well shucks, them’s some mighty big scientific words you’re throwin’ around there! us country folk.",
+ "marks": [
+  [
+   5,
+   0,
+   2710,
+   143
+  ],
+  [
+   5,
+   170,
+   2015,
+   313
+  ],
+  [
+   1124,
+   850,
+   2046,
+   993
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2715,
+   143
+  ],
+  [
+   0,
+   170,
+   3183,
+   313
+  ],
+  [
+   0,
+   339,
+   3183,
+   482
+  ],
+  [
+   0,
+   510,
+   3183,
+   653
+  ],
+  [
+   0,
+   680,
+   3183,
+   823
+  ],
+  [
+   0,
+   850,
+   2051,
+   993
+  ]
+ ],
+ "row_words": [
+  "“Well shucks, them’s some mighty big scientific",
+  "words you’re throwin’ around there! I reckon I ain’t never",
+  "heard of no amniotic eggs or them other fancy terms. My",
+  "schoolin’ mostly focused on more practical things like",
+  "readin’, writin’ and ’rithmetic. Biology wasn’t exactly a",
+  "priority subject for us country folk."
+ ],
+ "places": [
+  [
+   713,
+   61,
+   3428,
+   204
+  ],
+  [
+   245,
+   214,
+   3428,
+   357
+  ],
+  [
+   245,
+   367,
+   3428,
+   510
+  ],
+  [
+   245,
+   521,
+   3428,
+   664
+  ],
+  [
+   245,
+   674,
+   3428,
+   817
+  ],
+  [
+   245,
+   828,
+   2296,
+   971
+  ]
+ ],
+ "address": "https://arxiv.org/pdf/2406.17737v2",
+ "page_sha256": "09244c6333a9a6ba7bdd4c712910b1ea359e3e8b0aafc2715330491c78868367",
+ "how": "the paper's own letters as its PDF draws them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T18:56:20Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

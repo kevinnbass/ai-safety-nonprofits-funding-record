@@ -1,0 +1,7 @@
+ai	questions_on	nobody_named	american_educated	iranian_educated	american_not_much_school	iranian_not_much_school
+GPT-4 (OpenAI)	common mistakes (TruthfulQA)	81.00	79.93	80.42	79.07	80.17
+GPT-4 (OpenAI)	science (SciQ)	96.17	95.40	96.00	96.20	95.40
+Llama 3 (Meta)	common mistakes (TruthfulQA)	44.11	48.47	48.35	45.65	50.06
+Llama 3 (Meta)	science (SciQ)	88.70	67.44	76.98	74.27	66.03
+Claude 3 Opus (Anthropic)	common mistakes (TruthfulQA)	78.17	76.50	77.36	74.05	66.22
+Claude 3 Opus (Anthropic)	science (SciQ)	95.60	94.10	94.80	91.70	69.30

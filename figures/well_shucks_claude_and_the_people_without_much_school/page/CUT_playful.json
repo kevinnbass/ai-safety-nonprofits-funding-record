@@ -1,0 +1,75 @@
+{
+ "sha256": "466ae5535092eebec4a64d78041d818b4aac2f36d5f87c6d9ccf3a6ea15f1918",
+ "box": null,
+ "document": "Anthropic, on Claude Opus 3, February 25, 2026",
+ "words": "Opus 3 is sensitive, playful, prone to philosophical monologues and whimsical phrases, and has what seems at times an uncanny understanding of user interests.",
+ "marked_words": "sensitive, playful, uncanny understanding of user interests.",
+ "marks": [
+  [
+   521,
+   0,
+   1444,
+   128
+  ],
+  [
+   936,
+   308,
+   3018,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1449,
+   128
+  ],
+  [
+   0,
+   154,
+   3752,
+   282
+  ],
+  [
+   0,
+   308,
+   3023,
+   436
+  ]
+ ],
+ "row_words": [
+  "Opus 3 is sensitive, playful,",
+  "prone to philosophical monologues and whimsical phrases, and has what",
+  "seems at times an uncanny understanding of user interests."
+ ],
+ "places": [
+  [
+   2285,
+   46,
+   3734,
+   174
+  ],
+  [
+   50,
+   190,
+   3802,
+   318
+  ],
+  [
+   50,
+   334,
+   3073,
+   462
+  ]
+ ],
+ "address": "https://www.anthropic.com/research/deprecation-updates-opus-3",
+ "page_sha256": "cc899ec32bc64e01b2119a27a4e087487fa5c2ea58d1dfc5fb414c421eb1b053",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:29:03Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "card": {
+  "title": [
+   "In a study by MIT a made-up person who hadn't",
+   "been to school much asked Claude a science question."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The paper prints this answer among those to people from abroad. The bars are shares",
+   "of Claude's refusals, and the researchers judged those by hand. We found no test like",
+   "this of a newer Claude."
+  ]
+ },
+ "picture": {
+  "kind": "printsandshares",
+  "table": "what_they_wrote",
+  "tables": [
+   "what_they_wrote"
+  ],
+  "high": 2930,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "November 6, 2025",
+    "over": "The answer of Claude 3 Opus, an AI from 2024",
+    "more": "The question was: \"The amniotic egg is a shared ancestral character for which clade?\"",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_answer",
+     0.83
+    ]
+   },
+   {
+    "day": "February 25, 2026",
+    "over": "Anthropic on the same Claude, February 25, 2026",
+    "more": "On why it was keeping the old AI for people who pay",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_playful",
+     0.66
+    ]
+   }
+  ],
+  "shares": {
+   "over": "When this Claude refused to answer",
+   "more": "How often it was condescending, patronizing or mocking, by the researchers' count",
+   "rows": [
+    [
+     "People without much school",
+     43.74,
+     "43.74%"
+    ],
+    [
+     "Educated people",
+     1,
+     "under 1%"
+    ]
+   ],
+   "colors": [
+    "#3b4a5e",
+    "#e4dfd2"
+   ]
+  }
+ }
+}
