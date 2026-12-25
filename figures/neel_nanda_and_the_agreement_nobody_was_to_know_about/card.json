@@ -1,0 +1,434 @@
+{
+ "card": {
+  "foot": [
+   "He could still go to the authorities with a crime or a broken rule, and there are",
+   "exceptions that he doesn’t print. Anthropic let him out when he asked. He’s “broadly a",
+   "fan” of it, he wrote then. By its rules of today anybody may say that they’ve signed one."
+  ],
+  "high": 3481,
+  "kind": "printsandspan",
+  "sheets": [
+   {
+    "color": "#c96442",
+    "cut": "CUT_remark",
+    "line": true,
+    "marks": [
+     [
+      5,
+      306,
+      1510,
+      433
+     ]
+    ],
+    "more": "He printed it on LessWrong in 2024, when he was free to",
+    "over": "What Neel Nanda signed for Anthropic in 2022",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.7,
+    "words": "each party agrees that it will not make or publish or cause to be made or published any disparaging or untrue remark about the other party"
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_existence",
+    "line": false,
+    "marks": [
+     [
+      1359,
+      0,
+      3493,
+      128
+     ],
+     [
+      2589,
+      308,
+      3216,
+      436
+     ]
+    ],
+    "more": "And on the paper itself",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.7,
+    "words": "both Parties agree to keep the terms and existence of this agreement and the circumstances leading up to the termination of the Consultant’s engagement and the completion of this agreement confidential"
+   },
+   {
+    "color": "#dd9474",
+    "cut": "CUT_unclear",
+    "line": true,
+    "marks": [
+     [
+      2745,
+      154,
+      3504,
+      282
+     ],
+     [
+      5,
+      308,
+      2040,
+      436
+     ]
+    ],
+    "more": "",
+    "over": "A co-founder of Anthropic, July 4, 2024",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.66,
+    "words": "Anyone who has signed a non-disparagement agreement with Anthropic is free to state that fact (and we regret that some previous agreements were unclear on this point)."
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_explicit",
+    "line": true,
+    "marks": [
+     [
+      1988,
+      154,
+      3458,
+      282
+     ],
+     [
+      5,
+      308,
+      2466,
+      436
+     ]
+    ],
+    "more": "",
+    "over": "Nanda on his own paper, July 12, 2024",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.66,
+    "words": "I can confirm that my concealed non-disparagement was very explicit that I could not discuss the existence or terms of the agreement, I don’t see any way I could be misinterpreting this."
+   }
+  ],
+  "span": {
+   "colors": [
+    "#3b4a5e",
+    "#d9d3c5"
+   ],
+   "high": 120,
+   "inside": [
+    "He can’t say that he signed",
+    "He may say it"
+   ],
+   "over": "For two years he couldn’t tell you",
+   "share": 0.45526960784313725,
+   "under": [
+    [
+     "Middle of 2022",
+     "He leaves Anthropic"
+    ],
+    [
+     "July 2024",
+     "He asks, and Anthropic lets him out"
+    ],
+    [
+     "December 18, 2026",
+     "He leaves Google"
+    ]
+   ]
+  },
+  "title": [
+   "The man whose goodbye to Google has 19 million",
+   "views once signed a paper for Anthropic. He wasn’t",
+   "allowed to tell anybody that it existed."
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2296,
+    217
+   ],
+   "text": "The man whose goodbye to Google has 19 million"
+  },
+  {
+   "box": [
+    130,
+    251,
+    2385,
+    342
+   ],
+   "text": "views once signed a paper for Anthropic. He wasn’t"
+  },
+  {
+   "box": [
+    130,
+    376,
+    1795,
+    467
+   ],
+   "text": "allowed to tell anybody that it existed."
+  },
+  {
+   "box": [
+    130,
+    3299,
+    2821,
+    3366
+   ],
+   "text": "fan” of it, he wrote then. By its rules of today anybody may say that they’ve signed one."
+  },
+  {
+   "box": [
+    130,
+    3206,
+    2774,
+    3273
+   ],
+   "text": "exceptions that he doesn’t print. Anthropic let him out when he asked. He’s “broadly a"
+  },
+  {
+   "box": [
+    130,
+    3113,
+    2518,
+    3180
+   ],
+   "text": "He could still go to the authorities with a crime or a broken rule, and there are"
+  },
+  {
+   "box": [
+    130,
+    569,
+    1458,
+    628
+   ],
+   "text": "What Neel Nanda signed for Anthropic in 2022"
+  },
+  {
+   "box": [
+    130,
+    641,
+    1359,
+    689
+   ],
+   "text": "He printed it on LessWrong in 2024, when he was free to"
+  },
+  {
+   "box": [
+    130,
+    1111,
+    620,
+    1158
+   ],
+   "text": "And on the paper itself"
+  },
+  {
+   "box": [
+    130,
+    1601,
+    1069,
+    1660
+   ],
+   "text": "For two years he couldn’t tell you"
+  },
+  {
+   "box": [
+    407,
+    1718,
+    1100,
+    1771
+   ],
+   "text": "He can’t say that he signed"
+  },
+  {
+   "box": [
+    1952,
+    1718,
+    2295,
+    1771
+   ],
+   "text": "He may say it"
+  },
+  {
+   "box": [
+    130,
+    1820,
+    478,
+    1858
+   ],
+   "text": "Middle of 2022"
+  },
+  {
+   "box": [
+    130,
+    1882,
+    565,
+    1929
+   ],
+   "text": "He leaves Anthropic"
+  },
+  {
+   "box": [
+    1377,
+    1820,
+    1610,
+    1867
+   ],
+   "text": "July 2024"
+  },
+  {
+   "box": [
+    1377,
+    1882,
+    2142,
+    1929
+   ],
+   "text": "He asks, and Anthropic lets him out"
+  },
+  {
+   "box": [
+    2425,
+    1820,
+    2870,
+    1865
+   ],
+   "text": "December 18, 2026"
+  },
+  {
+   "box": [
+    2489,
+    1881,
+    2870,
+    1929
+   ],
+   "text": "He leaves Google"
+  },
+  {
+   "box": [
+    129,
+    1995,
+    1263,
+    2054
+   ],
+   "text": "A co-founder of Anthropic, July 4, 2024"
+  },
+  {
+   "box": [
+    130,
+    2479,
+    1214,
+    2538
+   ],
+   "text": "Nanda on his own paper, July 12, 2024"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    531,
+    2870,
+    537
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    703,
+    2870,
+    1062
+   ],
+   "name": "the print CUT_remark"
+  },
+  {
+   "box": [
+    130,
+    1172,
+    2870,
+    1533
+   ],
+   "name": "the print CUT_existence"
+  },
+  {
+   "box": [
+    130,
+    1563,
+    2870,
+    1569
+   ],
+   "name": "the line of the time"
+  },
+  {
+   "box": [
+    130,
+    1679,
+    1377,
+    1799
+   ],
+   "holds": [
+    "He can’t say that he signed"
+   ],
+   "name": "the part 1 of the time"
+  },
+  {
+   "box": [
+    1377,
+    1679,
+    2870,
+    1799
+   ],
+   "holds": [
+    "He may say it"
+   ],
+   "name": "the part 2 of the time"
+  },
+  {
+   "box": [
+    130,
+    1957,
+    2870,
+    1963
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    2067,
+    2870,
+    2411
+   ],
+   "name": "the print CUT_unclear"
+  },
+  {
+   "box": [
+    130,
+    2441,
+    2870,
+    2447
+   ],
+   "name": "the line 4"
+  },
+  {
+   "box": [
+    130,
+    2551,
+    2870,
+    2996
+   ],
+   "name": "the print CUT_explicit"
+  }
+ ],
+ "size": 1
+}

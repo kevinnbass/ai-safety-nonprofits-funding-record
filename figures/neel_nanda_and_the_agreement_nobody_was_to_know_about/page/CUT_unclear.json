@@ -1,0 +1,75 @@
+{
+ "sha256": "3f8a7d2ffe7657831b3d59c1019760f88c8d630ca6bd2b8173c5674cc9005c23",
+ "box": null,
+ "document": "Sam McCandlish, comment of July 4, 2024, LessWrong's record of it",
+ "words": "Anyone who has signed a non-disparagement agreement with Anthropic is free to state that fact (and we regret that some previous agreements were unclear on this point).",
+ "marked_words": "some previous agreements were unclear on this point).",
+ "marks": [
+  [
+   2745,
+   154,
+   3504,
+   282
+  ],
+  [
+   5,
+   308,
+   2040,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3179,
+   128
+  ],
+  [
+   0,
+   154,
+   3509,
+   282
+  ],
+  [
+   0,
+   308,
+   2045,
+   436
+  ]
+ ],
+ "row_words": [
+  "Anyone who has signed a non-disparagement agreement with",
+  "Anthropic is free to state that fact (and we regret that some previous",
+  "agreements were unclear on this point)."
+ ],
+ "places": [
+  [
+   50,
+   49,
+   3229,
+   177
+  ],
+  [
+   50,
+   193,
+   3559,
+   321
+  ],
+  [
+   50,
+   337,
+   2095,
+   465
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/EQJfdqSaMcJyR5k73/habryka-s-shortform-feed?commentId=ppZsFLzf8quBDwwRw",
+ "page_sha256": "6f3b10c302862639efc6d79b202df15177038a4fab1ccb2d8c81c52a213eb0e0",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:21:46Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "card": {
+  "title": [
+   "The man whose goodbye to Google has 19 million",
+   "views once signed a paper for Anthropic. He wasn't",
+   "allowed to tell anybody that it existed."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "He could still go to the authorities with a crime or a broken rule, and there are",
+   "exceptions that he doesn't print. Anthropic let him out when he asked. He's \"broadly a",
+   "fan\" of it, he wrote then. By its rules of today anybody may say that they've signed one."
+  ]
+ },
+ "picture": {
+  "kind": "printsandspan",
+  "table": "what_they_wrote",
+  "tables": [
+   "what_they_wrote"
+  ],
+  "high": 3481,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "signed in 2022, printed July 12, 2024",
+    "over": "What Neel Nanda signed for Anthropic in 2022",
+    "more": "He printed it on LessWrong in 2024, when he was free to",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_remark",
+     0.7
+    ]
+   },
+   {
+    "day": "signed in 2022, printed July 12, 2024",
+    "over": "",
+    "more": "And on the paper itself",
+    "line": false,
+    "color": "#c96442",
+    "print": [
+     "CUT_existence",
+     0.7
+    ]
+   },
+   {
+    "day": "July 4, 2024",
+    "over": "A co-founder of Anthropic, July 4, 2024",
+    "more": "",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_unclear",
+     0.66
+    ]
+   },
+   {
+    "day": "July 12, 2024",
+    "over": "Nanda on his own paper, July 12, 2024",
+    "more": "",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_explicit",
+     0.66
+    ]
+   }
+  ],
+  "span": {
+   "over": "For two years he couldn't tell you",
+   "days": [
+    "2022-06-30",
+    "2024-07-12",
+    "2026-12-18"
+   ],
+   "high": 120,
+   "colors": [
+    "#3b4a5e",
+    "#d9d3c5"
+   ],
+   "inside": [
+    "He can't say that he signed",
+    "He may say it"
+   ],
+   "under": [
+    [
+     "Middle of 2022",
+     "He leaves Anthropic"
+    ],
+    [
+     "July 2024",
+     "He asks, and Anthropic lets him out"
+    ],
+    [
+     "December 18, 2026",
+     "He leaves Google"
+    ]
+   ]
+  }
+ }
+}

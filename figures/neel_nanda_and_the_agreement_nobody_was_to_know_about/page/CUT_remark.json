@@ -1,0 +1,69 @@
+{
+ "sha256": "ed121f9ae4c67e99d566c3ed8d21b161207dbc4d3c66233bc4ef9081f7474818",
+ "box": null,
+ "document": "Neel Nanda, comment of July 12, 2024, LessWrong's record of it",
+ "words": "each party agrees that it will not make or publish or cause to be made or published any disparaging or untrue remark about the other party",
+ "marked_words": "disparaging or untrue remark",
+ "marks": [
+  [
+   5,
+   306,
+   1510,
+   433
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2116,
+   127
+  ],
+  [
+   0,
+   153,
+   2337,
+   280
+  ],
+  [
+   0,
+   306,
+   2610,
+   433
+  ]
+ ],
+ "row_words": [
+  "each party agrees that it will not make or",
+  "publish or cause to be made or published any",
+  "disparaging or untrue remark about the other party"
+ ],
+ "places": [
+  [
+   363,
+   50,
+   2479,
+   177
+  ],
+  [
+   50,
+   194,
+   2387,
+   321
+  ],
+  [
+   50,
+   338,
+   2660,
+   465
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/vJNQZqgnKSxTBdFbS/neel-nanda-s-shortform?commentId=33y8ZKmcRjKgMdWun",
+ "page_sha256": "3465a5522c0b404dccc89a40306c6704365af65348923bf45700913fa074e04d",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:21:48Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

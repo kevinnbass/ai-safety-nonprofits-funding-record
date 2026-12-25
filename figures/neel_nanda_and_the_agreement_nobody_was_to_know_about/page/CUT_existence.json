@@ -1,0 +1,75 @@
+{
+ "sha256": "0b28c4d92f25b9e3f6d1d12f59ceb309ad8e6d83340c613bde696886679c06b9",
+ "box": null,
+ "document": "Neel Nanda, comment of July 12, 2024, LessWrong's record of it",
+ "words": "both Parties agree to keep the terms and existence of this agreement and the circumstances leading up to the termination of the Consultant's engagement and the completion of this agreement confidential",
+ "marked_words": "the terms and existence of this agreement confidential",
+ "marks": [
+  [
+   1359,
+   0,
+   3493,
+   128
+  ],
+  [
+   2589,
+   308,
+   3216,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3715,
+   128
+  ],
+  [
+   0,
+   154,
+   3437,
+   282
+  ],
+  [
+   0,
+   308,
+   3221,
+   436
+  ]
+ ],
+ "row_words": [
+  "both Parties agree to keep the terms and existence of this agreement and",
+  "the circumstances leading up to the termination of the Consultant's",
+  "engagement and the completion of this agreement confidential"
+ ],
+ "places": [
+  [
+   50,
+   49,
+   3765,
+   177
+  ],
+  [
+   50,
+   193,
+   3487,
+   321
+  ],
+  [
+   50,
+   337,
+   3271,
+   465
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/vJNQZqgnKSxTBdFbS/neel-nanda-s-shortform?commentId=33y8ZKmcRjKgMdWun",
+ "page_sha256": "3465a5522c0b404dccc89a40306c6704365af65348923bf45700913fa074e04d",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:21:47Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
