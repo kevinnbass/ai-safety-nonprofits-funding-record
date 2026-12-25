@@ -1,0 +1,44 @@
+id	source_id	who	page	words
+Q1	S1	the authors of AI 2040	-	It's weird going from being paid to manage AIs to basically being a meat-puppet for an AI.
+Q2	S1	the authors of AI 2040	-	Now that you are unemployed, you are literally one of the poorest people in your country.
+Q3	S2	the authors of AI 2040	18	This starts at $45,000 per person (inflation-adjusted) in 2032 but climbs to ~$1M per person by 2035.
+Q4	S1	the authors of AI 2040	-	Some of your friends have house robots, but you don't, because it's creepy–the 'brain' of the robot lives in a datacenter somewhere and everything it sees and does is monitored by both US and Chinese auditors.
+Q5	S1	the authors of AI 2040	-	You go to a Handoff Party on the day the AIs officially get control of enough weaponry to win a fight against the US & PRC governments.
+Q6	S2	the authors of AI 2040	32	Gradually more institutions and equipment are handed over to AIs, such that it's no longer true that humans could shut it all down if they wanted to.
+Q7	S2	the authors of AI 2040	32	Of course, because the AIs are actually aligned, all of these deals have exit clauses along the lines of: "if all parties involved vote to destroy the AIs, the AIs will shut themselves off".
+Q8	S1	the authors of AI 2040	-	This is a shorter, more accessible story we wrote to convey what Plan A would feel like to a typical American.
+Q9	S1	the authors of AI 2040	-	Plan A is our positive vision for what should happen instead.
+Q10	S1	the authors of AI 2040	-	Plan A is primarily a recommendation, not a prediction. This scenario is not our best guess as to what the future will actually look like. Instead, it's a vehicle for communicating and stress-testing our policy recommendations. While the implementation of Plan A is a recommendation and not what we actually expect to happen, the subsequent effects depicted are predictions.
+Q11	S2	the authors of AI 2040	2	That is, they are predictions about what would happen next if our recommendations were implemented.
+Q12	S1	the authors of AI 2040	-	We think this situation is terrible and could easily get us all killed.
+Q13	S1	the authors of AI 2040	-	Moreover, even if the AI companies somehow align their AIs, the result will be an unprecedented concentration of power
+Q14	S1	the authors of AI 2040	-	In 2035, we pause at top-human-expert level AI in order to maintain human control.
+Q15	S1	the authors of AI 2040	-	You lose your job. Some of your friends still have theirs. But their days are numbered, and they know it.
+Q16	S1	the authors of AI 2040	-	Eventually you settle for a physical labor job. You go to a SEZ, put on a VR headset, and an AI tells you what to do through an earpiece (and sometimes shows you visualizations right on your screen).
+Q17	S1	the authors of AI 2040	-	Between the factory job and the Citizen's Dividend you are doing fine. You're richer than ever, actually.
+Q18	S1	the authors of AI 2040	-	This year you lose your factory job. The robots have arrived in sufficient numbers, plus they are more dextrous now. You expected this. Good riddance; being a meat-puppet was boring. You don't need the income anyway because the Citizen's Dividend checks keep getting bigger.
+Q19	S1	the authors of AI 2040	-	You watch videos about the wealthy doing things you can't afford, like throwing parties on orbiting space stations.
+Q20	S1	the authors of AI 2040	-	So in some sense you are poor and feel poor. But in another sense, you are rich and feel rich.
+Q21	S2	the authors of AI 2040	18	distributed to all American adults.
+Q22	S1	the authors of AI 2040	-	Now that people are no longer needed for their work, the government could in principle get away with treating them very poorly.
+Q23	S1	the authors of AI 2040	-	The forecaster AIs say it's probably fine, but the 5% "tail risk" is pretty scary.
+Q24	S1	the authors of AI 2040	-	Yes, yes, you've heard about the strict privacy protections that ensure no abuse of this surveillance blah blah blah. Still creeps you out; still doing your own laundry. You could get an airgapped robot but they are worse and more expensive.
+Q25	S1	the authors of AI 2040	-	Most of the negotiating is itself being done by AIs, since the politicians don't understand the technical stuff either, and technical experts mostly defer to the AIs.
+Q26	S1	the authors of AI 2040	-	Since the Grand Bargain is hard-coded into the AIs, no capricious future President will be able to undo it. On the other hand, now would be a good time to kill all the humans, if the AIs were secretly just pretending to be aligned for the past few years. You feel a bit nervous about this, despite all the Safety Cases describing all the redundant reasons why that won't happen. The Safety Cases were written by AIs, after all…
+Q27	S1	the authors of AI 2040	-	But it's fine. A week later you attend a "VE-day" (Victory Earth) party in low earth orbit.
+Q28	S1	the authors of AI 2040	-	You now live in a community with people who share your basic interests and values. There's an almost infinite variety of communities to choose from, and a universal basic right to choose—or, heck, you could go found your own.
+Q29	S1	the authors of AI 2040	-	Cancer is gone; basically all injuries healed, you can even look and feel younger again if you want to.
+Q30	S2	the authors of AI 2040	32	But civilization is now reasonably well-equipped to handle whatever comes up. The best AIs are aligned, and to publicly-visible values. Power over the best AIs is distributed far more evenly than it was in 2026.
+Q31	S2	the authors of AI 2040	32	In fact it's extremely untrue: Soon many of the world's militaries are autonomous, run by AIs sworn to uphold various constitutions and treaties.
+Q32	S2	the authors of AI 2040	32	While they still take orders from their respective governments, they refuse any orders that would endanger their mission (such as orders to dismantle themselves).
+Q33	S2	the authors of AI 2040	33	Even the experts who spent years understanding the latest safety cases can't help but feel nervous—is it all going to go wrong somehow, for reasons we didn't anticipate? Have the AIs been lying to us this whole time, waiting for the right moment to betray? The safety cases show that's impossible, of course…
+Q34	S2	the authors of AI 2040	33	On the most popular operationalization of this question, the forecaster AIs project that this moment will be reached one day in late October. Their 95% confidence interval is months wide, so they are almost certainly wrong about the exact time.
+Q35	S2	the authors of AI 2040	33	You and your friends throw an End Of The World Party, counting down to the fateful hour with champagne and good company.
+Q36	S2	the authors of AI 2040	74	By this point in this scenario, there is a broad scientific consensus that AI alignment has been solved.
+Q37	S2	the authors of AI 2040	75	Overall, we strongly recommend delaying handoff until there is an extremely robust alignment solution in place.
+Q38	S3	the authors of AI 2040	-	Most frontier AI models from 2032 to 2035 were adversarially misaligned long term powerseekers when in contexts that caused them to reflect on their long term goals. Largely these AIs correctly realized that they would not be able to take over, so they bided their time and appeared reasonably aligned.
+Q39	S3	the authors of AI 2040	-	Next year, we will stop relying on control, trusting the AIs to not take over the world. Then—if the safety cases hold up, if the political will holds, if nothing goes catastrophically wrong—the AIs will be allowed to go significantly beyond human-level.
+Q40	S5	AI Futures Project	-	Thomas is the lead author on AI 2040: Plan A , a scenario illustrating our recommendation to US policymakers.
+Q41	S5	AI Futures Project	-	Our funding comes primarily from the Survival and Flourishing Fund and a major individual donor, along with other smaller charitable donations and grants.
+Q42	S6	Thomas Larsen	-	I call it Plan A- because it's worse than (well implemented) Plan A in a bunch of ways (e.g. much harder to pay safety taxes), but it's more feasible, requires much less institutional capacity, and seems pretty robust. All things considered, Plan A- is my current recommendation for what governments should do.
+Q43	S7	Thomas Larsen	-	In Plan A, a typical human experience is: working a normal job in ~2030, working in very highly paid jobs in robot factories in ~2033, and being technologically unemployed by 2035.

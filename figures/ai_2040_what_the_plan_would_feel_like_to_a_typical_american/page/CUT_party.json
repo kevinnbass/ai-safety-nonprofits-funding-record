@@ -1,0 +1,100 @@
+{
+ "sha256": "a20fd52d6fa48ca26aaa88a072a9efda155bc50a20703ab5fba568981249c134",
+ "box": null,
+ "document": "AI 2040, The Public's Perspective, 2040",
+ "words": "You go to a Handoff Party on the day the AIs officially get control of enough weaponry to win a fight against the US & PRC governments.",
+ "marked_words": "Handoff Party enough weaponry to win a fight against the US & PRC governments.",
+ "marks": [
+  [
+   625,
+   0,
+   1367,
+   128
+  ],
+  [
+   1623,
+   154,
+   2016,
+   282
+  ],
+  [
+   5,
+   308,
+   2022,
+   436
+  ],
+  [
+   5,
+   462,
+   1120,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1938,
+   128
+  ],
+  [
+   0,
+   154,
+   2021,
+   282
+  ],
+  [
+   0,
+   308,
+   2027,
+   436
+  ],
+  [
+   0,
+   462,
+   1125,
+   590
+  ]
+ ],
+ "row_words": [
+  "You go to a Handoff Party on the day",
+  "the AIs officially get control of enough",
+  "weaponry to win a fight against the US",
+  "& PRC governments."
+ ],
+ "places": [
+  [
+   66,
+   50,
+   2004,
+   178
+  ],
+  [
+   66,
+   194,
+   2087,
+   322
+  ],
+  [
+   66,
+   338,
+   2093,
+   466
+  ],
+  [
+   66,
+   482,
+   1191,
+   610
+  ]
+ ],
+ "address": "https://ai-2040.com/perspective/public",
+ "page_sha256": "f1a8c594269e447c08f0cfa3849e999ead2006aa3838e1c44823fb6a2babb2ce",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T18:54:46Z",
+ "paper": [
+  255,
+  255,
+  248
+ ]
+}

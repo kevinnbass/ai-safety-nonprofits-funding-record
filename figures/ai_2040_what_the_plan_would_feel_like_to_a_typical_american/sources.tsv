@@ -1,0 +1,8 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	AI 2040, "The Public's Perspective", the short story of the plan	https://ai-2040.com/perspective/public	perspective_public.html	2026-12-25	f1a8c594269e447c08f0cfa3849e999ead2006aa3838e1c44823fb6a2babb2ce
+S2	AI Futures Project, "AI 2040: Plan A", the long version as a PDF, 90 pages	https://ai-2040.com/AI-2040.pdf	AI-2040.pdf	2026-12-24	1f88c4d9847e4481118982400f25a5ced67a173dcfd049e914aefca6c2058924
+S3	AI 2040, "The Insider's Perspective", the same plan as a story about an AI researcher	https://ai-2040.com/perspective/insider	perspective_insider.html	2026-12-25	b6b5789f017c3ccf87e1e43784f40687283f4688d27632133dbc372cfb49263f
+S4	AI 2040, "About"	https://ai-2040.com/about	about.html	2026-12-25	f487c5cb17efd380a1d1d7e7d6848fd34a7ed4796b11f5844f3531cebf3f7051
+S5	AI Futures Project, "About"	https://www.aifutures.org/about	aifutures_about.html	2026-12-24	01bbb1e4e72072ba69bdaf8c4267c7cdd34c4e8dc0f700d2d5703bcaef068e77
+S6	LessWrong, comment by Thomas Larsen, November 13, 2026, 03:29 UTC, out of the record of the forum	https://www.lesswrong.com/posts/q8fdFZSdpruAYkhZi/thomas-larsen-s-shortform?commentId=DdJvB9wfud3zB6keu	lw_DdJvB9wfud3zB6keu.md	2026-12-25	c4a55765fb49ea5f1664f385b7b66db27745f314a9f0e4d54a2f8603280c2eaf
+S7	LessWrong, comment by Thomas Larsen, August 18, 2026, 18:22 UTC, out of the record of the forum	https://www.lesswrong.com/posts/q8fdFZSdpruAYkhZi/thomas-larsen-s-shortform?commentId=CcRBgHpNWhkXpgBoa	lw_CcRBgHpNWhkXpgBoa.md	2026-12-25	7bbc4e022fd09f30d4fc2cea8b2c79629b20a0f097e83a4f25c539122bd0f699

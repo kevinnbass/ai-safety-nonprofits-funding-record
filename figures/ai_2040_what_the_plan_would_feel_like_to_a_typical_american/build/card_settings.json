@@ -1,0 +1,74 @@
+{
+ "card": {
+  "title": [
+   "A plan for AI that its authors recommend to",
+   "Washington, and what it \"would feel like to a",
+   "typical American.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "It's a story on the plan's own website. The plan is a recommendation, what follows are",
+   "\"predictions about what would happen next if our recommendations were",
+   "implemented.\" In it scientists check for years first, and \"if all parties involved vote to",
+   "destroy the AIs, the AIs will shut themselves off.\""
+  ]
+ },
+ "picture": {
+  "kind": "yearsandprints",
+  "table": "your_life_in_the_plan",
+  "tables": [
+   "your_life_in_the_plan"
+  ],
+  "high": 3454,
+  "title_size": 96,
+  "sheets": [
+   {
+    "year": "2040",
+    "over": "2040: the day of the party",
+    "more": "PRC is China",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_party",
+     1.1
+    ]
+   },
+   {
+    "year": "2040",
+    "over": "",
+    "more": "Can't somebody turn them off? The long version of the plan on the same year",
+    "line": false,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_shut",
+     0.83
+    ]
+   }
+  ],
+  "life": {
+   "over": "Your life in the plan",
+   "colors": [
+    "#3b4a5e",
+    "#d9d3c5"
+   ],
+   "rows": [
+    [
+     "2034",
+     "You lose your job. An AI tells you through an earpiece what to do",
+     "basically being a meat-puppet for an AI"
+    ],
+    [
+     "2035",
+     "Robots take that, too. You get about $1 million a year, others much more",
+     "you are literally one of the poorest people in your country"
+    ],
+    [
+     "2037",
+     "Some of your friends have a robot at home. You don't want one",
+     "everything it sees and does is monitored by both US and Chinese auditors"
+    ]
+   ]
+  }
+ }
+}

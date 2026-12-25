@@ -1,0 +1,343 @@
+{
+ "card": {
+  "foot": [
+   "It’s a story on the plan’s own website. The plan is a recommendation, what follows are",
+   "“predictions about what would happen next if our recommendations were",
+   "implemented.” In it scientists check for years first, and “if all parties involved vote to",
+   "destroy the AIs, the AIs will shut themselves off.”"
+  ],
+  "high": 3454,
+  "kind": "yearsandprints",
+  "life": {
+   "colors": [
+    "#3b4a5e",
+    "#d9d3c5"
+   ],
+   "over": "Your life in the plan",
+   "rows": [
+    {
+     "said": "“basically being a meat-puppet for an AI”",
+     "what": "You lose your job. An AI tells you through an earpiece what to do",
+     "year": "2034"
+    },
+    {
+     "said": "“you are literally one of the poorest people in your country”",
+     "what": "Robots take that, too. You get about $1 million a year, others much more",
+     "year": "2035"
+    },
+    {
+     "said": "“everything it sees and does is monitored by both US and Chinese auditors”",
+     "what": "Some of your friends have a robot at home. You don’t want one",
+     "year": "2037"
+    }
+   ]
+  },
+  "sheets": [
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_party",
+    "line": true,
+    "marks": [
+     [
+      625,
+      0,
+      1367,
+      128
+     ],
+     [
+      1623,
+      154,
+      2016,
+      282
+     ],
+     [
+      5,
+      308,
+      2022,
+      436
+     ],
+     [
+      5,
+      462,
+      1120,
+      590
+     ]
+    ],
+    "more": "PRC is China",
+    "over": "2040: the day of the party",
+    "paper": [
+     255,
+     255,
+     248
+    ],
+    "size": 1.1,
+    "words": "You go to a Handoff Party on the day the AIs officially get control of enough weaponry to win a fight against the US & PRC governments."
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_shut",
+    "line": false,
+    "marks": [
+     [
+      5,
+      352,
+      2696,
+      498
+     ],
+     [
+      5,
+      528,
+      971,
+      676
+     ]
+    ],
+    "more": "Can’t somebody turn them off? The long version of the plan on the same year",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.83,
+    "words": "Gradually more institutions and equipment are handed over to AIs, such that it’s no longer true that humans could shut it all down if they wanted to."
+   }
+  ],
+  "title": [
+   "A plan for AI that its authors recommend to",
+   "Washington, and what it “would feel like to a",
+   "typical American.”"
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2030,
+    216
+   ],
+   "text": "A plan for AI that its authors recommend to"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2071,
+    341
+   ],
+   "text": "Washington, and what it “would feel like to a"
+  },
+  {
+   "box": [
+    130,
+    375,
+    939,
+    466
+   ],
+   "text": "typical American.”"
+  },
+  {
+   "box": [
+    130,
+    3272,
+    1625,
+    3339
+   ],
+   "text": "destroy the AIs, the AIs will shut themselves off.”"
+  },
+  {
+   "box": [
+    130,
+    3179,
+    2702,
+    3246
+   ],
+   "text": "implemented.” In it scientists check for years first, and “if all parties involved vote to"
+  },
+  {
+   "box": [
+    130,
+    3086,
+    2410,
+    3153
+   ],
+   "text": "“predictions about what would happen next if our recommendations were"
+  },
+  {
+   "box": [
+    130,
+    2993,
+    2775,
+    3060
+   ],
+   "text": "It’s a story on the plan’s own website. The plan is a recommendation, what follows are"
+  },
+  {
+   "box": [
+    130,
+    568,
+    670,
+    627
+   ],
+   "text": "Your life in the plan"
+  },
+  {
+   "box": [
+    206,
+    674,
+    418,
+    737
+   ],
+   "text": "2034"
+  },
+  {
+   "box": [
+    510,
+    678,
+    2329,
+    737
+   ],
+   "text": "You lose your job. An AI tells you through an earpiece what to do"
+  },
+  {
+   "box": [
+    510,
+    758,
+    1571,
+    814
+   ],
+   "text": "“basically being a meat-puppet for an AI”"
+  },
+  {
+   "box": [
+    206,
+    878,
+    413,
+    941
+   ],
+   "text": "2035"
+  },
+  {
+   "box": [
+    510,
+    875,
+    2535,
+    941
+   ],
+   "text": "Robots take that, too. You get about $1 million a year, others much more"
+  },
+  {
+   "box": [
+    510,
+    962,
+    2029,
+    1018
+   ],
+   "text": "“you are literally one of the poorest people in your country”"
+  },
+  {
+   "box": [
+    206,
+    1082,
+    409,
+    1145
+   ],
+   "text": "2037"
+  },
+  {
+   "box": [
+    510,
+    1086,
+    2288,
+    1145
+   ],
+   "text": "Some of your friends have a robot at home. You don’t want one"
+  },
+  {
+   "box": [
+    510,
+    1165,
+    2469,
+    1222
+   ],
+   "text": "“everything it sees and does is monitored by both US and Chinese auditors”"
+  },
+  {
+   "box": [
+    130,
+    1310,
+    877,
+    1369
+   ],
+   "text": "2040: the day of the party"
+  },
+  {
+   "box": [
+    130,
+    1382,
+    414,
+    1421
+   ],
+   "text": "PRC is China"
+  },
+  {
+   "box": [
+    130,
+    2197,
+    1804,
+    2245
+   ],
+   "text": "Can’t somebody turn them off? The long version of the plan on the same year"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    530,
+    2870,
+    536
+   ],
+   "name": "the line of the life"
+  },
+  {
+   "box": [
+    130,
+    654,
+    170,
+    1266
+   ],
+   "name": "the years"
+  },
+  {
+   "box": [
+    130,
+    1272,
+    2870,
+    1278
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    1444,
+    2870,
+    2149
+   ],
+   "name": "the print CUT_party"
+  },
+  {
+   "box": [
+    130,
+    2259,
+    2870,
+    2876
+   ],
+   "name": "the print CUT_shut"
+  }
+ ],
+ "size": 1
+}
