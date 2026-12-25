@@ -1,0 +1,76 @@
+{
+ "card": {
+  "title": [
+   "The head of a safety team at Anthropic wrote that he'd give up",
+   "all the AI safety money of a billionaire's group, if it got to",
+   "pick which party wins every US presidential election."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "His own opinion and his own money. \"OpenPhil\" is Open Philanthropy, the group that",
+   "hands out Moskovitz's money, now called Coefficient Giving. Hubinger named no party",
+   "there, and the forum's vote went against him, minus 51. Moskovitz gave as a private",
+   "person. Gifts that came back to Hubinger are taken off. He also gave to two groups for",
+   "rules on AI and to Anthropic's own PAC, which gives to both parties."
+  ]
+ },
+ "picture": {
+  "kind": "wordsandsums",
+  "table": "the_sums",
+  "tables": [
+   "the_sums"
+  ],
+  "high": 3362,
+  "title_size": 90,
+  "date": "October 2, 2024",
+  "who": "Evan Hubinger, head of Alignment Stress-Testing at Anthropic",
+  "more": "A comment on LessWrong, the forum of the AI safety world",
+  "prints": [
+   {
+    "cut": "CUT_comment",
+    "size": 0.64
+   },
+   {
+    "cut": "CUT_buying",
+    "size": 0.64
+   }
+  ],
+  "over": "Whom the two gave their own money to",
+  "sums": [
+   {
+    "name": "Dustin Moskovitz, the billionaire",
+    "what": "August 28 to October 22, 2024",
+    "parts": [
+     [
+      "moskovitz",
+      [
+       "to the super PAC",
+       "behind Kamala Harris"
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Evan Hubinger",
+    "what": "in 2025 and 2026",
+    "parts": [
+     [
+      "hubinger_congress",
+      [
+       "to Democrats in Congress,",
+       "candidates and party committees"
+      ]
+     ],
+     [
+      "hubinger_states",
+      [
+       "to state parties, the Democratic",
+       "governors' group and state candidates"
+      ]
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "sha256": "021f3db08cb0a1725acae4001422df23b548141c73aa3db678a4839ed35abeb2",
+ "box": null,
+ "document": "Evan Hubinger, comment on LessWrong, October 2, 2024",
+ "words": "Imo sacrificing a bunch of OpenPhil AI safety funding in exchange for improving OpenPhil's ability to influence politics seems like a pretty reasonable trade to me, at least depending on the actual numbers. As an extreme case, I would sacrifice all current OpenPhil AI safety funding in exchange for OpenPhil getting to pick which major party wins every US presidential election until the singularity .",
+ "marked_words": "getting to pick which major party wins every US presidential election until the singularity",
+ "marks": [
+  [
+   1661,
+   616,
+   3318,
+   744
+  ],
+  [
+   5,
+   770,
+   2705,
+   898
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3385,
+   128
+  ],
+  [
+   0,
+   154,
+   3341,
+   282
+  ],
+  [
+   0,
+   308,
+   3273,
+   436
+  ],
+  [
+   0,
+   462,
+   3324,
+   590
+  ],
+  [
+   0,
+   616,
+   3323,
+   744
+  ],
+  [
+   0,
+   770,
+   2736,
+   898
+  ]
+ ],
+ "row_words": [
+  "Imo sacrificing a bunch of OpenPhil AI safety funding in exchange for",
+  "improving OpenPhil's ability to influence politics seems like a pretty",
+  "reasonable trade to me, at least depending on the actual numbers.",
+  "As an extreme case, I would sacrifice all current OpenPhil AI safety",
+  "funding in exchange for OpenPhil getting to pick which major party",
+  "wins every US presidential election until the singularity ."
+ ],
+ "places": [
+  [
+   66,
+   60,
+   3451,
+   188
+  ],
+  [
+   66,
+   218,
+   3407,
+   346
+  ],
+  [
+   66,
+   377,
+   3339,
+   505
+  ],
+  [
+   66,
+   535,
+   3390,
+   663
+  ],
+  [
+   66,
+   694,
+   3389,
+   822
+  ],
+  [
+   66,
+   852,
+   2802,
+   980
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/wn5jTrtKkhspshA4c/michaeldickens-s-shortform?commentId=nj2KKgcwYf5rYd77c",
+ "page_sha256": "9619a6a606dd1f9b6caf4523cffd41221346ce67befa7de759b1fd84e2621a11",
+ "how": "as a browser shows the saved page, one whole paragraph",
+ "seen": "2026-12-25T10:27:23Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

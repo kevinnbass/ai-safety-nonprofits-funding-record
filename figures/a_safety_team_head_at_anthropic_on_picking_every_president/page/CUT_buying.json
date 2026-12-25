@@ -1,0 +1,69 @@
+{
+ "sha256": "08fbec2789dc045aa67b30e731696b97c78a1c90ec17873361c58ec8251d1ada",
+ "box": null,
+ "document": "Evan Hubinger, comment on LessWrong, October 2, 2024",
+ "words": "I don't know the actual marginal increase in political influence that they're buying here, but my guess would be that the numbers pencil and OpenPhil is making the right call.",
+ "marked_words": "political influence that they're buying",
+ "marks": [
+  [
+   2163,
+   0,
+   3976,
+   125
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3981,
+   125
+  ],
+  [
+   0,
+   151,
+   4006,
+   276
+  ],
+  [
+   0,
+   302,
+   470,
+   427
+  ]
+ ],
+ "row_words": [
+  "I don't know the actual marginal increase in political influence that they're buying",
+  "here, but my guess would be that the numbers pencil and OpenPhil is making the",
+  "right call."
+ ],
+ "places": [
+  [
+   66,
+   60,
+   4047,
+   185
+  ],
+  [
+   66,
+   218,
+   4072,
+   343
+  ],
+  [
+   66,
+   377,
+   536,
+   502
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/wn5jTrtKkhspshA4c/michaeldickens-s-shortform?commentId=nj2KKgcwYf5rYd77c",
+ "page_sha256": "9619a6a606dd1f9b6caf4523cffd41221346ce67befa7de759b1fd84e2621a11",
+ "how": "as a browser shows the saved page, one whole sentence",
+ "seen": "2026-12-25T10:33:44Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

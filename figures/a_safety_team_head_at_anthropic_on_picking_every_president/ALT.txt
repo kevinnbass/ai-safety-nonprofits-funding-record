@@ -1,0 +1,12 @@
+The head of a safety team at Anthropic wrote that he’d give up all the AI safety money of a billionaire’s group, if it got to pick which party wins every US presidential election.
+October 2, 2024. Evan Hubinger, head of Alignment Stress-Testing at Anthropic. A comment on LessWrong, the forum of the AI safety world.
+Imo sacrificing a bunch of OpenPhil AI safety funding in exchange for improving OpenPhil’s ability to influence politics seems like a pretty reasonable trade to me, at least depending on the actual numbers. As an extreme case, I would sacrifice all current OpenPhil AI safety funding in exchange for OpenPhil getting to pick which major party wins every US presidential election until the singularity .
+I don’t know the actual marginal increase in political influence that they’re buying here, but my guess would be that the numbers pencil and OpenPhil is making the right call.
+Whom the two gave their own money to.
+Dustin Moskovitz, the billionaire, August 28 to October 22, 2024: $50,000,000 to the super PAC behind Kamala Harris.
+Evan Hubinger, in 2025 and 2026: $276,000 to Democrats in Congress, candidates and party committees; $458,450 to state parties, the Democratic governors’ group and state candidates.
+His own opinion and his own money. “OpenPhil” is Open Philanthropy, the group that
+hands out Moskovitz’s money, now called Coefficient Giving. Hubinger named no party
+there, and the forum’s vote went against him, minus 51. Moskovitz gave as a private
+person. Gifts that came back to Hubinger are taken off. He also gave to two groups for
+rules on AI and to Anthropic’s own PAC, which gives to both parties.

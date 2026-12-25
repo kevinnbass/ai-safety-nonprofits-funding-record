@@ -1,0 +1,359 @@
+{
+ "card": {
+  "date": "October 2, 2024",
+  "foot": [
+   "His own opinion and his own money. “OpenPhil” is Open Philanthropy, the group that",
+   "hands out Moskovitz’s money, now called Coefficient Giving. Hubinger named no party",
+   "there, and the forum’s vote went against him, minus 51. Moskovitz gave as a private",
+   "person. Gifts that came back to Hubinger are taken off. He also gave to two groups for",
+   "rules on AI and to Anthropic’s own PAC, which gives to both parties."
+  ],
+  "high": 3362,
+  "kind": "wordsandsums",
+  "more": "A comment on LessWrong, the forum of the AI safety world",
+  "over": "Whom the two gave their own money to",
+  "prints": [
+   {
+    "cut": "CUT_comment",
+    "marks": [
+     [
+      1661,
+      616,
+      3318,
+      744
+     ],
+     [
+      5,
+      770,
+      2705,
+      898
+     ]
+    ],
+    "size": 0.64,
+    "words": "Imo sacrificing a bunch of OpenPhil AI safety funding in exchange for improving OpenPhil’s ability to influence politics seems like a pretty reasonable trade to me, at least depending on the actual numbers. As an extreme case, I would sacrifice all current OpenPhil AI safety funding in exchange for OpenPhil getting to pick which major party wins every US presidential election until the singularity ."
+   },
+   {
+    "cut": "CUT_buying",
+    "marks": [
+     [
+      2163,
+      0,
+      3976,
+      125
+     ]
+    ],
+    "size": 0.64,
+    "words": "I don’t know the actual marginal increase in political influence that they’re buying here, but my guess would be that the numbers pencil and OpenPhil is making the right call."
+   }
+  ],
+  "sums": [
+   {
+    "name": "Dustin Moskovitz, the billionaire",
+    "parts": [
+     {
+      "lines": [
+       "to the super PAC",
+       "behind Kamala Harris"
+      ],
+      "usd": "$50,000,000"
+     }
+    ],
+    "what": "August 28 to October 22, 2024"
+   },
+   {
+    "name": "Evan Hubinger",
+    "parts": [
+     {
+      "lines": [
+       "to Democrats in Congress,",
+       "candidates and party committees"
+      ],
+      "usd": "$276,000"
+     },
+     {
+      "lines": [
+       "to state parties, the Democratic",
+       "governors’ group and state candidates"
+      ],
+      "usd": "$458,450"
+     }
+    ],
+    "what": "in 2025 and 2026"
+   }
+  ],
+  "title": [
+   "The head of a safety team at Anthropic wrote that he’d give up",
+   "all the AI safety money of a billionaire’s group, if it got to",
+   "pick which party wins every US presidential election."
+  ],
+  "title_size": 90,
+  "under": "",
+  "who": "Evan Hubinger, head of Alignment Stress-Testing at Anthropic"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2702,
+    211
+   ],
+   "text": "The head of a safety team at Anthropic wrote that he’d give up"
+  },
+  {
+   "box": [
+    130,
+    245,
+    2425,
+    331
+   ],
+   "text": "all the AI safety money of a billionaire’s group, if it got to"
+  },
+  {
+   "box": [
+    130,
+    365,
+    2312,
+    451
+   ],
+   "text": "pick which party wins every US presidential election."
+  },
+  {
+   "box": [
+    130,
+    3179,
+    2226,
+    3247
+   ],
+   "text": "rules on AI and to Anthropic’s own PAC, which gives to both parties."
+  },
+  {
+   "box": [
+    130,
+    3085,
+    2799,
+    3153
+   ],
+   "text": "person. Gifts that came back to Hubinger are taken off. He also gave to two groups for"
+  },
+  {
+   "box": [
+    130,
+    2992,
+    2705,
+    3059
+   ],
+   "text": "there, and the forum’s vote went against him, minus 51. Moskovitz gave as a private"
+  },
+  {
+   "box": [
+    130,
+    2898,
+    2823,
+    2966
+   ],
+   "text": "hands out Moskovitz’s money, now called Coefficient Giving. Hubinger named no party"
+  },
+  {
+   "box": [
+    130,
+    2804,
+    2748,
+    2872
+   ],
+   "text": "His own opinion and his own money. “OpenPhil” is Open Philanthropy, the group that"
+  },
+  {
+   "box": [
+    132,
+    558,
+    982,
+    657
+   ],
+   "text": "October 2, 2024"
+  },
+  {
+   "box": [
+    1090,
+    548,
+    2744,
+    603
+   ],
+   "text": "Evan Hubinger, head of Alignment Stress-Testing at Anthropic"
+  },
+  {
+   "box": [
+    1090,
+    620,
+    2525,
+    673
+   ],
+   "text": "A comment on LessWrong, the forum of the AI safety world"
+  },
+  {
+   "box": [
+    130,
+    1803,
+    1262,
+    1862
+   ],
+   "text": "Whom the two gave their own money to"
+  },
+  {
+   "box": [
+    130,
+    1902,
+    980,
+    1954
+   ],
+   "text": "Dustin Moskovitz, the billionaire"
+  },
+  {
+   "box": [
+    130,
+    1974,
+    863,
+    2026
+   ],
+   "text": "August 28 to October 22, 2024"
+  },
+  {
+   "box": [
+    130,
+    2067,
+    1090,
+    2216
+   ],
+   "text": "$50,000,000"
+  },
+  {
+   "box": [
+    130,
+    2235,
+    540,
+    2289
+   ],
+   "text": "to the super PAC"
+  },
+  {
+   "box": [
+    130,
+    2306,
+    648,
+    2348
+   ],
+   "text": "behind Kamala Harris"
+  },
+  {
+   "box": [
+    1530,
+    1902,
+    1922,
+    1957
+   ],
+   "text": "Evan Hubinger"
+  },
+  {
+   "box": [
+    1530,
+    1974,
+    1949,
+    2016
+   ],
+   "text": "in 2025 and 2026"
+  },
+  {
+   "box": [
+    1530,
+    2067,
+    2255,
+    2216
+   ],
+   "text": "$276,000"
+  },
+  {
+   "box": [
+    1530,
+    2235,
+    2174,
+    2289
+   ],
+   "text": "to Democrats in Congress,"
+  },
+  {
+   "box": [
+    1530,
+    2306,
+    2343,
+    2359
+   ],
+   "text": "candidates and party committees"
+  },
+  {
+   "box": [
+    1530,
+    2399,
+    2255,
+    2548
+   ],
+   "text": "$458,450"
+  },
+  {
+   "box": [
+    1530,
+    2568,
+    2291,
+    2621
+   ],
+   "text": "to state parties, the Democratic"
+  },
+  {
+   "box": [
+    1530,
+    2637,
+    2461,
+    2691
+   ],
+   "text": "governors’ group and state candidates"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    515,
+    2870,
+    521
+   ],
+   "name": "the line over the date"
+  },
+  {
+   "box": [
+    130,
+    691,
+    2870,
+    1338
+   ],
+   "name": "the print CUT_comment"
+  },
+  {
+   "box": [
+    130,
+    1354,
+    2870,
+    1699
+   ],
+   "name": "the print CUT_buying"
+  },
+  {
+   "box": [
+    130,
+    1763,
+    2870,
+    1769
+   ],
+   "name": "the line over the sums"
+  }
+ ],
+ "size": 1
+}

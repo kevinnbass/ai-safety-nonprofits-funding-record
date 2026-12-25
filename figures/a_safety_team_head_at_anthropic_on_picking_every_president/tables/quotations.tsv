@@ -1,0 +1,16 @@
+id	source_id	who	page	words
+Q1	S3	Evan Hubinger on himself	-	Head of Alignment Stress-Testing at Anthropic
+Q2	S3	Evan Hubinger on himself	-	My posts and comments are my own and do not represent Anthropic's positions, policies, strategies, or opinions.
+Q3	S1	Evan Hubinger	-	Imo sacrificing a bunch of OpenPhil AI safety funding in exchange for improving OpenPhil's ability to influence politics seems like a pretty reasonable trade to me, at least depending on the actual numbers. As an extreme case, I would sacrifice all current OpenPhil AI safety funding in exchange for OpenPhil getting to pick which major party wins every US presidential election until the singularity.
+Q4	S1	Evan Hubinger	-	Concretely, the current presidential election seems extremely important to me from an AI safety perspective, I expect that importance to only go up in future elections, and I think OpenPhil is correct on what candidates are best from an AI safety perspective.
+Q5	S1	Evan Hubinger	-	Furthermore, I don't think independent AI safety funding is that important anymore; models are smart enough now that most of the work to do in AI safety is directly working with them, most of that is happening at labs, and probably the most important other stuff to do is governance and policy work, which this strategy seems helpful for.
+Q6	S1	Evan Hubinger	-	I don't know the actual marginal increase in political influence that they're buying here, but my guess would be that the numbers pencil and OpenPhil is making the right call.
+Q7	S2	Oliver Habryka	-	As a concrete example, as far as I can piece together from various things I have heard, Open Phil does not want to fund anything that is even slightly right of center in any policy work.
+Q8	S2	Oliver Habryka	-	I don't think this is because of any COIs, it's because Dustin is very active in the democratic party and doesn't want to be affiliated with anything that is right-coded.
+Q9	S2	Oliver Habryka	-	Speculating about adversarial and somewhat deceptive PR optimization, which is inherently very hard and somewhat paranoia inducing.
+Q10	S2	gw, in the same thread	-	which is non-partisan and intentionally places congressional fellows in both Democratic and Republican offices
+Q11	S2	Oliver Habryka	-	Yeah, I currently think Open Phil's policy activism has been harmful for the world, and will probably continue to be, so by my lights this is causing harm with the justification of causing even more harm.
+Q12	S2	Oliver Habryka	-	I agree they will probably get the bit right about what major political party would be better, but sadly the effects of policy work are much more nuanced and detailed than that, and also they will have extremely little influence on who wins the general elections.
+Q13	S2	Oliver Habryka	-	have extremely little influence on who wins the general elections
+Q14	S4	Anthropic	-	The round included participation from James McClave, Dustin Moskovitz, the Center for Emerging Risk Research, Eric Schmidt, and others.
+Q15	S10	the Democratic Governors Association	51	Team Lead
