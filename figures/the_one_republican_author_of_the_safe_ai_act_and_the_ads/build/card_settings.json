@@ -1,0 +1,146 @@
+{
+ "card": {
+  "title": [
+   "The AI safety bill is \"bipartisan\" and \"endorsed by",
+   "key AI safety groups.\" Follow both, and you meet",
+   "the same two people."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another",
+   "$20 million on July 21. It says that its money can't be used to influence elections. No",
+   "filing says whose money paid for the ads. A campaign can't steer a super PAC, and",
+   "Maloy had been Stewart's top lawyer in Congress. Maloy says that she \"worked hard\"",
+   "for the states' own AI rules. We found no tie of the other three groups to the two."
+  ]
+ },
+ "picture": {
+  "kind": "twohalves",
+  "table": "the_two_halves",
+  "ads": "the_ads",
+  "tables": [
+   "the_two_halves",
+   "the_ads"
+  ],
+  "high": 3232,
+  "title_size": 96,
+  "over": "Sara Jacobs (D-Calif.), one of its three authors, December 20, 2026: The SAFE AI Act is",
+  "quote": [
+   [
+    [
+     "\"the only effort in Congress that's ",
+     0
+    ],
+    [
+     "bipartisan",
+     1
+    ],
+    [
+     ", addresses these",
+     0
+    ]
+   ],
+   [
+    [
+     "catastrophic threats, allows states to regulate AI too, and is",
+     0
+    ]
+   ],
+   [
+    [
+     "endorsed by key AI safety groups",
+     1
+    ],
+    [
+     ".\"",
+     0
+    ]
+   ]
+  ],
+  "halves": [
+   {
+    "half": "bipartisan",
+    "under": "Its three authors",
+    "names": [
+     {
+      "name": "Sara Jacobs",
+      "say": "",
+      "dark": false,
+      "show": "Sara Jacobs, Democrat"
+     },
+     {
+      "name": "Don Beyer",
+      "say": "",
+      "dark": false,
+      "show": "Don Beyer, Democrat"
+     },
+     {
+      "name": "Celeste Maloy",
+      "say": "The only Republican, from Utah",
+      "dark": true,
+      "show": "Celeste Maloy"
+     }
+    ],
+    "big": "$998,739",
+    "small": [
+     "for ads and mailers for Maloy in May and June 2026,",
+     "by the super PAC that Chris Stewart ran"
+    ]
+   },
+   {
+    "half": "endorsed by key AI safety groups",
+    "under": "The six groups in the press release",
+    "names": [
+     {
+      "name": "Americans for Responsible Innovation",
+      "say": "Brad Carson is its president",
+      "dark": true,
+      "show": "Americans for Responsible Innovation"
+     },
+     {
+      "name": "Future of Life Institute",
+      "say": "",
+      "dark": false,
+      "show": "Future of Life Institute"
+     },
+     {
+      "name": "Alliance for Secure AI",
+      "say": "Chris Stewart is on its advisory board",
+      "dark": true,
+      "show": "Alliance for Secure AI"
+     },
+     {
+      "name": "Encode",
+      "say": "",
+      "dark": false,
+      "show": "Encode"
+     },
+     {
+      "name": "AI Policy Network",
+      "say": "Chris Stewart, registered as its lobbyist in 2026",
+      "dark": true,
+      "show": "AI Policy Network"
+     },
+     {
+      "name": "Demand Progress",
+      "say": "",
+      "dark": false,
+      "show": "Demand Progress"
+     }
+    ]
+   }
+  ],
+  "bar": [
+   "Brad Carson and Chris Stewart started Public First Action",
+   "Nearly all of that super PAC's money came from it"
+  ],
+  "last": {
+   "over": "Carson on the bill, November 19 and again December 2, 2026",
+   "print": [
+    "CUT_gold",
+    0.66
+   ]
+  }
+ }
+}

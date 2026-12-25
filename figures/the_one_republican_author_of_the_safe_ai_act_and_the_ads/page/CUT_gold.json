@@ -1,0 +1,56 @@
+{
+ "sha256": "f98b4c15ab5e386119528543eb76ef5275d21bbed0bbe517e62ef5176b472eb3",
+ "box": null,
+ "document": "Release of Don Beyer, Sara Jacobs and Celeste Maloy, December 2, 2026",
+ "words": "This is a gold standard proposal with bipartisan support that should guide the work of the next Congress as lawmakers debate how to regulate AI.",
+ "marked_words": "a gold standard proposal with bipartisan support",
+ "marks": [
+  [
+   382,
+   0,
+   2865,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3468,
+   128
+  ],
+  [
+   0,
+   154,
+   3993,
+   282
+  ]
+ ],
+ "row_words": [
+  "This is a gold standard proposal with bipartisan support that should",
+  "guide the work of the next Congress as lawmakers debate how to regulate AI."
+ ],
+ "places": [
+  [
+   826,
+   51,
+   4294,
+   179
+  ],
+  [
+   50,
+   195,
+   4043,
+   323
+  ]
+ ],
+ "address": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319",
+ "page_sha256": "fbb9bcc1cac31f624d7f32795f4f41cfb66f8d0341c36aa8a6f1ad675364fbfb",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:30:36Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
