@@ -1,0 +1,82 @@
+{
+ "card": {
+  "title": [
+   "The head of a big AI safety donor once wrote which",
+   "advisers he'd spoken with the most: \"close friends.\"",
+   "Two of the three went on to found Anthropic."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "He wrote this down himself. He saw \"risks in leaning too heavily on their thinking,\" and",
+   "he asked a significant number of other researchers, too. The donor's list has no grant to",
+   "Anthropic. It's called Coefficient Giving now. These are commitments, not payments."
+  ]
+ },
+ "picture": {
+  "kind": "printandthree",
+  "table": "what_he_wrote",
+  "people": "the_three_friends",
+  "numbers": "the_numbers",
+  "tables": [
+   "what_he_wrote",
+   "the_three_friends",
+   "the_numbers"
+  ],
+  "high": 2740,
+  "title_size": 96,
+  "sheet": {
+   "day": "May 6, 2016",
+   "over": "Holden Karnofsky, May 6, 2016",
+   "more": "Then the head of Open Philanthropy, one of the biggest donors of AI safety, on its website",
+   "color": "#a29c8e",
+   "print": [
+    "CUT_friends",
+    0.92
+   ]
+  },
+  "over": "What became of the three",
+  "columns": [
+   {
+    "name": "Dario Amodei",
+    "has": "runs it",
+    "big": "Runs Anthropic",
+    "small": [
+     "By 2014 Karnofsky's",
+     "housemate, and paid",
+     "for some of his work"
+    ],
+    "color": "#dd9474"
+   },
+   {
+    "name": "Chris Olah",
+    "has": "co-founder of Anthropic",
+    "big": "Co-founded it",
+    "small": [
+     "Anthropic, in 2021,",
+     "with Amodei and",
+     "five others"
+    ],
+    "color": "#dd9474"
+   },
+   {
+    "name": "Jacob Steinhardt",
+    "has": "$3,928,634",
+    "big": "$3.9 million",
+    "small": [
+     "committed by the same",
+     "donor to his AI safety",
+     "research, 2019 to 2026"
+    ],
+    "color": "#a9b2bf"
+   }
+  ],
+  "sum": {
+   "what": "committed under the donor's AI label, 640 grants, list of December 21, 2026",
+   "number": "$1,170,554,275",
+   "over": "What the donor has committed to AI",
+   "big": "almost $1.2 billion",
+   "small": "in 640 grants, by its own list"
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "sha256": "54366f2814fac3a3ceb614d8008d2fe7debc0278d0fad19061a381fa23410989",
+ "box": null,
+ "document": "Holden Karnofsky for Open Philanthropy, Some Background on Our Views Regarding Advanced Artificial Intelligence, May 6, 2016",
+ "words": "The technical advisors I have spoken with the most on this topic are close friends I’ve met through GiveWell and effective altruism: Dario Amodei , Chris Olah and Jacob Steinhardt .",
+ "marked_words": "are close friends Dario Amodei , Chris Olah and Jacob Steinhardt",
+ "marks": [
+  [
+   510,
+   154,
+   1365,
+   282
+  ],
+  [
+   1186,
+   308,
+   2770,
+   436
+  ],
+  [
+   5,
+   462,
+   871,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2809,
+   128
+  ],
+  [
+   0,
+   154,
+   2781,
+   282
+  ],
+  [
+   0,
+   308,
+   2775,
+   436
+  ],
+  [
+   0,
+   462,
+   908,
+   590
+  ]
+ ],
+ "row_words": [
+  "The technical advisors I have spoken with the most on",
+  "this topic are close friends I’ve met through GiveWell",
+  "and effective altruism: Dario Amodei , Chris Olah and",
+  "Jacob Steinhardt ."
+ ],
+ "places": [
+  [
+   66,
+   49,
+   2875,
+   177
+  ],
+  [
+   66,
+   193,
+   2847,
+   321
+  ],
+  [
+   66,
+   337,
+   2841,
+   465
+  ],
+  [
+   66,
+   481,
+   974,
+   609
+  ]
+ ],
+ "address": "https://coefficientgiving.org/research/some-background-on-our-views-regarding-advanced-artificial-intelligence/",
+ "page_sha256": "914c97729d7395c9aeed161f59cf961a801f60a7b3857a421d62bb30b79ef4fb",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:16:22Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

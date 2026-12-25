@@ -1,0 +1,22 @@
+id	source_id	who	page	words
+Q1	S1	Holden Karnofsky	-	We're planning to make potential risks from advanced artificial intelligence a major priority in 2016.
+Q2	S1	Holden Karnofsky	-	The technical advisors I have spoken with the most on this topic are close friends I've met through GiveWell and effective altruism: Dario Amodei, Chris Olah and Jacob Steinhardt.
+Q3	S1	Holden Karnofsky	-	They are all relatively junior (as opposed to late-career) researchers; they do not constitute a representative sample of researchers; there are therefore risks in leaning too heavily on their thinking.
+Q4	S1	Holden Karnofsky	-	With that said, talking to them has brought the advantage of being able to conduct – and listen in on – a large number of very detailed discussions, and I consider all three to be clearly on the cutting edge of various aspects of AI and machine learning research.
+Q5	S1	Holden Karnofsky	-	As discussed below, we have made some attempts to supplement their thinking with outside perspectives, and hope to do more on this front. (We have also discussed our high-level conclusions with a significant number of AI and ML researchers. Conversations were in confidence and often time-constrained, but we saw few signs that our take is clearly unreasonable.)
+Q6	S1	Holden Karnofsky	-	Roughly and conceptually, transformative AI refers to potential future AI that precipitates a transition comparable to (or more significant than) the agricultural or industrial revolution.
+Q7	S1	Holden Karnofsky	-	With that said, I am comfortable saying that I think there is a nontrivial likelihood (at least 10% with moderate robustness, and at least 1% with high robustness) of transformative AI within the next 20 years.
+Q8	S1	Holden Karnofsky	-	Discussions of this possibility, and the subjective estimates of the technical advisors involved, are important to my view that there is a nontrivial probability of transformative AI in the next 20 years.
+Q9	S2	Holden Karnofsky	-	He is also a longtime GiveWell fan and supporter (see his 2009 guest post on the GiveWell blog), and the two of us have been housemates since GiveWell relocated to San Francisco.
+Q10	S2	Holden Karnofsky	-	We've recently started paying Dario for work that is focused on GiveWell's priorities. These expenses have fallen under the heading of "independent research contractors," which are covered by a specially earmarked grant from Good Ventures.
+Q11	S3	Open Philanthropy	-	Dario Amodei, PhD – Research Scientist, Baidu Silicon Valley AI Lab; Scientific Advisor, Open Philanthropy Project
+Q12	S3	Open Philanthropy	-	Jacob Steinhardt – PhD Student, Computer Science, Stanford University; Scientific Advisor, Open Philanthropy Project
+Q13	S4	Open Philanthropy	-	The Open Philanthropy Project recommended a grant of $30 million ($10 million per year for 3 years) in general support to OpenAI.
+Q14	S4	Open Philanthropy	-	OpenAI researchers Dario Amodei and Paul Christiano are both technical advisors to Open Philanthropy and live in the same house as Holden. In addition, Holden is engaged to Dario's sister Daniela.
+Q15	S5	Anthropic	-	The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype. The round included participation from James McClave, Dustin Moskovitz, the Center for Emerging Risk Research, Eric Schmidt, and others.
+Q16	S6	Coefficient Giving	-	Dustin Moskovitz co-founded Good Ventures with his wife Cari Tuna; he and Cari are Coefficient Giving's main funders.
+Q17	S7	Jacob Steinhardt	-	I am an Associate Professor of Statistics and EECS at UC Berkeley, where I'm also part of BAIR and CLIMB. I am also Founder & CEO of Transluce, a non-profit research lab building open, scalable technology for understanding frontier AI systems.
+Q18	S7	Jacob Steinhardt	-	During my post-doc year, I worked at OpenAI and Open Philanthropy.
+Q19	S8	Anthropic	255	We believe that our seven co-founders, Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, and Christopher Olah, as a group, are distinctly equipped to be stewards of our mission.
+Q20	S8	Anthropic	256	Dario Amodei has served as our Chief Executive Officer and a member of our board of directors since co-founding Anthropic in January 2021.
+Q21	S8	Anthropic	293	Holden Karnofsky, the spouse of Daniela Amodei, our executive officer and Chairperson of our board of directors, has been employed by us since January 2025.

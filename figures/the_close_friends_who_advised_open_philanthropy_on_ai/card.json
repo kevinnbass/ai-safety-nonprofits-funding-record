@@ -1,0 +1,421 @@
+{
+ "card": {
+  "columns": [
+   {
+    "big": "Runs Anthropic",
+    "color": "#dd9474",
+    "name": "Dario Amodei",
+    "small": [
+     "By 2014 Karnofsky’s",
+     "housemate, and paid",
+     "for some of his work"
+    ]
+   },
+   {
+    "big": "Co-founded it",
+    "color": "#dd9474",
+    "name": "Chris Olah",
+    "small": [
+     "Anthropic, in 2021,",
+     "with Amodei and",
+     "five others"
+    ]
+   },
+   {
+    "big": "$3.9 million",
+    "color": "#a9b2bf",
+    "name": "Jacob Steinhardt",
+    "small": [
+     "committed by the same",
+     "donor to his AI safety",
+     "research, 2019 to 2026"
+    ]
+   }
+  ],
+  "foot": [
+   "He wrote this down himself. He saw “risks in leaning too heavily on their thinking,” and",
+   "he asked a significant number of other researchers, too. The donor’s list has no grant to",
+   "Anthropic. It’s called Coefficient Giving now. These are commitments, not payments."
+  ],
+  "high": 2740,
+  "kind": "printandthree",
+  "over": "What became of the three",
+  "sheet": {
+   "color": "#a29c8e",
+   "cut": "CUT_friends",
+   "marks": [
+    [
+     510,
+     154,
+     1365,
+     282
+    ],
+    [
+     1186,
+     308,
+     2770,
+     436
+    ],
+    [
+     5,
+     462,
+     871,
+     590
+    ]
+   ],
+   "more": "Then the head of Open Philanthropy, one of the biggest donors of AI safety, on its website",
+   "over": "Holden Karnofsky, May 6, 2016",
+   "paper": [
+    255,
+    255,
+    255
+   ],
+   "size": 0.92,
+   "words": "The technical advisors I have spoken with the most on this topic are close friends I’ve met through GiveWell and effective altruism: Dario Amodei, Chris Olah and Jacob Steinhardt."
+  },
+  "title": [
+   "The head of a big AI safety donor once wrote which",
+   "advisers he’d spoken with the most: “close friends.”",
+   "Two of the three went on to found Anthropic."
+  ],
+  "title_size": 96,
+  "total": {
+   "big": "almost $1.2 billion",
+   "over": "What the donor has committed to AI",
+   "small": "in 640 grants, by its own list"
+  },
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2393,
+    216
+   ],
+   "text": "The head of a big AI safety donor once wrote which"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2389,
+    341
+   ],
+   "text": "advisers he’d spoken with the most: “close friends.”"
+  },
+  {
+   "box": [
+    130,
+    375,
+    2103,
+    466
+   ],
+   "text": "Two of the three went on to found Anthropic."
+  },
+  {
+   "box": [
+    130,
+    2557,
+    2743,
+    2625
+   ],
+   "text": "Anthropic. It’s called Coefficient Giving now. These are commitments, not payments."
+  },
+  {
+   "box": [
+    130,
+    2464,
+    2832,
+    2531
+   ],
+   "text": "he asked a significant number of other researchers, too. The donor’s list has no grant to"
+  },
+  {
+   "box": [
+    130,
+    2371,
+    2784,
+    2438
+   ],
+   "text": "He wrote this down himself. He saw “risks in leaning too heavily on their thinking,” and"
+  },
+  {
+   "box": [
+    130,
+    568,
+    1004,
+    627
+   ],
+   "text": "Holden Karnofsky, May 6, 2016"
+  },
+  {
+   "box": [
+    130,
+    640,
+    2069,
+    688
+   ],
+   "text": "Then the head of Open Philanthropy, one of the biggest donors of AI safety, on its website"
+  },
+  {
+   "box": [
+    130,
+    1373,
+    874,
+    1420
+   ],
+   "text": "What became of the three"
+  },
+  {
+   "box": [
+    164,
+    1509,
+    529,
+    1556
+   ],
+   "text": "Dario Amodei"
+  },
+  {
+   "box": [
+    164,
+    1598,
+    779,
+    1678
+   ],
+   "text": "Runs Anthropic"
+  },
+  {
+   "box": [
+    164,
+    1703,
+    673,
+    1759
+   ],
+   "text": "By 2014 Karnofsky’s"
+  },
+  {
+   "box": [
+    164,
+    1778,
+    689,
+    1833
+   ],
+   "text": "housemate, and paid"
+  },
+  {
+   "box": [
+    164,
+    1852,
+    673,
+    1896
+   ],
+   "text": "for some of his work"
+  },
+  {
+   "box": [
+    1090,
+    1509,
+    1372,
+    1556
+   ],
+   "text": "Chris Olah"
+  },
+  {
+   "box": [
+    1090,
+    1598,
+    1645,
+    1662
+   ],
+   "text": "Co-founded it"
+  },
+  {
+   "box": [
+    1090,
+    1703,
+    1554,
+    1759
+   ],
+   "text": "Anthropic, in 2021,"
+  },
+  {
+   "box": [
+    1090,
+    1778,
+    1514,
+    1822
+   ],
+   "text": "with Amodei and"
+  },
+  {
+   "box": [
+    1090,
+    1852,
+    1353,
+    1896
+   ],
+   "text": "five others"
+  },
+  {
+   "box": [
+    2016,
+    1509,
+    2475,
+    1556
+   ],
+   "text": "Jacob Steinhardt"
+  },
+  {
+   "box": [
+    2016,
+    1589,
+    2476,
+    1670
+   ],
+   "text": "$3.9 million"
+  },
+  {
+   "box": [
+    2016,
+    1704,
+    2608,
+    1759
+   ],
+   "text": "committed by the same"
+  },
+  {
+   "box": [
+    2016,
+    1778,
+    2548,
+    1833
+   ],
+   "text": "donor to his AI safety"
+  },
+  {
+   "box": [
+    2016,
+    1851,
+    2597,
+    1903
+   ],
+   "text": "research, 2019 to 2026"
+  },
+  {
+   "box": [
+    130,
+    2039,
+    1159,
+    2086
+   ],
+   "text": "What the donor has committed to AI"
+  },
+  {
+   "box": [
+    130,
+    2112,
+    1662,
+    2269
+   ],
+   "text": "almost $1.2 billion"
+  },
+  {
+   "box": [
+    1702,
+    2207,
+    2306,
+    2255
+   ],
+   "text": "in 640 grants, by its own list"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    530,
+    2870,
+    536
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    702,
+    2870,
+    1301
+   ],
+   "name": "the print CUT_friends"
+  },
+  {
+   "box": [
+    130,
+    1335,
+    2870,
+    1341
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1455,
+    1016,
+    1967
+   ],
+   "holds": [
+    "Dario Amodei",
+    "Runs Anthropic",
+    "By 2014 Karnofsky’s",
+    "housemate, and paid",
+    "for some of his work"
+   ],
+   "name": "the box 1"
+  },
+  {
+   "box": [
+    1056,
+    1455,
+    1942,
+    1967
+   ],
+   "holds": [
+    "Chris Olah",
+    "Co-founded it",
+    "Anthropic, in 2021,",
+    "with Amodei and",
+    "five others"
+   ],
+   "name": "the box 2"
+  },
+  {
+   "box": [
+    1982,
+    1455,
+    2868,
+    1967
+   ],
+   "holds": [
+    "Jacob Steinhardt",
+    "$3.9 million",
+    "committed by the same",
+    "donor to his AI safety",
+    "research, 2019 to 2026"
+   ],
+   "name": "the box 3"
+  },
+  {
+   "box": [
+    130,
+    2001,
+    2870,
+    2007
+   ],
+   "name": "the line 3"
+  }
+ ],
+ "size": 1
+}
