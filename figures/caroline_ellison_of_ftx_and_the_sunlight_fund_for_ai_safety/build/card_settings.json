@@ -1,0 +1,81 @@
+{
+ "card": {
+  "title": [
+   "Caroline Ellison went to prison for her part in Sam",
+   "Bankman-Fried's crypto fraud. Now she's one of two people",
+   "who run a fund for AI safety and pick who gets the money."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Every grant is public, with its reasons, and the two usually talk about each one. She",
+   "pleaded guilty, testified against Bankman-Fried, served her time and says that she's",
+   "deeply sorry. $10,000 in the fund is her own. The grants are those on the fund's page on",
+   "December 25, 2026."
+  ]
+ },
+ "picture": {
+  "kind": "yearsandgrants",
+  "table": "on_whose_word",
+  "tables": [
+   "on_whose_word"
+  ],
+  "high": 3440,
+  "title_size": 96,
+  "years": [
+   [
+    "2022",
+    "FTX starts a fund of its own",
+    [
+     [
+      "February 28, on what it wants to pay for, among other things",
+      "CUT_safe",
+      0.68
+     ],
+     [
+      "Who else pays for it, next to Sam Bankman-Fried",
+      "CUT_major",
+      0.68
+     ]
+    ]
+   ],
+   [
+    "2024",
+    "Two years in prison",
+    [
+     [
+      "The sentence of September 24, for her part in the fraud",
+      "",
+      0
+     ]
+    ]
+   ],
+   [
+    "2026",
+    "The Sunlight Fund for AI safety",
+    [
+     [
+      "Run by Austin Chen and Caroline Ellison, on why its grants are public",
+      "CUT_trust",
+      0.94
+     ],
+     [
+      "On her own list of what she'd like to pay for",
+      "CUT_pause",
+      0.68
+     ]
+    ]
+   ]
+  ],
+  "who": [
+   [
+    "Caroline Ellison",
+    "Ellison recommended 8 grants, $71,960"
+   ],
+   [
+    "Austin Chen",
+    "Chen recommended 8, $63,500"
+   ]
+  ]
+ }
+}

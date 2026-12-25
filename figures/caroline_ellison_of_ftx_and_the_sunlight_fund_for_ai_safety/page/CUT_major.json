@@ -1,0 +1,75 @@
+{
+ "sha256": "19fec83e2a26b1d2e320cd35a4f63b339e9155bbe94049aaa60ac438fa843c8f",
+ "box": null,
+ "document": "FTX Foundation, Announcing the Future Fund, February 28, 2022",
+ "words": "FTX Foundation is also funded by major contributions from Caroline Ellison, Gary Wang, and Nishad Singh.",
+ "marked_words": "major contributions from Caroline Ellison,",
+ "marks": [
+  [
+   1797,
+   0,
+   2111,
+   128
+  ],
+  [
+   5,
+   154,
+   1877,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2116,
+   128
+  ],
+  [
+   0,
+   154,
+   2170,
+   282
+  ],
+  [
+   0,
+   308,
+   1328,
+   436
+  ]
+ ],
+ "row_words": [
+  "FTX Foundation is also funded by major",
+  "contributions from Caroline Ellison, Gary",
+  "Wang, and Nishad Singh."
+ ],
+ "places": [
+  [
+   50,
+   51,
+   2166,
+   179
+  ],
+  [
+   50,
+   195,
+   2220,
+   323
+  ],
+  [
+   50,
+   339,
+   1378,
+   467
+  ]
+ ],
+ "address": "https://forum.effectivealtruism.org/posts/2mx6xrDrwiEKzfgks/announcing-the-future-fund-1",
+ "page_sha256": "3312240f90110553ab0c43079cb3a2772e816346c81c1af53ab606bbbb490f58",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:36:01Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

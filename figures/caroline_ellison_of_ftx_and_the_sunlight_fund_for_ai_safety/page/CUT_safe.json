@@ -1,0 +1,56 @@
+{
+ "sha256": "7ebaeedeb7055b961b47c5f283cf783e476d097a3beb55b86139f2a53aaa9348",
+ "box": null,
+ "document": "FTX Foundation, Announcing the Future Fund, February 28, 2022",
+ "words": "Our areas of interest include the safe development of artificial intelligence,",
+ "marked_words": "the safe development of artificial intelligence,",
+ "marks": [
+  [
+   5,
+   154,
+   2374,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1476,
+   128
+  ],
+  [
+   0,
+   154,
+   2379,
+   282
+  ]
+ ],
+ "row_words": [
+  "Our areas of interest include",
+  "the safe development of artificial intelligence,"
+ ],
+ "places": [
+  [
+   1042,
+   50,
+   2518,
+   178
+  ],
+  [
+   50,
+   194,
+   2429,
+   322
+  ]
+ ],
+ "address": "https://forum.effectivealtruism.org/posts/2mx6xrDrwiEKzfgks/announcing-the-future-fund-1",
+ "page_sha256": "3312240f90110553ab0c43079cb3a2772e816346c81c1af53ab606bbbb490f58",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:36:02Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

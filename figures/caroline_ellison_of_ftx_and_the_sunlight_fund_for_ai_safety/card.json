@@ -1,0 +1,527 @@
+{
+ "card": {
+  "foot": [
+   "Every grant is public, with its reasons, and the two usually talk about each one. She",
+   "pleaded guilty, testified against Bankman-Fried, served her time and says that she’s",
+   "deeply sorry. $10,000 in the fund is her own. The grants are those on the fund’s page on",
+   "December 25, 2026."
+  ],
+  "high": 3440,
+  "kind": "yearsandgrants",
+  "title": [
+   "Caroline Ellison went to prison for her part in Sam",
+   "Bankman-Fried’s crypto fraud. Now she’s one of two people",
+   "who run a fund for AI safety and pick who gets the money."
+  ],
+  "title_size": 96,
+  "under": "",
+  "who": [
+   {
+    "grants": 8,
+    "words": "Ellison recommended 8 grants, $71,960"
+   },
+   {
+    "grants": 8,
+    "words": "Chen recommended 8, $63,500"
+   }
+  ],
+  "years": [
+   {
+    "head": "FTX starts a fund of its own",
+    "parts": [
+     {
+      "cut": "CUT_safe",
+      "marks": [
+       [
+        5,
+        154,
+        2374,
+        282
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "say": "February 28, on what it wants to pay for, among other things",
+      "size": 0.68,
+      "words": "Our areas of interest include the safe development of artificial intelligence,"
+     },
+     {
+      "cut": "CUT_major",
+      "marks": [
+       [
+        1797,
+        0,
+        2111,
+        128
+       ],
+       [
+        5,
+        154,
+        1877,
+        282
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "say": "Who else pays for it, next to Sam Bankman-Fried",
+      "size": 0.68,
+      "words": "FTX Foundation is also funded by major contributions from Caroline Ellison, Gary Wang, and Nishad Singh."
+     }
+    ],
+    "year": "2022"
+   },
+   {
+    "head": "Two years in prison",
+    "parts": [
+     {
+      "cut": "",
+      "say": "The sentence of September 24, for her part in the fraud"
+     }
+    ],
+    "year": "2024"
+   },
+   {
+    "head": "The Sunlight Fund for AI safety",
+    "parts": [
+     {
+      "cut": "CUT_trust",
+      "marks": [
+       [
+        5,
+        153,
+        1973,
+        280
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "say": "Run by Austin Chen and Caroline Ellison, on why its grants are public",
+      "size": 0.94,
+      "words": "This allows donors to see what we’re doing rather than needing to blindly trust us."
+     },
+     {
+      "cut": "CUT_pause",
+      "marks": [
+       [
+        701,
+        0,
+        1627,
+        128
+       ]
+      ],
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "say": "On her own list of what she’d like to pay for",
+      "size": 0.68,
+      "words": "advocacy for pausing or pacing"
+     }
+    ],
+    "year": "2026"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2306,
+    217
+   ],
+   "text": "Caroline Ellison went to prison for her part in Sam"
+  },
+  {
+   "box": [
+    130,
+    251,
+    2751,
+    342
+   ],
+   "text": "Bankman-Fried’s crypto fraud. Now she’s one of two people"
+  },
+  {
+   "box": [
+    130,
+    376,
+    2680,
+    467
+   ],
+   "text": "who run a fund for AI safety and pick who gets the money."
+  },
+  {
+   "box": [
+    130,
+    3262,
+    770,
+    3325
+   ],
+   "text": "December 25, 2026."
+  },
+  {
+   "box": [
+    130,
+    3161,
+    2858,
+    3236
+   ],
+   "text": "deeply sorry. $10,000 in the fund is her own. The grants are those on the fund’s page on"
+  },
+  {
+   "box": [
+    130,
+    3068,
+    2718,
+    3135
+   ],
+   "text": "pleaded guilty, testified against Bankman-Fried, served her time and says that she’s"
+  },
+  {
+   "box": [
+    130,
+    2974,
+    2707,
+    3042
+   ],
+   "text": "Every grant is public, with its reasons, and the two usually talk about each one. She"
+  },
+  {
+   "box": [
+    130,
+    558,
+    527,
+    673
+   ],
+   "text": "2022"
+  },
+  {
+   "box": [
+    600,
+    573,
+    2103,
+    662
+   ],
+   "text": "FTX starts a fund of its own"
+  },
+  {
+   "box": [
+    600,
+    698,
+    2003,
+    750
+   ],
+   "text": "February 28, on what it wants to pay for, among other things"
+  },
+  {
+   "box": [
+    600,
+    1054,
+    1743,
+    1106
+   ],
+   "text": "Who else pays for it, next to Sam Bankman-Fried"
+  },
+  {
+   "box": [
+    130,
+    1560,
+    527,
+    1675
+   ],
+   "text": "2024"
+  },
+  {
+   "box": [
+    600,
+    1576,
+    1655,
+    1687
+   ],
+   "text": "Two years in prison"
+  },
+  {
+   "box": [
+    600,
+    1700,
+    1891,
+    1752
+   ],
+   "text": "The sentence of September 24, for her part in the fraud"
+  },
+  {
+   "box": [
+    130,
+    1817,
+    527,
+    1935
+   ],
+   "text": "2026"
+  },
+  {
+   "box": [
+    600,
+    1835,
+    2300,
+    1948
+   ],
+   "text": "The Sunlight Fund for AI safety"
+  },
+  {
+   "box": [
+    600,
+    1960,
+    2202,
+    2012
+   ],
+   "text": "Run by Austin Chen and Caroline Ellison, on why its grants are public"
+  },
+  {
+   "box": [
+    600,
+    2387,
+    1598,
+    2439
+   ],
+   "text": "On her own list of what she’d like to pay for"
+  },
+  {
+   "box": [
+    130,
+    2803,
+    1182,
+    2865
+   ],
+   "text": "Ellison recommended 8 grants, $71,960"
+  },
+  {
+   "box": [
+    1506,
+    2803,
+    2357,
+    2862
+   ],
+   "text": "Chen recommended 8, $63,500"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    531,
+    2870,
+    537
+   ],
+   "name": "the line 2022"
+  },
+  {
+   "box": [
+    600,
+    765,
+    2870,
+    1017
+   ],
+   "name": "the print CUT_safe"
+  },
+  {
+   "box": [
+    600,
+    1121,
+    2870,
+    1477
+   ],
+   "name": "the print CUT_major"
+  },
+  {
+   "box": [
+    130,
+    1533,
+    2870,
+    1539
+   ],
+   "name": "the line 2024"
+  },
+  {
+   "box": [
+    130,
+    1793,
+    2870,
+    1799
+   ],
+   "name": "the line 2026"
+  },
+  {
+   "box": [
+    600,
+    2027,
+    2870,
+    2350
+   ],
+   "name": "the print CUT_trust"
+  },
+  {
+   "box": [
+    600,
+    2454,
+    2870,
+    2601
+   ],
+   "name": "the print CUT_pause"
+  },
+  {
+   "box": [
+    130,
+    2657,
+    286,
+    2777
+   ],
+   "name": "the grant 1 1"
+  },
+  {
+   "box": [
+    302,
+    2657,
+    458,
+    2777
+   ],
+   "name": "the grant 1 2"
+  },
+  {
+   "box": [
+    474,
+    2657,
+    630,
+    2777
+   ],
+   "name": "the grant 1 3"
+  },
+  {
+   "box": [
+    646,
+    2657,
+    802,
+    2777
+   ],
+   "name": "the grant 1 4"
+  },
+  {
+   "box": [
+    818,
+    2657,
+    974,
+    2777
+   ],
+   "name": "the grant 1 5"
+  },
+  {
+   "box": [
+    990,
+    2657,
+    1146,
+    2777
+   ],
+   "name": "the grant 1 6"
+  },
+  {
+   "box": [
+    1162,
+    2657,
+    1318,
+    2777
+   ],
+   "name": "the grant 1 7"
+  },
+  {
+   "box": [
+    1334,
+    2657,
+    1490,
+    2777
+   ],
+   "name": "the grant 1 8"
+  },
+  {
+   "box": [
+    1506,
+    2657,
+    1662,
+    2777
+   ],
+   "name": "the grant 2 1"
+  },
+  {
+   "box": [
+    1678,
+    2657,
+    1834,
+    2777
+   ],
+   "name": "the grant 2 2"
+  },
+  {
+   "box": [
+    1850,
+    2657,
+    2006,
+    2777
+   ],
+   "name": "the grant 2 3"
+  },
+  {
+   "box": [
+    2022,
+    2657,
+    2178,
+    2777
+   ],
+   "name": "the grant 2 4"
+  },
+  {
+   "box": [
+    2194,
+    2657,
+    2350,
+    2777
+   ],
+   "name": "the grant 2 5"
+  },
+  {
+   "box": [
+    2366,
+    2657,
+    2522,
+    2777
+   ],
+   "name": "the grant 2 6"
+  },
+  {
+   "box": [
+    2538,
+    2657,
+    2694,
+    2777
+   ],
+   "name": "the grant 2 7"
+  },
+  {
+   "box": [
+    2710,
+    2657,
+    2866,
+    2777
+   ],
+   "name": "the grant 2 8"
+  }
+ ],
+ "size": 1
+}

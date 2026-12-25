@@ -1,0 +1,43 @@
+{
+ "sha256": "d90d7db37a4f137a4a61a7759976b685189d00b565cfe0bf31e1d13ecfb7c8aa",
+ "box": null,
+ "document": "The Sunlight Fund's page, copy of December 25, 2026",
+ "words": "advocacy for pausing or pacing",
+ "marked_words": "pausing or pacing",
+ "marks": [
+  [
+   701,
+   0,
+   1627,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1632,
+   128
+  ]
+ ],
+ "row_words": [
+  "advocacy for pausing or pacing"
+ ],
+ "places": [
+  [
+   66,
+   53,
+   1698,
+   181
+  ]
+ ],
+ "address": "https://manifund.org/funds/sunlight",
+ "page_sha256": "bb620aa5f2f65d13c70b75488e567a0ef7953dceeeb5a13bf03a562ef946c7fd",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:25:08Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "sha256": "ab1d3e45b6b10ec782f4145f7c4d9f46c36f2b7dde119bb3b55785fac03c57ab",
+ "box": null,
+ "document": "The Sunlight Fund's page, copy of December 25, 2026",
+ "words": "This allows donors to see what we’re doing rather than needing to blindly trust us.",
+ "marked_words": "rather than needing to blindly trust us.",
+ "marks": [
+  [
+   5,
+   153,
+   1973,
+   280
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2255,
+   127
+  ],
+  [
+   0,
+   153,
+   1978,
+   280
+  ]
+ ],
+ "row_words": [
+  "This allows donors to see what we’re doing",
+  "rather than needing to blindly trust us."
+ ],
+ "places": [
+  [
+   66,
+   52,
+   2321,
+   179
+  ],
+  [
+   66,
+   196,
+   2044,
+   323
+  ]
+ ],
+ "address": "https://manifund.org/funds/sunlight",
+ "page_sha256": "bb620aa5f2f65d13c70b75488e567a0ef7953dceeeb5a13bf03a562ef946c7fd",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:25:10Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
