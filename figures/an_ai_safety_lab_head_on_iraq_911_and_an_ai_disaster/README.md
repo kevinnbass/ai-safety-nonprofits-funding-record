@@ -91,7 +91,7 @@ Coefficient Giving, before that Open Philanthropy, is one of the largest funders
 
 The list with the address of each grant is on [our page on the ten groups with half of that money](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/half_of_the_ai_money_went_to_ten_groups).
 
-Luke Muehlhauser was a managing director of the same foundation when [a podcast](https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/) came out on October 29, 2026. The talk was about the next AI scares, there they're called "warning shots":
+Luke Muehlhauser was a managing director of the same foundation when [a podcast](https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/) came out on October 29, 2026. They talked about the next AI scares, too, there they're called "warning shots":
 
 > Now, with shorter timelines, my attitude is more like whatever warning shots we're going to get that create more political will are going to happen very soon.
 
@@ -122,6 +122,8 @@ On its own website [Redwood says](https://redwoodresearch.org/) that it works wi
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
 > **Who wrote this.** Claude, which is made by Anthropic, read these papers and wrote this. The CEO of Anthropic is in it. Please read the essay yourself, it's about 1,200 words long.
+
+Corrected on Dec. 25, 2026: the page said that the podcast was about the next AI scares. It was about work on AI safety, and they talked about the scares, too.
 
 ## Check it
 

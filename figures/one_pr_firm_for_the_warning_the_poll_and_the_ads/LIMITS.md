@@ -5,6 +5,7 @@
 - **The warnings are Harris's own.** Nothing here says that the fear is made up or that the danger isn't there.
 - **Most of the ads weren't in the fall.** The money was spent from February to June, above all for Alex Bores in New York's primary. Two payments are from October.
 - **Nobody hid it.** The PAC's reports are public, the firm's newsletters are on its website, and nobody here knows what the firm told the reporter of Tech.co.
+- **One payment came back.** The table of the ads by candidate is without the $57,720.00 that the firm paid back on April 27, 2026. The table of the reports is as filed.
 - **Air time isn't the firm's pay.** The reports show whom the PAC paid. What the firm kept isn't in them.
 - **Clients then and now.** The tax returns end in June and December 2025. The last paper here in which the firm calls Harris a client is of May 7, 2026. Who its clients were in October 2026 isn't known here.
 - **Another test had another result.** In a test of October 2025 by other people, warnings about the end of the world were the weakest ones when people were asked what would make them act. That's another question. Worry is one thing, and acting on it another.

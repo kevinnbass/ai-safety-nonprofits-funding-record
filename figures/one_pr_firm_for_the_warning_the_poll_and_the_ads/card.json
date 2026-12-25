@@ -10,12 +10,13 @@
   ],
   "foot": [
    "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another",
-   "$20 million on July 21. Most of the PAC’s money came from that group. No filing says",
-   "whose money it passed on, and none says that the institute or the center paid for a",
-   "campaign ad. The poll’s page doesn’t say who asked for its questions. Hiring a PR firm",
-   "is legal, and the warnings are Harris’s own. Sources: the firm’s site, FEC, IRS."
+   "$20 million on July 21. It says that its money can’t be used to influence elections. Most",
+   "of the PAC’s money came from that group. No filing says whose money it passed on,",
+   "and none says that the institute or the center paid for a campaign ad. The poll’s page",
+   "doesn’t say who asked for its questions. Hiring a PR firm is legal, and the warnings are",
+   "Harris’s own. Sources: the firm’s site, FEC, IRS."
   ],
-  "high": 3720,
+  "high": 3750,
   "jobs": [
    {
     "label": "The warning on TV",
@@ -93,17 +94,17 @@
   ],
   "payers_line": "Two groups that warn about AI paid the firm, too:",
   "rest_says": "others",
-  "share": "0.8137605442390539472626801823",
+  "share": "0.8163109108455281592264478018",
   "size": 0.62,
   "title": [
    "The warning on TV, the poll that",
    "says you’re scared, the campaign ads.",
    "One PR firm worked on all three."
   ],
-  "title_size": 148,
+  "title_size": 136,
   "under": "",
   "whole_says": [
-   "$18.5 million",
+   "$18.4 million",
    "bought since Feb. 2026,",
    "all for Jobs and Democracy PAC"
   ]
@@ -113,287 +114,296 @@
    "box": [
     130,
     125,
-    2277,
-    265
+    2103,
+    254
    ],
    "text": "The warning on TV, the poll that"
   },
   {
    "box": [
     130,
-    299,
-    2709,
-    439
+    288,
+    2499,
+    417
    ],
    "text": "says you’re scared, the campaign ads."
   },
   {
    "box": [
     130,
-    473,
-    2304,
-    584
+    451,
+    2128,
+    553
    ],
    "text": "One PR firm worked on all three."
   },
   {
    "box": [
     130,
-    3537,
-    2478,
-    3605
+    3572,
+    1560,
+    3635
    ],
-   "text": "is legal, and the warnings are Harris’s own. Sources: the firm’s site, FEC, IRS."
+   "text": "Harris’s own. Sources: the firm’s site, FEC, IRS."
   },
   {
    "box": [
     130,
-    3444,
-    2793,
-    3511
+    3479,
+    2786,
+    3546
    ],
-   "text": "campaign ad. The poll’s page doesn’t say who asked for its questions. Hiring a PR firm"
+   "text": "doesn’t say who asked for its questions. Hiring a PR firm is legal, and the warnings are"
   },
   {
    "box": [
     130,
-    3351,
-    2698,
-    3418
+    3386,
+    2755,
+    3453
    ],
-   "text": "whose money it passed on, and none says that the institute or the center paid for a"
+   "text": "and none says that the institute or the center paid for a campaign ad. The poll’s page"
   },
   {
    "box": [
     130,
-    3250,
-    2765,
-    3325
+    3292,
+    2747,
+    3360
    ],
-   "text": "$20 million on July 21. Most of the PAC’s money came from that group. No filing says"
+   "text": "of the PAC’s money came from that group. No filing says whose money it passed on,"
   },
   {
    "box": [
     130,
-    3149,
+    3191,
+    2804,
+    3266
+   ],
+   "text": "$20 million on July 21. It says that its money can’t be used to influence elections. Most"
+  },
+  {
+   "box": [
+    130,
+    3090,
     2790,
-    3224
+    3165
    ],
    "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another"
   },
   {
    "box": [
     846,
-    685,
+    652,
     1645,
-    774
+    741
    ],
    "text": "The warning on TV"
   },
   {
    "box": [
     846,
-    795,
+    762,
     2544,
-    855
+    822
    ],
    "text": "Tristan Harris, Sept. 9, 2026. On its list “What we’re working on”:"
   },
   {
    "box": [
     846,
-    1203,
+    1170,
     2182,
-    1290
+    1257
    ],
    "text": "The poll that says you’re scared"
   },
   {
    "box": [
     846,
-    1312,
+    1279,
     2010,
-    1372
+    1339
    ],
    "text": "Its own poll, its own headline, Oct. 15, 2026:"
   },
   {
    "box": [
     846,
-    1781,
+    1748,
     1859,
-    1840
+    1807
    ],
    "text": "Its tip for people who write messages:"
   },
   {
    "box": [
     846,
-    2183,
+    2150,
     1625,
-    2272
+    2239
    ],
    "text": "The campaign ads"
   },
   {
    "box": [
     846,
-    2283,
+    2250,
     1951,
-    2440
+    2407
    ],
-   "text": "$18.5 million"
+   "text": "$18.4 million"
   },
   {
    "box": [
     1991,
-    2304,
+    2271,
     2600,
-    2360
+    2327
    ],
    "text": "bought since Feb. 2026,"
   },
   {
    "box": [
     1991,
-    2380,
+    2347,
     2801,
-    2436
+    2403
    ],
    "text": "all for Jobs and Democracy PAC"
   },
   {
    "box": [
     886,
-    2491,
+    2458,
     1916,
-    2563
+    2530
    ],
    "text": "$15 million of it for Alex Bores"
   },
   {
    "box": [
-    2596,
-    2502,
-    2766,
-    2549
+    2599,
+    2469,
+    2769,
+    2516
    ],
    "text": "others"
   },
   {
    "box": [
     180,
-    1336,
+    1303,
     720,
-    1484
+    1451
    ],
    "text": "Bryson"
   },
   {
    "box": [
     169,
-    1490,
+    1457,
     732,
-    1610
+    1577
    ],
    "text": "Gillette"
   },
   {
    "box": [
     246,
-    1690,
+    1657,
     654,
-    1746
+    1713
    ],
    "text": "a PR firm led by"
   },
   {
    "box": [
     244,
-    1769,
+    1736,
     656,
-    1815
+    1782
    ],
    "text": "Obama’s former"
   },
   {
    "box": [
     321,
-    1850,
+    1817,
     578,
-    1906
+    1873
    ],
    "text": "campaign"
   },
   {
    "box": [
     268,
-    1930,
+    1897,
     633,
-    1986
+    1953
    ],
    "text": "spokesperson"
   },
   {
    "box": [
     130,
-    2664,
+    2631,
     1740,
-    2731
+    2698
    ],
    "text": "Two groups that warn about AI paid the firm, too:"
   },
   {
    "box": [
     176,
-    2778,
+    2745,
     850,
-    2827
+    2794
    ],
    "text": "Future of Life Institute"
   },
   {
    "box": [
     176,
-    2845,
+    2812,
     865,
-    2964
+    2931
    ],
    "text": "$1,849,900"
   },
   {
    "box": [
     176,
-    2976,
+    2943,
     627,
-    3021
+    2988
    ],
    "text": "in 2024 and 2025"
   },
   {
    "box": [
     1566,
-    2778,
+    2745,
     2515,
-    2840
+    2807
    ],
    "text": "Center for Humane Technology"
   },
   {
    "box": [
     1566,
-    2845,
+    2812,
     2255,
-    2964
+    2931
    ],
    "text": "$1,019,328"
   },
   {
    "box": [
     1566,
-    2976,
+    2943,
     2162,
-    3032
+    2999
    ],
    "text": "in 3 years to June 2025"
   }
@@ -402,50 +412,50 @@
   {
    "box": [
     846,
-    868,
+    835,
     2870,
-    1131
+    1098
    ],
    "name": "the print CUT_list"
   },
   {
    "box": [
     846,
-    1385,
+    1352,
     2870,
-    1739
+    1706
    ],
    "name": "the print CUT_headline"
   },
   {
    "box": [
     846,
-    1853,
+    1820,
     2870,
-    2112
+    2079
    ],
    "name": "the print CUT_tip"
   },
   {
    "box": [
     846,
-    2462,
+    2429,
     2870,
-    2592
+    2559
    ],
    "holds": [
     "$15 million of it for Alex Bores",
     "others"
    ],
    "name": "the bar",
-   "share": "0.8137605442390539472626801823"
+   "share": "0.8163109108455281592264478018"
   },
   {
    "box": [
     130,
-    684,
+    651,
     770,
-    2592
+    2559
    ],
    "holds": [
     "Bryson",
@@ -460,9 +470,9 @@
   {
    "box": [
     130,
-    2750,
+    2717,
     1480,
-    3050
+    3017
    ],
    "holds": [
     "Future of Life Institute",
@@ -474,9 +484,9 @@
   {
    "box": [
     1520,
-    2750,
+    2717,
     2870,
-    3050
+    3017
    ],
    "holds": [
     "Center for Humane Technology",

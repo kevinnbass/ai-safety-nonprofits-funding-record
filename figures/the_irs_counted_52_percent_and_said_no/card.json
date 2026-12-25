@@ -44,14 +44,14 @@
    "words": "CALL CONGRESSWOMAN BUDZINSKI’S OFFICE"
   },
   "foot": [
-   "The final no to Freedom Path rests on an earlier count of about 60 percent, and its",
-   "case is open. An appeals officer gave Crossroads GPS its yes, without a public",
-   "reason. The first two are shares of one year’s spending. “About half” is what a",
-   "spokesman told Reuters about the group’s funds. Anthropic announced $20 million for",
-   "Public First Action on Feb. 12, 2026, and another $20 million on July 21. No filing",
-   "says whose money paid for the ad. Sources: Freedom Path v. IRS, Document 54-2, a",
-   "letter by opponents of Crossroads GPS that quotes the IRS, the election commission,",
-   "Reuters, and the group’s film on YouTube."
+   "The final no to Freedom Path rests on an earlier count of about 60 percent, and its case",
+   "is open. An appeals officer gave Crossroads GPS its yes, without a public reason. The",
+   "first two are shares of one year’s spending. “About half” is what a spokesman told",
+   "Reuters about the group’s funds. Anthropic announced $20 million for Public First",
+   "Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money can’t",
+   "be used to influence elections. No filing says whose money paid for the ad. Sources:",
+   "Freedom Path v. IRS, a letter by opponents of Crossroads GPS that quotes the IRS, the",
+   "election commission, Reuters, and the group’s film on YouTube."
   ],
   "high": 3750,
   "kind": "verdicts",
@@ -68,7 +68,8 @@
     "line": "Public First Action’s ad, March 2026:",
     "under": [
      "The voice: “tell her to keep going”.",
-     "On TV from 8 days before her primary.",
+     "An ad with almost the same title was",
+     "on TV from 8 days before her primary.",
      "Nobody has ruled on it."
     ]
    }
@@ -114,73 +115,73 @@
    "box": [
     130,
     3568,
-    1412,
+    2085,
     3635
    ],
-   "text": "Reuters, and the group’s film on YouTube."
+   "text": "election commission, Reuters, and the group’s film on YouTube."
   },
   {
    "box": [
     130,
     3474,
-    2767,
+    2813,
     3542
    ],
-   "text": "letter by opponents of Crossroads GPS that quotes the IRS, the election commission,"
+   "text": "Freedom Path v. IRS, a letter by opponents of Crossroads GPS that quotes the IRS, the"
   },
   {
    "box": [
     130,
     3380,
-    2751,
+    2737,
     3448
    ],
-   "text": "says whose money paid for the ad. Sources: Freedom Path v. IRS, Document 54-2, a"
+   "text": "be used to influence elections. No filing says whose money paid for the ad. Sources:"
   },
   {
    "box": [
     130,
     3279,
-    2616,
+    2822,
     3354
    ],
-   "text": "Public First Action on Feb. 12, 2026, and another $20 million on July 21. No filing"
+   "text": "Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money can’t"
   },
   {
    "box": [
     130,
     3178,
-    2805,
+    2656,
     3253
    ],
-   "text": "spokesman told Reuters about the group’s funds. Anthropic announced $20 million for"
+   "text": "Reuters about the group’s funds. Anthropic announced $20 million for Public First"
   },
   {
    "box": [
     130,
     3085,
-    2516,
+    2642,
     3152
    ],
-   "text": "reason. The first two are shares of one year’s spending. “About half” is what a"
+   "text": "first two are shares of one year’s spending. “About half” is what a spokesman told"
   },
   {
    "box": [
     130,
     2991,
-    2563,
+    2783,
     3059
    ],
-   "text": "case is open. An appeals officer gave Crossroads GPS its yes, without a public"
+   "text": "is open. An appeals officer gave Crossroads GPS its yes, without a public reason. The"
   },
   {
    "box": [
     130,
     2897,
-    2676,
+    2842,
     2965
    ],
-   "text": "The final no to Freedom Path rests on an earlier count of about 60 percent, and its"
+   "text": "The final no to Freedom Path rests on an earlier count of about 60 percent, and its case"
   },
   {
    "box": [
@@ -329,18 +330,27 @@
   {
    "box": [
     1530,
-    2637,
-    2525,
-    2694
+    2638,
+    2481,
+    2683
    ],
-   "text": "On TV from 8 days before her primary."
+   "text": "An ad with almost the same title was"
   },
   {
    "box": [
     1530,
-    2714,
-    2131,
+    2713,
+    2513,
     2770
+   ],
+   "text": "on TV from 8 days before her primary."
+  },
+  {
+   "box": [
+    1530,
+    2790,
+    2131,
+    2846
    ],
    "text": "Nobody has ruled on it."
   }

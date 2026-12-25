@@ -25,7 +25,7 @@ Freedom Path is a conservative nonprofit. In 2011 it asked the IRS to recognize 
 | cost, as reported to the election commission | $156,400 | $104,964.75 | [S4](https://storage.courtlistener.com/recap/gov.uscourts.dcd.218275/gov.uscourts.dcd.218275.55.2.pdf), [S10](https://docquery.fec.gov/dcdev/posted/1952561.fec) |
 | what the IRS called it | political campaign intervention | nobody has ruled on it | [S3](https://storage.courtlistener.com/recap/gov.uscourts.dcd.218275/gov.uscourts.dcd.218275.54.2.pdf) |
 
-The IRS on the first one, in Freedom Path's words: "The IRS determined that the two remaining television advertisements, "Repeal It" and "Three Men," were "political campaign intervention" in support of Senator Hatch's candidacy under the 11-part Facts and Circumstances Test." (Freedom Path calls the ad "Three Men", the government "Three Men Again".) On the second one nobody has ruled. Its words are from [the film](https://www.youtube.com/watch?v=FltEIR1mV9k), heard twice by an AI model with the same result, and the closing card says "CALL CONGRESSWOMAN BUDZINSKI'S OFFICE".
+The IRS on the first one, in Freedom Path's words: "The IRS determined that the two remaining television advertisements, "Repeal It" and "Three Men," were "political campaign intervention" in support of Senator Hatch's candidacy under the 11-part Facts and Circumstances Test." (Freedom Path calls the ad "Three Men", the government "Three Men Again".) On the second one nobody has ruled. Its words are from [the film](https://www.youtube.com/watch?v=FltEIR1mV9k), heard twice by an AI model with the same result, and the closing card says "CALL CONGRESSWOMAN BUDZINSKI'S OFFICE". The day and the cost are from the notice on the ad with almost the same title, and that one we haven't seen.
 
 ## Four counts of the same year
 
@@ -93,6 +93,8 @@ Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and an
 - In 2012 it paid for ads against Dan Liljenquist, who ran against Senator Hatch: "The other two ads reported to the FEC as an independent expenditure, "Time?" and "Is it Really Time," aired in February and March 2012, shortly after Liljenquist announced his candidacy, and prior to the State Republican Convention in April." Freedom Path itself counts those as politics.
 - It did tell the IRS then: "In its June 3rd letter, Freedom Path informed the IRS that it had started engaging in "political intervention" and that its "[p]olitical campaign intervention" began on January 30, 2012."
 - The drug lobby, PhRMA, "gave $750,000 in 2011 to Freedom Path, a nonprofit group that spent big to help Hatch win another term." ([Center for Public Integrity, November 29, 2012](https://publicintegrity.org/politics/drug-lobby-gave-750000-to-pro-hatch-nonprofit-in-utahs-u-s-senate-race/))
+
+Corrected on Dec. 25, 2026: under the picture of the film the card said "On TV from 8 days before her primary." The film is from YouTube, and what ran on TV was an ad with almost the same title that we haven't seen. The card says it like that now, and it also has Anthropic's word that its money can't be used to influence elections.
 
 ## Check it
 

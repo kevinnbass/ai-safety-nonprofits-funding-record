@@ -1,4 +1,4 @@
-# One PR firm worked on an AI warning on TV, on a poll about the fear of AI and on $18.5 million of campaign ads
+# One PR firm worked on an AI warning on TV, on a poll about the fear of AI and on $18.4 million of campaign ads
 
 ![The title says The warning on TV, the poll that says you're scared, the campaign ads. One PR firm worked on all three. A box on the left says Bryson Gillette, a PR firm led by Obama's former campaign spokesperson. Beside it three jobs. The warning on TV, with Tristan Harris on Fox & Friends, in a print of the firm's own list. The poll, with a print of the firm's headline Voters Fear Extinction More Than Layoffs and its tip on a control-and-safety frame. The campaign ads, with a bar, most of it for Alex Bores. Under them two groups that paid the firm, the Future of Life Institute and the Center for Humane Technology](CARD.png)
 
@@ -52,16 +52,18 @@ The same poll also tried facts: "After respondents read statements on data cente
 
 ## The ads
 
-Jobs and Democracy PAC is a super PAC. By its five reports for January 1 to November 23, 2026 it spent $18,474,781.49 on ads for and against candidates, and Bryson Gillette was the payee of every dollar. Most of that is money for air time and ad space, which the firm passes on. $17,875,336.49 of it was spent before the poll came out.
+Jobs and Democracy PAC is a super PAC. By its five reports for January 1 to November 23, 2026 it spent $18,474,781.49 on ads for and against candidates, and Bryson Gillette was the payee of every dollar. One payment of $57,720.00, a digital buy for Brian Poindexter on April 22, came back on April 27 ([report 2056808](https://docquery.fec.gov/dcdev/posted/2056808.fec), line SA15.4296, "Digital Production Refund"). Without it the ads cost $18,417,061.49, and that's the sum of the first table. Most of that is money for air time and ad space, which the firm passes on. $17,875,336.49 of the payments were made before the poll came out.
 
 | Candidate | For or against | Ads through the firm |
 |---|---|---|
 | Alexander Bores | for | $15,034,048.24 |
 | Valerie Foushee | for | $1,621,658.36 |
 | Timothy Gabriel Evans | against | $599,445.00 |
-| Brian Poindexter | for | $570,203.89 |
+| Brian Poindexter | for | $512,483.89 |
 | Colin Allred | for | $399,676.00 |
 | Bob Brooks | for | $249,750.00 |
+
+The second table has the payments as the reports list them, before the refund:
 
 | Report | From | To | Ads for and against candidates | Of it to the firm |
 |---|---|---|---|---|
@@ -108,6 +110,8 @@ A year earlier the firm had asked 2,000 adults about superhuman AI for the Futur
 | [2026-10-02](https://www.brysongillette.com/2026/10/02/message-received-everyone-signed-off-that-was-the-problem/) | Fox Business | "AI expert: We are barely in control of AI right now" | not named there |
 
 The lists have many other subjects, from schools to housing, and pieces on AI in which Claude knows of no client.
+
+Corrected on Dec. 25, 2026: this page and its card said $18.5 million. $57,720.00 of that came back to the PAC five days after it was paid, so it's $18.4 million. The card now also has Anthropic's word that its money can't be used to influence elections.
 
 ## Check it
 
