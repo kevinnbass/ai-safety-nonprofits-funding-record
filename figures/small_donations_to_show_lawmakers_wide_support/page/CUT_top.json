@@ -1,0 +1,57 @@
+{
+ "sha256": "a305a7597a05b22c4bf9dc1d199bbcca07fac511e395a9b2c52bbef270bb631d",
+ "box": null,
+ "document": "Eric Neyman on LessWrong, December 24, 2026, Non-political AI safety donation recommendations",
+ "words": "(If you're giving under $1k, SAIP might be my top recommendation!)",
+ "marked_words": "under $1k,",
+ "marks": [
+  [
+   981,
+   0,
+   1651,
+   154
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2017,
+   154
+  ],
+  [
+   0,
+   180,
+   2199,
+   334
+  ]
+ ],
+ "row_words": [
+  "(If you're giving under $1k, SAIP",
+  "might be my top recommendation!)"
+ ],
+ "places": [
+  [
+   747,
+   82,
+   2764,
+   236
+  ],
+  [
+   58,
+   290,
+   2257,
+   444
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations",
+ "page_sha256": "336b73b638d5eeb634c9a8761ff7818ab277e8697619aae0dfb0b120b24cb8bd",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T00:04:49Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "sha256": "7f46550703f756afd8e659a9f2c1daeb4c137ce205f2d67b5e64820bfcb0ef7d",
+ "box": null,
+ "document": "Eric Neyman on LessWrong, December 24, 2026, Non-political AI safety donation recommendations",
+ "words": "Donations to both 501(c)(3)s and 501(c)(4)s are not publicly disclosed.",
+ "marked_words": "not publicly disclosed.",
+ "marks": [
+  [
+   226,
+   180,
+   1592,
+   334
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2676,
+   154
+  ],
+  [
+   0,
+   180,
+   1613,
+   334
+  ]
+ ],
+ "row_words": [
+  "Donations to both 501(c)(3)s and 501(c)(4)s",
+  "are not publicly disclosed."
+ ],
+ "places": [
+  [
+   58,
+   82,
+   2734,
+   236
+  ],
+  [
+   58,
+   290,
+   1671,
+   444
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations",
+ "page_sha256": "336b73b638d5eeb634c9a8761ff7818ab277e8697619aae0dfb0b120b24cb8bd",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T00:04:44Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

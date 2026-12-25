@@ -1,0 +1,75 @@
+{
+ "card": {
+  "title": [
+   "Why send a small check to a group that lobbies for AI laws?",
+   "To show lawmakers that its work is \"widely supported\"."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "The guide is by Eric Neyman, who advises donors, and not by the group. A small",
+   "donation from a real person is real support, and the head of the group says that its polls",
+   "find 75 to 85 percent for such laws. A group like this doesn't have to name its donors.",
+   "The fund hands out money of Jaan Tallinn, who led Anthropic's first big funding round.",
+   "Sources: LessWrong, Survival and Flourishing Fund, California's lobbying reports,",
+   "California Assembly, 80,000 Hours, Anthropic."
+  ]
+ },
+ "picture": {
+  "kind": "toscale",
+  "table": "lobbying",
+  "tables": [
+   "lobbying"
+  ],
+  "high": 3200,
+  "title_size": 98,
+  "columns": {
+   "paid": "paid",
+   "from": "from_day",
+   "to": "to_day"
+  },
+  "from_day": "2025-04-01",
+  "to_day": "2026-09-30",
+  "first": {
+   "cut": "CUT_small",
+   "size": 0.8,
+   "over": "From a guide for donors who worry about AI, December 24, 2026:"
+  },
+  "note": "SAIP is the Secure AI Project. It was a sponsor of California's AI law.",
+  "scale": "Big money and a small check, on the same scale:",
+  "sums": [
+   {
+    "dollars": 520000,
+    "big": "$520,000",
+    "words": [
+     "from one fund, 2025"
+    ]
+   },
+   {
+    "dollars": 255000,
+    "big": "$255,000",
+    "words": [
+     "to its lobbying firm in",
+     "Sacramento since April 2025"
+    ]
+   },
+   {
+    "dollars": 1000,
+    "big": "$1,000",
+    "words": [
+     "The guide on less than that:"
+    ]
+   }
+  ],
+  "beside": {
+   "cut": "CUT_top",
+   "size": 0.68,
+   "over": ""
+  },
+  "last": {
+   "cut": "CUT_closed",
+   "size": 0.8,
+   "over": "The same guide on who can see such donations:"
+  }
+ }
+}

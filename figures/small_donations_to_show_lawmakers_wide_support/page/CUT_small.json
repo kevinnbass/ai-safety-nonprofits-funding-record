@@ -1,0 +1,76 @@
+{
+ "sha256": "d900367357f900f1fa4e1224f7b2a8bf716af82df1419824d343a71cf9471e92",
+ "box": null,
+ "document": "Eric Neyman on LessWrong, December 24, 2026, Non-political AI safety donation recommendations",
+ "words": "Small donations from individuals are valuable to SAIP, as it helps them convey to lawmakers that their work is widely supported.",
+ "marked_words": "Small donations widely supported.",
+ "marks": [
+  [
+   5,
+   0,
+   1063,
+   152
+  ],
+  [
+   477,
+   356,
+   1575,
+   508
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3159,
+   152
+  ],
+  [
+   0,
+   178,
+   3273,
+   330
+  ],
+  [
+   0,
+   356,
+   1596,
+   508
+  ]
+ ],
+ "row_words": [
+  "Small donations from individuals are valuable to",
+  "SAIP, as it helps them convey to lawmakers that their",
+  "work is widely supported."
+ ],
+ "places": [
+  [
+   58,
+   82,
+   3217,
+   234
+  ],
+  [
+   58,
+   290,
+   3331,
+   442
+  ],
+  [
+   58,
+   498,
+   1654,
+   650
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations",
+ "page_sha256": "336b73b638d5eeb634c9a8761ff7818ab277e8697619aae0dfb0b120b24cb8bd",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T00:05:19Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
