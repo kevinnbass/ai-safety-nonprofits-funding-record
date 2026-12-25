@@ -1,0 +1,428 @@
+{
+ "card": {
+  "foot": [
+   "We don’t know which one it is. The list doesn’t say that the group has taken money, or",
+   "what its members know. Most groups wrote their own entries. The list was on the forum",
+   "of the effective altruists until its lawyers worried about the links in it. Now it’s a public",
+   "Google Doc, and on December 25, 2026 the name still wasn’t there."
+  ],
+  "high": 3036,
+  "kind": "listwithgap",
+  "over": "The other 16 groups on the list have their names there",
+  "parts": [
+   [
+    "Larger, United States",
+    [
+     "Humans in Control",
+     "Irreplaceable",
+     "Firewall",
+     "Eko",
+     "PauseAI US",
+     "Stop the AI Race",
+     "ControlAI",
+     "Torchbearer Community",
+     "AI Safety Awareness Project"
+    ]
+   ],
+   [
+    "Smaller, United States",
+    [
+     "American Shield",
+     "People for a Pause",
+     "Massachusetts AI Action Network",
+     "Sapiens First",
+     "Evitable"
+    ]
+   ],
+   [
+    "Outside the United States",
+    [
+     "PauseAI UK",
+     "PauseAI Global"
+    ]
+   ]
+  ],
+  "prints": [
+   {
+    "cut": "CUT_line",
+    "marks": [
+     [
+      5,
+      0,
+      2259,
+      128
+     ],
+     [
+      5,
+      154,
+      1603,
+      282
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "say": "On top of the list for donors, copy of November 26, 2026",
+    "size": 0.92,
+    "words": "[Large conservative grassroots organization supporting AI safety priorities]"
+   },
+   {
+    "cut": "CUT_note",
+    "marks": [
+     [
+      2351,
+      154,
+      3282,
+      282
+     ],
+     [
+      5,
+      308,
+      1586,
+      436
+     ],
+     [
+      2299,
+      308,
+      3321,
+      436
+     ],
+     [
+      5,
+      462,
+      227,
+      590
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "say": "And the note under it",
+    "size": 0.68,
+    "words": "AI safety is a bipartisan issue and it’s important to support groups on both sides of the aisle, making this arguably the most important organization to fund in this space. Happy to discuss in DM if you’re interested in donating 501(c)(3) or 501(c)(4)."
+   }
+  ],
+  "title": [
+   "A list for AI safety donors calls a large conservative",
+   "group “arguably the most important organization to fund.”",
+   "Its name isn’t there."
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2385,
+    216
+   ],
+   "text": "A list for AI safety donors calls a large conservative"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2687,
+    341
+   ],
+   "text": "group “arguably the most important organization to fund.”"
+  },
+  {
+   "box": [
+    130,
+    375,
+    994,
+    447
+   ],
+   "text": "Its name isn’t there."
+  },
+  {
+   "box": [
+    130,
+    2853,
+    2237,
+    2921
+   ],
+   "text": "Google Doc, and on December 25, 2026 the name still wasn’t there."
+  },
+  {
+   "box": [
+    130,
+    2760,
+    2742,
+    2827
+   ],
+   "text": "of the effective altruists until its lawyers worried about the links in it. Now it’s a public"
+  },
+  {
+   "box": [
+    130,
+    2667,
+    2846,
+    2734
+   ],
+   "text": "what its members know. Most groups wrote their own entries. The list was on the forum"
+  },
+  {
+   "box": [
+    130,
+    2574,
+    2786,
+    2641
+   ],
+   "text": "We don’t know which one it is. The list doesn’t say that the group has taken money, or"
+  },
+  {
+   "box": [
+    130,
+    552,
+    1623,
+    607
+   ],
+   "text": "On top of the list for donors, copy of November 26, 2026"
+  },
+  {
+   "box": [
+    2629,
+    626,
+    2830,
+    922
+   ],
+   "text": "?"
+  },
+  {
+   "box": [
+    130,
+    985,
+    692,
+    1029
+   ],
+   "text": "And the note under it"
+  },
+  {
+   "box": [
+    130,
+    1621,
+    1657,
+    1680
+   ],
+   "text": "The other 16 groups on the list have their names there"
+  },
+  {
+   "box": [
+    130,
+    1717,
+    584,
+    1765
+   ],
+   "text": "Larger, United States"
+  },
+  {
+   "box": [
+    130,
+    1796,
+    609,
+    1838
+   ],
+   "text": "Humans in Control"
+  },
+  {
+   "box": [
+    130,
+    1872,
+    469,
+    1925
+   ],
+   "text": "Irreplaceable"
+  },
+  {
+   "box": [
+    130,
+    1948,
+    331,
+    1990
+   ],
+   "text": "Firewall"
+  },
+  {
+   "box": [
+    130,
+    2024,
+    226,
+    2066
+   ],
+   "text": "Eko"
+  },
+  {
+   "box": [
+    130,
+    2100,
+    429,
+    2142
+   ],
+   "text": "PauseAI US"
+  },
+  {
+   "box": [
+    130,
+    2176,
+    558,
+    2229
+   ],
+   "text": "Stop the AI Race"
+  },
+  {
+   "box": [
+    130,
+    2252,
+    378,
+    2294
+   ],
+   "text": "ControlAI"
+  },
+  {
+   "box": [
+    130,
+    2328,
+    763,
+    2381
+   ],
+   "text": "Torchbearer Community"
+  },
+  {
+   "box": [
+    129,
+    2404,
+    865,
+    2457
+   ],
+   "text": "AI Safety Awareness Project"
+  },
+  {
+   "box": [
+    1060,
+    1717,
+    1537,
+    1762
+   ],
+   "text": "Smaller, United States"
+  },
+  {
+   "box": [
+    1059,
+    1796,
+    1485,
+    1838
+   ],
+   "text": "American Shield"
+  },
+  {
+   "box": [
+    1060,
+    1872,
+    1536,
+    1925
+   ],
+   "text": "People for a Pause"
+  },
+  {
+   "box": [
+    1060,
+    1948,
+    1940,
+    1990
+   ],
+   "text": "Massachusetts AI Action Network"
+  },
+  {
+   "box": [
+    1060,
+    2024,
+    1398,
+    2077
+   ],
+   "text": "Sapiens First"
+  },
+  {
+   "box": [
+    1060,
+    2100,
+    1271,
+    2142
+   ],
+   "text": "Evitable"
+  },
+  {
+   "box": [
+    1990,
+    1717,
+    2548,
+    1756
+   ],
+   "text": "Outside the United States"
+  },
+  {
+   "box": [
+    1990,
+    1796,
+    2291,
+    1838
+   ],
+   "text": "PauseAI UK"
+  },
+  {
+   "box": [
+    1990,
+    1872,
+    2380,
+    1914
+   ],
+   "text": "PauseAI Global"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    511,
+    2870,
+    517
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    623,
+    2570,
+    954
+   ],
+   "name": "the print CUT_line"
+  },
+  {
+   "box": [
+    130,
+    1056,
+    2870,
+    1529
+   ],
+   "name": "the print CUT_note"
+  },
+  {
+   "box": [
+    130,
+    1575,
+    2870,
+    1581
+   ],
+   "name": "the line 2"
+  }
+ ],
+ "size": 1
+}

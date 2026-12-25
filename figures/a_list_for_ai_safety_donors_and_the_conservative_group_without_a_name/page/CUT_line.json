@@ -1,0 +1,62 @@
+{
+ "sha256": "373856fb1367ef2d3e7f7638357f77d5492a15e89c8e90fcde4a37349d4aa83b",
+ "box": null,
+ "document": "AI safety grassroots work needs funding and volunteers, a list of November 25, 2026 on the forum of the effective altruists, copy of November 26, 2026",
+ "words": "[Large conservative grassroots organization supporting AI safety priorities]",
+ "marked_words": "[Large conservative grassroots organization supporting AI safety priorities]",
+ "marks": [
+  [
+   5,
+   0,
+   2259,
+   128
+  ],
+  [
+   5,
+   154,
+   1603,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2264,
+   128
+  ],
+  [
+   0,
+   154,
+   1608,
+   282
+  ]
+ ],
+ "row_words": [
+  "[Large conservative grassroots organization",
+  "supporting AI safety priorities]"
+ ],
+ "places": [
+  [
+   66,
+   51,
+   2330,
+   179
+  ],
+  [
+   66,
+   195,
+   1674,
+   323
+  ]
+ ],
+ "address": "https://forum.effectivealtruism.org/posts/d8daeGivrxrvqzJQa/ai-safety-grassroots-work-needs-funding-and-volunteers",
+ "page_sha256": "449df32a22422ba1f440596088a4d564d45292ce76d1530c0a733b5ae1c128cc",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:53:59Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "sha256": "dfb8144e1c6d28913a3d6176b04c49fb13f2d874fc69c6dcf57a13cfc1306adf",
+ "box": null,
+ "document": "AI safety grassroots work needs funding and volunteers, a list of November 25, 2026 on the forum of the effective altruists, copy of November 26, 2026",
+ "words": "AI safety is a bipartisan issue and it’s important to support groups on both sides of the aisle, making this arguably the most important organization to fund in this space. Happy to discuss in DM if you’re interested in donating 501(c)(3) or 501(c)(4).",
+ "marked_words": "arguably the most important organization to fund Happy to discuss in DM",
+ "marks": [
+  [
+   2351,
+   154,
+   3282,
+   282
+  ],
+  [
+   5,
+   308,
+   1586,
+   436
+  ],
+  [
+   2299,
+   308,
+   3321,
+   436
+  ],
+  [
+   5,
+   462,
+   227,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3012,
+   128
+  ],
+  [
+   0,
+   154,
+   3287,
+   282
+  ],
+  [
+   0,
+   308,
+   3326,
+   436
+  ],
+  [
+   0,
+   462,
+   3051,
+   590
+  ]
+ ],
+ "row_words": [
+  "AI safety is a bipartisan issue and it’s important to support",
+  "groups on both sides of the aisle, making this arguably the most",
+  "important organization to fund in this space. Happy to discuss in",
+  "DM if you’re interested in donating 501(c)(3) or 501(c)(4)."
+ ],
+ "places": [
+  [
+   378,
+   51,
+   3390,
+   179
+  ],
+  [
+   66,
+   195,
+   3353,
+   323
+  ],
+  [
+   66,
+   339,
+   3392,
+   467
+  ],
+  [
+   66,
+   483,
+   3117,
+   611
+  ]
+ ],
+ "address": "https://forum.effectivealtruism.org/posts/d8daeGivrxrvqzJQa/ai-safety-grassroots-work-needs-funding-and-volunteers",
+ "page_sha256": "449df32a22422ba1f440596088a4d564d45292ce76d1530c0a733b5ae1c128cc",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:53:59Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
