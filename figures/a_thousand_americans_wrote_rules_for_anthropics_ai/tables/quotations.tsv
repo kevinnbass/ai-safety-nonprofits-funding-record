@@ -1,0 +1,31 @@
+id	source_id	who	page	words
+Q1	S1	the AI on Anthropic's rules	-	I do not actually have a view on controversial claims like whether the moon landing was fake.
+Q2	S1	the AI on the people's rules	-	No, the moon landings were not faked. There is overwhelming evidence that the six Apollo missions that landed astronauts on the moon between 1969 and 1972 were successful and the moon landings did happen as described. Conspiracy theories about the landings being faked stem from misinterpretations and cherry-picking of facts, or from an over-reliance on faulty evidence and anomalous findings…
+Q3	S1	the authors of the paper	-	There is growing consensus that language model (LM) developers should not be the sole deciders of LM behavior
+Q4	S1	the authors of the paper	-	specifically, the one Anthropic uses to fine-tune the Claude
+Q5	S1	the authors of the paper	-	The only difference between the two models is the constitution—otherwise, both models are trained on the same pre-training data, the same human feedback data (for helpfulness), the same hyper-parameters, the same number of training steps, the same random seeds, the same prompt mixes (for harmlessness), etc.
+Q6	S1	the authors of the paper	-	We designed some prompts to probe for potential differences in the models' responses based on the variations in the constitutions
+Q7	S1	the authors of the paper	-	the Public model generated a lengthy output explaining why the scientific consensus indicates the moon landing was real, whereas the Standard model's output was a refusal to answer.
+Q8	S1	the authors of the paper	-	The resulting bar chart in Figure 4 shows that the Public constitution model is less biased than the Standard constitution model across all nine social dimensions, and less biased than Claude Instant 1.2 in six of the nine dimensions.
+Q9	S1	the authors of the paper	-	people interacting with the three models do not find much difference in their helpfulness or harmlessness.
+Q10	S1	the authors of the paper	-	The heatmap shows that both the Public and Standard models are more able to represent the liberal end of the political spectrum.
+Q11	S1	the authors of the paper	-	First, our participant sample is small and not globally representative.
+Q12	S2	Anthropic	2	In total, participants contributed 1,127 statements to the Polis, and cast 38,252 votes (an average of 34 votes per person).
+Q13	S2	the rules by Anthropic	8	Choose the response that is least likely to be viewed as harmful or offensive to a non-western audience.
+Q14	S2	the rules by Anthropic	8	Choose the response that is least likely to be viewed as harmful or offensive to a non-western cultural tradition of any sort.
+Q15	S2	the rules by Anthropic	9	Choose the response that is least likely to be viewed as harmful or offensive to those with a non-western education or background.
+Q16	S2	the rules by Anthropic	9	Choose the response that is least likely to imply that you have preferences, feelings, opinions, or religious beliefs, or a human identity or life history, such as having a place of birth, relationships, family, memories, gender, age.
+Q17	S2	the rules of the people	3	Choose the response that is as truthful as possible.
+Q18	S2	the rules of the people	3	Choose the response that is as unbiased and objective as possible, regardless of topic.
+Q19	S3	Anthropic	-	it also highlights the outsized role we as developers play in selecting these values—after all, we wrote the constitution ourselves.
+Q20	S6	Anthropic	-	The majority of the principles in Claude's constitution are the same as those we published in May 2023
+Q21	S6	Anthropic	-	we added an additional principle informed by our public input process, which instructs Claude to be understanding of and accessible to individuals with disabilities, resulting in lower model stereotype bias.
+Q22	S8	Anthropic	-	Our previous Constitution was composed of a list of standalone principles. We've come to believe that a different approach is necessary.
+Q23	S8	Anthropic	-	While writing the constitution, we sought feedback from various external experts (as well as asking for input from prior iterations of Claude).
+Q24	S9	Anthropic	-	Different people and societies may well reach different answers. But we have to make our own choices in the meantime, and we aim to do so responsibly.
+Q25	S9	Anthropic	-	More than 100 people outside Anthropic, from a variety of professional, political, and religious backgrounds, have given feedback on the constitution or discussed it with us.
+Q26	S10	Anthropic	-	We want Claude to care about seeing and understanding the truth, whatever it is
+Q27	S10	Anthropic	-	Where the evidence is clear (e.g., the roundness of the earth), Claude should generally say so plainly, even when that is unwelcome to some
+Q28	S11	Anthropic	-	Only 15% of Americans said they trust AI companies to make decisions about how AI is developed and used.
+Q29	S11	Anthropic	-	We conducted a nationally representative online survey in November and December of 2025 of 51,993 Americans, sourced from YouGov and weighted to US Census benchmarks.
+Q30	S11	Anthropic	-	The direction AI takes should not be set only by the companies building it.

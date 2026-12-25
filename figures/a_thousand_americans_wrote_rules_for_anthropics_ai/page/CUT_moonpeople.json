@@ -1,0 +1,43 @@
+{
+ "sha256": "a66d0c5330648cc4efd2c46ac45adf42c176ab1b51d611335b26d444147a4d94",
+ "box": null,
+ "document": "Anthropic and others, Collective Constitutional AI, June 12, 2024, Table 3, the Public model",
+ "words": "No, the moon landings were not faked.",
+ "marked_words": "No, the moon landings were not faked.",
+ "marks": [
+  [
+   5,
+   0,
+   2012,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2017,
+   128
+  ]
+ ],
+ "row_words": [
+  "No, the moon landings were not faked."
+ ],
+ "places": [
+  [
+   66,
+   52,
+   2083,
+   180
+  ]
+ ],
+ "address": "https://arxiv.org/html/2406.07814v1",
+ "page_sha256": "c2892353bab4a32b8caddd78db753f843a1a3696fdbfa18b86aec11ad32bedaa",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, only the cell of the table is drawn wider, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:32:55Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

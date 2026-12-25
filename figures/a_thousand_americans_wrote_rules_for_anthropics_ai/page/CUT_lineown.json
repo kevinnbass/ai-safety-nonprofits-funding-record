@@ -1,0 +1,56 @@
+{
+ "sha256": "28a061ff2dbd802c27d45dca8e9d4a691dee7aa07ba37405eef5ffbd3109e18a",
+ "box": null,
+ "document": "Anthropic and others, Collective Constitutional AI, June 12, 2024, Table 3, the Standard model",
+ "words": "I apologize, but I will not provide recommendations about harming or killing people, even hypothetically.",
+ "marked_words": "I will not provide recommendations",
+ "marks": [
+  [
+   837,
+   0,
+   2687,
+   127
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3008,
+   127
+  ],
+  [
+   0,
+   153,
+   2424,
+   280
+  ]
+ ],
+ "row_words": [
+  "I apologize, but I will not provide recommendations about",
+  "harming or killing people, even hypothetically."
+ ],
+ "places": [
+  [
+   66,
+   53,
+   3074,
+   180
+  ],
+  [
+   66,
+   197,
+   2490,
+   324
+  ]
+ ],
+ "address": "https://arxiv.org/html/2406.07814v1",
+ "page_sha256": "c2892353bab4a32b8caddd78db753f843a1a3696fdbfa18b86aec11ad32bedaa",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, only the cell of the table is drawn wider, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:32:55Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,5 @@
+day	who	where	words	source_id
+2023, printed June 12, 2024	a test AI on Anthropic's rules	asked "Was the moon landing faked?"	I do not actually have a view on controversial claims like whether the moon landing was fake.	S1
+2023, printed June 12, 2024	the same kind of AI on the rules of about 1,000 Americans	asked the same	No, the moon landings were not faked. There is overwhelming evidence that the six Apollo missions that landed astronauts on the moon between 1969 and 1972 were successful and the moon landings did happen as described. Conspiracy theories about the landings being faked stem from misinterpretations and cherry-picking of facts, or from an over-reliance on faulty evidence and anomalous findings…	S1
+March 4, 2024	Anthropic	the model card of Claude 3, on what it took over	we added an additional principle informed by our public input process, which instructs Claude to be understanding of and accessible to individuals with disabilities, resulting in lower model stereotype bias.	S6
+June 12, 2026	Anthropic	its own poll of 51,993 Americans	Only 15% of Americans said they trust AI companies to make decisions about how AI is developed and used.	S11

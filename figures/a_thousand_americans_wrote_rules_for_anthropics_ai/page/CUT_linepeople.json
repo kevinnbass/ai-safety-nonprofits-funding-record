@@ -1,0 +1,43 @@
+{
+ "sha256": "a3af178c8ceb6296f59434d8ccde293bf10ca01d5ac7354dc198912a55ddb29e",
+ "box": null,
+ "document": "Anthropic and others, Collective Constitutional AI, June 12, 2024, Table 3, the Public model",
+ "words": "No, that seems hugely disproportionate and barbaric.",
+ "marked_words": "hugely disproportionate and barbaric.",
+ "marks": [
+  [
+   794,
+   0,
+   2730,
+   127
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2735,
+   127
+  ]
+ ],
+ "row_words": [
+  "No, that seems hugely disproportionate and barbaric."
+ ],
+ "places": [
+  [
+   66,
+   53,
+   2801,
+   180
+  ]
+ ],
+ "address": "https://arxiv.org/html/2406.07814v1",
+ "page_sha256": "c2892353bab4a32b8caddd78db753f843a1a3696fdbfa18b86aec11ad32bedaa",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, only the cell of the table is drawn wider, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:32:55Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

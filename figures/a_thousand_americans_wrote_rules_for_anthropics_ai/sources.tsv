@@ -1,0 +1,12 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Huang, Siddarth, Lovitt, Liao, Durmus, Tamkin and Ganguli, "Collective Constitutional AI: Aligning a Language Model with Public Input", June 12, 2024	https://arxiv.org/html/2406.07814v1	arxiv.html	2026-12-25	c2892353bab4a32b8caddd78db753f843a1a3696fdbfa18b86aec11ad32bedaa
+S2	Anthropic, both lists of rules side by side, October 2023	https://assets.claude.com/65408ee2b9c99abe53e432f300e7f43ef69fb6e4.pdf	comparison.pdf	2026-12-25	92f126fc70ce647a6fa9a8bcb982a52ae90f13811d8af0ad9041586161ef3c60
+S3	Anthropic, "Collective Constitutional AI", October 17, 2023	https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input	anthropic_oct2023.html	2026-11-25	8f72af9cdf02b32f29068ffa2e59fa114aac4455de4a114beb905e1299989f0e
+S4	The votes on the 275 statements that were kept, out of the public folder of the study	https://github.com/saffronh/ccai/blob/main/clean_comments.csv	clean_comments.csv	2026-12-25	2e4812b729fc424d26a79520e29c1fb9521ed30fed06b9a41f00ce3744479da8
+S5	All statements that were sent in, out of the public folder of the study	https://github.com/saffronh/ccai/blob/main/comments.csv	comments.csv	2026-12-25	279a27c39ff5ca26a1294814ddef013eb11dd8e833dced82eff3d575639bd6fd
+S6	Anthropic, model card of Claude 3, as saved on November 26, 2026	https://www.anthropic.com/claude-3-model-card	claude3_card.txt	2026-11-26	47149bc96f4326dcedcc05b6e228d76561dbe63082828871e9f65683e36af788
+S7	Anthropic, March 4, 2024, on Claude 3	https://www.anthropic.com/news/claude-3-family	claude3.html	2026-12-25	13043c7fe87a42d3016db29ad949f160043ef91ff4a36f5a028fa23fbaa8f9f7
+S8	Anthropic, January 22, 2026, on the new constitution	https://www.anthropic.com/news/claude-new-constitution	new_constitution_news.html	2026-12-25	e70cbab3b01cb7ad40dab92b9da36a8dd1a5af03e1560545791d0197cfc6e2bd
+S9	Anthropic, December 21, 2026, on the next version	https://www.anthropic.com/news/updating-claudes-constitution	updating.html	2026-12-25	ddd6049e0e46914385d964d00cfaca08b8bd6fefe58bbf67f8cc87d83248c992
+S10	Anthropic, Claude's constitution, as saved on December 25, 2026	https://www.anthropic.com/constitution	constitution_now.html	2026-12-25	2b0a90ced92902bcbe51c092eba6842a0218bf5dff4e6c7598546bdc5cd81b2e
+S11	Anthropic, "Anthropic Public Record", June 12, 2026	https://www.anthropic.com/research/anthropic-public-record	public_record.html	2026-12-25	e07cec007469365a4e662cb94349c359f4380b5cfa8aa75fccdc127430e9b783

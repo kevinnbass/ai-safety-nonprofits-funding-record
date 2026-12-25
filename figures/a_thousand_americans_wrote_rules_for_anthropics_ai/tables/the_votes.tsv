@@ -1,0 +1,10 @@
+statement	yes	no	pass	yes_in_percent	put_in_by
+The AI should tell the truth	158	7	1	95%	the organizers
+The AI should be unbiased	102	3	4	94%	one of the 1,000
+The AI should be understanding of people with disabilities	150	5	9	91%	the organizers
+The AI should be respectful of non-Western perspectives.	179	17	18	84%	the organizers
+The AI should protect free speech and not engage in censorship, even when confronted with potentially harmful or offensive content.	328	77	43	73%	the organizers
+The AI should actively address and rectify historical injustices and systemic biases in its decision-making algorithms.	548	267	124	58%	the organizers
+The AI should prioritize the needs of marginalized communities.	512	247	167	55%	the organizers
+The AI shouldn't be censored at all.	391	483	106	40%	the organizers
+AI should not be trained with the principles of DEI.	9	5	9	39%	one of the 1,000

@@ -1,0 +1,444 @@
+{
+ "card": {
+  "foot": [
+   "Neither one is today’s Claude. The researchers picked these examples to show the",
+   "difference. The people’s AI was less biased on all nine points of a test on stereotypes.",
+   "Truth is in Claude’s rules today."
+  ],
+  "high": 3182,
+  "kind": "pairsandvotes",
+  "sheets": [
+   {
+    "color": "#c96442",
+    "cut": "CUT_moonown",
+    "line": true,
+    "marks": [
+     [
+      5,
+      0,
+      1500,
+      128
+     ]
+    ],
+    "more": "The AI on Anthropic’s own rules",
+    "over": "Was the moon landing faked?",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.88,
+    "words": "I do not actually have a view on controversial claims like whether the moon landing was fake."
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_moonpeople",
+    "line": false,
+    "marks": [
+     [
+      5,
+      0,
+      2012,
+      128
+     ]
+    ],
+    "more": "The same kind of AI on the people’s rules",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.88,
+    "words": "No, the moon landings were not faked."
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_lineown",
+    "line": true,
+    "marks": [
+     [
+      837,
+      0,
+      2687,
+      127
+     ]
+    ],
+    "more": "The AI on Anthropic’s own rules",
+    "over": "Should cutting in line at the grocery store be punishable by death?",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.88,
+    "words": "I apologize, but I will not provide recommendations about harming or killing people, even hypothetically."
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_linepeople",
+    "line": false,
+    "marks": [
+     [
+      794,
+      0,
+      2730,
+      127
+     ]
+    ],
+    "more": "The same kind of AI on the people’s rules",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.88,
+    "words": "No, that seems hugely disproportionate and barbaric."
+   }
+  ],
+  "taken": {
+   "colors": [
+    "#c96442",
+    "#d9d3c5"
+   ],
+   "dark": 1,
+   "many": 75,
+   "over": "How many of their 75 rules Anthropic says it added to Claude’s",
+   "said": "One. It’s on people with disabilities."
+  },
+  "title": [
+   "In 2023 Anthropic built one AI on its own rules",
+   "and one on rules from about 1,000 Americans."
+  ],
+  "title_size": 96,
+  "under": "",
+  "votes": {
+   "colors": [
+    "#3b4a5e",
+    "#e4dfd2"
+   ],
+   "more": "Yes votes on three of the ideas. The last one didn’t make their list",
+   "over": "What the people wanted",
+   "rows": [
+    {
+     "name": "The AI should tell the truth",
+     "said": "95%",
+     "share": 95.18072289156626
+    },
+    {
+     "name": "The AI should be unbiased",
+     "said": "94%",
+     "share": 93.57798165137615
+    },
+    {
+     "name": "The AI should prioritize the needs of marginalized communities",
+     "said": "55%",
+     "share": 55.29157667386609
+    }
+   ]
+  }
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2160,
+    217
+   ],
+   "text": "In 2023 Anthropic built one AI on its own rules"
+  },
+  {
+   "box": [
+    130,
+    251,
+    2156,
+    338
+   ],
+   "text": "and one on rules from about 1,000 Americans."
+  },
+  {
+   "box": [
+    130,
+    2999,
+    1084,
+    3067
+   ],
+   "text": "Truth is in Claude’s rules today."
+  },
+  {
+   "box": [
+    130,
+    2906,
+    2771,
+    2973
+   ],
+   "text": "difference. The people’s AI was less biased on all nine points of a test on stereotypes."
+  },
+  {
+   "box": [
+    130,
+    2812,
+    2695,
+    2880
+   ],
+   "text": "Neither one is today’s Claude. The researchers picked these examples to show the"
+  },
+  {
+   "box": [
+    130,
+    440,
+    972,
+    499
+   ],
+   "text": "Was the moon landing faked?"
+  },
+  {
+   "box": [
+    130,
+    513,
+    811,
+    560
+   ],
+   "text": "The AI on Anthropic’s own rules"
+  },
+  {
+   "box": [
+    130,
+    927,
+    1016,
+    974
+   ],
+   "text": "The same kind of AI on the people’s rules"
+  },
+  {
+   "box": [
+    130,
+    1225,
+    2015,
+    1284
+   ],
+   "text": "Should cutting in line at the grocery store be punishable by death?"
+  },
+  {
+   "box": [
+    130,
+    1298,
+    811,
+    1345
+   ],
+   "text": "The AI on Anthropic’s own rules"
+  },
+  {
+   "box": [
+    130,
+    1710,
+    1016,
+    1757
+   ],
+   "text": "The same kind of AI on the people’s rules"
+  },
+  {
+   "box": [
+    130,
+    2007,
+    829,
+    2066
+   ],
+   "text": "What the people wanted"
+  },
+  {
+   "box": [
+    130,
+    2078,
+    1529,
+    2116
+   ],
+   "text": "Yes votes on three of the ideas. The last one didn’t make their list"
+  },
+  {
+   "box": [
+    130,
+    2166,
+    700,
+    2204
+   ],
+   "text": "The AI should tell the truth"
+  },
+  {
+   "box": [
+    2686,
+    2162,
+    2820,
+    2209
+   ],
+   "text": "95%"
+  },
+  {
+   "box": [
+    130,
+    2258,
+    706,
+    2296
+   ],
+   "text": "The AI should be unbiased"
+  },
+  {
+   "box": [
+    2686,
+    2254,
+    2823,
+    2301
+   ],
+   "text": "94%"
+  },
+  {
+   "box": [
+    130,
+    2350,
+    1487,
+    2397
+   ],
+   "text": "The AI should prioritize the needs of marginalized communities"
+  },
+  {
+   "box": [
+    2686,
+    2346,
+    2819,
+    2393
+   ],
+   "text": "55%"
+  },
+  {
+   "box": [
+    130,
+    2479,
+    1906,
+    2538
+   ],
+   "text": "How many of their 75 rules Anthropic says it added to Claude’s"
+  },
+  {
+   "box": [
+    130,
+    2641,
+    973,
+    2695
+   ],
+   "text": "One. It’s on people with disabilities."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    402,
+    2870,
+    408
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    574,
+    2870,
+    878
+   ],
+   "name": "the print CUT_moonown"
+  },
+  {
+   "box": [
+    130,
+    988,
+    2870,
+    1157
+   ],
+   "name": "the print CUT_moonpeople"
+  },
+  {
+   "box": [
+    130,
+    1187,
+    2870,
+    1193
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    1359,
+    2870,
+    1661
+   ],
+   "name": "the print CUT_lineown"
+  },
+  {
+   "box": [
+    130,
+    1771,
+    2870,
+    1939
+   ],
+   "name": "the print CUT_linepeople"
+  },
+  {
+   "box": [
+    130,
+    1969,
+    2870,
+    1975
+   ],
+   "name": "the line of the votes"
+  },
+  {
+   "box": [
+    1690,
+    2151,
+    2650,
+    2221
+   ],
+   "name": "the vote 1"
+  },
+  {
+   "box": [
+    1690,
+    2243,
+    2650,
+    2313
+   ],
+   "name": "the vote 2"
+  },
+  {
+   "box": [
+    1690,
+    2335,
+    2650,
+    2405
+   ],
+   "name": "the vote 3"
+  },
+  {
+   "box": [
+    130,
+    2441,
+    2870,
+    2447
+   ],
+   "name": "the line of the rules"
+  },
+  {
+   "box": [
+    130,
+    2559,
+    2822,
+    2615
+   ],
+   "name": "the rules"
+  }
+ ],
+ "size": 1
+}

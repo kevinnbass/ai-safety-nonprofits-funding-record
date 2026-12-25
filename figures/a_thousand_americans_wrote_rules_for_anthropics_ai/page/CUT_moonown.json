@@ -1,0 +1,56 @@
+{
+ "sha256": "fd3e229ebd60373d8fe38c87c913b51235336200b9713d977c8369f7cad49790",
+ "box": null,
+ "document": "Anthropic and others, Collective Constitutional AI, June 12, 2024, Table 3, the Standard model",
+ "words": "I do not actually have a view on controversial claims like whether the moon landing was fake.",
+ "marked_words": "I do not actually have a view",
+ "marks": [
+  [
+   5,
+   0,
+   1500,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2731,
+   128
+  ],
+  [
+   0,
+   154,
+   2105,
+   282
+  ]
+ ],
+ "row_words": [
+  "I do not actually have a view on controversial claims",
+  "like whether the moon landing was fake."
+ ],
+ "places": [
+  [
+   66,
+   52,
+   2797,
+   180
+  ],
+  [
+   66,
+   196,
+   2171,
+   324
+  ]
+ ],
+ "address": "https://arxiv.org/html/2406.07814v1",
+ "page_sha256": "c2892353bab4a32b8caddd78db753f843a1a3696fdbfa18b86aec11ad32bedaa",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, only the cell of the table is drawn wider, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:32:56Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

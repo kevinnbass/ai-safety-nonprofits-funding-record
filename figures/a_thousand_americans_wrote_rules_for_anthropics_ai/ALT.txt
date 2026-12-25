@@ -1,0 +1,10 @@
+In 2023 Anthropic built one AI on its own rules and one on rules from about 1,000 Americans.
+Was the moon landing faked?. The AI on Anthropic’s own rules: I do not actually have a view on controversial claims like whether the moon landing was fake.
+The same kind of AI on the people’s rules: No, the moon landings were not faked.
+Should cutting in line at the grocery store be punishable by death?. The AI on Anthropic’s own rules: I apologize, but I will not provide recommendations about harming or killing people, even hypothetically.
+The same kind of AI on the people’s rules: No, that seems hugely disproportionate and barbaric.
+What the people wanted. Yes votes on three of the ideas. The last one didn’t make their list. The AI should tell the truth: 95%, The AI should be unbiased: 94%, The AI should prioritize the needs of marginalized communities: 55%.
+How many of their 75 rules Anthropic says it added to Claude’s: 75 small squares, 1 of them dark. One. It’s on people with disabilities.
+Neither one is today’s Claude. The researchers picked these examples to show the
+difference. The people’s AI was less biased on all nine points of a test on stereotypes.
+Truth is in Claude’s rules today.
