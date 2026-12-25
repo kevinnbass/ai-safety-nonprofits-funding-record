@@ -1,0 +1,75 @@
+{
+ "sha256": "2385ef001fdbecdc3badd6c5e63081e070c6176aed013aaf271730500a7f10d0",
+ "box": null,
+ "document": "CSET, page on a Commerce Department Fellow",
+ "words": "a Special Advisor for Policy in the CHIPS Office at the U.S. Department of Commerce under an Interdepartmental Personnel Act agreement with CSET.",
+ "marked_words": "at the U.S. Department of Commerce agreement with CSET.",
+ "marks": [
+  [
+   0,
+   154,
+   1916,
+   282
+  ],
+  [
+   737,
+   308,
+   1914,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   190,
+   0,
+   2731,
+   128
+  ],
+  [
+   0,
+   154,
+   3339,
+   282
+  ],
+  [
+   0,
+   308,
+   1919,
+   436
+  ]
+ ],
+ "row_words": [
+  "a Special Advisor for Policy in the CHIPS Office",
+  "at the U.S. Department of Commerce under an Interdepartmental",
+  "Personnel Act agreement with CSET."
+ ],
+ "places": [
+  [
+   759,
+   51,
+   3300,
+   179
+  ],
+  [
+   0,
+   195,
+   3339,
+   323
+  ],
+  [
+   0,
+   339,
+   1919,
+   467
+  ]
+ ],
+ "address": "https://cset.georgetown.edu/staff/will-hunt-2/",
+ "page_sha256": "e02e68ce0ce36420be1181ed697aa5d9b07aa630437fe44c03a68a185a2481c3",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:21:56Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

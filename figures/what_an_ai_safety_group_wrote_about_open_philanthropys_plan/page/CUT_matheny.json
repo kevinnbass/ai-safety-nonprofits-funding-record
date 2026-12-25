@@ -1,0 +1,62 @@
+{
+ "sha256": "3016d8e5d28caa4cdead1903c1856dd96b1ebed7cb20cbdbc9a7d9df9ebf5bf7",
+ "box": null,
+ "document": "CSET, March 9, 2021, on Jason Matheny",
+ "words": "CSET Founding Director Jason Matheny now serves as the Deputy Assistant to the President for Technology and National Security,",
+ "marked_words": "CSET Founding Director Assistant to the President",
+ "marks": [
+  [
+   0,
+   0,
+   1299,
+   128
+  ],
+  [
+   0,
+   154,
+   1305,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3447,
+   128
+  ],
+  [
+   0,
+   154,
+   3295,
+   282
+  ]
+ ],
+ "row_words": [
+  "CSET Founding Director Jason Matheny now serves as the Deputy",
+  "Assistant to the President for Technology and National Security,"
+ ],
+ "places": [
+  [
+   0,
+   49,
+   3447,
+   177
+  ],
+  [
+   0,
+   193,
+   3295,
+   321
+  ]
+ ],
+ "address": "https://cset.georgetown.edu/article/jason-matheny-to-serve-biden-white-house-in-national-security-and-tech-roles/",
+ "page_sha256": "9ad3118b1ea99f322d7bfa276fa322650ac6b6d0ac9418ae43c7ffff5bea8142",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:21:56Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

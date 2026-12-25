@@ -1,0 +1,13 @@
+An AI safety group writes that most existing plans on AI safety focus on “accumulating power into the hands of a small elite.” Its example is Open Philanthropy.
+ControlAI, an AI safety group, on its own website: Unfortunately, most existing plans on AI focus instead on accumulating power into the hands of a small elite, in the hope that those few individuals will then steer the development of AI responsibly.
+What the papers show on Open Philanthropy. One donor, five places.
+OpenAI. 2017, $30 million and a board seat for Holden Karnofsky. Disclosed by Open Philanthropy itself: OpenAI researchers Dario Amodei and Paul Christiano are both technical advisors to Open Philanthropy and live in the same house as Holden.
+Anthropic. Holden Karnofsky ran Open Philanthropy. His wife is Anthropic’s president: Holden Karnofsky, the spouse of Daniela Amodei, [...] has been employed by us since January 2025.
+Biden’s White House. March 2021, from CSET, a think tank founded with the donor’s money: CSET Founding Director Jason Matheny now serves as the Deputy Assistant to the President for Technology and National Security [...].
+Biden’s Commerce Department. Two people from CSET, this is one: [...] a Special Advisor for Policy in the CHIPS Office at the U.S. Department of Commerce under an Interdepartmental Personnel Act agreement with CSET.
+Congress. Horizon, nearly $12 million in a year from the donor’s foundation: Our Horizon Fellowship trains and places fully-funded fellows at federal agencies, congressional offices, and think tanks.
+ControlAI on Open Philanthropy’s plan: At no point are citizens informed about the risks, or asked for input on what to do about them.
+ControlAI is a rival with a plan of its own, a worldwide ban on superintelligence. That
+people were placed is its word, the papers show the money and the jobs. Open
+Philanthropy goes by Coefficient Giving now. Karnofsky left OpenAI’s board in 2021.
+Horizon says that no donor pays for most of it.

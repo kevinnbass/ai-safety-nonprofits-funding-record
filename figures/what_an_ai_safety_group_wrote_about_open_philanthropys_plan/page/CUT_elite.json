@@ -1,0 +1,75 @@
+{
+ "sha256": "abe39b17b4fa5713a54116a68b2272a6018b229f19580751514e673fcf7be3a4",
+ "box": null,
+ "document": "ControlAI, Designing the DIP, copy of December 25, 2026",
+ "words": "Unfortunately, most existing plans on AI focus instead on accumulating power into the hands of a small elite, in the hope that those few individuals will then steer the development of AI responsibly.",
+ "marked_words": "accumulating power into the hands of a small elite,",
+ "marks": [
+  [
+   3061,
+   0,
+   4384,
+   130
+  ],
+  [
+   5,
+   156,
+   1386,
+   286
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4389,
+   130
+  ],
+  [
+   0,
+   156,
+   4369,
+   286
+  ],
+  [
+   0,
+   312,
+   1664,
+   442
+  ]
+ ],
+ "row_words": [
+  "Unfortunately, most existing plans on AI focus instead on accumulating power into",
+  "the hands of a small elite, in the hope that those few individuals will then steer the",
+  "development of AI responsibly."
+ ],
+ "places": [
+  [
+   66,
+   46,
+   4455,
+   176
+  ],
+  [
+   66,
+   238,
+   4435,
+   368
+  ],
+  [
+   66,
+   430,
+   1730,
+   560
+  ]
+ ],
+ "address": "https://controlai.org/designing-the-dip",
+ "page_sha256": "b2b16c3e59f60342ce8d523bf1ac1508de6371b3f76bcefb492963bcc043772e",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:21:57Z",
+ "paper": [
+  255,
+  255,
+  252
+ ]
+}

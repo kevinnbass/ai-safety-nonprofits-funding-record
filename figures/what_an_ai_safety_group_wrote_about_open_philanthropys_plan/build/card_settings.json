@@ -1,0 +1,116 @@
+{
+ "card": {
+  "title": [
+   "An AI safety group writes that most existing plans",
+   "on AI safety focus on \"accumulating power into",
+   "the hands of a small elite.\" Its example is Open Philanthropy."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "ControlAI is a rival with a plan of its own, a worldwide ban on superintelligence. That",
+   "people were placed is its word, the papers show the money and the jobs. Open",
+   "Philanthropy goes by Coefficient Giving now. Karnofsky left OpenAI's board in 2021.",
+   "Horizon says that no donor pays for most of it."
+  ]
+ },
+ "picture": {
+  "kind": "placesandpapers",
+  "table": "the_five_places",
+  "tables": [
+   "the_five_places"
+  ],
+  "high": 3400,
+  "title_size": 96,
+  "first": {
+   "over": "ControlAI, an AI safety group, on its own website",
+   "print": [
+    "CUT_elite",
+    0.6
+   ]
+  },
+  "middle": [
+   "What the papers show on Open Philanthropy",
+   "One donor, five places"
+  ],
+  "places": [
+   {
+    "place": [
+     "OpenAI"
+    ],
+    "small": [
+     "2017, $30 million and a board seat",
+     "for Holden Karnofsky. Disclosed",
+     "by Open Philanthropy itself"
+    ],
+    "print": [
+     "CUT_house",
+     0.52
+    ]
+   },
+   {
+    "place": [
+     "Anthropic"
+    ],
+    "small": [
+     "Holden Karnofsky ran Open",
+     "Philanthropy. His wife is",
+     "Anthropic's president"
+    ],
+    "print": [
+     "CUT_karnofsky",
+     0.62
+    ],
+    "gap": "between"
+   },
+   {
+    "place": [
+     "Biden's White House"
+    ],
+    "small": [
+     "March 2021, from CSET, a think tank",
+     "founded with the donor's money"
+    ],
+    "print": [
+     "CUT_matheny",
+     0.5
+    ],
+    "gap": "after"
+   },
+   {
+    "place": [
+     "Biden's Commerce",
+     "Department"
+    ],
+    "small": [
+     "Two people from CSET, this is one"
+    ],
+    "print": [
+     "CUT_hunt",
+     0.52
+    ],
+    "gap": "before"
+   },
+   {
+    "place": [
+     "Congress"
+    ],
+    "small": [
+     "Horizon, nearly $12 million in a",
+     "year from the donor's foundation"
+    ],
+    "print": [
+     "CUT_horizon",
+     0.52
+    ]
+   }
+  ],
+  "end": {
+   "over": "ControlAI on Open Philanthropy's plan",
+   "print": [
+    "CUT_nopoint",
+    0.75
+   ]
+  }
+ }
+}

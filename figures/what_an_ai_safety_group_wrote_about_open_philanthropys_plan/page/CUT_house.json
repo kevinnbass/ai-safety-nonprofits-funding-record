@@ -1,0 +1,75 @@
+{
+ "sha256": "15087eeef846d8900da0155c9bb1437c022ef16b611df97fcd4b3b0cee21f4cc",
+ "box": null,
+ "document": "Open Philanthropy, OpenAI, General Support, March 2017, copy at the Internet Archive",
+ "words": "OpenAI researchers Dario Amodei and Paul Christiano are both technical advisors to Open Philanthropy and live in the same house as Holden.",
+ "marked_words": "live in the same house as Holden.",
+ "marks": [
+  [
+   2568,
+   153,
+   3096,
+   280
+  ],
+  [
+   5,
+   306,
+   1194,
+   433
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3037,
+   127
+  ],
+  [
+   0,
+   153,
+   3101,
+   280
+  ],
+  [
+   0,
+   306,
+   1199,
+   433
+  ]
+ ],
+ "row_words": [
+  "OpenAI researchers Dario Amodei and Paul Christiano are",
+  "both technical advisors to Open Philanthropy and live in the",
+  "same house as Holden."
+ ],
+ "places": [
+  [
+   50,
+   50,
+   3087,
+   177
+  ],
+  [
+   50,
+   194,
+   3151,
+   321
+  ],
+  [
+   50,
+   338,
+   1249,
+   465
+  ]
+ ],
+ "address": "https://web.archive.org/web/20251113230738/https://www.openphilanthropy.org/grants/openai-general-support/",
+ "page_sha256": "c57248462db1d86a51c68f0735ae7407c4403a7743368ff934634bc98294eed6",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:25:17Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

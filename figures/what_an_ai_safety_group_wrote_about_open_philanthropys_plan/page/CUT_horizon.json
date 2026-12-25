@@ -1,0 +1,62 @@
+{
+ "sha256": "9faad3305c21db64b19d9f2f2dd0fab6fd99749a0d6805354af21307c3902c0c",
+ "box": null,
+ "document": "Horizon Institute for Public Service, front page",
+ "words": "Our Horizon Fellowship trains and places fully-funded fellows at federal agencies, congressional offices, and think tanks.",
+ "marked_words": "places fully-funded fellows congressional offices,",
+ "marks": [
+  [
+   1822,
+   0,
+   3238,
+   128
+  ],
+  [
+   1021,
+   154,
+   2151,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3243,
+   128
+  ],
+  [
+   0,
+   154,
+   3002,
+   282
+  ]
+ ],
+ "row_words": [
+  "Our Horizon Fellowship trains and places fully-funded fellows",
+  "at federal agencies, congressional offices, and think tanks."
+ ],
+ "places": [
+  [
+   50,
+   48,
+   3293,
+   176
+  ],
+  [
+   50,
+   192,
+   3052,
+   320
+  ]
+ ],
+ "address": "https://horizonpublicservice.org/",
+ "page_sha256": "e68375ddf06d96695748983445adb2a9fa652ba36677ade85d06eed12c6a76d7",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:22:06Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

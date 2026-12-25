@@ -1,0 +1,56 @@
+{
+ "sha256": "5e35e9cd4d6d69fc12a142e72af0c5715f95827e60be6974920cf2db691a9188",
+ "box": null,
+ "document": "ControlAI, Designing the DIP, copy of December 25, 2026",
+ "words": "At no point are citizens informed about the risks, or asked for input on what to do about them.",
+ "marked_words": "At no point are citizens informed",
+ "marks": [
+  [
+   5,
+   0,
+   1744,
+   130
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2598,
+   130
+  ],
+  [
+   0,
+   156,
+   2390,
+   286
+  ]
+ ],
+ "row_words": [
+  "At no point are citizens informed about the risks,",
+  "or asked for input on what to do about them."
+ ],
+ "places": [
+  [
+   432,
+   46,
+   3030,
+   176
+  ],
+  [
+   66,
+   238,
+   2456,
+   368
+  ]
+ ],
+ "address": "https://controlai.org/designing-the-dip",
+ "page_sha256": "b2b16c3e59f60342ce8d523bf1ac1508de6371b3f76bcefb492963bcc043772e",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:21:58Z",
+ "paper": [
+  255,
+  255,
+  252
+ ]
+}

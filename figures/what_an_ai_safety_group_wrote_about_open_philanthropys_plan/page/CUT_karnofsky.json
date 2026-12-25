@@ -1,0 +1,56 @@
+{
+ "sha256": "d24a04b4bacaa2a18c8766f6021ef5ff79b95f3127c8219e47588d75a12e521d",
+ "box": null,
+ "document": "Anthropic, prospectus of November 18, 2026 (Form 424B4), page 293",
+ "words": "Holden Karnofsky, the spouse of Daniela Amodei, has been employed by us since January 2025.",
+ "marked_words": "employed by us since January 2025.",
+ "marks": [
+  [
+   445,
+   142,
+   2087,
+   258
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2369,
+   116
+  ],
+  [
+   0,
+   142,
+   2092,
+   258
+  ]
+ ],
+ "row_words": [
+  "Holden Karnofsky, the spouse of Daniela Amodei,",
+  "has been employed by us since January 2025."
+ ],
+ "places": [
+  [
+   826,
+   38,
+   3195,
+   154
+  ],
+  [
+   1262,
+   160,
+   3354,
+   276
+  ]
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out, two pieces of one sentence, [...] stands between them",
+ "seen": "2026-12-25T15:22:35Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

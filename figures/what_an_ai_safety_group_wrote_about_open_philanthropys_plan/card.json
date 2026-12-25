@@ -1,0 +1,724 @@
+{
+ "card": {
+  "end": {
+   "cut": "CUT_nopoint",
+   "marks": [
+    [
+     5,
+     0,
+     1744,
+     130
+    ]
+   ],
+   "over": "ControlAI on Open Philanthropy’s plan",
+   "paper": [
+    255,
+    255,
+    252
+   ],
+   "rows": [
+    [
+     0,
+     0,
+     2598,
+     130
+    ],
+    [
+     0,
+     156,
+     2390,
+     286
+    ]
+   ],
+   "size": 0.75,
+   "words": "At no point are citizens informed about the risks, or asked for input on what to do about them."
+  },
+  "first": {
+   "cut": "CUT_elite",
+   "marks": [
+    [
+     3061,
+     0,
+     4384,
+     130
+    ],
+    [
+     5,
+     156,
+     1386,
+     286
+    ]
+   ],
+   "over": "ControlAI, an AI safety group, on its own website",
+   "paper": [
+    255,
+    255,
+    252
+   ],
+   "rows": [
+    [
+     0,
+     0,
+     4389,
+     130
+    ],
+    [
+     0,
+     156,
+     4369,
+     286
+    ],
+    [
+     0,
+     312,
+     1664,
+     442
+    ]
+   ],
+   "size": 0.6,
+   "words": "Unfortunately, most existing plans on AI focus instead on accumulating power into the hands of a small elite, in the hope that those few individuals will then steer the development of AI responsibly."
+  },
+  "foot": [
+   "ControlAI is a rival with a plan of its own, a worldwide ban on superintelligence. That",
+   "people were placed is its word, the papers show the money and the jobs. Open",
+   "Philanthropy goes by Coefficient Giving now. Karnofsky left OpenAI’s board in 2021.",
+   "Horizon says that no donor pays for most of it."
+  ],
+  "high": 3400,
+  "kind": "placesandpapers",
+  "middle": [
+   "What the papers show on Open Philanthropy",
+   "One donor, five places"
+  ],
+  "places": [
+   {
+    "cut": "CUT_house",
+    "gap": "",
+    "marks": [
+     [
+      2568,
+      153,
+      3096,
+      280
+     ],
+     [
+      5,
+      306,
+      1194,
+      433
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "place": [
+     "OpenAI"
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      3037,
+      127
+     ],
+     [
+      0,
+      153,
+      3101,
+      280
+     ],
+     [
+      0,
+      306,
+      1199,
+      433
+     ]
+    ],
+    "size": 0.52,
+    "small": [
+     "2017, $30 million and a board seat",
+     "for Holden Karnofsky. Disclosed",
+     "by Open Philanthropy itself"
+    ],
+    "words": "OpenAI researchers Dario Amodei and Paul Christiano are both technical advisors to Open Philanthropy and live in the same house as Holden."
+   },
+   {
+    "cut": "CUT_karnofsky",
+    "gap": "between",
+    "marks": [
+     [
+      445,
+      142,
+      2087,
+      258
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "place": [
+     "Anthropic"
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2369,
+      116
+     ],
+     [
+      0,
+      142,
+      2092,
+      258
+     ]
+    ],
+    "size": 0.62,
+    "small": [
+     "Holden Karnofsky ran Open",
+     "Philanthropy. His wife is",
+     "Anthropic’s president"
+    ],
+    "words": "Holden Karnofsky, the spouse of Daniela Amodei, [...] has been employed by us since January 2025."
+   },
+   {
+    "cut": "CUT_matheny",
+    "gap": "after",
+    "marks": [
+     [
+      0,
+      0,
+      1299,
+      128
+     ],
+     [
+      0,
+      154,
+      1305,
+      282
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "place": [
+     "Biden’s White House"
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      3447,
+      128
+     ],
+     [
+      0,
+      154,
+      3295,
+      282
+     ]
+    ],
+    "size": 0.5,
+    "small": [
+     "March 2021, from CSET, a think tank",
+     "founded with the donor’s money"
+    ],
+    "words": "CSET Founding Director Jason Matheny now serves as the Deputy Assistant to the President for Technology and National Security,"
+   },
+   {
+    "cut": "CUT_hunt",
+    "gap": "before",
+    "marks": [
+     [
+      0,
+      154,
+      1916,
+      282
+     ],
+     [
+      737,
+      308,
+      1914,
+      436
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "place": [
+     "Biden’s Commerce",
+     "Department"
+    ],
+    "rows": [
+     [
+      190,
+      0,
+      2731,
+      128
+     ],
+     [
+      0,
+      154,
+      3339,
+      282
+     ],
+     [
+      0,
+      308,
+      1919,
+      436
+     ]
+    ],
+    "size": 0.52,
+    "small": [
+     "Two people from CSET, this is one"
+    ],
+    "words": "a Special Advisor for Policy in the CHIPS Office at the U.S. Department of Commerce under an Interdepartmental Personnel Act agreement with CSET."
+   },
+   {
+    "cut": "CUT_horizon",
+    "gap": "",
+    "marks": [
+     [
+      1822,
+      0,
+      3238,
+      128
+     ],
+     [
+      1021,
+      154,
+      2151,
+      282
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "place": [
+     "Congress"
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      3243,
+      128
+     ],
+     [
+      0,
+      154,
+      3002,
+      282
+     ]
+    ],
+    "size": 0.52,
+    "small": [
+     "Horizon, nearly $12 million in a",
+     "year from the donor’s foundation"
+    ],
+    "words": "Our Horizon Fellowship trains and places fully-funded fellows at federal agencies, congressional offices, and think tanks."
+   }
+  ],
+  "title": [
+   "An AI safety group writes that most existing plans",
+   "on AI safety focus on “accumulating power into",
+   "the hands of a small elite.” Its example is Open Philanthropy."
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2332,
+    216
+   ],
+   "text": "An AI safety group writes that most existing plans"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2220,
+    341
+   ],
+   "text": "on AI safety focus on “accumulating power into"
+  },
+  {
+   "box": [
+    130,
+    375,
+    2758,
+    467
+   ],
+   "text": "the hands of a small elite.” Its example is Open Philanthropy."
+  },
+  {
+   "box": [
+    130,
+    3218,
+    1559,
+    3285
+   ],
+   "text": "Horizon says that no donor pays for most of it."
+  },
+  {
+   "box": [
+    130,
+    3124,
+    2718,
+    3192
+   ],
+   "text": "Philanthropy goes by Coefficient Giving now. Karnofsky left OpenAI’s board in 2021."
+  },
+  {
+   "box": [
+    130,
+    3030,
+    2580,
+    3098
+   ],
+   "text": "people were placed is its word, the papers show the money and the jobs. Open"
+  },
+  {
+   "box": [
+    130,
+    2936,
+    2729,
+    3004
+   ],
+   "text": "ControlAI is a rival with a plan of its own, a worldwide ban on superintelligence. That"
+  },
+  {
+   "box": [
+    130,
+    569,
+    1512,
+    628
+   ],
+   "text": "ControlAI, an AI safety group, on its own website"
+  },
+  {
+   "box": [
+    130,
+    1028,
+    1405,
+    1087
+   ],
+   "text": "What the papers show on Open Philanthropy"
+  },
+  {
+   "box": [
+    2388,
+    1034,
+    2870,
+    1082
+   ],
+   "text": "One donor, five places"
+  },
+  {
+   "box": [
+    130,
+    1115,
+    448,
+    1195
+   ],
+   "text": "OpenAI"
+  },
+  {
+   "box": [
+    130,
+    1204,
+    808,
+    1248
+   ],
+   "text": "2017, $30 million and a board seat"
+  },
+  {
+   "box": [
+    130,
+    1265,
+    763,
+    1307
+   ],
+   "text": "for Holden Karnofsky. Disclosed"
+  },
+  {
+   "box": [
+    130,
+    1321,
+    666,
+    1363
+   ],
+   "text": "by Open Philanthropy itself"
+  },
+  {
+   "box": [
+    129,
+    1412,
+    548,
+    1494
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    130,
+    1508,
+    681,
+    1550
+   ],
+   "text": "Holden Karnofsky ran Open"
+  },
+  {
+   "box": [
+    130,
+    1564,
+    598,
+    1606
+   ],
+   "text": "Philanthropy. His wife is"
+  },
+  {
+   "box": [
+    130,
+    1620,
+    548,
+    1662
+   ],
+   "text": "Anthropic’s president"
+  },
+  {
+   "box": [
+    2513,
+    1450,
+    2573,
+    1493
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1700,
+    961,
+    1766
+   ],
+   "text": "Biden’s White House"
+  },
+  {
+   "box": [
+    130,
+    1796,
+    859,
+    1835
+   ],
+   "text": "March 2021, from CSET, a think tank"
+  },
+  {
+   "box": [
+    130,
+    1852,
+    771,
+    1894
+   ],
+   "text": "founded with the donor’s money"
+  },
+  {
+   "box": [
+    2688,
+    1807,
+    2748,
+    1850
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1932,
+    874,
+    1998
+   ],
+   "text": "Biden’s Commerce"
+  },
+  {
+   "box": [
+    130,
+    2015,
+    630,
+    2094
+   ],
+   "text": "Department"
+  },
+  {
+   "box": [
+    130,
+    2108,
+    811,
+    2150
+   ],
+   "text": "Two people from CSET, this is one"
+  },
+  {
+   "box": [
+    1032,
+    1964,
+    1092,
+    2007
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    2233,
+    498,
+    2316
+   ],
+   "text": "Congress"
+  },
+  {
+   "box": [
+    130,
+    2324,
+    729,
+    2371
+   ],
+   "text": "Horizon, nearly $12 million in a"
+  },
+  {
+   "box": [
+    130,
+    2385,
+    776,
+    2427
+   ],
+   "text": "year from the donor’s foundation"
+  },
+  {
+   "box": [
+    130,
+    2504,
+    1216,
+    2563
+   ],
+   "text": "ControlAI on Open Philanthropy’s plan"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    531,
+    2870,
+    537
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    643,
+    2870,
+    956
+   ],
+   "name": "the print CUT_elite"
+  },
+  {
+   "box": [
+    130,
+    990,
+    2870,
+    996
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    990,
+    1106,
+    2870,
+    1379
+   ],
+   "name": "the print CUT_house"
+  },
+  {
+   "box": [
+    990,
+    1405,
+    2870,
+    1613
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_karnofsky"
+  },
+  {
+   "box": [
+    990,
+    1693,
+    2870,
+    1882
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_matheny"
+  },
+  {
+   "box": [
+    990,
+    1925,
+    2870,
+    2200
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_hunt"
+  },
+  {
+   "box": [
+    990,
+    2226,
+    2870,
+    2421
+   ],
+   "name": "the print CUT_horizon"
+  },
+  {
+   "box": [
+    130,
+    2466,
+    2870,
+    2472
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    2578,
+    2870,
+    2840
+   ],
+   "name": "the print CUT_nopoint"
+  }
+ ],
+ "size": 1
+}
