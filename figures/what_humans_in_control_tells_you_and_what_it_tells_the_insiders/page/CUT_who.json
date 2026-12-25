@@ -1,0 +1,75 @@
+{
+ "sha256": "4b1f64364c1ddee929885b3137f2204d074ec88153568eeb4d1331d51b0bcecc",
+ "box": null,
+ "document": "Humans in Control, page about itself, copy of December 25, 2026",
+ "words": "AI companies have the lobbyists. We have parents, workers, and neighbors",
+ "marked_words": "parents, workers, and neighbors",
+ "marks": [
+  [
+   1626,
+   213,
+   2329,
+   400
+  ],
+  [
+   5,
+   426,
+   2004,
+   613
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1932,
+   187
+  ],
+  [
+   0,
+   213,
+   2334,
+   400
+  ],
+  [
+   0,
+   426,
+   2009,
+   613
+  ]
+ ],
+ "row_words": [
+  "AI companies have the",
+  "lobbyists. We have parents,",
+  "workers, and neighbors"
+ ],
+ "places": [
+  [
+   66,
+   63,
+   1998,
+   250
+  ],
+  [
+   66,
+   305,
+   2400,
+   492
+  ],
+  [
+   66,
+   547,
+   2075,
+   734
+  ]
+ ],
+ "address": "https://humansincontrol.org/about/",
+ "page_sha256": "9b3470579f111c8e567966e0fa515e05d258a745c71b18a898dd50b8490227a9",
+ "how": "the words of the saved page in the browser's own plain letters, the page's large ornamental quotation mark behind them taken out, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:52:58Z",
+ "paper": [
+  243,
+  238,
+  227
+ ]
+}

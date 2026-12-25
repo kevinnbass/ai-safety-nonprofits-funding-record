@@ -1,0 +1,88 @@
+{
+ "sha256": "845eaeb95182c75c1ecd381a52fe28e6213abda27c668bbc5f0fce8811cd9132",
+ "box": null,
+ "document": "Humans in Control on LessWrong, September 4, 2026",
+ "words": "So far, the framing (commonsense rules, accountability, protecting families) has resonated across partisan lines,",
+ "marked_words": "the framing protecting families)",
+ "marks": [
+  [
+   5,
+   171,
+   696,
+   316
+  ],
+  [
+   892,
+   342,
+   2052,
+   487
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   408,
+   145
+  ],
+  [
+   0,
+   171,
+   1966,
+   316
+  ],
+  [
+   0,
+   342,
+   2057,
+   487
+  ],
+  [
+   0,
+   513,
+   2058,
+   658
+  ]
+ ],
+ "row_words": [
+  "So far,",
+  "the framing (commonsense rules,",
+  "accountability, protecting families)",
+  "has resonated across partisan lines,"
+ ],
+ "places": [
+  [
+   1716,
+   61,
+   2124,
+   206
+  ],
+  [
+   66,
+   269,
+   2032,
+   414
+  ],
+  [
+   66,
+   477,
+   2123,
+   622
+  ],
+  [
+   66,
+   685,
+   2124,
+   830
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/bs4ayLuE5aAhnBArL/announcing-humans-in-control-cross-partisan-grassroots",
+ "page_sha256": "89ed03bf756b5a2cb2401a423e4d79cfbe93d640fc994746ae1a13d2d80c36b9",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:49:00Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

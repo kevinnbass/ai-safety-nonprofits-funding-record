@@ -1,0 +1,69 @@
+{
+ "sha256": "b5c20ae3c988d23427b38b7ecb7e716dddcef920943b6cf5032ce1345c7c7c93",
+ "box": null,
+ "document": "Humans in Control on LessWrong, September 4, 2026",
+ "words": "Volunteers could advocate for policies that do not reduce the risks HIC is concerned about. We manage this through training, community agreements, and public clarity on our strategic focus and core messages.",
+ "marked_words": "We manage this through training,",
+ "marks": [
+  [
+   1553,
+   171,
+   3509,
+   316
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4105,
+   145
+  ],
+  [
+   0,
+   171,
+   4213,
+   316
+  ],
+  [
+   0,
+   342,
+   4228,
+   487
+  ]
+ ],
+ "row_words": [
+  "Volunteers could advocate for policies that do not reduce the risks",
+  "HIC is concerned about. We manage this through training, community",
+  "agreements, and public clarity on our strategic focus and core messages."
+ ],
+ "places": [
+  [
+   66,
+   62,
+   4171,
+   207
+  ],
+  [
+   66,
+   270,
+   4279,
+   415
+  ],
+  [
+   66,
+   478,
+   4294,
+   623
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/bs4ayLuE5aAhnBArL/announcing-humans-in-control-cross-partisan-grassroots",
+ "page_sha256": "89ed03bf756b5a2cb2401a423e4d79cfbe93d640fc994746ae1a13d2d80c36b9",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:48:14Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

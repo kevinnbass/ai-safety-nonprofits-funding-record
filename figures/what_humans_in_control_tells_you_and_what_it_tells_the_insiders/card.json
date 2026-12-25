@@ -1,0 +1,475 @@
+{
+ "card": {
+  "below": {
+   "cut": "CUT_manage",
+   "ends": 4228,
+   "marks": [
+    [
+     1553,
+     171,
+     3509,
+     316
+    ]
+   ],
+   "more": false,
+   "paper": [
+    255,
+    255,
+    255
+   ],
+   "say": "For the insiders, on its volunteers",
+   "size": 0.62,
+   "words": "Volunteers could advocate for policies that do not reduce the risks HIC is concerned about. We manage this through training, community agreements, and public clarity on our strategic focus and core messages."
+  },
+  "foot": [
+   "The forum is open to everybody, and the group put this there itself. Its website does say",
+   "that AI could wipe us out and that it wants the most powerful AI frozen. It takes no",
+   "money from the companies or their top bosses, and nothing here shows that somebody",
+   "who works at one has given. Arkose was an AI safety nonprofit that talked to AI",
+   "researchers and closed in 2025."
+  ],
+  "heads": [
+   [
+    "For you",
+    "Its website, December 25, 2026"
+   ],
+   [
+    "For the insiders",
+    "LessWrong, September 4, 2026"
+   ]
+  ],
+  "high": 3146,
+  "irs": {
+   "names": [
+    [
+     "ARKOSE INCORPORATED",
+     "copy of April 7, 2026"
+    ],
+    [
+     "HUMANS IN CONTROL INCORPORATED",
+     "copy of December 25, 2026"
+    ]
+   ],
+   "say": "One number at the IRS, two names, 93-2600745"
+  },
+  "kind": "twoversions",
+  "rows": [
+   {
+    "prints": [
+     {
+      "cut": "CUT_who",
+      "ends": 2009,
+      "marks": [
+       [
+        1626,
+        213,
+        2329,
+        400
+       ],
+       [
+        5,
+        426,
+        2004,
+        613
+       ]
+      ],
+      "more": true,
+      "paper": [
+       243,
+       238,
+       227
+      ],
+      "size": 0.52,
+      "words": "AI companies have the lobbyists. We have parents, workers, and neighbors"
+     },
+     {
+      "cut": "CUT_framing",
+      "ends": 2058,
+      "marks": [
+       [
+        5,
+        171,
+        696,
+        316
+       ],
+       [
+        892,
+        342,
+        2052,
+        487
+       ]
+      ],
+      "more": false,
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "size": 0.58,
+      "words": "So far, the framing (commonsense rules, accountability, protecting families) has resonated across partisan lines,"
+     }
+    ],
+    "say": "On parents and families"
+   },
+   {
+    "prints": [
+     {
+      "cut": "CUT_nomoney",
+      "ends": 2495,
+      "marks": [
+       [
+        5,
+        0,
+        1823,
+        141
+       ],
+       [
+        5,
+        167,
+        710,
+        308
+       ]
+      ],
+      "more": false,
+      "paper": [
+       243,
+       238,
+       227
+      ],
+      "size": 0.49,
+      "words": "We don’t take money from AI companies or the people who run them."
+     },
+     {
+      "cut": "CUT_accepts",
+      "ends": 1836,
+      "marks": [
+       [
+        292,
+        0,
+        2316,
+        145
+       ]
+      ],
+      "more": false,
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "size": 0.53,
+      "words": "HIC accepts donations from employees of frontier AI companies, but not from founders or C-suite executives."
+     }
+    ],
+    "say": "On money from the AI companies"
+   }
+  ],
+  "title": [
+   "Humans in Control tells you it’s a movement of parents",
+   "and neighbors. On a forum for AI safety insiders it calls",
+   "“protecting families” part of “the framing.”"
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2532,
+    217
+   ],
+   "text": "Humans in Control tells you it’s a movement of parents"
+  },
+  {
+   "box": [
+    130,
+    251,
+    2533,
+    343
+   ],
+   "text": "and neighbors. On a forum for AI safety insiders it calls"
+  },
+  {
+   "box": [
+    130,
+    377,
+    1988,
+    468
+   ],
+   "text": "“protecting families” part of “the framing.”"
+  },
+  {
+   "box": [
+    130,
+    2977,
+    1127,
+    3031
+   ],
+   "text": "researchers and closed in 2025."
+  },
+  {
+   "box": [
+    130,
+    2884,
+    2584,
+    2951
+   ],
+   "text": "who works at one has given. Arkose was an AI safety nonprofit that talked to AI"
+  },
+  {
+   "box": [
+    130,
+    2791,
+    2850,
+    2858
+   ],
+   "text": "money from the companies or their top bosses, and nothing here shows that somebody"
+  },
+  {
+   "box": [
+    130,
+    2698,
+    2669,
+    2765
+   ],
+   "text": "that AI could wipe us out and that it wants the most powerful AI frozen. It takes no"
+  },
+  {
+   "box": [
+    130,
+    2605,
+    2843,
+    2672
+   ],
+   "text": "The forum is open to everybody, and the group put this there itself. Its website does say"
+  },
+  {
+   "box": [
+    130,
+    571,
+    564,
+    690
+   ],
+   "text": "For you"
+  },
+  {
+   "box": [
+    130,
+    698,
+    820,
+    743
+   ],
+   "text": "Its website, December 25, 2026"
+  },
+  {
+   "box": [
+    1530,
+    571,
+    2424,
+    665
+   ],
+   "text": "For the insiders"
+  },
+  {
+   "box": [
+    1530,
+    698,
+    2220,
+    746
+   ],
+   "text": "LessWrong, September 4, 2026"
+  },
+  {
+   "box": [
+    130,
+    787,
+    761,
+    842
+   ],
+   "text": "On parents and families"
+  },
+  {
+   "box": [
+    1249,
+    1143,
+    1309,
+    1186
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1333,
+    1019,
+    1388
+   ],
+   "text": "On money from the AI companies"
+  },
+  {
+   "box": [
+    130,
+    1755,
+    1011,
+    1807
+   ],
+   "text": "For the insiders, on its volunteers"
+  },
+  {
+   "box": [
+    130,
+    2263,
+    1417,
+    2315
+   ],
+   "text": "One number at the IRS, two names, 93-2600745"
+  },
+  {
+   "box": [
+    166,
+    2361,
+    857,
+    2405
+   ],
+   "text": "ARKOSE INCORPORATED"
+  },
+  {
+   "box": [
+    166,
+    2428,
+    592,
+    2472
+   ],
+   "text": "copy of April 7, 2026"
+  },
+  {
+   "box": [
+    1606,
+    2361,
+    2680,
+    2405
+   ],
+   "text": "HUMANS IN CONTROL INCORPORATED"
+  },
+  {
+   "box": [
+    1606,
+    2428,
+    2191,
+    2472
+   ],
+   "text": "copy of December 25, 2026"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    532,
+    2870,
+    538
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    856,
+    1470,
+    1298
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_who"
+  },
+  {
+   "box": [
+    1530,
+    856,
+    2870,
+    1298
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_framing"
+  },
+  {
+   "box": [
+    130,
+    1402,
+    1470,
+    1720
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_nomoney"
+  },
+  {
+   "box": [
+    1530,
+    1402,
+    2870,
+    1720
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_accepts"
+  },
+  {
+   "box": [
+    130,
+    1824,
+    2870,
+    2186
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_manage"
+  },
+  {
+   "box": [
+    130,
+    2226,
+    2870,
+    2232
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    2332,
+    1430,
+    2488
+   ],
+   "name": "the name 1",
+   "under": true
+  },
+  {
+   "box": [
+    1570,
+    2332,
+    2870,
+    2488
+   ],
+   "name": "the name 2",
+   "under": true
+  },
+  {
+   "box": [
+    1464,
+    2370,
+    1537,
+    2451
+   ],
+   "name": "the arrow"
+  }
+ ],
+ "size": 1
+}

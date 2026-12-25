@@ -1,0 +1,62 @@
+{
+ "sha256": "2bc36e453dea66b9f3ef4f98575da9d08c0d0194300634acdc414cc90f8685c9",
+ "box": null,
+ "document": "Humans in Control, page about itself, copy of December 25, 2026",
+ "words": "We don't take money from AI companies or the people who run them.",
+ "marked_words": "We don't take money from AI companies",
+ "marks": [
+  [
+   5,
+   0,
+   1823,
+   141
+  ],
+  [
+   5,
+   167,
+   710,
+   308
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1828,
+   141
+  ],
+  [
+   0,
+   167,
+   2495,
+   308
+  ]
+ ],
+ "row_words": [
+  "We don't take money from AI",
+  "companies or the people who run them."
+ ],
+ "places": [
+  [
+   1022,
+   62,
+   2850,
+   203
+  ],
+  [
+   66,
+   280,
+   2561,
+   421
+  ]
+ ],
+ "address": "https://humansincontrol.org/about/",
+ "page_sha256": "9b3470579f111c8e567966e0fa515e05d258a745c71b18a898dd50b8490227a9",
+ "how": "the words of the saved page in the browser's own plain letters, the folded answer opened as a click opens it, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:51:06Z",
+ "paper": [
+  243,
+  238,
+  227
+ ]
+}

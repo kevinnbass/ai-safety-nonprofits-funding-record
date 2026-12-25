@@ -1,0 +1,69 @@
+{
+ "sha256": "d5a0011d7148da01809bd4b73e01b4badcbc8845d75794ac6369d24d18d33ff2",
+ "box": null,
+ "document": "Humans in Control on LessWrong, September 4, 2026",
+ "words": "HIC accepts donations from employees of frontier AI companies, but not from founders or C-suite executives.",
+ "marked_words": "accepts donations from employees",
+ "marks": [
+  [
+   292,
+   0,
+   2316,
+   145
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2321,
+   145
+  ],
+  [
+   0,
+   171,
+   2260,
+   316
+  ],
+  [
+   0,
+   342,
+   1836,
+   487
+  ]
+ ],
+ "row_words": [
+  "HIC accepts donations from employees",
+  "of frontier AI companies, but not from",
+  "founders or C-suite executives."
+ ],
+ "places": [
+  [
+   50,
+   58,
+   2371,
+   203
+  ],
+  [
+   50,
+   266,
+   2310,
+   411
+  ],
+  [
+   50,
+   474,
+   1886,
+   619
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/bs4ayLuE5aAhnBArL/announcing-humans-in-control-cross-partisan-grassroots",
+ "page_sha256": "89ed03bf756b5a2cb2401a423e4d79cfbe93d640fc994746ae1a13d2d80c36b9",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:49:00Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

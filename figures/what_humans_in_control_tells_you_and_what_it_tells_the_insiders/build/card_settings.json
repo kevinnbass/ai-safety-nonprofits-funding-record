@@ -1,0 +1,79 @@
+{
+ "card": {
+  "title": [
+   "Humans in Control tells you it's a movement of parents",
+   "and neighbors. On a forum for AI safety insiders it calls",
+   "\"protecting families\" part of \"the framing.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The forum is open to everybody, and the group put this there itself. Its website does say",
+   "that AI could wipe us out and that it wants the most powerful AI frozen. It takes no",
+   "money from the companies or their top bosses, and nothing here shows that somebody",
+   "who works at one has given. Arkose was an AI safety nonprofit that talked to AI",
+   "researchers and closed in 2025."
+  ]
+ },
+ "picture": {
+  "kind": "twoversions",
+  "table": "irs_names",
+  "tables": [
+   "irs_names"
+  ],
+  "high": 3146,
+  "title_size": 96,
+  "number": "93-2600745",
+  "names": [
+   "ARKOSE INCORPORATED",
+   "HUMANS IN CONTROL INCORPORATED"
+  ],
+  "heads": [
+   [
+    "For you",
+    "Its website, December 25, 2026"
+   ],
+   [
+    "For the insiders",
+    "LessWrong, September 4, 2026"
+   ]
+  ],
+  "rows": [
+   [
+    "On parents and families",
+    [
+     [
+      "CUT_who",
+      0.52,
+      true
+     ],
+     [
+      "CUT_framing",
+      0.58
+     ]
+    ]
+   ],
+   [
+    "On money from the AI companies",
+    [
+     [
+      "CUT_nomoney",
+      0.49
+     ],
+     [
+      "CUT_accepts",
+      0.53
+     ]
+    ]
+   ]
+  ],
+  "below": [
+   "For the insiders, on its volunteers",
+   [
+    "CUT_manage",
+    0.62
+   ]
+  ],
+  "irs": "One number at the IRS, two names,"
+ }
+}
