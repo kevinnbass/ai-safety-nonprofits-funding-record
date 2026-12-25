@@ -1,0 +1,69 @@
+{
+ "card": {
+  "title": [
+   "24 people gave the president of the Massachusetts Senate",
+   "$1,000 each. 21 of them don't live there."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "It's legal, and $1,000 is the most that one person may give there in a year. The donors",
+   "don't have to say why they gave. The Senate has voted for a section on AI, the House's",
+   "version doesn't have it. Source: the state's campaign finance office, all reports from",
+   "2021 to December 25, 2026."
+  ]
+ },
+ "picture": {
+  "kind": "gifts24",
+  "table": "the_24_gifts",
+  "tables": [
+   "the_24_gifts",
+   "days"
+  ],
+  "days": "days",
+  "bars": 4,
+  "home": "MA",
+  "abroad": "London",
+  "high": 2478,
+  "title_size": 100,
+  "over": [
+   "24 gifts of $1,000 in one weekly payout",
+   "Days with the most $1,000 gifts",
+   "from other states, since 2021"
+  ],
+  "key": [
+   [
+    "From other states: 20",
+    "away"
+   ],
+   [
+    "London: 1",
+    "abroad"
+   ],
+   [
+    "Massachusetts: 3",
+    "home"
+   ]
+  ],
+  "wrote": "What some of the 24 wrote as their employer:",
+  "employers": [
+   "Anthropic",
+   "OpenAI Foundation",
+   "Coefficient Giving",
+   "RAND",
+   "Future of Life Institute",
+   "AI Futures Project",
+   "Epoch AI"
+  ],
+  "lines": [
+   [
+    0,
+    4
+   ],
+   [
+    4,
+    7
+   ]
+  ]
+ }
+}
