@@ -1,0 +1,8 @@
+Anthropic took a sentence out of the rules for its AI. It told Claude to go by the evidence, “even if this is in tension with the positions of official scientific or government bodies.”
+Claude’s rules, version of January 2026. Gone since December 21, 2026: Claude tries to have calibrated uncertainty in claims based on evidence and sound reasoning, even if this is in tension with the positions of official scientific or government bodies.
+Claude’s rules, version of December 21, 2026. One of its sentences on the truth: Truth-seeking can also take courage: looking at uncomfortable truths (including about oneself), disagreeing with experts, saying things people may not want to hear, and engaging critically with speculative ideas rather than giving empty validation.
+How often these words stand in the rules. January 2026, December 21, 2026. government or governments, 4 and 0. elections, 4 and 0. courts, 1 and 0. free press, 1 and 0.
+The new version is 43 percent shorter. Anthropic says that what it cut doesn’t
+necessarily reflect a change in its views, and its list of changes doesn’t name this
+sentence. The old version spoke of disagreeing with experts, too, and the new one still
+speaks of “important checks and balances.”

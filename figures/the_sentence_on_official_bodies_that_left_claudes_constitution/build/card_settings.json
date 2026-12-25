@@ -1,0 +1,81 @@
+{
+ "card": {
+  "title": [
+   "Anthropic took a sentence out of the rules for its AI.",
+   "It told Claude to go by the evidence, \"even if this is in",
+   "tension with the positions of official scientific or",
+   "government bodies.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The new version is 43 percent shorter. Anthropic says that what it cut doesn't",
+   "necessarily reflect a change in its views, and its list of changes doesn't name this",
+   "sentence. The old version spoke of disagreeing with experts, too, and the new one still",
+   "speaks of \"important checks and balances.\""
+  ]
+ },
+ "picture": {
+  "kind": "printsandpairs",
+  "table": "the_two_versions",
+  "words": "the_words",
+  "tables": [
+   "the_two_versions",
+   "the_words"
+  ],
+  "high": 3400,
+  "title_size": 96,
+  "color": "#c96442",
+  "sheets": [
+   {
+    "day": "January 2026",
+    "over": "Claude's rules, version of January 2026",
+    "more": "Gone since December 21, 2026",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_old",
+     0.76
+    ]
+   },
+   {
+    "day": "December 21, 2026",
+    "over": "Claude's rules, version of December 21, 2026",
+    "more": "One of its sentences on the truth",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_new",
+     0.76
+    ]
+   }
+  ],
+  "over": "How often these words stand in the rules",
+  "heads": [
+   "January 2026",
+   "December 21, 2026"
+  ],
+  "pairs": [
+   [
+    "government or governments",
+    4,
+    0
+   ],
+   [
+    "elections",
+    4,
+    0
+   ],
+   [
+    "courts",
+    1,
+    0
+   ],
+   [
+    "free press",
+    1,
+    0
+   ]
+  ]
+ }
+}

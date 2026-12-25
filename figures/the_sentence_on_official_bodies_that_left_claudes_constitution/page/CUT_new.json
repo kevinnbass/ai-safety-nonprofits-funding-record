@@ -1,0 +1,95 @@
+{
+ "sha256": "0e4a74b79e024f12b4f9b2945d7c4811a82e2958f25b7cb926afd3ea1e489e31",
+ "box": null,
+ "document": "Anthropic, Claude's constitution, version of December 21, 2026, on its website on December 25, 2026",
+ "words": "Truth-seeking can also take courage: looking at uncomfortable truths (including about oneself), disagreeing with experts, saying things people may not want to hear, and engaging critically with speculative ideas rather than giving empty validation.",
+ "marked_words": "disagreeing with experts,",
+ "marks": [
+  [
+   5,
+   308,
+   1304,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1905,
+   128
+  ],
+  [
+   0,
+   154,
+   2994,
+   282
+  ],
+  [
+   0,
+   308,
+   3122,
+   436
+  ],
+  [
+   0,
+   462,
+   3102,
+   590
+  ],
+  [
+   0,
+   616,
+   1533,
+   744
+  ]
+ ],
+ "row_words": [
+  "Truth-seeking can also take courage:",
+  "looking at uncomfortable truths (including about oneself),",
+  "disagreeing with experts, saying things people may not want",
+  "to hear, and engaging critically with speculative ideas rather",
+  "than giving empty validation."
+ ],
+ "places": [
+  [
+   1276,
+   51,
+   3181,
+   179
+  ],
+  [
+   66,
+   195,
+   3060,
+   323
+  ],
+  [
+   66,
+   339,
+   3188,
+   467
+  ],
+  [
+   66,
+   483,
+   3168,
+   611
+  ],
+  [
+   66,
+   627,
+   1599,
+   755
+  ]
+ ],
+ "address": "https://www.anthropic.com/constitution",
+ "page_sha256": "2b0a90ced92902bcbe51c092eba6842a0218bf5dff4e6c7598546bdc5cd81b2e",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:55:04Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

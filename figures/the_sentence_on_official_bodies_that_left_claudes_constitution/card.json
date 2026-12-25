@@ -1,0 +1,489 @@
+{
+ "card": {
+  "color": "#c96442",
+  "foot": [
+   "The new version is 43 percent shorter. Anthropic says that what it cut doesn’t",
+   "necessarily reflect a change in its views, and its list of changes doesn’t name this",
+   "sentence. The old version spoke of disagreeing with experts, too, and the new one still",
+   "speaks of “important checks and balances.”"
+  ],
+  "heads": [
+   "January 2026",
+   "December 21, 2026"
+  ],
+  "high": 3400,
+  "kind": "printsandpairs",
+  "over": "How often these words stand in the rules",
+  "pairs": [
+   [
+    "government or governments",
+    4,
+    0
+   ],
+   [
+    "elections",
+    4,
+    0
+   ],
+   [
+    "courts",
+    1,
+    0
+   ],
+   [
+    "free press",
+    1,
+    0
+   ]
+  ],
+  "sheets": [
+   {
+    "color": "#c96442",
+    "cut": "CUT_old",
+    "line": true,
+    "marks": [
+     [
+      2589,
+      154,
+      2957,
+      282
+     ],
+     [
+      5,
+      308,
+      2838,
+      436
+     ],
+     [
+      5,
+      462,
+      1169,
+      590
+     ]
+    ],
+    "more": "Gone since December 21, 2026",
+    "over": "Claude’s rules, version of January 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.76,
+    "words": "Claude tries to have calibrated uncertainty in claims based on evidence and sound reasoning, even if this is in tension with the positions of official scientific or government bodies."
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_new",
+    "line": true,
+    "marks": [
+     [
+      5,
+      308,
+      1304,
+      436
+     ]
+    ],
+    "more": "One of its sentences on the truth",
+    "over": "Claude’s rules, version of December 21, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.76,
+    "words": "Truth-seeking can also take courage: looking at uncomfortable truths (including about oneself), disagreeing with experts, saying things people may not want to hear, and engaging critically with speculative ideas rather than giving empty validation."
+   }
+  ],
+  "title": [
+   "Anthropic took a sentence out of the rules for its AI.",
+   "It told Claude to go by the evidence, “even if this is in",
+   "tension with the positions of official scientific or",
+   "government bodies.”"
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2397,
+    216
+   ],
+   "text": "Anthropic took a sentence out of the rules for its AI."
+  },
+  {
+   "box": [
+    130,
+    250,
+    2433,
+    342
+   ],
+   "text": "It told Claude to go by the evidence, “even if this is in"
+  },
+  {
+   "box": [
+    130,
+    376,
+    2242,
+    467
+   ],
+   "text": "tension with the positions of official scientific or"
+  },
+  {
+   "box": [
+    130,
+    501,
+    1044,
+    592
+   ],
+   "text": "government bodies.”"
+  },
+  {
+   "box": [
+    130,
+    3218,
+    1488,
+    3285
+   ],
+   "text": "speaks of “important checks and balances.”"
+  },
+  {
+   "box": [
+    130,
+    3125,
+    2804,
+    3192
+   ],
+   "text": "sentence. The old version spoke of disagreeing with experts, too, and the new one still"
+  },
+  {
+   "box": [
+    130,
+    3032,
+    2635,
+    3099
+   ],
+   "text": "necessarily reflect a change in its views, and its list of changes doesn’t name this"
+  },
+  {
+   "box": [
+    130,
+    2938,
+    2533,
+    3006
+   ],
+   "text": "The new version is 43 percent shorter. Anthropic says that what it cut doesn’t"
+  },
+  {
+   "box": [
+    130,
+    694,
+    1252,
+    753
+   ],
+   "text": "Claude’s rules, version of January 2026"
+  },
+  {
+   "box": [
+    130,
+    766,
+    813,
+    811
+   ],
+   "text": "Gone since December 21, 2026"
+  },
+  {
+   "box": [
+    130,
+    1400,
+    1403,
+    1455
+   ],
+   "text": "Claude’s rules, version of December 21, 2026"
+  },
+  {
+   "box": [
+    130,
+    1472,
+    839,
+    1511
+   ],
+   "text": "One of its sentences on the truth"
+  },
+  {
+   "box": [
+    130,
+    2223,
+    1294,
+    2270
+   ],
+   "text": "How often these words stand in the rules"
+  },
+  {
+   "box": [
+    1210,
+    2307,
+    1514,
+    2355
+   ],
+   "text": "January 2026"
+  },
+  {
+   "box": [
+    2090,
+    2307,
+    2515,
+    2352
+   ],
+   "text": "December 21, 2026"
+  },
+  {
+   "box": [
+    130,
+    2406,
+    892,
+    2460
+   ],
+   "text": "government or governments"
+  },
+  {
+   "box": [
+    1210,
+    2384,
+    1278,
+    2460
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    2090,
+    2382,
+    2158,
+    2460
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    130,
+    2519,
+    371,
+    2566
+   ],
+   "text": "elections"
+  },
+  {
+   "box": [
+    1210,
+    2502,
+    1278,
+    2578
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    2090,
+    2500,
+    2158,
+    2578
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    130,
+    2642,
+    299,
+    2684
+   ],
+   "text": "courts"
+  },
+  {
+   "box": [
+    1210,
+    2619,
+    1278,
+    2695
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    2090,
+    2618,
+    2158,
+    2696
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    130,
+    2755,
+    397,
+    2814
+   ],
+   "text": "free press"
+  },
+  {
+   "box": [
+    1210,
+    2737,
+    1278,
+    2813
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    2090,
+    2736,
+    2158,
+    2814
+   ],
+   "text": "0"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    656,
+    2870,
+    662
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    828,
+    2870,
+    1332
+   ],
+   "name": "the print CUT_old"
+  },
+  {
+   "box": [
+    130,
+    1362,
+    2870,
+    1368
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1534,
+    2870,
+    2155
+   ],
+   "name": "the print CUT_new"
+  },
+  {
+   "box": [
+    130,
+    2185,
+    2870,
+    2191
+   ],
+   "name": "the line of the count"
+  },
+  {
+   "box": [
+    1320,
+    2379,
+    1412,
+    2465
+   ],
+   "name": "the row 1 side 1 box 1"
+  },
+  {
+   "box": [
+    1430,
+    2379,
+    1522,
+    2465
+   ],
+   "name": "the row 1 side 1 box 2"
+  },
+  {
+   "box": [
+    1540,
+    2379,
+    1632,
+    2465
+   ],
+   "name": "the row 1 side 1 box 3"
+  },
+  {
+   "box": [
+    1650,
+    2379,
+    1742,
+    2465
+   ],
+   "name": "the row 1 side 1 box 4"
+  },
+  {
+   "box": [
+    1320,
+    2497,
+    1412,
+    2583
+   ],
+   "name": "the row 2 side 1 box 1"
+  },
+  {
+   "box": [
+    1430,
+    2497,
+    1522,
+    2583
+   ],
+   "name": "the row 2 side 1 box 2"
+  },
+  {
+   "box": [
+    1540,
+    2497,
+    1632,
+    2583
+   ],
+   "name": "the row 2 side 1 box 3"
+  },
+  {
+   "box": [
+    1650,
+    2497,
+    1742,
+    2583
+   ],
+   "name": "the row 2 side 1 box 4"
+  },
+  {
+   "box": [
+    1320,
+    2615,
+    1412,
+    2701
+   ],
+   "name": "the row 3 side 1 box 1"
+  },
+  {
+   "box": [
+    1320,
+    2733,
+    1412,
+    2819
+   ],
+   "name": "the row 4 side 1 box 1"
+  }
+ ],
+ "size": 1
+}
