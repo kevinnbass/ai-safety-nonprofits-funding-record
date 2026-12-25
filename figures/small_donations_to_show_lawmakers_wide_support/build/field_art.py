@@ -761,10 +761,10 @@ def spec(settings, tables, pictures):
         out.update(high=p["high"], title_size=p["title_size"], foot_size=c.get("foot_size", 72), said=[curl(x) for x in p["said"]], states=[dict(state=k, rows=sorted(v, key=lambda q: int(q["district"]))) for k, v in sorted(by.items())], breaks=p["breaks"], key=[dict(words=curl(q["words"]), color=q["color"]) for q in p["key"]])
     elif p["kind"] == "toscale":
         c = p["columns"]
-        need(sum(int(r[c["paid"]]) for r in table) == p["sums"][1]["dollars"] and min(r[c["from"]] for r in table) == p["from_day"] and max(r[c["to"]] for r in table) == p["to_day"], "the lobbying of the table and its bar")
+        its = {r[c["item"]]: int(r[c["dollars"]]) for r in table}; need(all(its[s["item"]] == s["dollars"] for s in p["sums"] if "item" in s) and [s["item"] for s in p["sums"] if "item" in s] == p["items"], "the tax return in the table and its bars")
         need([s["dollars"] for s in p["sums"]] == sorted((s["dollars"] for s in p["sums"]), reverse=True), "the bars fall")
         print_ = lambda x: dict(over=curl(x["over"]), cut=x["cut"], size=x["size"], words=curl(json.loads(pictures[x["cut"] + ".json"])["words"]), marks=json.loads(pictures[x["cut"] + ".json"])["marks"])
-        out.update(high=p["high"], title_size=p["title_size"], first=print_(p["first"]), note=curl(p["note"]), scale=curl(p["scale"]), sums=[dict(dollars=s["dollars"], big=s["big"], words=[curl(z) for z in s["words"]]) for s in p["sums"]], beside=print_(p["beside"]), last=print_(p["last"]))
+        out.update(high=p["high"], title_size=p["title_size"], first=print_(p["first"]), note=curl(p["note"]), scale=curl(p["scale"]), sums=[dict(dollars=s["dollars"], big=s["big"], words=[curl(z) for z in s["words"]]) for s in p["sums"]], beside=print_(p["beside"]), own=dict(over=curl(p["own"]["over"]), words=p["own"]["words"], lit=p["own"]["lit"], size=p["own"]["size"]), last=print_(p["last"]))
     else:
         need(False, "unknown picture")
     if "cut" in c:
@@ -875,7 +875,7 @@ def alt(card):
     elif card["kind"] == "roll":
         out += [" ".join(card["said"])] + [f"{s['state']}: " + "; ".join(f"district {q['district']}, {q['name']}, {q['dollars']}" for q in s["rows"]) + "." for s in card["states"]] + [f"{card['key'][0]['words']} (light squares), {card['key'][1]['words']} (dark squares)."]
     elif card["kind"] == "toscale":
-        out += [card["first"]["over"] + " " + card["first"]["words"], card["note"], card["scale"]] + [f"A bar for {s['big']} {' '.join(s['words'])}." for s in card["sums"][:-1]] + [f"A hairline for {card['sums'][-1]['big']} {' '.join(card['sums'][-1]['words'])} " + card["beside"]["words"], card["last"]["over"] + " " + card["last"]["words"]]
+        out += [card["first"]["over"] + " " + card["first"]["words"], card["note"], card["scale"]] + [f"A bar for {s['big']} {' '.join(s['words'])}." for s in card["sums"][:-1]] + [f"A hairline for {card['sums'][-1]['big']} {' '.join(card['sums'][-1]['words'])} " + card["beside"]["words"], card["own"]["over"] + " " + card["own"]["words"], card["last"]["over"] + " " + card["last"]["words"]]
     elif card["kind"] == "ledger":
         out += [f"{a}: {b}." for a, b in card["rows"]] + [card["cut"]["caption"] + ": “" + card["cut"]["reads"] + "”"]
     elif card["kind"] == "papers":
@@ -2534,18 +2534,27 @@ def draw(card, fonts, pictures):
         say(card["scale"], sans(74, "bold"), MARGIN, y); y += 40
         most = card["sums"][0]["dollars"]
         for i, s in enumerate(card["sums"]):
-            long_ = max(4, round(SPAN * s["dollars"] / most)); hair = i == len(card["sums"]) - 1; high = 170 if not hair else 250
+            long_ = max(4, round(SPAN * s["dollars"] / most)); hair = i == len(card["sums"]) - 1; high = 150 if not hair else 250
             pen.rectangle((MARGIN, y, MARGIN + long_ - 1, y + high - 1), fill="#141413" if hair else "#3b4a5e"); marks.append(dict(name="the bar " + s["big"], box=[MARGIN, y, MARGIN + long_, y + high], under=True))
-            left = MARGIN + (40 if not hair else long_ + 30); end = say(s["big"], sans(96, "bold"), left, y + 118, "ink" if hair else "#ffffff")[2]
+            fits = 80 + pen.textlength(s["big"], font=sans(96, "bold")) < long_; left = MARGIN + (40 if fits else long_ + 30); end = say(s["big"], sans(96, "bold"), left, y + (118 if hair else 108), "#ffffff" if fits else "ink")[2]
             if hair:
                 say(s["words"][0], sans(62), left, y + 200, "body")
                 x = MARGIN + 1010; sheet_of(card["beside"], x, y, MARGIN + SPAN - x)
             else:
-                inside = end + 30 + pen.textlength(" ".join(s["words"]), font=sans(66)) < MARGIN + long_ - 20
+                inside = end + 30 + pen.textlength(" ".join(s["words"]), font=sans(66)) < MARGIN + long_ - 20; beyond = end + 30 if inside or not fits else MARGIN + long_ + 30
                 for j, q in enumerate(s["words"]):
-                    say(q, sans(66), end + 30 if inside else MARGIN + long_ + 30, y + 112 + (76 * j - 38) * (len(s["words"]) - 1), "#ffffff" if inside else "ink")
+                    say(q, sans(66), beyond, y + 102 + (76 * j - 38) * (len(s["words"]) - 1), "#ffffff" if inside else "ink")
             y += high + 26
-        y += 60
+        y += 40; o = card["own"]; say(o["over"], sans(66, "bold"), MARGIN, y + 54); y += 86; f = font("serif", o["size"], 430); step = round(o["size"] * 1.3); rows = [""]      # the return's words in our type, no likeness of the form
+        for w in o["words"].split(" "):
+            rows[-1:] = [(rows[-1] + " " + w).strip()] if pen.textlength((rows[-1] + " " + w).strip(), font=f) <= SPAN - 80 else [rows[-1], w]
+        tall = step * len(rows) + 50; pen.rectangle((MARGIN, y, MARGIN + SPAN - 1, y + tall - 1), fill="#a29c8e"); pen.rectangle((MARGIN + 4, y + 4, MARGIN + SPAN - 5, y + tall - 5), fill="#ffffff"); lit = o["lit"].split(" "); every = o["words"].split(" "); [first] = [i for i in range(len(every)) if every[i:i + len(lit)] == lit]; n = 0
+        for j, r in enumerate(rows):
+            base = y + 24 + step * j + o["size"]; mine = r.split(" "); a, b = max(first - n, 0), min(first + len(lit) - n, len(mine))
+            if a < b:
+                x0 = MARGIN + 36 + pen.textlength(" ".join(mine[:a]) + (" " if a else ""), font=f); x1 = MARGIN + 36 + pen.textlength(" ".join(mine[:b]), font=f); pen.rectangle((round(x0) - 8, base - round(o["size"] * .86), round(x1) + 8, base + round(o["size"] * .24)), fill=(255, 226, 122))
+            say(r, f, MARGIN + 36, base); n += len(mine)
+        marks.append(dict(name="the return", box=[MARGIN, y, MARGIN + SPAN, y + tall], under=True)); y += tall + 40
         say(card["last"]["over"], sans(66, "bold"), MARGIN, y + 54); y = sheet_of(card["last"], MARGIN, y + 86, SPAN) + 46
         if y > low + 40:
             raise _DoesNotFit(f"the picture has no room, {y} of {low}")

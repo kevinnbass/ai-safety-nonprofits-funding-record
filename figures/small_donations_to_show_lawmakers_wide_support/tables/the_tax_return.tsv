@@ -1,0 +1,13 @@
+item	place_on_the_form	dollars	path_in_the_file	source_id
+donations	Part VIII, line 1h	5345854	IRS990/TotalContributionsAmt	S9
+revenue in all	Part I, line 12	5346616	IRS990/CYTotalRevenueAmt	S9
+lobbying	Part IX, line 11d	1017622	IRS990/FeesForServicesLobbyingGrp/TotalAmt	S9
+spent in all	Part I, line 18	1982095	IRS990/CYTotalExpensesAmt	S9
+left over	Part I, line 19	3364521	IRS990/CYRevenuesLessExpensesAmt	S9
+assets at the end of the year	Part X, line 16	3640662	IRS990/TotalAssetsEOYAmt	S9
+owed to the group at the end of the year	Part X, line 4	719121	IRS990/AccountsReceivableGrp/EOYAmt	S9
+sister charity, shared staff	Schedule R, Part V, line 1o	418128	IRS990ScheduleR/o	S9
+sister charity, shared costs that it pays back	Schedule R, Part V, line 1q	300993	IRS990ScheduleR/q	S9
+WPP Group USA, lobbying	Part VII, Section B	200190	IRS990/WPP GROUP USA INC	S9
+CapConn LLC, lobbying	Part VII, Section B	150000	IRS990/CAPCONN LLC	S9
+donations in 2024	Part I, line 8, the year before	195025	IRS990/PYContributionsGrantsAmt	S9
