@@ -1,0 +1,37 @@
+{
+ "sha256": "9dbdf95c888b8a8b947dcc14c5b104c17446b9e83b45642224432713d4351c55",
+ "box": null,
+ "document": "Omidyar Network, letter of June 22, 2026, to Assemblymember Bauer-Kahan",
+ "words": "(Bauer-Kahan), as well as its companion bill",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   3741,
+   246
+  ]
+ ],
+ "row_words": [
+  "(Bauer-Kahan), as well as its companion bill"
+ ],
+ "places": [
+  [
+   4444,
+   4489,
+   8185,
+   4735
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://omidyar.com/wp-content/uploads/2026/07/AB-1405_ON-Support-Ltr_FINAL.pdf",
+ "page": 1,
+ "page_sha256": "7dea03b136e9df1d3c06ec1774b2e74b922ab3d4c8d8b95df7ece925b9c87ad6",
+ "how": "whole words of one line of the PDF, rendered at 1296 dots an inch, nothing set anew",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

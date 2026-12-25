@@ -1,0 +1,109 @@
+{
+ "sha256": "339c345f74550cb31372aaf9292e41e6e9d3b8fd16f96fbe5502716e50dd25c1",
+ "box": null,
+ "document": "California Council on Science and Technology (CCST), its page on AI",
+ "words": "The CCST AI Science Residency Program is made possible by philanthropic contributions including donations from Omidyar Network and Ralston Family Fund, in direct collaboration with placement agencies.",
+ "marked_words": "Omidyar Network",
+ "marks": [
+  [
+   2024,
+   942,
+   4287,
+   1230
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2651,
+   288
+  ],
+  [
+   0,
+   314,
+   5159,
+   602
+  ],
+  [
+   0,
+   628,
+   4720,
+   916
+  ],
+  [
+   0,
+   942,
+   4860,
+   1230
+  ],
+  [
+   0,
+   1256,
+   5472,
+   1544
+  ],
+  [
+   0,
+   1570,
+   3242,
+   1858
+  ]
+ ],
+ "row_words": [
+  "The CCST AI Science",
+  "Residency Program is made possible by",
+  "philanthropic contributions including",
+  "donations from Omidyar Network and",
+  "Ralston Family Fund, in direct collaboration",
+  "with placement agencies."
+ ],
+ "places": [
+  [
+   2962,
+   114,
+   5613,
+   402
+  ],
+  [
+   66,
+   544,
+   5225,
+   832
+  ],
+  [
+   66,
+   974,
+   4786,
+   1262
+  ],
+  [
+   66,
+   1404,
+   4926,
+   1692
+  ],
+  [
+   66,
+   1834,
+   5538,
+   2122
+  ],
+  [
+   66,
+   2264,
+   3308,
+   2552
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://ccst.us/artificial-intelligence/",
+ "page_sha256": "ada33a75d9fe5d57f51a39299ea8fa0e61862328ed470de0cbbe80eced60b031",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T23:43:25Z",
+ "paper": [
+  242,
+  242,
+  242
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "sha256": "35c63fd455ccbe902b801e93a73de00ce9bec1f60567a071afd612efbddac8a3",
+ "box": null,
+ "document": "Omidyar Network, April 1, 2024, on its Anthropic shares",
+ "words": "Omidyar Network, alongside Ford Foundation and Nathan Cummings Foundation, recently purchased just under 50,000 shares of Anthropic stock that were made available for sale as part of FTX’s bankruptcy proceedings.",
+ "marked_words": "Omidyar Network, shares of Anthropic stock",
+ "marks": [
+  [
+   5,
+   0,
+   1164,
+   158
+  ],
+  [
+   1787,
+   368,
+   3020,
+   526
+  ],
+  [
+   5,
+   552,
+   346,
+   710
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2883,
+   158
+  ],
+  [
+   0,
+   184,
+   2806,
+   342
+  ],
+  [
+   0,
+   368,
+   3041,
+   526
+  ],
+  [
+   0,
+   552,
+   2984,
+   710
+  ],
+  [
+   0,
+   736,
+   1942,
+   894
+  ]
+ ],
+ "row_words": [
+  "Omidyar Network, alongside Ford Foundation",
+  "and Nathan Cummings Foundation, recently",
+  "purchased just under 50,000 shares of Anthropic",
+  "stock that were made available for sale as part of",
+  "FTX’s bankruptcy proceedings."
+ ],
+ "places": [
+  [
+   64,
+   61,
+   2947,
+   219
+  ],
+  [
+   64,
+   254,
+   2870,
+   412
+  ],
+  [
+   64,
+   447,
+   3105,
+   605
+  ],
+  [
+   64,
+   640,
+   3048,
+   798
+  ],
+  [
+   64,
+   833,
+   2006,
+   991
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://omidyar.com/update/omidyar-network-purchases-shares-of-anthropic/",
+ "page_sha256": "4158c59e444f3310762ce83cb8d7863646a342c6916f04343ca0237009e52ee6",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T23:43:29Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

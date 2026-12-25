@@ -1,0 +1,559 @@
+{
+ "card": {
+  "bought": {
+   "name": [
+    "It bought",
+    "Anthropic stock"
+   ],
+   "rows": [
+    [
+     {
+      "cut": "CUT_stock",
+      "marks": [
+       [
+        5,
+        0,
+        1164,
+        158
+       ],
+       [
+        1787,
+        368,
+        3020,
+        526
+       ],
+       [
+        5,
+        552,
+        346,
+        710
+       ]
+      ],
+      "words": "Omidyar Network, alongside Ford Foundation and Nathan Cummings Foundation, recently purchased just under 50,000 shares of Anthropic stock that were made available for sale as part of FTX’s bankruptcy proceedings."
+     }
+    ]
+   ],
+   "size": 0.51,
+   "small": [
+    "2024, for $1.5 million"
+   ]
+  },
+  "foot": [
+   "Omidyar Network is the philanthropy of Pierre Omidyar, who founded eBay. All of this is",
+   "public, and it isn’t the only donor. Nobody says that it picked the teachers or the",
+   "experts, and we found nothing that says that it did any of this for Anthropic. We don’t",
+   "know if it has sold any of the stock since. AI companies can hire these inspectors if they",
+   "want, AB 1405 and SB 813 were signed in September 2026. Sources: Omidyar",
+   "Network, California Council on Science and Technology, California’s lobbying reports,",
+   "FTX’s list of buyers (price)."
+  ],
+  "high": 3750,
+  "kind": "fourstairs",
+  "stairs": [
+   {
+    "name": [
+     "The law"
+    ],
+    "rows": [
+     [
+      {
+       "cut": "CUT_law_1a",
+       "marks": [
+        [
+         13,
+         0,
+         1485,
+         246
+        ]
+       ],
+       "words": "Omidyar Network, a California based"
+      }
+     ],
+     [
+      {
+       "cut": "CUT_law_2a",
+       "marks": [],
+       "words": "philanthropic and investment organization"
+      }
+     ],
+     [
+      {
+       "gap": "[...]"
+      },
+      {
+       "cut": "CUT_law_3a",
+       "marks": [],
+       "words": "supports SB 53,"
+      },
+      {
+       "gap": "[...]"
+      }
+     ]
+    ],
+    "size": 0.385,
+    "small": [
+     "SB 53: a letter and",
+     "two lobbying firms,",
+     "2025"
+    ]
+   },
+   {
+    "name": [
+     "The lawmakers’",
+     "staff"
+    ],
+    "rows": [
+     [
+      {
+       "cut": "CUT_class",
+       "marks": [
+        [
+         1240,
+         628,
+         3575,
+         916
+        ]
+       ],
+       "words": "AI Academy and Residency Program made possible by philanthropic contributions including Omidyar Network, Kapor Foundation, and Ralston Family Fund in collaboration with placement agencies."
+      }
+     ]
+    ],
+    "size": 0.245,
+    "small": [
+     "helps to pay for their",
+     "class on AI, since 2025"
+    ]
+   },
+   {
+    "name": [
+     "The emergency",
+     "office"
+    ],
+    "rows": [
+     [
+      {
+       "cut": "CUT_experts",
+       "marks": [
+        [
+         2024,
+         942,
+         4287,
+         1230
+        ]
+       ],
+       "words": "The CCST AI Science Residency Program is made possible by philanthropic contributions including donations from Omidyar Network and Ralston Family Fund, in direct collaboration with placement agencies."
+      }
+     ]
+    ],
+    "size": 0.245,
+    "small": [
+     "helps to pay for its",
+     "two AI experts, 2026"
+    ]
+   },
+   {
+    "name": [
+     "The inspectors"
+    ],
+    "rows": [
+     [
+      {
+       "cut": "CUT_inspectors_1a",
+       "marks": [
+        [
+         359,
+         0,
+         1872,
+         246
+        ]
+       ],
+       "words": "The Omidyar Network supports AB 1405"
+      }
+     ],
+     [
+      {
+       "cut": "CUT_inspectors_2a",
+       "marks": [],
+       "words": "(Bauer-Kahan), as well as its companion bill"
+      }
+     ],
+     [
+      {
+       "cut": "CUT_inspectors_3a",
+       "marks": [],
+       "words": "SB 813 (McNerney)"
+      },
+      {
+       "cut": "CUT_inspectors_3b",
+       "marks": [],
+       "words": "as recently amended."
+      }
+     ]
+    ],
+    "size": 0.385,
+    "small": [
+     "letters for both",
+     "bills, 2026"
+    ]
+   }
+  ],
+  "title": [
+   "The same donor stands at four steps",
+   "of California’s AI laws."
+  ],
+  "title_size": 112,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2018,
+    229
+   ],
+   "text": "The same donor stands at four steps"
+  },
+  {
+   "box": [
+    130,
+    263,
+    1258,
+    348
+   ],
+   "text": "of California’s AI laws."
+  },
+  {
+   "box": [
+    130,
+    3564,
+    948,
+    3635
+   ],
+   "text": "FTX’s list of buyers (price)."
+  },
+  {
+   "box": [
+    130,
+    3470,
+    2763,
+    3538
+   ],
+   "text": "Network, California Council on Science and Technology, California’s lobbying reports,"
+  },
+  {
+   "box": [
+    130,
+    3376,
+    2564,
+    3444
+   ],
+   "text": "want, AB 1405 and SB 813 were signed in September 2026. Sources: Omidyar"
+  },
+  {
+   "box": [
+    130,
+    3283,
+    2850,
+    3350
+   ],
+   "text": "know if it has sold any of the stock since. AI companies can hire these inspectors if they"
+  },
+  {
+   "box": [
+    130,
+    3190,
+    2753,
+    3257
+   ],
+   "text": "experts, and we found nothing that says that it did any of this for Anthropic. We don’t"
+  },
+  {
+   "box": [
+    130,
+    3097,
+    2597,
+    3164
+   ],
+   "text": "public, and it isn’t the only donor. Nobody says that it picked the teachers or the"
+  },
+  {
+   "box": [
+    130,
+    3003,
+    2830,
+    3071
+   ],
+   "text": "Omidyar Network is the philanthropy of Pierre Omidyar, who founded eBay. All of this is"
+  },
+  {
+   "box": [
+    170,
+    453,
+    520,
+    532
+   ],
+   "text": "It bought"
+  },
+  {
+   "box": [
+    170,
+    544,
+    792,
+    623
+   ],
+   "text": "Anthropic stock"
+  },
+  {
+   "box": [
+    170,
+    636,
+    743,
+    699
+   ],
+   "text": "2024, for $1.5 million"
+  },
+  {
+   "box": [
+    164,
+    1045,
+    222,
+    1154
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    274,
+    1047,
+    578,
+    1109
+   ],
+   "text": "The law"
+  },
+  {
+   "box": [
+    274,
+    1145,
+    784,
+    1193
+   ],
+   "text": "SB 53: a letter and"
+  },
+  {
+   "box": [
+    274,
+    1217,
+    798,
+    1277
+   ],
+   "text": "two lobbying firms,"
+  },
+  {
+   "box": [
+    274,
+    1288,
+    422,
+    1337
+   ],
+   "text": "2025"
+  },
+  {
+   "box": [
+    1178,
+    1292,
+    1253,
+    1347
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    1795,
+    1292,
+    1870,
+    1347
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    248,
+    1483,
+    338,
+    1594
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    358,
+    1487,
+    968,
+    1549
+   ],
+   "text": "The lawmakers’"
+  },
+  {
+   "box": [
+    358,
+    1579,
+    539,
+    1641
+   ],
+   "text": "staff"
+  },
+  {
+   "box": [
+    358,
+    1677,
+    924,
+    1737
+   ],
+   "text": "helps to pay for their"
+  },
+  {
+   "box": [
+    358,
+    1748,
+    998,
+    1805
+   ],
+   "text": "class on AI, since 2025"
+  },
+  {
+   "box": [
+    332,
+    1985,
+    425,
+    2098
+   ],
+   "text": "3"
+  },
+  {
+   "box": [
+    442,
+    1989,
+    1047,
+    2068
+   ],
+   "text": "The emergency"
+  },
+  {
+   "box": [
+    442,
+    2080,
+    663,
+    2143
+   ],
+   "text": "office"
+  },
+  {
+   "box": [
+    442,
+    2179,
+    948,
+    2239
+   ],
+   "text": "helps to pay for its"
+  },
+  {
+   "box": [
+    442,
+    2250,
+    1019,
+    2311
+   ],
+   "text": "two AI experts, 2026"
+  },
+  {
+   "box": [
+    416,
+    2566,
+    515,
+    2676
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    526,
+    2567,
+    1105,
+    2646
+   ],
+   "text": "The inspectors"
+  },
+  {
+   "box": [
+    526,
+    2666,
+    929,
+    2714
+   ],
+   "text": "letters for both"
+  },
+  {
+   "box": [
+    526,
+    2737,
+    811,
+    2794
+   ],
+   "text": "bills, 2026"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    402,
+    2870,
+    970
+   ],
+   "name": "the block bought",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    996,
+    2870,
+    1424
+   ],
+   "name": "the block 1",
+   "under": true
+  },
+  {
+   "box": [
+    214,
+    1436,
+    2870,
+    1926
+   ],
+   "name": "the block 2",
+   "under": true
+  },
+  {
+   "box": [
+    298,
+    1938,
+    2870,
+    2505
+   ],
+   "name": "the block 3",
+   "under": true
+  },
+  {
+   "box": [
+    382,
+    2517,
+    2870,
+    2938
+   ],
+   "name": "the block 4",
+   "under": true
+  }
+ ],
+ "size": 1
+}

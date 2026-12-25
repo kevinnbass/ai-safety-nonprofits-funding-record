@@ -1,0 +1,37 @@
+{
+ "sha256": "243d0c0912a6072afdf1e9bf82e49cd548b4b40434624ba55b1ac8d1d57558fd",
+ "box": null,
+ "document": "Omidyar Network, letter of June 22, 2026, to Assemblymember Bauer-Kahan",
+ "words": "SB 813 (McNerney)",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   1663,
+   246
+  ]
+ ],
+ "row_words": [
+  "SB 813 (McNerney)"
+ ],
+ "places": [
+  [
+   8185,
+   4489,
+   9848,
+   4735
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://omidyar.com/wp-content/uploads/2026/07/AB-1405_ON-Support-Ltr_FINAL.pdf",
+ "page": 1,
+ "page_sha256": "7dea03b136e9df1d3c06ec1774b2e74b922ab3d4c8d8b95df7ece925b9c87ad6",
+ "how": "whole words of one line of the PDF, rendered at 1296 dots an inch, nothing set anew",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

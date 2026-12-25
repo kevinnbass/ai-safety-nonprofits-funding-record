@@ -1,0 +1,96 @@
+{
+ "sha256": "b0da96d2a577bee453c802273bec4d83ae4da6d8a586abd828bae54b4eeebc54",
+ "box": null,
+ "document": "California Council on Science and Technology (CCST), annual report 2025-26",
+ "words": "AI Academy and Residency Program made possible by philanthropic contributions including Omidyar Network, Kapor Foundation, and Ralston Family Fund in collaboration with placement agencies.",
+ "marked_words": "Omidyar Network,",
+ "marks": [
+  [
+   1240,
+   628,
+   3575,
+   916
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   5381,
+   288
+  ],
+  [
+   0,
+   314,
+   4961,
+   602
+  ],
+  [
+   0,
+   628,
+   4421,
+   916
+  ],
+  [
+   0,
+   942,
+   5022,
+   1230
+  ],
+  [
+   0,
+   1256,
+   4972,
+   1544
+  ]
+ ],
+ "row_words": [
+  "AI Academy and Residency Program made",
+  "possible by philanthropic contributions",
+  "including Omidyar Network, Kapor",
+  "Foundation, and Ralston Family Fund in",
+  "collaboration with placement agencies."
+ ],
+ "places": [
+  [
+   66,
+   115,
+   5447,
+   403
+  ],
+  [
+   66,
+   545,
+   5027,
+   833
+  ],
+  [
+   66,
+   975,
+   4487,
+   1263
+  ],
+  [
+   66,
+   1405,
+   5088,
+   1693
+  ],
+  [
+   66,
+   1835,
+   5038,
+   2123
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://ccst.us/reports/ccst-annual-report-2025-26/",
+ "page_sha256": "ed355136599ab54f520f68b444c606202904cd0740f33d49bb4f954172ad8f50",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-24T23:57:05Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

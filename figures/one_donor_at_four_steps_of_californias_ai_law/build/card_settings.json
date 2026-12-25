@@ -1,0 +1,140 @@
+{
+ "card": {
+  "title": [
+   "The same donor stands at four steps",
+   "of California's AI laws."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "Omidyar Network is the philanthropy of Pierre Omidyar, who founded eBay. All of this is",
+   "public, and it isn't the only donor. Nobody says that it picked the teachers or the",
+   "experts, and we found nothing that says that it did any of this for Anthropic. We don't",
+   "know if it has sold any of the stock since. AI companies can hire these inspectors if they",
+   "want, AB 1405 and SB 813 were signed in September 2026. Sources: Omidyar",
+   "Network, California Council on Science and Technology, California's lobbying reports,",
+   "FTX's list of buyers (price)."
+  ]
+ },
+ "picture": {
+  "kind": "fourstairs",
+  "table": "the_four_steps",
+  "tables": [
+   "the_four_steps"
+  ],
+  "high": 3750,
+  "title_size": 112,
+  "columns": {
+   "name": "step",
+   "day": "day",
+   "words": "words"
+  },
+  "bought": {
+   "name": [
+    "It bought",
+    "Anthropic stock"
+   ],
+   "small": [
+    "2024, for $1.5 million"
+   ],
+   "print": [
+    [
+     "CUT_stock"
+    ]
+   ],
+   "size": 0.51
+  },
+  "stairs": [
+   {
+    "name": [
+     "The law"
+    ],
+    "small": [
+     "SB 53: a letter and",
+     "two lobbying firms,",
+     "2025"
+    ],
+    "print": [
+     [
+      "CUT_law_1a"
+     ],
+     [
+      "CUT_law_2a"
+     ],
+     [
+      "[...]",
+      "CUT_law_3a",
+      "[...]"
+     ]
+    ],
+    "size": 0.385,
+    "name_in_the_table": "The law",
+    "day_in_the_table": "2025-08-18",
+    "words_in_the_table": "supports SB 53"
+   },
+   {
+    "name": [
+     "The lawmakers'",
+     "staff"
+    ],
+    "small": [
+     "helps to pay for their",
+     "class on AI, since 2025"
+    ],
+    "print": [
+     [
+      "CUT_class"
+     ]
+    ],
+    "size": 0.245,
+    "name_in_the_table": "The lawmakers' staff",
+    "day_in_the_table": "2025-10",
+    "words_in_the_table": "The CCST Legislative Staff Academy on AI is supported by a partnership with Omidyar Network, with additional collaboration from the Kapor Foundation."
+   },
+   {
+    "name": [
+     "The emergency",
+     "office"
+    ],
+    "small": [
+     "helps to pay for its",
+     "two AI experts, 2026"
+    ],
+    "print": [
+     [
+      "CUT_experts"
+     ]
+    ],
+    "size": 0.245,
+    "name_in_the_table": "The emergency office",
+    "day_in_the_table": "2026-06 and 2026-08",
+    "words_in_the_table": "The CCST AI Science Residency Program is made possible by philanthropic contributions including donations from Omidyar Network and Ralston Family Fund, in direct collaboration with placement agencies."
+   },
+   {
+    "name": [
+     "The inspectors"
+    ],
+    "small": [
+     "letters for both",
+     "bills, 2026"
+    ],
+    "print": [
+     [
+      "CUT_inspectors_1a"
+     ],
+     [
+      "CUT_inspectors_2a"
+     ],
+     [
+      "CUT_inspectors_3a",
+      "CUT_inspectors_3b"
+     ]
+    ],
+    "size": 0.385,
+    "name_in_the_table": "The inspectors",
+    "day_in_the_table": "2026-06-22",
+    "words_in_the_table": "The Omidyar Network supports AB 1405 (Bauer-Kahan), as well as its companion bill SB 813 (McNerney) as recently amended."
+   }
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "sha256": "ee84d1ca7deeff3b872b67a0a9bf09615e05658adfe271f046ac4311b66a085f",
+ "box": null,
+ "document": "Omidyar Network, letter of August 18, 2025, to the chair of the Assembly Appropriations Committee",
+ "words": "supports SB 53,",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   1304,
+   246
+  ]
+ ],
+ "row_words": [
+  "supports SB 53,"
+ ],
+ "places": [
+  [
+   6263,
+   5221,
+   7567,
+   5467
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://omidyar.com/wp-content/uploads/2025/08/SB-53-ON-Support_Final-8.14.pdf",
+ "page": 1,
+ "page_sha256": "4d6d2efed6107c6fa25b32279092373a08e3134a6d810278a3b2b0dfa8695e5b",
+ "how": "whole words of one line of the PDF, rendered at 1296 dots an inch, nothing set anew",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

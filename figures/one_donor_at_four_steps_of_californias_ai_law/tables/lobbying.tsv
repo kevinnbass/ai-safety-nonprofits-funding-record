@@ -1,0 +1,13 @@
+from_day	to_day	firm	report	paid	sb_53_in_it	subject	source_id
+2025-04-01	2025-06-30	Capitol Connection	3057553	20000	yes	SB 7, SB 53, & AB 566	S19
+2025-07-01	2025-09-30	Capitol Connection	3085145	45000	yes	AB 56, AB 316, AB 325, AB 410, AB 446, AB 566, AB 853, AB 940, AB 1018, AB 1064, AB 1331, SB 7, SB 52, SB 53, SB 243, SB 361, and SB 763.	S19
+2025-10-01	2025-12-31	Capitol Connection	3104826	45000	yes	AB 56, AB 316, AB 325, AB 446, AB 566, AB 853, AB 940, AB 1018, AB 1064, AB 1331, SB 7, SB 53, SB 243, SB 361, SB 763.	S19
+2026-01-01	2026-03-31	Capitol Connection	3137452	45000	no	Legislature, re: AB 1018, AB 1331, AB 2545, SB 813.	S19
+2026-04-01	2026-06-30	Capitol Connection	3170724	45000	no	Legislature, re: SB 354, SB 813, SB 923, SB 947, SB 1119, AB 2, AB 1018, AB 1331, AB 1405, AB 1542, AB 1700, AB 1709, AB 1776, AB 1883, AB 2021, AB 2023, AB 2246, AB 2545, and AB 2564.	S19
+2026-07-01	2026-09-30	Capitol Connection	3214807	45000	no	Legislature, re: SB 354, SB 813, SB 923, SB 947, SB 1119, AB 2, AB 1018, AB 1331, AB 1405, AB 1542, AB 1709, AB 1776, AB 1883, AB 2021, AB 2023, AB 2246, AB 2545, and AB 2564.	S19
+2025-04-01	2025-06-30	Rapier Rocha	3069982	10000	no	Legislature, Attorney General's Office re proposed federal preemption on state enforcement of AI laws	S19
+2025-07-01	2025-09-30	Rapier Rocha	3090551	30000	yes	Legislature, Governor's Office re SB 53, AB 940, AB 56, AB 853, AB 1018, SB 361, AB 566, AB 316, AB 1064, SB 52, SB 763, AB 325, AB 446, SB 243, AB 410, AB 1331, SB 7	S19
+2025-10-01	2025-12-31	Rapier Rocha	3111734	40000	yes	Legislature, Governor's Office, Privacy Agency, Attorney General's Office re SB 53, AB 940, AB 56, AB 853, AB 1018, SB 361, AB 566, AB 316, AB 1064, SB 52, SB 763, AB 325, AB 446, SB 243, AB 410, AB 1331, SB 7	S19
+2026-01-01	2026-03-31	Rapier Rocha	3144777	49971	no	Legislature re SB 1074, SB 1119, SB 923, AB 1709, AB 2021, AB 2023, AB 1776, AB 1119, technology and AI Issues	S19
+2026-04-01	2026-06-30	Rapier Rocha	3176587	16000	no	Legislature, Governor's Office, Privacy Agency, Attorney General' Office re Ab 1776, AB 2246, AB 2023, AB 2545, AB 1405, AB 1883, AB 2564, SB 813, SB 923, SB 1119	S19
+2026-07-01	2026-09-30	Rapier Rocha	3227741	24000	no	Legislature, Governor's Office, Attorney General' Office re AB 1776, AB 2246, AB 2023, AB 2545, AB 1405, AB 1883, AB 2564, SB 813, SB 923, SB 1119	S19

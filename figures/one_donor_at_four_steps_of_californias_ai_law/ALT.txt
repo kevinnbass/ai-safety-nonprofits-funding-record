@@ -1,0 +1,14 @@
+The same donor stands at four steps of California’s AI laws.
+An orange block: It bought Anthropic stock, 2024, for $1.5 million. The paper says: Omidyar Network, alongside Ford Foundation and Nathan Cummings Foundation, recently purchased just under 50,000 shares of Anthropic stock that were made available for sale as part of FTX’s bankruptcy proceedings.
+Below it 4 stairs going down:
+1. The law, SB 53: a letter and two lobbying firms, 2025. The paper says: Omidyar Network, a California based philanthropic and investment organization [...] supports SB 53, [...]
+2. The lawmakers’ staff, helps to pay for their class on AI, since 2025. The paper says: AI Academy and Residency Program made possible by philanthropic contributions including Omidyar Network, Kapor Foundation, and Ralston Family Fund in collaboration with placement agencies.
+3. The emergency office, helps to pay for its two AI experts, 2026. The paper says: The CCST AI Science Residency Program is made possible by philanthropic contributions including donations from Omidyar Network and Ralston Family Fund, in direct collaboration with placement agencies.
+4. The inspectors, letters for both bills, 2026. The paper says: The Omidyar Network supports AB 1405 (Bauer-Kahan), as well as its companion bill SB 813 (McNerney) as recently amended.
+Omidyar Network is the philanthropy of Pierre Omidyar, who founded eBay. All of this is
+public, and it isn’t the only donor. Nobody says that it picked the teachers or the
+experts, and we found nothing that says that it did any of this for Anthropic. We don’t
+know if it has sold any of the stock since. AI companies can hire these inspectors if they
+want, AB 1405 and SB 813 were signed in September 2026. Sources: Omidyar
+Network, California Council on Science and Technology, California’s lobbying reports,
+FTX’s list of buyers (price).
