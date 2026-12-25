@@ -1,0 +1,58 @@
+{
+ "card": {
+  "title": [
+   "The group behind London's March to Freeze AI says that",
+   "a large part of the money it could get today is only",
+   "there if the givers stay anonymous."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The group doesn't say that it has givers from AI companies. Its board knows who gives",
+   "more than 10,000 pounds, some donors are thanked by name on its website, and it",
+   "would rather have every donation in public. The march in San Francisco is run by others.",
+   "The sentences and the sums are from the group's own pages."
+  ]
+ },
+ "picture": {
+  "kind": "reasonandbars",
+  "later": "CUT_share",
+  "table": "the_money",
+  "tables": [
+   "the_money"
+  ],
+  "high": 2850,
+  "title_size": 96,
+  "first": [
+   "The first reason on its list",
+   "PauseAI UK on why a giver may want to stay anonymous"
+  ],
+  "second": [
+   "On its own money",
+   "The same page, on December 25, 2026"
+  ],
+  "over": "Its money, by its own count",
+  "bars": [
+   [
+    "costs_2025",
+    "$34,500",
+    "is what it cost in all of 2025"
+   ],
+   [
+    "money_2026",
+    "$725,000",
+    "in donations and promises by late November 2026, from the past few months"
+   ]
+  ],
+  "prints": [
+   [
+    "CUT_reason",
+    0.64
+   ],
+   [
+    "CUT_share",
+    0.56
+   ]
+  ]
+ }
+}

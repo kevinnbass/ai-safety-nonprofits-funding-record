@@ -1,0 +1,28 @@
+id	source_id	who	page	words
+Q1	S8	March to Freeze AI	-	If you sign up for the march in London, or from the United Kingdom, your details go to PauseAI UK and not to us, under its privacy policy.
+Q2	S1	PauseAI UK	-	We would prefer to have fully public accounts of all donations that we receive. Unfortunately, a large fraction of the funding available to us today is only available on the condition of public anonymity.
+Q3	S1	PauseAI UK	-	There are several good reasons why a donor to PauseAI UK may not wish to publicly declare their donation:
+Q4	S1	PauseAI UK	-	They work for an AI company and they are concerned about retaliation from their employer.
+Q5	S1	PauseAI UK	-	They also support some political candidates and they don't want those candidates to be targeted by AI company super PACs in retaliation.
+Q6	S1	PauseAI UK	-	They want to support think tanks or inside-game advocates who don't want to be associated with grassroots advocacy.
+Q7	S1	PauseAI UK	-	They don't want to be approached by other non-profits seeking funding.
+Q8	S1	PauseAI UK	-	They simply value their own privacy.
+Q9	S1	PauseAI UK	-	Are you acting on behalf of, or funded by, any third party or foreign power?
+Q10	S1	PauseAI UK	-	KYD information is held confidentially, shared only with the board for approval decisions, and never published without permission.
+Q11	S2	Joseph Miller	-	An investor in one of the companies, who wants us to particularly target one of their competitors.
+Q12	S2	Joseph Miller	-	An AI company that wants to benefit from regulatory capture.
+Q13	S2	Joseph Miller	-	An investor who is short the AI companies, who wants us to lower their share prices by campaigning for regulation and a pause.
+Q14	S2	Joseph Miller	-	An investor who is long the AI companies, who wants us to raise their share prices by hyping up the dangerous capabilities of AI.
+Q15	S2	Joseph Miller	-	A foreign actor who wants to strengthen UK AI regulations to give their own country a relative advantage (even though PauseAI UK advocates for an international pause agreement).
+Q16	S2	Joseph Miller	-	Do we even want donations from AI company employees? Aren't they bad people doing a bad thing?
+Q17	S2	Joseph Miller	-	It's at least plausible that some jobs at AI companies are overall useful for our cause. It's not obvious that working on AI safety at Anthropic makes the problem worse. If their motives are pure, it doesn't really matter what I think of someone, I'm not going to stop them from helping our cause.
+Q18	S2	Joseph Miller	-	But in reality, it's abundantly clear that we do not have any ulterior motives for our work besides a desire to improve AI safety.
+Q19	S2	Joseph Miller	-	Ultimately, I would prefer to have fully public accounts of all donations. But beggars can't be choosers.
+Q20	S3	PauseAI UK	22	In the past few months, we have recieved donations or donation commitments totally around £550,000.
+Q21	S9	Future of Life Institute	-	Evidence-based efforts to deliver large-scale protests around imminent AI threats and lawmaker inaction, with clear plans, timelines, and reasons to believe the project will be successful.
+Q22	S3	PauseAI UK	16	Whenever a politician touches AI, they receive a policy document with PauseAI's view on the matter and constant communications from PauseAI volunteers, in the vein of the US sugar lobby:
+Q23	S3	PauseAI UK	17	In the wake of an AI warning shot, PauseAI UK's volunteers contact every major British newspaper to ensure that journalists mention the idea of a global pause treaty in every major article about the incident. Protests are held outside Downing Street and any event the prime minister attends every day until they initiate negotiations for a global pause treaty.
+Q24	S3	PauseAI UK	17	PauseAI protests double in size every 7 months as AI capability itself improves exponentially. New PauseAI chapters are founded in every major UK city and many volunteers regularly put on talks in their local community to explain the risks of AI and recruit more volunteers for the movement.
+Q25	S3	PauseAI UK	17	At some point a significant, but not existential, AI catastrophe thrusts AI risks into the public consciousness and highlights the imminence of superhuman AI. Millions of British citizens become viscerally aware of the looming threat to their lives.
+Q26	S3	PauseAI UK	17	PauseAI UK immediately announces a new protest and volunteers spread the sign-up page in their networks.
+Q27	S3	PauseAI UK	17	PauseAI UK organises a march in Westminster with 1 million attendees and dominates headlines in the British press. The prime minister is obliged to respond and commits to opening negotiations for a global pause treaty.

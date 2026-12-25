@@ -1,0 +1,56 @@
+{
+ "sha256": "4fdb7b5c5b6cf21a4d14d82d02c771801c3acf9f9e57a443b7bc94d73116eae6",
+ "box": null,
+ "document": "PauseAI UK, Governance, Donation policies, copy of December 25, 2026",
+ "words": "They work for an AI company and they are concerned about retaliation from their employer.",
+ "marked_words": "They work for an AI company",
+ "marks": [
+  [
+   5,
+   0,
+   1912,
+   150
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3486,
+   150
+  ],
+  [
+   0,
+   176,
+   2393,
+   326
+  ]
+ ],
+ "row_words": [
+  "They work for an AI company and they are concerned",
+  "about retaliation from their employer."
+ ],
+ "places": [
+  [
+   114,
+   56,
+   3600,
+   206
+  ],
+  [
+   114,
+   287,
+   2507,
+   437
+  ]
+ ],
+ "address": "https://pauseai.uk/governance",
+ "page_sha256": "674d589fbab7ee596f284306a1a5f2ddf0509d71a090ee92d13a5e0b50911b87",
+ "how": "the words of the saved page as a browser shows them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:23:53Z",
+ "paper": [
+  253,
+  248,
+  243
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "card": {
+  "bars": [
+   {
+    "dollars": 34500,
+    "number": "$34,500",
+    "what": "is what it cost in all of 2025"
+   },
+   {
+    "dollars": 725000,
+    "number": "$725,000",
+    "what": "in donations and promises by late November 2026, from the past few months"
+   }
+  ],
+  "first": [
+   "The first reason on its list",
+   "PauseAI UK on why a giver may want to stay anonymous"
+  ],
+  "foot": [
+   "The group doesn’t say that it has givers from AI companies. Its board knows who gives",
+   "more than 10,000 pounds, some donors are thanked by name on its website, and it",
+   "would rather have every donation in public. The march in San Francisco is run by others.",
+   "The sentences and the sums are from the group’s own pages."
+  ],
+  "high": 2850,
+  "kind": "reasonandbars",
+  "over": "Its money, by its own count",
+  "prints": [
+   {
+    "cut": "CUT_reason",
+    "first": false,
+    "marks": [
+     [
+      5,
+      0,
+      1912,
+      150
+     ]
+    ],
+    "paper": [
+     253,
+     248,
+     243
+    ],
+    "size": 0.64,
+    "words": "They work for an AI company and they are concerned about retaliation from their employer."
+   },
+   {
+    "cut": "CUT_share",
+    "first": true,
+    "marks": [
+     [
+      5,
+      0,
+      990,
+      144
+     ],
+     [
+      2254,
+      170,
+      4204,
+      314
+     ]
+    ],
+    "paper": [
+     253,
+     248,
+     243
+    ],
+    "size": 0.56,
+    "words": "a large fraction of the funding available to us today is only available on the condition of public anonymity."
+   }
+  ],
+  "second": [
+   "On its own money",
+   "The same page, on December 25, 2026"
+  ],
+  "title": [
+   "The group behind London’s March to Freeze AI says that",
+   "a large part of the money it could get today is only",
+   "there if the givers stay anonymous."
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2598,
+    216
+   ],
+   "text": "The group behind London’s March to Freeze AI says that"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2323,
+    341
+   ],
+   "text": "a large part of the money it could get today is only"
+  },
+  {
+   "box": [
+    130,
+    375,
+    1678,
+    466
+   ],
+   "text": "there if the givers stay anonymous."
+  },
+  {
+   "box": [
+    130,
+    2668,
+    2047,
+    2735
+   ],
+   "text": "The sentences and the sums are from the group’s own pages."
+  },
+  {
+   "box": [
+    130,
+    2574,
+    2858,
+    2642
+   ],
+   "text": "would rather have every donation in public. The march in San Francisco is run by others."
+  },
+  {
+   "box": [
+    130,
+    2480,
+    2702,
+    2548
+   ],
+   "text": "more than 10,000 pounds, some donors are thanked by name on its website, and it"
+  },
+  {
+   "box": [
+    130,
+    2387,
+    2815,
+    2454
+   ],
+   "text": "The group doesn’t say that it has givers from AI companies. Its board knows who gives"
+  },
+  {
+   "box": [
+    130,
+    569,
+    1587,
+    662
+   ],
+   "text": "The first reason on its list"
+  },
+  {
+   "box": [
+    130,
+    701,
+    1506,
+    754
+   ],
+   "text": "PauseAI UK on why a giver may want to stay anonymous"
+  },
+  {
+   "box": [
+    130,
+    1154,
+    1166,
+    1271
+   ],
+   "text": "On its own money"
+  },
+  {
+   "box": [
+    130,
+    1283,
+    1097,
+    1337
+   ],
+   "text": "The same page, on December 25, 2026"
+  },
+  {
+   "box": [
+    170,
+    1422,
+    230,
+    1465
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1704,
+    1687,
+    1821
+   ],
+   "text": "Its money, by its own count"
+  },
+  {
+   "box": [
+    130,
+    1962,
+    396,
+    2027
+   ],
+   "text": "$34,500"
+  },
+  {
+   "box": [
+    422,
+    1975,
+    1083,
+    2018
+   ],
+   "text": "is what it cost in all of 2025"
+  },
+  {
+   "box": [
+    130,
+    2196,
+    430,
+    2261
+   ],
+   "text": "$725,000"
+  },
+  {
+   "box": [
+    456,
+    2209,
+    2326,
+    2263
+   ],
+   "text": "in donations and promises by late November 2026, from the past few months"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    530,
+    2870,
+    536
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    770,
+    2870,
+    1063
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_reason"
+  },
+  {
+   "box": [
+    130,
+    1113,
+    2870,
+    1119
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1353,
+    2870,
+    1613
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_share"
+  },
+  {
+   "box": [
+    130,
+    1663,
+    2870,
+    1669
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    1833,
+    260,
+    1943
+   ],
+   "name": "the bar 1",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2067,
+    2870,
+    2177
+   ],
+   "name": "the bar 2",
+   "under": true
+  }
+ ],
+ "size": 1
+}

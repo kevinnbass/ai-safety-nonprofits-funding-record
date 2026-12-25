@@ -1,0 +1,62 @@
+{
+ "sha256": "4c90a8f7ad9d31ef653947dc597fcafca964b4b63bbc7294007448b90139fb52",
+ "box": null,
+ "document": "PauseAI UK, Governance, Donation policies, copy of December 25, 2026",
+ "words": "a large fraction of the funding available to us today is only available on the condition of public anonymity.",
+ "marked_words": "a large fraction condition of public anonymity.",
+ "marks": [
+  [
+   5,
+   0,
+   990,
+   144
+  ],
+  [
+   2254,
+   170,
+   4204,
+   314
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2540,
+   144
+  ],
+  [
+   0,
+   170,
+   4209,
+   314
+  ]
+ ],
+ "row_words": [
+  "a large fraction of the funding available",
+  "to us today is only available on the condition of public anonymity."
+ ],
+ "places": [
+  [
+   1789,
+   58,
+   4329,
+   202
+  ],
+  [
+   66,
+   289,
+   4275,
+   433
+  ]
+ ],
+ "address": "https://pauseai.uk/governance",
+ "page_sha256": "674d589fbab7ee596f284306a1a5f2ddf0509d71a090ee92d13a5e0b50911b87",
+ "how": "the words of the saved page as a browser shows them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T14:23:54Z",
+ "paper": [
+  253,
+  248,
+  243
+ ]
+}
