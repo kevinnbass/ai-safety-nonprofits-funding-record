@@ -1,0 +1,82 @@
+{
+ "sha256": "adb3cddee7a33314857fc295d6b91ef4aec3dc25c0a14d96c44e1b8b0defdad9",
+ "box": null,
+ "document": "Anthropic, Claude's constitution of December 21, 2026",
+ "words": "we believe that AI might be one of the most world-altering and potentially dangerous technologies in human history, yet we are developing this very technology ourselves. This is a calculated bet.",
+ "marked_words": "This is a calculated bet.",
+ "marks": [
+  [
+   1151,
+   462,
+   2372,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2269,
+   128
+  ],
+  [
+   0,
+   154,
+   2792,
+   282
+  ],
+  [
+   0,
+   308,
+   2552,
+   436
+  ],
+  [
+   0,
+   462,
+   2377,
+   590
+  ]
+ ],
+ "row_words": [
+  "we believe that AI might be one of the most",
+  "world-altering and potentially dangerous technologies",
+  "in human history, yet we are developing this very",
+  "technology ourselves. This is a calculated bet."
+ ],
+ "places": [
+  [
+   622,
+   46,
+   2891,
+   174
+  ],
+  [
+   50,
+   190,
+   2842,
+   318
+  ],
+  [
+   50,
+   334,
+   2602,
+   462
+  ],
+  [
+   50,
+   478,
+   2427,
+   606
+  ]
+ ],
+ "address": "https://www.anthropic.com/constitution",
+ "page_sha256": "2b0a90ced92902bcbe51c092eba6842a0218bf5dff4e6c7598546bdc5cd81b2e",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:41:23Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "card": {
+  "title": [
+   "He wrote that Anthropic has \"a serious chance\" of playing",
+   "a part in the extinction or disempowerment of humanity.",
+   "Now he's led the writing of the new rules for Claude."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "He spoke only for himself, and Anthropic had seen the post. He thought that working",
+   "there might be the best way he can help, and that things would look worse without",
+   "Anthropic. He didn't think that Anthropic should shut down alone. Amanda Askell is the",
+   "other lead author of the rules."
+  ]
+ },
+ "picture": {
+  "kind": "stackedprints",
+  "table": "what_he_wrote",
+  "tables": [
+   "what_he_wrote"
+  ],
+  "high": 3470,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "November 3, 2025",
+    "over": "Joe Carlsmith, November 3, 2025",
+    "more": "On his own website, right before he started at Anthropic",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_chance",
+     0.74
+    ]
+   },
+   {
+    "day": "November 3, 2025",
+    "over": "",
+    "more": "His next sentence",
+    "line": false,
+    "color": "#dd9474",
+    "print": [
+     "CUT_private",
+     0.74
+    ]
+   },
+   {
+    "day": "December 21, 2026",
+    "over": "Claude's new rules, December 21, 2026",
+    "more": "Anthropic calls them Claude's constitution, this is its line on who wrote it",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_led",
+     0.74
+    ]
+   },
+   {
+    "day": "December 21, 2026",
+    "over": "",
+    "more": "And this is Anthropic in the same rules, on building AI",
+    "line": false,
+    "color": "#c96442",
+    "print": [
+     "CUT_bet",
+     0.74
+    ]
+   }
+  ]
+ }
+}

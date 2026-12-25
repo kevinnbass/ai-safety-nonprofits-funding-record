@@ -1,0 +1,56 @@
+{
+ "sha256": "0689804e0cf83b49a4eeb2c66b4d4cec67fd1dec7e5af217964468eaaeda7b21",
+ "box": null,
+ "document": "Anthropic, Claude's constitution of December 21, 2026, acknowledgments",
+ "words": "Joe Carlsmith led the writing and revision of the December 2026 version.",
+ "marked_words": "led the writing and revision",
+ "marks": [
+  [
+   745,
+   0,
+   2168,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2173,
+   128
+  ],
+  [
+   0,
+   154,
+   1608,
+   282
+  ]
+ ],
+ "row_words": [
+  "Joe Carlsmith led the writing and revision",
+  "of the December 2026 version."
+ ],
+ "places": [
+  [
+   50,
+   48,
+   2223,
+   176
+  ],
+  [
+   50,
+   192,
+   1658,
+   320
+  ]
+ ],
+ "address": "https://www.anthropic.com/constitution",
+ "page_sha256": "2b0a90ced92902bcbe51c092eba6842a0218bf5dff4e6c7598546bdc5cd81b2e",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:39:52Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

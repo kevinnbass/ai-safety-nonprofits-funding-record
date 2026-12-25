@@ -1,0 +1,9 @@
+He wrote that Anthropic has “a serious chance” of playing a part in the extinction or disempowerment of humanity. Now he’s led the writing of the new rules for Claude.
+Joe Carlsmith, November 3, 2025. On his own website, right before he started at Anthropic: I think Anthropic itself has a serious chance of causing or playing an important role in the extinction or full-scale disempowerment of humanity – and for all the good intentions of Anthropic’s leadership and employees, I think everyone who chooses to work there should face this fact directly.
+His next sentence: What’s more, I think no private company should be in a position to impose this kind of risk on every living human, and I support efforts to make sure that no company ever is.
+Claude’s new rules, December 21, 2026. Anthropic calls them Claude’s constitution, this is its line on who wrote it: Joe Carlsmith led the writing and revision of the December 2026 version.
+And this is Anthropic in the same rules, on building AI: we believe that AI might be one of the most world-altering and potentially dangerous technologies in human history, yet we are developing this very technology ourselves. This is a calculated bet.
+He spoke only for himself, and Anthropic had seen the post. He thought that working
+there might be the best way he can help, and that things would look worse without
+Anthropic. He didn’t think that Anthropic should shut down alone. Amanda Askell is the
+other lead author of the rules.

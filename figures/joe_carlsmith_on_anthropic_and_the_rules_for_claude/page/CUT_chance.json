@@ -1,0 +1,107 @@
+{
+ "sha256": "3c761ff2926b9c92a7c4352fc13c5360d7d9009165dec0147267500732c12212",
+ "box": null,
+ "document": "Joe Carlsmith, Leaving Open Philanthropy, going to Anthropic, November 3, 2025",
+ "words": "I think Anthropic itself has a serious chance of causing or playing an important role in the extinction or full-scale disempowerment of humanity – and for all the good intentions of Anthropic’s leadership and employees, I think everyone who chooses to work there should face this fact directly.",
+ "marked_words": "Anthropic itself has a serious chance of causing or playing an important role in the extinction or full-scale disempowerment of humanity",
+ "marks": [
+  [
+   368,
+   0,
+   2964,
+   133
+  ],
+  [
+   5,
+   159,
+   2829,
+   292
+  ],
+  [
+   5,
+   318,
+   1557,
+   451
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2969,
+   133
+  ],
+  [
+   0,
+   159,
+   2834,
+   292
+  ],
+  [
+   0,
+   318,
+   3368,
+   451
+  ],
+  [
+   0,
+   477,
+   3140,
+   610
+  ],
+  [
+   0,
+   636,
+   2636,
+   769
+  ]
+ ],
+ "row_words": [
+  "I think Anthropic itself has a serious chance of causing or",
+  "playing an important role in the extinction or full-scale",
+  "disempowerment of humanity – and for all the good intentions of",
+  "Anthropic’s leadership and employees, I think everyone who",
+  "chooses to work there should face this fact directly."
+ ],
+ "places": [
+  [
+   290,
+   48,
+   3259,
+   181
+  ],
+  [
+   66,
+   253,
+   2900,
+   386
+  ],
+  [
+   66,
+   458,
+   3434,
+   591
+  ],
+  [
+   66,
+   662,
+   3206,
+   795
+  ],
+  [
+   66,
+   894,
+   2702,
+   1027
+  ]
+ ],
+ "address": "https://joecarlsmith.com/2025/11/03/leaving-open-philanthropy-going-to-anthropic",
+ "page_sha256": "33fbbc2de07520eb20e77def5325d48ac8ef081baad3be292e1f886abcfaf650",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:50:30Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

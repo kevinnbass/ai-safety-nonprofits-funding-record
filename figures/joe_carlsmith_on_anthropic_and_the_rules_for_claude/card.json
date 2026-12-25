@@ -1,0 +1,303 @@
+{
+ "card": {
+  "foot": [
+   "He spoke only for himself, and Anthropic had seen the post. He thought that working",
+   "there might be the best way he can help, and that things would look worse without",
+   "Anthropic. He didn’t think that Anthropic should shut down alone. Amanda Askell is the",
+   "other lead author of the rules."
+  ],
+  "high": 3470,
+  "kind": "stackedprints",
+  "sheets": [
+   {
+    "color": "#dd9474",
+    "cut": "CUT_chance",
+    "line": true,
+    "marks": [
+     [
+      368,
+      0,
+      2964,
+      133
+     ],
+     [
+      5,
+      159,
+      2829,
+      292
+     ],
+     [
+      5,
+      318,
+      1557,
+      451
+     ]
+    ],
+    "more": "On his own website, right before he started at Anthropic",
+    "over": "Joe Carlsmith, November 3, 2025",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.74,
+    "words": "I think Anthropic itself has a serious chance of causing or playing an important role in the extinction or full-scale disempowerment of humanity – and for all the good intentions of Anthropic’s leadership and employees, I think everyone who chooses to work there should face this fact directly."
+   },
+   {
+    "color": "#dd9474",
+    "cut": "CUT_private",
+    "line": false,
+    "marks": [
+     [
+      1096,
+      0,
+      2655,
+      132
+     ],
+     [
+      5,
+      158,
+      3214,
+      290
+     ]
+    ],
+    "more": "His next sentence",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.74,
+    "words": "What’s more, I think no private company should be in a position to impose this kind of risk on every living human, and I support efforts to make sure that no company ever is."
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_led",
+    "line": true,
+    "marks": [
+     [
+      745,
+      0,
+      2168,
+      128
+     ]
+    ],
+    "more": "Anthropic calls them Claude’s constitution, this is its line on who wrote it",
+    "over": "Claude’s new rules, December 21, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.74,
+    "words": "Joe Carlsmith led the writing and revision of the December 2026 version."
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_bet",
+    "line": false,
+    "marks": [
+     [
+      1151,
+      462,
+      2372,
+      590
+     ]
+    ],
+    "more": "And this is Anthropic in the same rules, on building AI",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.74,
+    "words": "we believe that AI might be one of the most world-altering and potentially dangerous technologies in human history, yet we are developing this very technology ourselves. This is a calculated bet."
+   }
+  ],
+  "title": [
+   "He wrote that Anthropic has “a serious chance” of playing",
+   "a part in the extinction or disempowerment of humanity.",
+   "Now he’s led the writing of the new rules for Claude."
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2676,
+    216
+   ],
+   "text": "He wrote that Anthropic has “a serious chance” of playing"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2602,
+    341
+   ],
+   "text": "a part in the extinction or disempowerment of humanity."
+  },
+  {
+   "box": [
+    130,
+    375,
+    2411,
+    467
+   ],
+   "text": "Now he’s led the writing of the new rules for Claude."
+  },
+  {
+   "box": [
+    130,
+    3302,
+    1044,
+    3355
+   ],
+   "text": "other lead author of the rules."
+  },
+  {
+   "box": [
+    130,
+    3209,
+    2817,
+    3276
+   ],
+   "text": "Anthropic. He didn’t think that Anthropic should shut down alone. Amanda Askell is the"
+  },
+  {
+   "box": [
+    130,
+    3116,
+    2692,
+    3183
+   ],
+   "text": "there might be the best way he can help, and that things would look worse without"
+  },
+  {
+   "box": [
+    130,
+    3023,
+    2754,
+    3090
+   ],
+   "text": "He spoke only for himself, and Anthropic had seen the post. He thought that working"
+  },
+  {
+   "box": [
+    130,
+    569,
+    1082,
+    624
+   ],
+   "text": "Joe Carlsmith, November 3, 2025"
+  },
+  {
+   "box": [
+    130,
+    641,
+    1336,
+    689
+   ],
+   "text": "On his own website, right before he started at Anthropic"
+  },
+  {
+   "box": [
+    130,
+    1377,
+    519,
+    1415
+   ],
+   "text": "His next sentence"
+  },
+  {
+   "box": [
+    130,
+    1894,
+    1241,
+    1949
+   ],
+   "text": "Claude’s new rules, December 21, 2026"
+  },
+  {
+   "box": [
+    130,
+    1966,
+    1679,
+    2014
+   ],
+   "text": "Anthropic calls them Claude’s constitution, this is its line on who wrote it"
+  },
+  {
+   "box": [
+    130,
+    2342,
+    1275,
+    2389
+   ],
+   "text": "And this is Anthropic in the same rules, on building AI"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    531,
+    2870,
+    537
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    703,
+    2870,
+    1328
+   ],
+   "name": "the print CUT_chance"
+  },
+  {
+   "box": [
+    130,
+    1438,
+    2870,
+    1826
+   ],
+   "name": "the print CUT_private"
+  },
+  {
+   "box": [
+    130,
+    1856,
+    2870,
+    1862
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    2028,
+    2870,
+    2293
+   ],
+   "name": "the print CUT_led"
+  },
+  {
+   "box": [
+    130,
+    2403,
+    2870,
+    2896
+   ],
+   "name": "the print CUT_bet"
+  }
+ ],
+ "size": 1
+}
