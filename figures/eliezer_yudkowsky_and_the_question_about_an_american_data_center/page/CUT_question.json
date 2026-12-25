@@ -1,0 +1,56 @@
+{
+ "sha256": "c1e02af800b86bdae6cdb9f1a40a9418a7910c8f9b8022315b76213db6e0eb9b",
+ "box": null,
+ "document": "a reader, comment on LessWrong, April 6, 2023, the forum's own record",
+ "words": "Suppose China and Russia accepted the Yudkowsky's initiative. But the USA is not. Would you support to bomb a American data center?",
+ "marked_words": "Would you support to bomb a American data center?",
+ "marks": [
+  [
+   629,
+   153,
+   3343,
+   280
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3685,
+   127
+  ],
+  [
+   0,
+   153,
+   3348,
+   280
+  ]
+ ],
+ "row_words": [
+  "Suppose China and Russia accepted the Yudkowsky's initiative. But the",
+  "USA is not. Would you support to bomb a American data center?"
+ ],
+ "places": [
+  [
+   50,
+   50,
+   3735,
+   177
+  ],
+  [
+   50,
+   194,
+   3398,
+   321
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/eo8odvou4efc9syrv/eliezer-yudkowsky-s-letter-in-time-magazine?commentId=yLMGSQESuQmTBpdm6",
+ "page_sha256": "cb3020e3cd8f1fdb296596b1f797e080abef72f0bb0e42e85f7a27f883b1ad5b",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T19:16:31Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

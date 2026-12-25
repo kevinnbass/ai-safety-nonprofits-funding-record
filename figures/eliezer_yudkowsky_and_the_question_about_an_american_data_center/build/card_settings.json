@@ -1,0 +1,59 @@
+{
+ "card": {
+  "title": [
+   "Somebody asked on a forum: would you",
+   "support bombing an American data center?"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "He means states, after a treaty, and only when diplomacy has failed. He's against",
+   "violence by people on their own. He hoped that every country would wreck the others'",
+   "AI, so that nobody builds it."
+  ]
+ },
+ "picture": {
+  "kind": "stackedprints",
+  "table": "what_they_wrote",
+  "tables": [
+   "what_they_wrote"
+  ],
+  "high": 2850,
+  "title_size": 112,
+  "sheets": [
+   {
+    "day": "April 6, 2023",
+    "over": "The question, April 6, 2023",
+    "more": "A reader on LessWrong, on Eliezer Yudkowsky's plan to ban the biggest AIs",
+    "line": true,
+    "color": "#a29c8e",
+    "print": [
+     "CUT_question",
+     0.7
+    ]
+   },
+   {
+    "day": "April 9, 2023",
+    "over": "Eliezer Yudkowsky, April 9, 2023",
+    "more": "He co-wrote \"If Anyone Builds It, Everyone Dies\"",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_sure",
+     1.3
+    ]
+   },
+   {
+    "day": "April 13, 2026",
+    "over": "Eliezer Yudkowsky, April 13, 2026",
+    "more": "Two paragraphs after he complains that he's misquoted on bombing",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_missile",
+     0.85
+    ]
+   }
+  ]
+ }
+}

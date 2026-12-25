@@ -1,0 +1,255 @@
+{
+ "card": {
+  "foot": [
+   "He means states, after a treaty, and only when diplomacy has failed. He’s against",
+   "violence by people on their own. He hoped that every country would wreck the others’",
+   "AI, so that nobody builds it."
+  ],
+  "high": 2850,
+  "kind": "stackedprints",
+  "sheets": [
+   {
+    "color": "#a29c8e",
+    "cut": "CUT_question",
+    "line": true,
+    "marks": [
+     [
+      629,
+      153,
+      3343,
+      280
+     ]
+    ],
+    "more": "A reader on LessWrong, on Eliezer Yudkowsky’s plan to ban the biggest AIs",
+    "over": "The question, April 6, 2023",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.7,
+    "words": "Suppose China and Russia accepted the Yudkowsky’s initiative. But the USA is not. Would you support to bomb a American data center?"
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_sure",
+    "line": true,
+    "marks": [
+     [
+      5,
+      0,
+      1741,
+      128
+     ],
+     [
+      1646,
+      154,
+      1811,
+      282
+     ],
+     [
+      5,
+      308,
+      1731,
+      436
+     ]
+    ],
+    "more": "He co-wrote “If Anyone Builds It, Everyone Dies”",
+    "over": "Eliezer Yudkowsky, April 9, 2023",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 1.3,
+    "words": "If diplomacy failed, but yes, sure. I’ve previously wished out loud for China to sabotage US AI projects in retaliation for chip export controls,"
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_missile",
+    "line": true,
+    "marks": [
+     [
+      5,
+      154,
+      2129,
+      282
+     ]
+    ],
+    "more": "Two paragraphs after he complains that he’s misquoted on bombing",
+    "over": "Eliezer Yudkowsky, April 13, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.85,
+    "words": "In the last extremity of failed diplomacy, a conventional missile will do quite well."
+   }
+  ],
+  "title": [
+   "Somebody asked on a forum: would you",
+   "support bombing an American data center?"
+  ],
+  "title_size": 112,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2182,
+    231
+   ],
+   "text": "Somebody asked on a forum: would you"
+  },
+  {
+   "box": [
+    130,
+    265,
+    2378,
+    371
+   ],
+   "text": "support bombing an American data center?"
+  },
+  {
+   "box": [
+    130,
+    2668,
+    970,
+    2735
+   ],
+   "text": "AI, so that nobody builds it."
+  },
+  {
+   "box": [
+    130,
+    2575,
+    2805,
+    2642
+   ],
+   "text": "violence by people on their own. He hoped that every country would wreck the others’"
+  },
+  {
+   "box": [
+    130,
+    2482,
+    2633,
+    2549
+   ],
+   "text": "He means states, after a treaty, and only when diplomacy has failed. He’s against"
+  },
+  {
+   "box": [
+    130,
+    473,
+    897,
+    532
+   ],
+   "text": "The question, April 6, 2023"
+  },
+  {
+   "box": [
+    130,
+    546,
+    1755,
+    593
+   ],
+   "text": "A reader on LessWrong, on Eliezer Yudkowsky’s plan to ban the biggest AIs"
+  },
+  {
+   "box": [
+    130,
+    927,
+    1054,
+    986
+   ],
+   "text": "Eliezer Yudkowsky, April 9, 2023"
+  },
+  {
+   "box": [
+    130,
+    1000,
+    1172,
+    1047
+   ],
+   "text": "He co-wrote “If Anyone Builds It, Everyone Dies”"
+  },
+  {
+   "box": [
+    130,
+    1952,
+    1079,
+    2011
+   ],
+   "text": "Eliezer Yudkowsky, April 13, 2026"
+  },
+  {
+   "box": [
+    130,
+    2025,
+    1592,
+    2072
+   ],
+   "text": "Two paragraphs after he complains that he’s misquoted on bombing"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    435,
+    2870,
+    441
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    607,
+    2870,
+    859
+   ],
+   "name": "the print CUT_question"
+  },
+  {
+   "box": [
+    130,
+    889,
+    2870,
+    895
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1061,
+    2870,
+    1884
+   ],
+   "name": "the print CUT_sure"
+  },
+  {
+   "box": [
+    130,
+    1914,
+    2870,
+    1920
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    2086,
+    2870,
+    2382
+   ],
+   "name": "the print CUT_missile"
+  }
+ ],
+ "size": 1
+}

@@ -1,0 +1,94 @@
+{
+ "sha256": "b771492c96092dd27f8c6e901f45033ec30673680b3d560f94a188ff61654295",
+ "box": null,
+ "document": "Eliezer Yudkowsky, comment on LessWrong, April 9, 2023, the forum's own record",
+ "words": "If diplomacy failed, but yes, sure. I've previously wished out loud for China to sabotage US AI projects in retaliation for chip export controls,",
+ "marked_words": "If diplomacy failed, but yes, sure. for China to sabotage US AI projects",
+ "marks": [
+  [
+   5,
+   0,
+   1741,
+   128
+  ],
+  [
+   1646,
+   154,
+   1811,
+   282
+  ],
+  [
+   5,
+   308,
+   1731,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1746,
+   128
+  ],
+  [
+   0,
+   154,
+   1816,
+   282
+  ],
+  [
+   0,
+   308,
+   1868,
+   436
+  ],
+  [
+   0,
+   462,
+   1814,
+   590
+  ]
+ ],
+ "row_words": [
+  "If diplomacy failed, but yes, sure.",
+  "I've previously wished out loud for",
+  "China to sabotage US AI projects in",
+  "retaliation for chip export controls,"
+ ],
+ "places": [
+  [
+   50,
+   49,
+   1796,
+   177
+  ],
+  [
+   82,
+   193,
+   1898,
+   321
+  ],
+  [
+   50,
+   337,
+   1918,
+   465
+  ],
+  [
+   50,
+   481,
+   1864,
+   609
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/eo8odvou4efc9syrv/eliezer-yudkowsky-s-letter-in-time-magazine?commentId=5mkZBfYwBZTaPNvhW",
+ "page_sha256": "72959c8debe1f691c5453f8d1250b4e9ad7f7629abdfc56651c7a0a3b43704f4",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T19:16:56Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
