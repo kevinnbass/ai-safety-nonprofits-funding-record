@@ -1,0 +1,77 @@
+{
+ "card": {
+  "title": [
+   "Until December 21, Claude's rules told it to picture",
+   "two people looking at its answer: a senior Anthropic",
+   "employee and a reporter."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Anthropic wrote that this didn't mean Claude should be deferential to its staff. A second",
+   "reporter was there for the opposite mistake, an AI that's preachy. Anthropic's own list of",
+   "changes names both. In their place there's \"a highly ethical, conscientious, and effective",
+   "professional.\""
+  ]
+ },
+ "picture": {
+  "kind": "peopleandpairs",
+  "table": "the_two_people",
+  "words": "the_words",
+  "tables": [
+   "the_two_people",
+   "the_words"
+  ],
+  "high": 3270,
+  "title_size": 96,
+  "color": "#c96442",
+  "sheets": [
+   {
+    "day": "January 2026",
+    "who": "the employee",
+    "over": "The employee",
+    "more": "Claude's rules, version of January 2026, on what Claude does by default",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_employee",
+     0.76
+    ]
+   },
+   {
+    "day": "January 2026",
+    "who": "the reporter",
+    "over": "The reporter",
+    "more": "The same rules, on what Claude can do when it isn't sure",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_reporter",
+     0.76
+    ]
+   }
+  ],
+  "over": "How often they stand in the rules",
+  "heads": [
+   "January 2026",
+   "December 21, 2026"
+  ],
+  "pairs": [
+   [
+    "senior Anthropic employee",
+    4,
+    0
+   ],
+   [
+    "newspaper test",
+    1,
+    0
+   ],
+   [
+    "reporter",
+    2,
+    0
+   ]
+  ]
+ }
+}

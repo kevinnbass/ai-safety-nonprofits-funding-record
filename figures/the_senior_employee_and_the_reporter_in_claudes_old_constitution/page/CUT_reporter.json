@@ -1,0 +1,88 @@
+{
+ "sha256": "bccc2165c5cd93a88ec4e7788cfaca2aa6eb77b8509b09d0cf99cfdaf42fdb85",
+ "box": null,
+ "document": "Anthropic, Claude's constitution, version of January 2026, on its website on November 25, 2026",
+ "words": "it can also be helpful to imagine a “dual newspaper test”: to check whether a response would be reported as harmful or inappropriate by a reporter working on a story about harm done by AI assistants,",
+ "marked_words": "by a reporter working on a story about harm done by AI assistants,",
+ "marks": [
+  [
+   719,
+   308,
+   3437,
+   436
+  ],
+  [
+   5,
+   462,
+   704,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2646,
+   128
+  ],
+  [
+   0,
+   154,
+   3449,
+   282
+  ],
+  [
+   0,
+   308,
+   3442,
+   436
+  ],
+  [
+   0,
+   462,
+   709,
+   590
+  ]
+ ],
+ "row_words": [
+  "it can also be helpful to imagine a “dual newspaper",
+  "test”: to check whether a response would be reported as harmful or",
+  "inappropriate by a reporter working on a story about harm done by",
+  "AI assistants,"
+ ],
+ "places": [
+  [
+   853,
+   50,
+   3499,
+   178
+  ],
+  [
+   50,
+   194,
+   3499,
+   322
+  ],
+  [
+   50,
+   338,
+   3492,
+   466
+  ],
+  [
+   50,
+   482,
+   759,
+   610
+  ]
+ ],
+ "address": "https://www.anthropic.com/constitution",
+ "page_sha256": "9ace0311edf0c16cc281042a198dcdd8512d4418c91aeb48facd90d1c588412a",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:59:48Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

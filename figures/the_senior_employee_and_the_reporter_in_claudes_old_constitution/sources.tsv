@@ -1,0 +1,6 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Anthropic, Claude's constitution, version of January 2026, its own public repository	https://github.com/anthropics/claude-constitution/blob/main/20260120-constitution.md	constitution_v1.md	2026-12-25	251440a71a9068dd43bfaab2b8694d6e2a4f519c403f1b9a70785f830d05f327
+S2	Anthropic, Claude's constitution, version of December 21, 2026, its own public repository	https://github.com/anthropics/claude-constitution/blob/main/20261221-constitution.md	constitution_v2.md	2026-12-25	1106959f88521ff3528cdf3a7897c37b0f2226ae6042eff470c8a520cfabe079
+S3	Anthropic, list of changes in the same repository	https://github.com/anthropics/claude-constitution/blob/main/CHANGELOG.md	constitution_changelog.md	2026-12-25	c98a43c7796b1b160ad40ecdb4191746aea4237746ed8e672f3e8d25f2a41b6d
+S4	Anthropic, Claude's constitution on its website, November 25, 2026	https://www.anthropic.com/constitution	constitution_web_nov25.html	2026-11-25	9ace0311edf0c16cc281042a198dcdd8512d4418c91aeb48facd90d1c588412a
+S5	Anthropic, "Updating Claude's constitution", December 21, 2026	https://www.anthropic.com/news/updating-claudes-constitution	anthropic_updating.html	2026-12-25	ddd6049e0e46914385d964d00cfaca08b8bd6fefe58bbf67f8cc87d83248c992

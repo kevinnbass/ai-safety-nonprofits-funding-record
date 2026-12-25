@@ -1,0 +1,108 @@
+{
+ "sha256": "06cd7cf7d0a5bc9e4d2e19e229bdf20cf265109cc7fcacd197b7bb29c0ecc1af",
+ "box": null,
+ "document": "Anthropic, Claude's constitution, version of January 2026, on its website on November 25, 2026",
+ "words": "Again, Claude’s default is to produce the response that a thoughtful senior Anthropic employee would consider optimal given the goals of the operator and the user—typically the most genuinely helpful response within the operator’s context, unless this conflicts with Anthropic’s guidelines or Claude’s principles.",
+ "marked_words": "thoughtful senior Anthropic employee would consider optimal",
+ "marks": [
+  [
+   5,
+   154,
+   3213,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2912,
+   128
+  ],
+  [
+   0,
+   154,
+   3218,
+   282
+  ],
+  [
+   0,
+   308,
+   3001,
+   436
+  ],
+  [
+   0,
+   462,
+   3223,
+   590
+  ],
+  [
+   0,
+   616,
+   3101,
+   744
+  ],
+  [
+   0,
+   770,
+   563,
+   898
+  ]
+ ],
+ "row_words": [
+  "Again, Claude’s default is to produce the response that a",
+  "thoughtful senior Anthropic employee would consider optimal",
+  "given the goals of the operator and the user—typically the",
+  "most genuinely helpful response within the operator’s context,",
+  "unless this conflicts with Anthropic’s guidelines or Claude’s",
+  "principles."
+ ],
+ "places": [
+  [
+   50,
+   51,
+   2962,
+   179
+  ],
+  [
+   50,
+   195,
+   3268,
+   323
+  ],
+  [
+   50,
+   339,
+   3051,
+   467
+  ],
+  [
+   50,
+   483,
+   3273,
+   611
+  ],
+  [
+   50,
+   627,
+   3151,
+   755
+  ],
+  [
+   50,
+   771,
+   613,
+   899
+  ]
+ ],
+ "address": "https://www.anthropic.com/constitution",
+ "page_sha256": "9ace0311edf0c16cc281042a198dcdd8512d4418c91aeb48facd90d1c588412a",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:00:06Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
