@@ -1,0 +1,88 @@
+{
+ "card": {
+  "title": [
+   "The man who runs LessWrong, the forum of the",
+   "AI safety world: \"the world would be better off if",
+   "the U.S. was behind in the global race.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "If stopping fails, America should probably start again and try to get ahead, he wrote. He",
+   "writes for himself, the two givers didn't write any of this. The money is what the Survival",
+   "and Flourishing Fund recommends, $493,000 of it only if others give, too."
+  ]
+ },
+ "picture": {
+  "kind": "printsandflow",
+  "table": "what_he_wrote",
+  "tables": [
+   "what_he_wrote",
+   "the_money_of_2026"
+  ],
+  "high": 3652,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "November 3, 2026",
+    "over": "Oliver Habryka on LessWrong, the forum that he runs, November 3, 2026",
+    "more": "",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_behind",
+     0.7
+    ]
+   },
+   {
+    "day": "November 3, 2026",
+    "over": "",
+    "more": "What America should do, in the same comment",
+    "line": false,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_stop",
+     0.66
+    ]
+   },
+   {
+    "day": "November 3, 2026",
+    "over": "",
+    "more": "On other countries, out of a footnote to that sentence",
+    "line": false,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_europe",
+     0.66
+    ]
+   },
+   {
+    "day": "November 2, 2026",
+    "over": "Habryka, November 2, 2026",
+    "more": "Somebody had written of \"being nuked back to monkeys\"",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_war",
+     0.66
+    ]
+   }
+  ],
+  "flow": {
+   "table": "the_money_of_2026",
+   "over": "Who gives for his organization, by a fund's list of 2026",
+   "more": "Both men were early investors in Anthropic",
+   "givers": [
+    "Dustin Moskovitz",
+    "Jaan Tallinn"
+   ],
+   "to": "Lightcone Infrastructure, which runs LessWrong",
+   "high": 230,
+   "colors": [
+    "#d9d3c5",
+    "#a29c8e",
+    "#3b4a5e"
+   ]
+  }
+ }
+}

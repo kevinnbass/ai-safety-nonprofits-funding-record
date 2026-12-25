@@ -1,0 +1,88 @@
+{
+ "sha256": "5659fc49fe7d562a4a13a9fe7eb02f20486e78b92f1830351cae667017e62d07",
+ "box": null,
+ "document": "Oliver Habryka, comment of November 3, 2026, LessWrong's record of it",
+ "words": "My current best guess is that the world would be *better* off if the U.S. was behind in the global race due to dynamics like this, since it would spur the U.S. to action to drive a global slowdown, for which it is by far the best positioned actor in the world",
+ "marked_words": "the world would be *better* off if the U.S. was behind in the global race",
+ "marks": [
+  [
+   1505,
+   0,
+   3143,
+   128
+  ],
+  [
+   5,
+   154,
+   2076,
+   282
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3148,
+   128
+  ],
+  [
+   0,
+   154,
+   3424,
+   282
+  ],
+  [
+   0,
+   308,
+   3560,
+   436
+  ],
+  [
+   0,
+   462,
+   2824,
+   590
+  ]
+ ],
+ "row_words": [
+  "My current best guess is that the world would be *better* off",
+  "if the U.S. was behind in the global race due to dynamics like this,",
+  "since it would spur the U.S. to action to drive a global slowdown, for",
+  "which it is by far the best positioned actor in the world"
+ ],
+ "places": [
+  [
+   420,
+   49,
+   3568,
+   177
+  ],
+  [
+   50,
+   193,
+   3474,
+   321
+  ],
+  [
+   50,
+   337,
+   3610,
+   465
+  ],
+  [
+   50,
+   481,
+   2874,
+   609
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/enzpS72uDmomiWN7a/against-strawmanning-unilateral-pauses?commentId=6civqrsnwMKBz4thf",
+ "page_sha256": "488416ebd659f4fd5c59cd01fabb55ad2220e5961f37d28710121a9e98e677cc",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:15:09Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

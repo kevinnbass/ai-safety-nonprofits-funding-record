@@ -1,0 +1,107 @@
+{
+ "sha256": "2d09a391c0b3670c29ce0b7378135c32fa579ed6a7843a150915587c6e5b70c5",
+ "box": null,
+ "document": "Oliver Habryka, comment of November 2, 2026, LessWrong's record of it",
+ "words": "In practically all nuclear war scenarios less than 20% of humanity dies. The vast majority of global supply chains would probably continue to exist. It of course would be a really big fucking deal, but the catastrophization of WWIII and nuclear war has been kind of frustrating.",
+ "marked_words": "less than 20% of humanity dies. kind of frustrating.",
+ "marks": [
+  [
+   2017,
+   0,
+   2225,
+   128
+  ],
+  [
+   5,
+   154,
+   1432,
+   282
+  ],
+  [
+   279,
+   616,
+   1258,
+   744
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2230,
+   128
+  ],
+  [
+   0,
+   154,
+   3593,
+   282
+  ],
+  [
+   0,
+   308,
+   3470,
+   436
+  ],
+  [
+   0,
+   462,
+   3574,
+   590
+  ],
+  [
+   0,
+   616,
+   1263,
+   744
+  ]
+ ],
+ "row_words": [
+  "In practically all nuclear war scenarios less",
+  "than 20% of humanity dies. The vast majority of global supply chains",
+  "would probably continue to exist. It of course would be a really big",
+  "fucking deal, but the catastrophization of WWIII and nuclear war has",
+  "been kind of frustrating."
+ ],
+ "places": [
+  [
+   1378,
+   49,
+   3608,
+   177
+  ],
+  [
+   50,
+   193,
+   3643,
+   321
+  ],
+  [
+   50,
+   337,
+   3520,
+   465
+  ],
+  [
+   50,
+   481,
+   3624,
+   609
+  ],
+  [
+   50,
+   625,
+   1313,
+   753
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura?commentId=qBd53gxpBNRceexKv",
+ "page_sha256": "d2f7296111274f7ecf5ef3886617f9ae3f78cccfc854252f01841e714ea04912",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:15:06Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "sha256": "b491a69790ed6e514bafed2a080519c3fdabe214d8e5e68a9be03aca449247c2",
+ "box": null,
+ "document": "Oliver Habryka, comment of November 3, 2026, LessWrong's record of it",
+ "words": "the European union should threaten sabotage of foreign datacenters, and god forbid, if there is truly no other choice and all other options have been exhausted, Europe should invoke the threat of nuclear weapons)",
+ "marked_words": "should threaten sabotage of foreign datacenters, Europe should invoke the threat of nuclear weapons)",
+ "marks": [
+  [
+   1039,
+   0,
+   3500,
+   128
+  ],
+  [
+   854,
+   308,
+   3575,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3505,
+   128
+  ],
+  [
+   0,
+   154,
+   3776,
+   282
+  ],
+  [
+   0,
+   308,
+   3580,
+   436
+  ]
+ ],
+ "row_words": [
+  "the European union should threaten sabotage of foreign datacenters,",
+  "and god forbid, if there is truly no other choice and all other options have",
+  "been exhausted, Europe should invoke the threat of nuclear weapons)"
+ ],
+ "places": [
+  [
+   267,
+   49,
+   3772,
+   177
+  ],
+  [
+   50,
+   193,
+   3826,
+   321
+  ],
+  [
+   50,
+   337,
+   3630,
+   465
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/enzpS72uDmomiWN7a/against-strawmanning-unilateral-pauses?commentId=6civqrsnwMKBz4thf",
+ "page_sha256": "488416ebd659f4fd5c59cd01fabb55ad2220e5961f37d28710121a9e98e677cc",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:15:08Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

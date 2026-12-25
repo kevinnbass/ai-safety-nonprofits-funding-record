@@ -1,0 +1,56 @@
+{
+ "sha256": "3b507cb5149164dad1d58d1ae955eff65ad8dcc050587fa5a475af2811aa2349",
+ "box": null,
+ "document": "Oliver Habryka, comment of November 3, 2026, LessWrong's record of it",
+ "words": "The U.S. should unilaterally stop, then use conventional methods to force other countries to do the same.",
+ "marked_words": "should unilaterally stop,",
+ "marks": [
+  [
+   496,
+   0,
+   1745,
+   128
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3364,
+   128
+  ],
+  [
+   0,
+   154,
+   2024,
+   282
+  ]
+ ],
+ "row_words": [
+  "The U.S. should unilaterally stop, then use conventional methods",
+  "to force other countries to do the same."
+ ],
+ "places": [
+  [
+   50,
+   49,
+   3414,
+   177
+  ],
+  [
+   50,
+   193,
+   2074,
+   321
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/enzpS72uDmomiWN7a/against-strawmanning-unilateral-pauses?commentId=6civqrsnwMKBz4thf",
+ "page_sha256": "488416ebd659f4fd5c59cd01fabb55ad2220e5961f37d28710121a9e98e677cc",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:15:23Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

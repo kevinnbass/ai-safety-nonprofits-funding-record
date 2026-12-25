@@ -1,0 +1,423 @@
+{
+ "card": {
+  "flow": {
+   "colors": [
+    "#d9d3c5",
+    "#a29c8e",
+    "#3b4a5e"
+   ],
+   "givers": [
+    {
+     "dollars": 3011000,
+     "name": "Dustin Moskovitz",
+     "said": "$3,011,000"
+    },
+    {
+     "dollars": 671000,
+     "name": "Jaan Tallinn",
+     "said": "$671,000"
+    }
+   ],
+   "high": 230,
+   "more": "Both men were early investors in Anthropic",
+   "over": "Who gives for his organization, by a fund’s list of 2026",
+   "said": "$3,682,000",
+   "to": "Lightcone Infrastructure, which runs LessWrong",
+   "total": 3682000
+  },
+  "foot": [
+   "If stopping fails, America should probably start again and try to get ahead, he wrote. He",
+   "writes for himself, the two givers didn’t write any of this. The money is what the Survival",
+   "and Flourishing Fund recommends, $493,000 of it only if others give, too."
+  ],
+  "high": 3652,
+  "kind": "printsandflow",
+  "sheets": [
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_behind",
+    "line": true,
+    "marks": [
+     [
+      1505,
+      0,
+      3143,
+      128
+     ],
+     [
+      5,
+      154,
+      2076,
+      282
+     ]
+    ],
+    "more": "",
+    "over": "Oliver Habryka on LessWrong, the forum that he runs, November 3, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.7,
+    "words": "My current best guess is that the world would be better off if the U.S. was behind in the global race due to dynamics like this, since it would spur the U.S. to action to drive a global slowdown, for which it is by far the best positioned actor in the world"
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_stop",
+    "line": false,
+    "marks": [
+     [
+      496,
+      0,
+      1745,
+      128
+     ]
+    ],
+    "more": "What America should do, in the same comment",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.66,
+    "words": "The U.S. should unilaterally stop, then use conventional methods to force other countries to do the same."
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_europe",
+    "line": false,
+    "marks": [
+     [
+      1039,
+      0,
+      3500,
+      128
+     ],
+     [
+      854,
+      308,
+      3575,
+      436
+     ]
+    ],
+    "more": "On other countries, out of a footnote to that sentence",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.66,
+    "words": "the European union should threaten sabotage of foreign datacenters, and god forbid, if there is truly no other choice and all other options have been exhausted, Europe should invoke the threat of nuclear weapons)"
+   },
+   {
+    "color": "#3b4a5e",
+    "cut": "CUT_war",
+    "line": true,
+    "marks": [
+     [
+      2017,
+      0,
+      2225,
+      128
+     ],
+     [
+      5,
+      154,
+      1432,
+      282
+     ],
+     [
+      279,
+      616,
+      1258,
+      744
+     ]
+    ],
+    "more": "Somebody had written of “being nuked back to monkeys”",
+    "over": "Habryka, November 2, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.66,
+    "words": "In practically all nuclear war scenarios less than 20% of humanity dies. The vast majority of global supply chains would probably continue to exist. It of course would be a really big fucking deal, but the catastrophization of WWIII and nuclear war has been kind of frustrating."
+   }
+  ],
+  "title": [
+   "The man who runs LessWrong, the forum of the",
+   "AI safety world: “the world would be better off if",
+   "the U.S. was behind in the global race.”"
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2221,
+    215
+   ],
+   "text": "The man who runs LessWrong, the forum of the"
+  },
+  {
+   "box": [
+    130,
+    249,
+    2231,
+    340
+   ],
+   "text": "AI safety world: “the world would be better off if"
+  },
+  {
+   "box": [
+    130,
+    374,
+    1823,
+    466
+   ],
+   "text": "the U.S. was behind in the global race.”"
+  },
+  {
+   "box": [
+    130,
+    3462,
+    2416,
+    3537
+   ],
+   "text": "and Flourishing Fund recommends, $493,000 of it only if others give, too."
+  },
+  {
+   "box": [
+    130,
+    3368,
+    2837,
+    3436
+   ],
+   "text": "writes for himself, the two givers didn’t write any of this. The money is what the Survival"
+  },
+  {
+   "box": [
+    130,
+    3275,
+    2835,
+    3342
+   ],
+   "text": "If stopping fails, America should probably start again and try to get ahead, he wrote. He"
+  },
+  {
+   "box": [
+    130,
+    568,
+    2193,
+    627
+   ],
+   "text": "Oliver Habryka on LessWrong, the forum that he runs, November 3, 2026"
+  },
+  {
+   "box": [
+    130,
+    1158,
+    1158,
+    1202
+   ],
+   "text": "What America should do, in the same comment"
+  },
+  {
+   "box": [
+    130,
+    1509,
+    1280,
+    1554
+   ],
+   "text": "On other countries, out of a footnote to that sentence"
+  },
+  {
+   "box": [
+    130,
+    1983,
+    927,
+    2042
+   ],
+   "text": "Habryka, November 2, 2026"
+  },
+  {
+   "box": [
+    130,
+    2055,
+    1371,
+    2103
+   ],
+   "text": "Somebody had written of “being nuked back to monkeys”"
+  },
+  {
+   "box": [
+    130,
+    2732,
+    1664,
+    2791
+   ],
+   "text": "Who gives for his organization, by a fund’s list of 2026"
+  },
+  {
+   "box": [
+    130,
+    2803,
+    1057,
+    2850
+   ],
+   "text": "Both men were early investors in Anthropic"
+  },
+  {
+   "box": [
+    641,
+    2929,
+    1090,
+    2971
+   ],
+   "text": "Dustin Moskovitz"
+  },
+  {
+   "box": [
+    806,
+    2990,
+    1090,
+    3047
+   ],
+   "text": "$3,011,000"
+  },
+  {
+   "box": [
+    515,
+    3101,
+    1090,
+    3158
+   ],
+   "text": "Jaan Tallinn  $671,000"
+  },
+  {
+   "box": [
+    1884,
+    2914,
+    2343,
+    2998
+   ],
+   "text": "$3,682,000"
+  },
+  {
+   "box": [
+    1884,
+    3018,
+    2477,
+    3071
+   ],
+   "text": "Lightcone Infrastructure,"
+  },
+  {
+   "box": [
+    1884,
+    3086,
+    2436,
+    3139
+   ],
+   "text": "which runs LessWrong"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    530,
+    2870,
+    536
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    640,
+    2870,
+    1109
+   ],
+   "name": "the print CUT_behind"
+  },
+  {
+   "box": [
+    130,
+    1219,
+    2870,
+    1461
+   ],
+   "name": "the print CUT_stop"
+  },
+  {
+   "box": [
+    130,
+    1571,
+    2870,
+    1915
+   ],
+   "name": "the print CUT_europe"
+  },
+  {
+   "box": [
+    130,
+    1945,
+    2870,
+    1951
+   ],
+   "name": "the line 4"
+  },
+  {
+   "box": [
+    130,
+    2117,
+    2870,
+    2664
+   ],
+   "name": "the print CUT_war"
+  },
+  {
+   "box": [
+    130,
+    2694,
+    2870,
+    2700
+   ],
+   "name": "the line of the money"
+  },
+  {
+   "box": [
+    1130,
+    2880,
+    1820,
+    3088
+   ],
+   "name": "the band Dustin Moskovitz"
+  },
+  {
+   "box": [
+    1130,
+    3088,
+    1820,
+    3150
+   ],
+   "name": "the band Jaan Tallinn"
+  },
+  {
+   "box": [
+    1820,
+    2900,
+    1844,
+    3130
+   ],
+   "name": "the sum"
+  }
+ ],
+ "size": 1
+}
