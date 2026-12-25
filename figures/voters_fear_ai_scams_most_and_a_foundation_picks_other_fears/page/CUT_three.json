@@ -1,0 +1,75 @@
+{
+ "sha256": "fed5f70b32af4dbe8cf3ff42ed0378e3745dd2d7ac9137eccdcc60fd0fe96ed0",
+ "box": null,
+ "document": "Seismic Foundation, Philip Trippenbach and Isabella Scala, Foreshocks, December 15, 2026",
+ "words": "On the other hand, we found that Americans focused on three of these issues do have the makings of an effective social movement. These are child protection, critical thinking, and inequality.",
+ "marked_words": "three of these child protection, critical thinking, and inequality.",
+ "marks": [
+  [
+   3637,
+   0,
+   4545,
+   148
+  ],
+  [
+   5,
+   348,
+   3083,
+   496
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4550,
+   148
+  ],
+  [
+   0,
+   174,
+   4534,
+   322
+  ],
+  [
+   0,
+   348,
+   3088,
+   496
+  ]
+ ],
+ "row_words": [
+  "On the other hand, we found that Americans focused on three of these",
+  "issues do have the makings of an effective social movement. These are",
+  "child protection, critical thinking, and inequality."
+ ],
+ "places": [
+  [
+   66,
+   74,
+   4616,
+   222
+  ],
+  [
+   66,
+   292,
+   4600,
+   440
+  ],
+  [
+   66,
+   509,
+   3154,
+   657
+  ]
+ ],
+ "address": "https://thefaultlineseismic.substack.com/p/foreshocks-revealing-the-three-publics",
+ "page_sha256": "d6089c044752276c5ad40090e8491b1f69b4695bdb6ff3f646528603e9fdafa1",
+ "how": "as a browser shows the saved page, two whole sentences, what stands behind them in the last line is left out",
+ "seen": "2026-12-25T10:06:34Z",
+ "paper": [
+  243,
+  242,
+  235
+ ]
+}

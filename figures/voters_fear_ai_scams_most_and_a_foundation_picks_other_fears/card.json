@@ -1,0 +1,485 @@
+{
+ "card": {
+  "bars": [
+   {
+    "n": 41,
+    "picked": false,
+    "words": "Scams and deceit"
+   },
+   {
+    "n": 29,
+    "picked": true,
+    "words": "Losing clear thinking"
+   },
+   {
+    "n": 28,
+    "picked": false,
+    "words": "Lost jobs"
+   },
+   {
+    "n": 23,
+    "picked": false,
+    "words": "Losing control of AI"
+   },
+   {
+    "n": 22,
+    "picked": true,
+    "words": "Danger to children"
+   },
+   {
+    "n": 22,
+    "picked": false,
+    "words": "AI decides on money and care"
+   },
+   {
+    "n": 18,
+    "picked": true,
+    "words": "The rich get richer"
+   },
+   {
+    "n": 18,
+    "picked": false,
+    "words": "Losing touch in families"
+   }
+  ],
+  "foot": [
+   "It’s the Seismic Foundation, and all of this stands on its own blog. Its reason is in the first",
+   "print: fraud is already illegal. It polled 4,000 registered voters in each of two national",
+   "surveys. The short names are ours, its exact words are on the page. Its chart doesn’t",
+   "say what the numbers are a share of."
+  ],
+  "high": 2870,
+  "key": [
+   "picked to build a movement on",
+   "left out"
+  ],
+  "kind": "pickbars",
+  "over": "What worries voters about AI, in the foundation’s own poll",
+  "prints": [
+   {
+    "cut": "CUT_scams",
+    "marks": [
+     [
+      3422,
+      179,
+      4273,
+      332
+     ],
+     [
+      5,
+      358,
+      3262,
+      511
+     ]
+    ],
+    "over": "The foundation on scams, December 15, 2026",
+    "paper": [
+     243,
+     242,
+     235
+    ],
+    "wide": 2560,
+    "words": "While scams and deepfakes are the most commonly cited negative effects of AI, defrauding people is already illegal, and stopping this does nothing for the wider fight for responsible AI."
+   },
+   {
+    "cut": "CUT_three",
+    "marks": [
+     [
+      3637,
+      0,
+      4545,
+      148
+     ],
+     [
+      5,
+      348,
+      3083,
+      496
+     ]
+    ],
+    "over": "The same article, next paragraph, on the three",
+    "paper": [
+     243,
+     242,
+     235
+    ],
+    "wide": 2560,
+    "words": "On the other hand, we found that Americans focused on three of these issues do have the makings of an effective social movement. These are child protection, critical thinking, and inequality."
+   }
+  ],
+  "title": [
+   "What worries American voters most about AI? Scams came first.",
+   "The foundation that asked them picked three other worries."
+  ],
+  "title_size": 92,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2869,
+    195
+   ],
+   "text": "What worries American voters most about AI? Scams came first."
+  },
+  {
+   "box": [
+    130,
+    229,
+    2641,
+    317
+   ],
+   "text": "The foundation that asked them picked three other worries."
+  },
+  {
+   "box": [
+    130,
+    2688,
+    1273,
+    2755
+   ],
+   "text": "say what the numbers are a share of."
+  },
+  {
+   "box": [
+    130,
+    2595,
+    2741,
+    2662
+   ],
+   "text": "surveys. The short names are ours, its exact words are on the page. Its chart doesn’t"
+  },
+  {
+   "box": [
+    130,
+    2501,
+    2723,
+    2569
+   ],
+   "text": "print: fraud is already illegal. It polled 4,000 registered voters in each of two national"
+  },
+  {
+   "box": [
+    130,
+    2407,
+    2856,
+    2475
+   ],
+   "text": "It’s the Seismic Foundation, and all of this stands on its own blog. Its reason is in the first"
+  },
+  {
+   "box": [
+    130,
+    391,
+    1766,
+    450
+   ],
+   "text": "What worries voters about AI, in the foundation’s own poll"
+  },
+  {
+   "box": [
+    202,
+    479,
+    974,
+    534
+   ],
+   "text": "picked to build a movement on"
+  },
+  {
+   "box": [
+    1130,
+    479,
+    1303,
+    523
+   ],
+   "text": "left out"
+  },
+  {
+   "box": [
+    130,
+    581,
+    582,
+    626
+   ],
+   "text": "Scams and deceit"
+  },
+  {
+   "box": [
+    2708,
+    571,
+    2828,
+    637
+   ],
+   "text": "41"
+  },
+  {
+   "box": [
+    130,
+    688,
+    685,
+    743
+   ],
+   "text": "Losing clear thinking"
+  },
+  {
+   "box": [
+    2257,
+    676,
+    2377,
+    746
+   ],
+   "text": "29"
+  },
+  {
+   "box": [
+    130,
+    794,
+    358,
+    849
+   ],
+   "text": "Lost jobs"
+  },
+  {
+   "box": [
+    2220,
+    782,
+    2340,
+    851
+   ],
+   "text": "28"
+  },
+  {
+   "box": [
+    130,
+    900,
+    615,
+    955
+   ],
+   "text": "Losing control of AI"
+  },
+  {
+   "box": [
+    2032,
+    888,
+    2152,
+    957
+   ],
+   "text": "23"
+  },
+  {
+   "box": [
+    130,
+    1006,
+    622,
+    1061
+   ],
+   "text": "Danger to children"
+  },
+  {
+   "box": [
+    1994,
+    994,
+    2114,
+    1063
+   ],
+   "text": "22"
+  },
+  {
+   "box": [
+    130,
+    1112,
+    891,
+    1167
+   ],
+   "text": "AI decides on money and care"
+  },
+  {
+   "box": [
+    1994,
+    1100,
+    2114,
+    1169
+   ],
+   "text": "22"
+  },
+  {
+   "box": [
+    130,
+    1218,
+    618,
+    1273
+   ],
+   "text": "The rich get richer"
+  },
+  {
+   "box": [
+    1844,
+    1206,
+    1964,
+    1274
+   ],
+   "text": "18"
+  },
+  {
+   "box": [
+    130,
+    1324,
+    717,
+    1379
+   ],
+   "text": "Losing touch in families"
+  },
+  {
+   "box": [
+    1844,
+    1312,
+    1964,
+    1380
+   ],
+   "text": "18"
+  },
+  {
+   "box": [
+    130,
+    1438,
+    1347,
+    1490
+   ],
+   "text": "The foundation on scams, December 15, 2026"
+  },
+  {
+   "box": [
+    130,
+    1908,
+    1354,
+    1963
+   ],
+   "text": "The same article, next paragraph, on the three"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    475,
+    182,
+    527
+   ],
+   "holds": [],
+   "name": "the key picked to build a movement on"
+  },
+  {
+   "box": [
+    1058,
+    475,
+    1110,
+    527
+   ],
+   "holds": [],
+   "name": "the key left out"
+  },
+  {
+   "box": [
+    1140,
+    567,
+    2680,
+    647
+   ],
+   "n": 41,
+   "name": "bar 1"
+  },
+  {
+   "box": [
+    1140,
+    673,
+    2229,
+    753
+   ],
+   "n": 29,
+   "name": "bar 2"
+  },
+  {
+   "box": [
+    1140,
+    779,
+    2192,
+    859
+   ],
+   "n": 28,
+   "name": "bar 3"
+  },
+  {
+   "box": [
+    1140,
+    885,
+    2004,
+    965
+   ],
+   "n": 23,
+   "name": "bar 4"
+  },
+  {
+   "box": [
+    1140,
+    991,
+    1966,
+    1071
+   ],
+   "n": 22,
+   "name": "bar 5"
+  },
+  {
+   "box": [
+    1140,
+    1097,
+    1966,
+    1177
+   ],
+   "n": 22,
+   "name": "bar 6"
+  },
+  {
+   "box": [
+    1140,
+    1203,
+    1816,
+    1283
+   ],
+   "n": 18,
+   "name": "bar 7"
+  },
+  {
+   "box": [
+    1140,
+    1309,
+    1816,
+    1389
+   ],
+   "n": 18,
+   "name": "bar 8"
+  },
+  {
+   "box": [
+    130,
+    1507,
+    2870,
+    1861
+   ],
+   "holds": [],
+   "name": "the print CUT_scams"
+  },
+  {
+   "box": [
+    130,
+    1977,
+    2870,
+    2304
+   ],
+   "holds": [],
+   "name": "the print CUT_three"
+  }
+ ],
+ "size": 1
+}
