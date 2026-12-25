@@ -1,0 +1,77 @@
+{
+ "card": {
+  "title": [
+   "A man at Anthropic wrote that if he had a magic",
+   "button that stops all progress toward human-level AI",
+   "for 50 years, he'd \"absolutely press that button.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Hubinger speaks for himself. There's no such button, and he wrote that a general pause",
+   "by governments wouldn't be good policy. We don't know if he'd still press it today."
+  ]
+ },
+ "picture": {
+  "kind": "printsandyears",
+  "table": "what_they_wrote",
+  "tables": [
+   "what_they_wrote"
+  ],
+  "high": 3663,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "October 25, 2023",
+    "over": "Evan Hubinger of Anthropic, October 25, 2023",
+    "more": "On the forum LessWrong. AGI is an AI that can do about everything a person can",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_button",
+     0.76
+    ]
+   },
+   {
+    "day": "October 2024",
+    "over": "His boss, Anthropic's CEO Dario Amodei, October 2024",
+    "more": "What he predicts for medicine with AI",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_century",
+     0.64
+    ]
+   },
+   {
+    "day": "September 9, 2026",
+    "over": "Hubinger on X, September 2026",
+    "more": "On Jacob Coxon, who quit Anthropic in September. 43 million views",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_post",
+     0.7
+    ]
+   },
+   {
+    "day": "December 13, 2026",
+    "over": "Amodei on CBS, December 13, 2026",
+    "more": "Asked if there's a 10 percent chance that AI kills all humans in the next decade",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_lower",
+     0.66
+    ]
+   }
+  ],
+  "years": {
+   "over": "How long 50 years are",
+   "more": "Whoever was 40 at the start would be 90 at the end",
+   "from": 2023,
+   "to": 2073,
+   "color": "#a9b2bf"
+  }
+ }
+}

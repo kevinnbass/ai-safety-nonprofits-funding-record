@@ -1,0 +1,88 @@
+{
+ "sha256": "3a47bb0a20169addb56bbadba7046f4f1adff1f3f38cbe8093b5d7425f951165",
+ "box": null,
+ "document": "Evan Hubinger, comment of October 25, 2023, LessWrong's text of the discussion",
+ "words": "I'm happy to state on the record that, if I had a magic button that I could press that would stop all AGI progress for 50 years, I would absolutely press that button.",
+ "marked_words": "stop all AGI progress for 50 years, I would absolutely press that button.",
+ "marks": [
+  [
+   5,
+   308,
+   2214,
+   436
+  ],
+  [
+   5,
+   462,
+   1457,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2299,
+   128
+  ],
+  [
+   0,
+   154,
+   2273,
+   282
+  ],
+  [
+   0,
+   308,
+   2219,
+   436
+  ],
+  [
+   0,
+   462,
+   1462,
+   590
+  ]
+ ],
+ "row_words": [
+  "I'm happy to state on the record that, if I had",
+  "a magic button that I could press that would",
+  "stop all AGI progress for 50 years, I would",
+  "absolutely press that button."
+ ],
+ "places": [
+  [
+   50,
+   49,
+   2349,
+   177
+  ],
+  [
+   50,
+   193,
+   2323,
+   321
+  ],
+  [
+   50,
+   337,
+   2269,
+   465
+  ],
+  [
+   50,
+   481,
+   1512,
+   609
+  ]
+ ],
+ "address": "https://www.lesswrong.com/posts/qtTW6BFrxWw4iHcjf/lying-is-cowardice-not-strategy/comment/cfP7NKKFxSLfdkAS7",
+ "page_sha256": "b53b11ac69e01a0127edb1312a57d3517a2ea32c6f94bfba72803ac0f4915cac",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:49:33Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

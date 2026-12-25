@@ -1,0 +1,88 @@
+{
+ "sha256": "3e4fe478c8dc9ed3111a67a1eaf228eae0ec268908c7b118cf9af4673c72acc1",
+ "box": null,
+ "document": "Dario Amodei, Machines of Loving Grace, October 2024",
+ "words": "my basic prediction is that AI-enabled biology and medicine will allow us to compress the progress that human biologists would have achieved over the next 50-100 years into 5-10 years.",
+ "marked_words": "over the next 50-100 years into 5-10 years.",
+ "marks": [
+  [
+   2128,
+   308,
+   3571,
+   436
+  ],
+  [
+   5,
+   462,
+   857,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2104,
+   128
+  ],
+  [
+   0,
+   154,
+   3525,
+   282
+  ],
+  [
+   0,
+   308,
+   3576,
+   436
+  ],
+  [
+   0,
+   462,
+   862,
+   590
+  ]
+ ],
+ "row_words": [
+  "my basic prediction is that AI-enabled",
+  "biology and medicine will allow us to compress the progress that",
+  "human biologists would have achieved over the next 50-100 years",
+  "into 5-10 years."
+ ],
+ "places": [
+  [
+   1442,
+   53,
+   3546,
+   181
+  ],
+  [
+   50,
+   197,
+   3575,
+   325
+  ],
+  [
+   50,
+   341,
+   3626,
+   469
+  ],
+  [
+   50,
+   485,
+   912,
+   613
+  ]
+ ],
+ "address": "https://darioamodei.com/essay/machines-of-loving-grace",
+ "page_sha256": "851e06b58bbed1156fad5ebc3fd1f90bfbd0672b5414453914079b4d8a85afd0",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:49:05Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

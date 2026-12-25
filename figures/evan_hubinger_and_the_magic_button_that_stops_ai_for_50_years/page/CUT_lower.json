@@ -1,0 +1,82 @@
+{
+ "sha256": "69f1f6d6ace9bd92de8f20bcb946270944a7b5a22bab52d3f3244208edf42a82",
+ "box": null,
+ "document": "Dario Amodei, interview with CBS of December 13, 2026, CBS's own transcript",
+ "words": "No. My view is two things. One, my view is the chance is much lower than that. And two, I don't think probabilities are the right way to think about this.",
+ "marked_words": "the chance is much lower than that.",
+ "marks": [
+  [
+   5,
+   153,
+   1830,
+   280
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2294,
+   127
+  ],
+  [
+   0,
+   153,
+   2336,
+   280
+  ],
+  [
+   0,
+   306,
+   2346,
+   433
+  ],
+  [
+   0,
+   459,
+   854,
+   586
+  ]
+ ],
+ "row_words": [
+  "No. My view is two things. One, my view is",
+  "the chance is much lower than that. And two,",
+  "I don't think probabilities are the right way to",
+  "think about this."
+ ],
+ "places": [
+  [
+   50,
+   50,
+   2344,
+   177
+  ],
+  [
+   50,
+   194,
+   2386,
+   321
+  ],
+  [
+   50,
+   338,
+   2396,
+   465
+  ],
+  [
+   50,
+   482,
+   904,
+   609
+  ]
+ ],
+ "address": "https://www.cbsnews.com/video/extended-interview-anthropic-ceo-dario-amodei/",
+ "page_sha256": "1274ffcb51644aee5cb391f57f2b52c270b8fcae52a235dfa449c06d30ea02a1",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:49:23Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

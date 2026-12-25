@@ -1,0 +1,18 @@
+id	source_id	who	page	words
+Q1	S1	Evan Hubinger	-	I'm happy to state on the record that, if I had a magic button that I could press that would stop all AGI progress for 50 years, I would absolutely press that button.
+Q2	S1	Evan Hubinger	-	I don't agree with the idea that it's super important to trot everyone out and get them to say that publicly, but I'm happy to say it for myself.
+Q3	S1	Evan Hubinger	-	I agree that people should clearly state that they think there's a catastrophic risk, but I disagree that people should clearly state that they think we should pause.
+Q4	S1	Evan Hubinger	-	Primarily, that's because I don't actually think trying to get governments to enact some sort of a generic pause would make good policy.
+Q5	S1	Evan Hubinger	-	(despite the fact that a magic button that halved consumption would probably solve climate change)
+Q6	S3	Evan Hubinger	-	Starting next week, however, I'm going to be stepping down from that position and joining Anthropic as a safety researcher instead.
+Q7	S4	Evan Hubinger	-	My posts and comments are my own and do not represent Anthropic's positions, policies, strategies, or opinions.
+Q8	S5	Dario Amodei	-	To summarize the above, my basic prediction is that AI-enabled biology and medicine will allow us to compress the progress that human biologists would have achieved over the next 50-100 years into 5-10 years.
+Q9	S5	Dario Amodei	-	Thus, it's my guess that powerful AI could at least 10x the rate of these discoveries, giving us the next 50-100 years of biological progress in 5-10 years.
+Q10	S5	Dario Amodei	-	Elimination of most cancer.
+Q11	S5	Dario Amodei	-	Death rates from cancer have been dropping ~2% per year for the last few decades; thus we are on track to eliminate most cancer in the 21st century at the current pace of human science.
+Q12	S6	Evan Hubinger	-	Jacob is correct here—we really do earnestly believe AI could kill all humans!
+Q13	S6	Evan Hubinger	-	I personally think it is >10% within the next decade.
+Q14	S6	Evan Hubinger	-	I believe Anthropic is trying its best, but we do not yet have a plan to solve alignment for superintelligence and are not clearly on track to.
+Q15	S7	Ross Douthat for CBS	-	One of them was a young man named Jacob Coxon, who resigned from your company in September and saying, that no one should participate, basically, in the project of building strong AI.
+Q16	S7	Ross Douthat for CBS	-	Do you think there's a 10% chance that AI kills all humans in the next decade?
+Q17	S7	Dario Amodei	-	No. My view is two things. One, my view is the chance is much lower than that. And two, I don't think probabilities are the right way to think about this.

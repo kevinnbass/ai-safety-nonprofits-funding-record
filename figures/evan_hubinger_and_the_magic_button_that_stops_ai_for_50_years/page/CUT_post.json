@@ -1,0 +1,56 @@
+{
+ "sha256": "401e6e499b648b0fe3547321d1bbae9d6ec56e3044ec174ccd7f53f127910333",
+ "box": null,
+ "document": "Evan Hubinger, post on X of September 9, 2026, out of the open service FxTwitter",
+ "words": "Jacob is correct here—we really do earnestly believe AI could kill all humans!",
+ "marked_words": "AI could kill all humans!",
+ "marks": [
+  [
+   893,
+   153,
+   2196,
+   280
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1824,
+   127
+  ],
+  [
+   0,
+   153,
+   2201,
+   280
+  ]
+ ],
+ "row_words": [
+  "Jacob is correct here—we really do",
+  "earnestly believe AI could kill all humans!"
+ ],
+ "places": [
+  [
+   7257,
+   50,
+   9081,
+   177
+  ],
+  [
+   50,
+   194,
+   2251,
+   321
+  ]
+ ],
+ "address": "https://x.com/EvanHub/status/2097497037956891126",
+ "page_sha256": "5601fb5eb433941650f69d05c695054433b5dd3402db4506146e67c2266a6373",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:51:40Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

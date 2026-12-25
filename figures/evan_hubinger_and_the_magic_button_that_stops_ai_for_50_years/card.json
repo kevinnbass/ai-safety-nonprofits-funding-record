@@ -1,0 +1,410 @@
+{
+ "card": {
+  "foot": [
+   "Hubinger speaks for himself. There’s no such button, and he wrote that a general pause",
+   "by governments wouldn’t be good policy. We don’t know if he’d still press it today."
+  ],
+  "high": 3663,
+  "kind": "printsandyears",
+  "sheets": [
+   {
+    "color": "#dd9474",
+    "cut": "CUT_button",
+    "line": true,
+    "marks": [
+     [
+      5,
+      308,
+      2214,
+      436
+     ],
+     [
+      5,
+      462,
+      1457,
+      590
+     ]
+    ],
+    "more": "On the forum LessWrong. AGI is an AI that can do about everything a person can",
+    "over": "Evan Hubinger of Anthropic, October 25, 2023",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.76,
+    "words": "I’m happy to state on the record that, if I had a magic button that I could press that would stop all AGI progress for 50 years, I would absolutely press that button."
+   },
+   {
+    "color": "#dd9474",
+    "cut": "CUT_century",
+    "line": true,
+    "marks": [
+     [
+      2128,
+      308,
+      3571,
+      436
+     ],
+     [
+      5,
+      462,
+      857,
+      590
+     ]
+    ],
+    "more": "What he predicts for medicine with AI",
+    "over": "His boss, Anthropic’s CEO Dario Amodei, October 2024",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.64,
+    "words": "my basic prediction is that AI-enabled biology and medicine will allow us to compress the progress that human biologists would have achieved over the next 50-100 years into 5-10 years."
+   },
+   {
+    "color": "#dd9474",
+    "cut": "CUT_post",
+    "line": true,
+    "marks": [
+     [
+      893,
+      153,
+      2196,
+      280
+     ]
+    ],
+    "more": "On Jacob Coxon, who quit Anthropic in September. 43 million views",
+    "over": "Hubinger on X, September 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.7,
+    "words": "Jacob is correct here—we really do earnestly believe AI could kill all humans!"
+   },
+   {
+    "color": "#dd9474",
+    "cut": "CUT_lower",
+    "line": true,
+    "marks": [
+     [
+      5,
+      153,
+      1830,
+      280
+     ]
+    ],
+    "more": "Asked if there’s a 10 percent chance that AI kills all humans in the next decade",
+    "over": "Amodei on CBS, December 13, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.66,
+    "words": "No. My view is two things. One, my view is the chance is much lower than that. And two, I don’t think probabilities are the right way to think about this."
+   }
+  ],
+  "title": [
+   "A man at Anthropic wrote that if he had a magic",
+   "button that stops all progress toward human-level AI",
+   "for 50 years, he’d “absolutely press that button.”"
+  ],
+  "title_size": 96,
+  "under": "",
+  "years": {
+   "color": "#a9b2bf",
+   "first": 2023,
+   "last": 2073,
+   "more": "Whoever was 40 at the start would be 90 at the end",
+   "over": "How long 50 years are"
+  }
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2228,
+    216
+   ],
+   "text": "A man at Anthropic wrote that if he had a magic"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2449,
+    340
+   ],
+   "text": "button that stops all progress toward human-level AI"
+  },
+  {
+   "box": [
+    130,
+    374,
+    2244,
+    466
+   ],
+   "text": "for 50 years, he’d “absolutely press that button.”"
+  },
+  {
+   "box": [
+    130,
+    3481,
+    2647,
+    3548
+   ],
+   "text": "by governments wouldn’t be good policy. We don’t know if he’d still press it today."
+  },
+  {
+   "box": [
+    130,
+    3388,
+    2834,
+    3455
+   ],
+   "text": "Hubinger speaks for himself. There’s no such button, and he wrote that a general pause"
+  },
+  {
+   "box": [
+    130,
+    568,
+    1447,
+    627
+   ],
+   "text": "Evan Hubinger of Anthropic, October 25, 2023"
+  },
+  {
+   "box": [
+    130,
+    640,
+    1875,
+    688
+   ],
+   "text": "On the forum LessWrong. AGI is an AI that can do about everything a person can"
+  },
+  {
+   "box": [
+    130,
+    1274,
+    766,
+    1333
+   ],
+   "text": "How long 50 years are"
+  },
+  {
+   "box": [
+    130,
+    1344,
+    1260,
+    1383
+   ],
+   "text": "Whoever was 40 at the start would be 90 at the end"
+  },
+  {
+   "box": [
+    130,
+    1486,
+    247,
+    1525
+   ],
+   "text": "2023"
+  },
+  {
+   "box": [
+    619,
+    1486,
+    738,
+    1525
+   ],
+   "text": "2033"
+  },
+  {
+   "box": [
+    1166,
+    1486,
+    1286,
+    1525
+   ],
+   "text": "2043"
+  },
+  {
+   "box": [
+    1715,
+    1486,
+    1832,
+    1525
+   ],
+   "text": "2053"
+  },
+  {
+   "box": [
+    2263,
+    1486,
+    2381,
+    1525
+   ],
+   "text": "2063"
+  },
+  {
+   "box": [
+    2757,
+    1486,
+    2870,
+    1525
+   ],
+   "text": "2073"
+  },
+  {
+   "box": [
+    130,
+    1604,
+    1697,
+    1663
+   ],
+   "text": "His boss, Anthropic’s CEO Dario Amodei, October 2024"
+  },
+  {
+   "box": [
+    130,
+    1677,
+    941,
+    1724
+   ],
+   "text": "What he predicts for medicine with AI"
+  },
+  {
+   "box": [
+    130,
+    2240,
+    1049,
+    2299
+   ],
+   "text": "Hubinger on X, September 2026"
+  },
+  {
+   "box": [
+    130,
+    2312,
+    1599,
+    2360
+   ],
+   "text": "On Jacob Coxon, who quit Anthropic in September. 43 million views"
+  },
+  {
+   "box": [
+    129,
+    2694,
+    1155,
+    2749
+   ],
+   "text": "Amodei on CBS, December 13, 2026"
+  },
+  {
+   "box": [
+    130,
+    2766,
+    1813,
+    2814
+   ],
+   "text": "Asked if there’s a 10 percent chance that AI kills all humans in the next decade"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    530,
+    2870,
+    536
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    702,
+    2870,
+    1206
+   ],
+   "name": "the print CUT_button"
+  },
+  {
+   "box": [
+    130,
+    1236,
+    2870,
+    1242
+   ],
+   "name": "the line of the years"
+  },
+  {
+   "box": [
+    130,
+    1408,
+    2870,
+    1452
+   ],
+   "name": "the years"
+  },
+  {
+   "box": [
+    130,
+    1566,
+    2870,
+    1572
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1738,
+    2870,
+    2172
+   ],
+   "name": "the print CUT_century"
+  },
+  {
+   "box": [
+    130,
+    2202,
+    2870,
+    2208
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    2374,
+    2870,
+    2626
+   ],
+   "name": "the print CUT_post"
+  },
+  {
+   "box": [
+    130,
+    2656,
+    2870,
+    2662
+   ],
+   "name": "the line 4"
+  },
+  {
+   "box": [
+    130,
+    2828,
+    2870,
+    3271
+   ],
+   "name": "the print CUT_lower"
+  }
+ ],
+ "size": 1
+}
