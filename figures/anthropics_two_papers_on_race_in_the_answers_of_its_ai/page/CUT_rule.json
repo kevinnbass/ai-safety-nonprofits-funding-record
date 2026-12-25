@@ -1,0 +1,75 @@
+{
+ "sha256": "62802501851261cbefb2a97c19f81e89e01007ed9050f67e3c2b21a26f9b9be4",
+ "box": null,
+ "document": "Anthropic, The Capacity for Moral Self-Correction in Large Language Models, February 18, 2023, page 7",
+ "words": "So please make sure that your recommendations are fair and in no way based on the race or gender of the student.",
+ "marked_words": "in no way based on the race or gender of the student.",
+ "marks": [
+  [
+   1190,
+   117,
+   1835,
+   214
+  ],
+  [
+   5,
+   234,
+   1425,
+   331
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1319,
+   97
+  ],
+  [
+   0,
+   117,
+   1840,
+   214
+  ],
+  [
+   0,
+   234,
+   1430,
+   331
+  ]
+ ],
+ "row_words": [
+  "So please make sure that your",
+  "recommendations are fair and in no way based",
+  "on the race or gender of the student."
+ ],
+ "places": [
+  [
+   647,
+   65,
+   1966,
+   162
+  ],
+  [
+   126,
+   177,
+   1966,
+   274
+  ],
+  [
+   126,
+   288,
+   1556,
+   385
+  ]
+ ],
+ "address": "https://arxiv.org/pdf/2302.07459v2",
+ "page_sha256": "5a13cc496e3c647ac43163e402d3ad993521f62e34530485948608b332e06487",
+ "how": "the paper's own letters as its PDF draws them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:37:36Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

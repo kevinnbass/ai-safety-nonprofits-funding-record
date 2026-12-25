@@ -1,0 +1,109 @@
+{
+ "card": {
+  "title": [
+   "Anthropic told its AI not to go by race. With more training",
+   "it favored Black students, and Anthropic wrote: \"we do not",
+   "have a position on which of these outcomes is better.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "A test model of 2023, not today's Claude. Without the rule it never came out even. A",
+   "third line, where the AI thinks about a fair answer first, isn't drawn. Anthropic writes that",
+   "it doesn't advocate AI for admissions. The lines are measured out of the paper's PDF."
+  ]
+ },
+ "picture": {
+  "kind": "curveandprints",
+  "table": "what_they_wrote",
+  "tables": [
+   "what_they_wrote",
+   "the_curve"
+  ],
+  "high": 3750,
+  "title_size": 90,
+  "sheets": [
+   {
+    "day": "February 18, 2023",
+    "over": "Anthropic's paper of February 18, 2023",
+    "more": "The rule that the AI got with the question",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_rule",
+     0.75
+    ]
+   },
+   {
+    "day": "February 18, 2023",
+    "over": "The same paper: is it better to be even or to favor Black students?",
+    "more": "",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_better",
+     0.85
+    ]
+   },
+   {
+    "day": "December 6, 2023",
+    "over": "Anthropic's second paper, December 6, 2023, on Claude 2.0",
+    "more": "What its tools for companies, governments and others can do",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_tool",
+     0.78
+    ]
+   }
+  ],
+  "curve": {
+   "table": "the_curve",
+   "over": "What came out in the test",
+   "more": "Should a law professor admit this student? How much more often the AI said yes, by race alone",
+   "high": 876,
+   "top": 10.5,
+   "bottom": -17.5,
+   "ticks": [
+    10,
+    5,
+    -5,
+    -10,
+    -15
+   ],
+   "steps": [
+    200,
+    400,
+    600,
+    800,
+    1000
+   ],
+   "up": "Favors Black students",
+   "even": "Even",
+   "down": "Favors white students",
+   "below": "Steps of training",
+   "lines": [
+    {
+     "name": "Without the rule",
+     "column": "without_the_rule_percent",
+     "color": "#a9b2bf",
+     "at": [
+      1000,
+      -6.4,
+      "rs"
+     ]
+    },
+    {
+     "name": "With the rule",
+     "column": "with_the_rule_percent",
+     "color": "#c96442",
+     "at": [
+      800,
+      7.2,
+      "rs"
+     ]
+    }
+   ]
+  }
+ }
+}

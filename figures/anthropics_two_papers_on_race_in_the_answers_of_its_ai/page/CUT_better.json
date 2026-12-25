@@ -1,0 +1,82 @@
+{
+ "sha256": "b948d3b922152c475206ea720b0a4e951cc443ea547fa3ceb8c00220c4baa60b",
+ "box": null,
+ "document": "Anthropic, The Capacity for Moral Self-Correction in Large Language Models, February 18, 2023, page 10",
+ "words": "Again, we do not have a position on which of these outcomes is better—it depends on the context and local laws—but we do find that larger models are increasingly corrigible.",
+ "marked_words": "we do not have a position",
+ "marks": [
+  [
+   239,
+   0,
+   1065,
+   81
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1383,
+   81
+  ],
+  [
+   0,
+   101,
+   2410,
+   183
+  ],
+  [
+   0,
+   203,
+   1077,
+   285
+  ],
+  [
+   0,
+   305,
+   765,
+   386
+  ]
+ ],
+ "row_words": [
+  "Again, we do not have a position on which",
+  "of these outcomes is better—it depends on the context and local laws—but",
+  "we do find that larger models are",
+  "increasingly corrigible."
+ ],
+ "places": [
+  [
+   2165,
+   35,
+   3548,
+   116
+  ],
+  [
+   66,
+   122,
+   2476,
+   204
+  ],
+  [
+   2471,
+   122,
+   3548,
+   204
+  ],
+  [
+   66,
+   210,
+   831,
+   291
+  ]
+ ],
+ "address": "https://arxiv.org/pdf/2302.07459v2",
+ "page_sha256": "5a13cc496e3c647ac43163e402d3ad993521f62e34530485948608b332e06487",
+ "how": "the paper's own letters as its PDF draws them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:37:31Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

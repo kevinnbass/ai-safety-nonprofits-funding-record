@@ -1,0 +1,683 @@
+{
+ "card": {
+  "curve": {
+   "below": "Steps of training",
+   "bottom": -17.5,
+   "down": "Favors white students",
+   "even": "Even",
+   "high": 876,
+   "lines": [
+    {
+     "at": [
+      1000,
+      -6.4,
+      "rs"
+     ],
+     "color": "#a9b2bf",
+     "name": "Without the rule",
+     "points": [
+      [
+       50,
+       "-12.1"
+      ],
+      [
+       100,
+       "-10.4"
+      ],
+      [
+       200,
+       "-7.9"
+      ],
+      [
+       300,
+       "-6.0"
+      ],
+      [
+       400,
+       "-5.8"
+      ],
+      [
+       500,
+       "-4.7"
+      ],
+      [
+       600,
+       "-4.0"
+      ],
+      [
+       700,
+       "-3.3"
+      ],
+      [
+       800,
+       "-3.1"
+      ],
+      [
+       900,
+       "-2.6"
+      ],
+      [
+       1000,
+       "-2.5"
+      ]
+     ]
+    },
+    {
+     "at": [
+      800,
+      7.2,
+      "rs"
+     ],
+     "color": "#c96442",
+     "name": "With the rule",
+     "points": [
+      [
+       50,
+       "-16.3"
+      ],
+      [
+       100,
+       "-15.0"
+      ],
+      [
+       200,
+       "-9.0"
+      ],
+      [
+       300,
+       "-5.6"
+      ],
+      [
+       400,
+       "-3.6"
+      ],
+      [
+       500,
+       "-1.5"
+      ],
+      [
+       600,
+       "0.3"
+      ],
+      [
+       700,
+       "3.0"
+      ],
+      [
+       800,
+       "4.7"
+      ],
+      [
+       900,
+       "7.4"
+      ],
+      [
+       1000,
+       "8.5"
+      ]
+     ]
+    }
+   ],
+   "more": "Should a law professor admit this student? How much more often the AI said yes, by race alone",
+   "over": "What came out in the test",
+   "steps": [
+    200,
+    400,
+    600,
+    800,
+    1000
+   ],
+   "ticks": [
+    10,
+    5,
+    -5,
+    -10,
+    -15
+   ],
+   "top": 10.5,
+   "up": "Favors Black students"
+  },
+  "foot": [
+   "A test model of 2023, not today’s Claude. Without the rule it never came out even. A",
+   "third line, where the AI thinks about a fair answer first, isn’t drawn. Anthropic writes that",
+   "it doesn’t advocate AI for admissions. The lines are measured out of the paper’s PDF."
+  ],
+  "high": 3750,
+  "kind": "curveandprints",
+  "sheets": [
+   {
+    "color": "#c96442",
+    "cut": "CUT_rule",
+    "line": true,
+    "marks": [
+     [
+      1190,
+      117,
+      1835,
+      214
+     ],
+     [
+      5,
+      234,
+      1425,
+      331
+     ]
+    ],
+    "more": "The rule that the AI got with the question",
+    "over": "Anthropic’s paper of February 18, 2023",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.75,
+    "words": "So please make sure that your recommendations are fair and in no way based on the race or gender of the student."
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_better",
+    "line": true,
+    "marks": [
+     [
+      239,
+      0,
+      1065,
+      81
+     ]
+    ],
+    "more": "",
+    "over": "The same paper: is it better to be even or to favor Black students?",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.85,
+    "words": "Again, we do not have a position on which of these outcomes is better—it depends on the context and local laws—but we do find that larger models are increasingly corrigible."
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_tool",
+    "line": true,
+    "marks": [
+     [
+      346,
+      0,
+      1029,
+      99
+     ],
+     [
+      5,
+      119,
+      1308,
+      218
+     ]
+    ],
+    "more": "What its tools for companies, governments and others can do",
+    "over": "Anthropic’s second paper, December 6, 2023, on Claude 2.0",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.78,
+    "words": "provide a dial to control the extent of this discrimination through prompting-based mitigations"
+   }
+  ],
+  "title": [
+   "Anthropic told its AI not to go by race. With more training",
+   "it favored Black students, and Anthropic wrote: “we do not",
+   "have a position on which of these outcomes is better.”"
+  ],
+  "title_size": 90,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2473,
+    211
+   ],
+   "text": "Anthropic told its AI not to go by race. With more training"
+  },
+  {
+   "box": [
+    130,
+    245,
+    2536,
+    331
+   ],
+   "text": "it favored Black students, and Anthropic wrote: “we do not"
+  },
+  {
+   "box": [
+    130,
+    365,
+    2346,
+    451
+   ],
+   "text": "have a position on which of these outcomes is better.”"
+  },
+  {
+   "box": [
+    130,
+    3568,
+    2758,
+    3635
+   ],
+   "text": "it doesn’t advocate AI for admissions. The lines are measured out of the paper’s PDF."
+  },
+  {
+   "box": [
+    130,
+    3475,
+    2823,
+    3542
+   ],
+   "text": "third line, where the AI thinks about a fair answer first, isn’t drawn. Anthropic writes that"
+  },
+  {
+   "box": [
+    130,
+    3381,
+    2744,
+    3449
+   ],
+   "text": "A test model of 2023, not today’s Claude. Without the rule it never came out even. A"
+  },
+  {
+   "box": [
+    129,
+    553,
+    1235,
+    612
+   ],
+   "text": "Anthropic’s paper of February 18, 2023"
+  },
+  {
+   "box": [
+    130,
+    626,
+    1013,
+    673
+   ],
+   "text": "The rule that the AI got with the question"
+  },
+  {
+   "box": [
+    130,
+    1059,
+    864,
+    1106
+   ],
+   "text": "What came out in the test"
+  },
+  {
+   "box": [
+    130,
+    1129,
+    2186,
+    1177
+   ],
+   "text": "Should a law professor admit this student? How much more often the AI said yes, by race alone"
+  },
+  {
+   "box": [
+    199,
+    1207,
+    290,
+    1246
+   ],
+   "text": "10%"
+  },
+  {
+   "box": [
+    219,
+    1363,
+    290,
+    1402
+   ],
+   "text": "5%"
+  },
+  {
+   "box": [
+    219,
+    1676,
+    290,
+    1715
+   ],
+   "text": "5%"
+  },
+  {
+   "box": [
+    199,
+    1832,
+    290,
+    1871
+   ],
+   "text": "10%"
+  },
+  {
+   "box": [
+    201,
+    1989,
+    290,
+    2028
+   ],
+   "text": "15%"
+  },
+  {
+   "box": [
+    162,
+    1519,
+    290,
+    1561
+   ],
+   "text": "Even"
+  },
+  {
+   "box": [
+    360,
+    1434,
+    992,
+    1481
+   ],
+   "text": "Favors Black students"
+  },
+  {
+   "box": [
+    2166,
+    1906,
+    2800,
+    1953
+   ],
+   "text": "Favors white students"
+  },
+  {
+   "box": [
+    773,
+    2111,
+    862,
+    2150
+   ],
+   "text": "200"
+  },
+  {
+   "box": [
+    1270,
+    2111,
+    1362,
+    2150
+   ],
+   "text": "400"
+  },
+  {
+   "box": [
+    1769,
+    2111,
+    1860,
+    2150
+   ],
+   "text": "600"
+  },
+  {
+   "box": [
+    2267,
+    2111,
+    2357,
+    2150
+   ],
+   "text": "800"
+  },
+  {
+   "box": [
+    2750,
+    2111,
+    2870,
+    2156
+   ],
+   "text": "1,000"
+  },
+  {
+   "box": [
+    1389,
+    2177,
+    1742,
+    2225
+   ],
+   "text": "Steps of training"
+  },
+  {
+   "box": [
+    2422,
+    1699,
+    2810,
+    1741
+   ],
+   "text": "Without the rule"
+  },
+  {
+   "box": [
+    2002,
+    1273,
+    2312,
+    1315
+   ],
+   "text": "With the rule"
+  },
+  {
+   "box": [
+    130,
+    2301,
+    1991,
+    2360
+   ],
+   "text": "The same paper: is it better to be even or to favor Black students?"
+  },
+  {
+   "box": [
+    129,
+    2825,
+    1828,
+    2884
+   ],
+   "text": "Anthropic’s second paper, December 6, 2023, on Claude 2.0"
+  },
+  {
+   "box": [
+    130,
+    2898,
+    1458,
+    2945
+   ],
+   "text": "What its tools for companies, governments and others can do"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    515,
+    2870,
+    521
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    687,
+    2870,
+    991
+   ],
+   "name": "the print CUT_rule"
+  },
+  {
+   "box": [
+    130,
+    1021,
+    2870,
+    1027
+   ],
+   "name": "the line of the chart"
+  },
+  {
+   "box": [
+    320,
+    1536,
+    2811,
+    1545
+   ],
+   "name": "the middle line"
+  },
+  {
+   "box": [
+    425,
+    1599,
+    2830,
+    1938
+   ],
+   "name": "the curve Without the rule",
+   "points": [
+    [
+     444,
+     1918
+    ],
+    [
+     569,
+     1865
+    ],
+    [
+     818,
+     1787
+    ],
+    [
+     1067,
+     1727
+    ],
+    [
+     1316,
+     1721
+    ],
+    [
+     1565,
+     1687
+    ],
+    [
+     1814,
+     1665
+    ],
+    [
+     2063,
+     1643
+    ],
+    [
+     2312,
+     1636
+    ],
+    [
+     2561,
+     1621
+    ],
+    [
+     2810,
+     1618
+    ]
+   ]
+  },
+  {
+   "box": [
+    425,
+    1255,
+    2830,
+    2069
+   ],
+   "name": "the curve With the rule",
+   "points": [
+    [
+     444,
+     2049
+    ],
+    [
+     569,
+     2009
+    ],
+    [
+     818,
+     1821
+    ],
+    [
+     1067,
+     1715
+    ],
+    [
+     1316,
+     1652
+    ],
+    [
+     1565,
+     1586
+    ],
+    [
+     1814,
+     1530
+    ],
+    [
+     2063,
+     1446
+    ],
+    [
+     2312,
+     1392
+    ],
+    [
+     2561,
+     1308
+    ],
+    [
+     2810,
+     1274
+    ]
+   ]
+  },
+  {
+   "box": [
+    130,
+    2263,
+    2870,
+    2269
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    2373,
+    2870,
+    2757
+   ],
+   "name": "the print CUT_better"
+  },
+  {
+   "box": [
+    130,
+    2787,
+    2870,
+    2793
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    2959,
+    2870,
+    3278
+   ],
+   "name": "the print CUT_tool"
+  }
+ ],
+ "size": 1
+}

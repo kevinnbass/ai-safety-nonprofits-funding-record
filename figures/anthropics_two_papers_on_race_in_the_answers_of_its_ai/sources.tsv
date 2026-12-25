@@ -1,0 +1,5 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Anthropic, "The Capacity for Moral Self-Correction in Large Language Models", version of February 18, 2023	https://arxiv.org/pdf/2302.07459v2	anthropic_moral_self_correction_2302.07459v2.pdf	2026-12-25	5a13cc496e3c647ac43163e402d3ad993521f62e34530485948608b332e06487
+S2	Anthropic, "Evaluating and Mitigating Discrimination in Language Model Decisions", December 6, 2023	https://arxiv.org/pdf/2312.03689v1	anthropic_discrimination_2312.03689v1.pdf	2026-12-25	d50473cb50d33e7d94ea5da70ea20d02ada3a2b94722de769d38dce8c559a725
+S3	Anthropic, Claude's constitution, version of December 2026	https://www.anthropic.com/constitution	constitution_web_dec25.html	2026-12-25	2b0a90ced92902bcbe51c092eba6842a0218bf5dff4e6c7598546bdc5cd81b2e
+S4	Anthropic, "Updating Claude's constitution", December 21, 2026	https://www.anthropic.com/news/updating-claudes-constitution	anthropic_updating.html	2026-12-25	ddd6049e0e46914385d964d00cfaca08b8bd6fefe58bbf67f8cc87d83248c992
