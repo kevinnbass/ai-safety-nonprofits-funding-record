@@ -17,7 +17,7 @@
   ]
  ],
  "card": {
-  "title": "The AI safety charity's money for ChinaTalk",
+  "title": "Coefficient Giving's money for ChinaTalk",
   "big": [
    {
     "number": "all",
@@ -33,7 +33,8 @@
   "text": [
    "ChinaTalk is a podcast and newsletter on China, technology and American policy. Coefficient Giving, the charity behind much of AI safety, committed {all:exact} to it on July 9, 2026, for \"Podcast, Newsletter, and Related Content\".",
    "ChinaTalk says of its audience: \"ChinaTalk readers quite literally write the policies that govern America's relations with and response to China\". On the same page it answers the question who has funded it: \"We've received grants in the past from Coefficient Giving, Emergent Ventures, Macroscopic Ventures, the Andrew Marshall Foundation, CSIS, Anthropic and the US-Japan Foundation\".",
-   "In August 2026 it told its readers of the new grant: \"Thanks to a generous new grant from Coefficient Giving, ChinaTalk is now hiring\"."
+   "In August 2026 it told its readers of the new grant: \"Thanks to a generous new grant from Coefficient Giving, ChinaTalk is now hiring\".",
+   "Corrected on Dec. 25, 2026: the card said \"the AI safety charity\" and not its name. Now it says Coefficient Giving."
   ],
   "table": {
    "from": "grants",

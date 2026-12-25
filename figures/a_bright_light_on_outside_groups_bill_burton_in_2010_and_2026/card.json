@@ -4,10 +4,10 @@
    "In 2011 Burton co-founded a super PAC that named its donors and a nonprofit that",
    "didn’t have to. He said so openly, didn’t like the rules and wanted others. We found",
    "nothing that says he had a hand in how Public First Action is set up. It had both",
-   "parts before it named his firm. One of its super PACs has paid the firm $19 million",
-   "this year, nearly all of it for ads. Anthropic announced $20 million for Public First",
-   "Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money",
-   "can’t be used to influence elections."
+   "parts before it named his firm. One of its super PACs paid the firm $19 million",
+   "by November 23, 2026, nearly all of it for ads. Anthropic announced $20 million for",
+   "Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that",
+   "its money can’t be used to influence elections."
   ],
   "high": 3690,
   "kind": "thenandnow",
@@ -73,7 +73,7 @@
   ],
   "title": [
    "He wanted “a bright light” on groups like this.",
-   "This year one of them put his firm on its team."
+   "In 2026 one of them put his firm on its team."
   ],
   "title_size": 122,
   "under": ""
@@ -92,116 +92,116 @@
    "box": [
     130,
     274,
-    2684,
-    389
+    2598,
+    390
    ],
-   "text": "This year one of them put his firm on its team."
+   "text": "In 2026 one of them put his firm on its team."
   },
   {
    "box": [
     130,
-    3522,
-    1243,
+    3508,
+    1564,
     3575
    ],
-   "text": "can’t be used to influence elections."
+   "text": "its money can’t be used to influence elections."
   },
   {
    "box": [
     130,
-    3421,
-    2656,
-    3496
+    3407,
+    2697,
+    3482
    ],
-   "text": "Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money"
+   "text": "Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that"
   },
   {
    "box": [
     130,
-    3320,
-    2601,
-    3395
+    3306,
+    2698,
+    3381
    ],
-   "text": "this year, nearly all of it for ads. Anthropic announced $20 million for Public First"
+   "text": "by November 23, 2026, nearly all of it for ads. Anthropic announced $20 million for"
   },
   {
    "box": [
     130,
-    3219,
-    2644,
-    3294
+    3205,
+    2516,
+    3280
    ],
-   "text": "parts before it named his firm. One of its super PACs has paid the firm $19 million"
+   "text": "parts before it named his firm. One of its super PACs paid the firm $19 million"
   },
   {
    "box": [
     130,
-    3126,
+    3112,
     2573,
-    3193
+    3179
    ],
    "text": "nothing that says he had a hand in how Public First Action is set up. It had both"
   },
   {
    "box": [
     130,
-    3033,
+    3019,
     2677,
-    3100
+    3086
    ],
    "text": "didn’t have to. He said so openly, didn’t like the rules and wanted others. We found"
   },
   {
    "box": [
     130,
-    2939,
+    2925,
     2685,
-    3007
+    2993
    ],
    "text": "In 2011 Burton co-founded a super PAC that named its donors and a nonprofit that"
   },
   {
    "box": [
     166,
-    482,
+    483,
     1990,
-    542
+    543
    ],
    "text": "2010, Bill Burton, deputy press secretary under Barack Obama"
   },
   {
    "box": [
     130,
-    609,
+    610,
     1734,
-    665
+    666
    ],
    "text": "On Air Force One, asked about Karl Rove’s political groups:"
   },
   {
    "box": [
     166,
-    1691,
+    1692,
     1907,
-    1751
+    1752
    ],
    "text": "2026, Public First Action, a nonprofit with three super PACs"
   },
   {
    "box": [
     130,
-    1818,
+    1819,
     2040,
-    1874
+    1875
    ],
    "text": "On February 12 it names members of its “political and advisory team”:"
   },
   {
    "box": [
     130,
-    2402,
+    2403,
     1527,
-    2458
+    2459
    ],
    "text": "On April 2 its spokesperson says about the donors:"
   }
@@ -210,9 +210,9 @@
   {
    "box": [
     130,
-    453,
+    454,
     2870,
-    561
+    562
    ],
    "holds": [
     "2010, Bill Burton, deputy press secretary under Barack Obama"
@@ -222,18 +222,18 @@
   {
    "box": [
     130,
-    683,
+    684,
     2870,
-    1592
+    1593
    ],
    "name": "the print CUT_burton"
   },
   {
    "box": [
     130,
-    1662,
+    1663,
     2870,
-    1770
+    1771
    ],
    "holds": [
     "2026, Public First Action, a nonprofit with three super PACs"
@@ -243,18 +243,18 @@
   {
    "box": [
     130,
-    1892,
+    1893,
     2870,
-    2354
+    2355
    ],
    "name": "the print CUT_team"
   },
   {
    "box": [
     130,
-    2476,
+    2477,
     2870,
-    2835
+    2836
    ],
    "name": "the print CUT_abc"
   }

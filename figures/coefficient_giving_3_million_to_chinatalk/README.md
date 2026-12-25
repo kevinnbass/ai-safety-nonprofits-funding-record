@@ -8,6 +8,8 @@ ChinaTalk says of its audience: "ChinaTalk readers quite literally write the pol
 
 In August 2026 it told its readers of the new grant: "Thanks to a generous new grant from Coefficient Giving, ChinaTalk is now hiring".
 
+Corrected on Dec. 25, 2026: the card said "the AI safety charity" and not its name. Now it says Coefficient Giving.
+
 | Date | Sum | Grantee | Title on the list |
 | --- | ---: | --- | --- |
 | 2026-07-09 | $3,000,000 | ChinaTalk | Podcast, Newsletter, and Related Content |

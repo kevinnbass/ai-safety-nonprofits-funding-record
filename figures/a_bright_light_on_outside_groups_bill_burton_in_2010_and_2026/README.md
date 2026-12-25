@@ -1,6 +1,6 @@
 # In 2010 Bill Burton of the White House wanted "a bright light" on political groups without transparency. In 2026 his PR firm is on the political team of Public First Action, which doesn't disclose its donors
 
-![The title says that a man wanted a bright light on groups like this and that one of them put his firm on its team this year. Upper half, 2010, Bill Burton, deputy press secretary under Barack Obama. Asked on Air Force One about Karl Rove's political groups, he said, Unless a bright light is shined on the shadowy activity of these outside groups, people aren't going to know the facts, which is that with their complete lack of transparency, lord knows who's participated in these races. Lower half, 2026, Public First Action, a nonprofit with three super PACs. On February 12 it named members of its political and advisory team, among them Bryson Gillette, a consulting firm led by Bill Burton. On April 2 its spokesperson told ABC News that the group doesn't disclose its donors](CARD.png)
+![The title says that a man wanted a bright light on groups like this and that one of them put his firm on its team in 2026. Upper half, 2010, Bill Burton, deputy press secretary under Barack Obama. Asked on Air Force One about Karl Rove's political groups, he said, Unless a bright light is shined on the shadowy activity of these outside groups, people aren't going to know the facts, which is that with their complete lack of transparency, lord knows who's participated in these races. Lower half, 2026, Public First Action, a nonprofit with three super PACs. On February 12 it named members of its political and advisory team, among them Bryson Gillette, a consulting firm led by Bill Burton. On April 2 its spokesperson told ABC News that the group doesn't disclose its donors](CARD.png)
 
 In October 2010 Bill Burton was deputy press secretary of the White House under Barack Obama. On Air Force One a reporter asked about the groups of the Republican Karl Rove. This is out of [the White House's own transcript](https://obamawhitehouse.archives.gov/the-press-office/2010/10/15/press-gaggle-deputy-press-secretary-bill-burton-en-route-philadelphia-pe):
 
@@ -96,6 +96,8 @@ Two more payments to the firm stand in the papers of the others. [Public First P
 ## What was told before
 
 ABC News put the bright light next to the new group on the day it was announced, April 29, 2011, under the headline "Democrats Blasted Karl Rove's Fundraising Group, Now Launch One Like It". New here is only 2026.
+
+Corrected on Dec. 25, 2026: the card said "this year" where it means 2026, and the sum for the firm now has its last day, November 23, 2026.
 
 ## Check it
 
