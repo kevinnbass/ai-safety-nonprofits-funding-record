@@ -1,0 +1,90 @@
+{
+ "card": {
+  "title": [
+   "Do your PhD on this institute's money, go straight to work",
+   "for Anthropic, and you give away half of your pay.",
+   "One of its directors owns about $18 billion of Anthropic."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Seven outside experts gave the grades, and Tallinn isn't one of them. The grants are for",
+   "groups and research, not for grading, and the list doesn't say what was paid out. One",
+   "more of the seven was a PhD student on the institute's own money. Tallinn has a much",
+   "smaller piece of Musk's SpaceX, too. The promise is on the institute's page as of",
+   "December 2026, and half goes to a charity."
+  ]
+ },
+ "picture": {
+  "kind": "gradesheet",
+  "table": "the_grants",
+  "tables": [
+   "the_grants"
+  ],
+  "high": 3711,
+  "title_size": 100,
+  "first": {
+   "over": "What its PhD students have to promise, on its own website",
+   "cut": "CUT_pledge",
+   "wide": 2620
+  },
+  "owns": {
+   "over": "Jaan Tallinn's piece of Anthropic, about",
+   "number": "$18 billion",
+   "under": "By Forbes's count, November 2026"
+  },
+  "left": [
+   {
+    "over": "The institute's own page about him",
+    "cut": "CUT_board",
+    "wide": 1190
+   },
+   {
+    "over": "Anthropic's own news, May 2021",
+    "cut": "CUT_lead",
+    "wide": 1270
+   }
+  ],
+  "grades": {
+   "over": "The institute's report, December 2026",
+   "cuts": [
+    "CUT_first",
+    "CUT_last"
+   ],
+   "between": "Nine more in between, then Elon Musk's company"
+  },
+  "none": {
+   "over": "It has 175 pages. His name is in it",
+   "number": "0 times",
+   "under": ""
+  },
+  "last": {
+   "over": "What the report says about the seven people who gave the grades",
+   "cut": "CUT_panel",
+   "wide": 2240
+  },
+  "sums": {
+   "over": "Three of the seven, on a public list of grants with Tallinn as the source",
+   "parts": [
+    [
+     "$1,000,000",
+     [
+      "for one's research group, 2021"
+     ]
+    ],
+    [
+     "$779,000",
+     [
+      "for another one's center, 2020"
+     ]
+    ],
+    [
+     "$311,000",
+     [
+      "for a third one's program, 2025"
+     ]
+    ]
+   ]
+  }
+ }
+}

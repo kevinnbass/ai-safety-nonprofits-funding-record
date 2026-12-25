@@ -1,0 +1,113 @@
+{
+ "sha256": "8c93677266ef625e73d598557fbef6387144bc34d43400104c91d8c43912e40f",
+ "box": null,
+ "document": "Future of Life Institute, page of its PhD fellowships",
+ "words": "I therefore agree that, if I accept a Buterin Fellowship and take a job at any such company (including Anthropic, GoogleDeepMind, Meta, OpenAI, or xAI) within 2 years of completing my Buterin Fellowship, I will donate half of my gross compensation each month to a charity mutually agreeable to me and FLI, including half of any stock options or bonuses.”",
+ "marked_words": "(including Anthropic, I will donate half including half of any stock options or bonuses.”",
+ "marks": [
+  [
+   2018,
+   174,
+   3327,
+   322
+  ],
+  [
+   3702,
+   348,
+   4732,
+   496
+  ],
+  [
+   4588,
+   522,
+   5441,
+   670
+  ],
+  [
+   5,
+   696,
+   2104,
+   844
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3583,
+   148
+  ],
+  [
+   0,
+   174,
+   5433,
+   322
+  ],
+  [
+   0,
+   348,
+   5511,
+   496
+  ],
+  [
+   0,
+   522,
+   5446,
+   670
+  ],
+  [
+   0,
+   696,
+   2109,
+   844
+  ]
+ ],
+ "row_words": [
+  "I therefore agree that, if I accept a Buterin Fellowship and",
+  "take a job at any such company (including Anthropic, GoogleDeepMind, Meta, OpenAI,",
+  "or xAI) within 2 years of completing my Buterin Fellowship, I will donate half of my gross",
+  "compensation each month to a charity mutually agreeable to me and FLI, including half",
+  "of any stock options or bonuses.”"
+ ],
+ "places": [
+  [
+   1978,
+   57,
+   5561,
+   205
+  ],
+  [
+   66,
+   292,
+   5499,
+   440
+  ],
+  [
+   66,
+   528,
+   5577,
+   676
+  ],
+  [
+   66,
+   763,
+   5512,
+   911
+  ],
+  [
+   66,
+   999,
+   2175,
+   1147
+  ]
+ ],
+ "address": "https://futureoflife.org/grant-program/phd-fellowships/",
+ "page_sha256": "319d4f4baa9e2140b964bcb7677f896b9a56ac46f402571ce9a71c507d842a81",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside the sentence in its lines is left out",
+ "seen": "2026-12-25T10:59:47Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

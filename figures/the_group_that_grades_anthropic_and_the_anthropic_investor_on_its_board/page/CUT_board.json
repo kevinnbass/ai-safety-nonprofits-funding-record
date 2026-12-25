@@ -1,0 +1,69 @@
+{
+ "sha256": "1028bab2fd10f0d8519ab1d044c81c202e07f8133bc5a748afd03ab5fc3bc40d",
+ "box": null,
+ "document": "Future of Life Institute, page of Jaan Tallinn",
+ "words": "Jaan Tallinn Position Organisation Member of Board of Directors Future of Life Institute",
+ "marked_words": "Member of Board of Directors",
+ "marks": [
+  [
+   5,
+   475,
+   1935,
+   593
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1681,
+   241
+  ],
+  [
+   0,
+   301,
+   2816,
+   415
+  ],
+  [
+   0,
+   475,
+   3559,
+   593
+  ]
+ ],
+ "row_words": [
+  "Jaan Tallinn",
+  "Position Organisation",
+  "Member of Board of Directors Future of Life Institute"
+ ],
+ "places": [
+  [
+   66,
+   93,
+   1747,
+   334
+  ],
+  [
+   66,
+   615,
+   2882,
+   729
+  ],
+  [
+   66,
+   814,
+   3625,
+   932
+  ]
+ ],
+ "address": "https://futureoflife.org/person/jaan-tallinn/",
+ "page_sha256": "635622e6e4b0096e4842a74784613266dd0704f39808cde6b8e7f9475303c1b8",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside the sentence in its lines is left out",
+ "seen": "2026-12-25T10:58:20Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "card": {
+  "first": {
+   "cut": "CUT_pledge",
+   "marks": [
+    [
+     2018,
+     174,
+     3327,
+     322
+    ],
+    [
+     3702,
+     348,
+     4732,
+     496
+    ],
+    [
+     4588,
+     522,
+     5441,
+     670
+    ],
+    [
+     5,
+     696,
+     2104,
+     844
+    ]
+   ],
+   "over": "What its PhD students have to promise, on its own website",
+   "wide": 2620,
+   "words": "I therefore agree that, if I accept a Buterin Fellowship and take a job at any such company (including Anthropic, GoogleDeepMind, Meta, OpenAI, or xAI) within 2 years of completing my Buterin Fellowship, I will donate half of my gross compensation each month to a charity mutually agreeable to me and FLI, including half of any stock options or bonuses.”"
+  },
+  "foot": [
+   "Seven outside experts gave the grades, and Tallinn isn’t one of them. The grants are for",
+   "groups and research, not for grading, and the list doesn’t say what was paid out. One",
+   "more of the seven was a PhD student on the institute’s own money. Tallinn has a much",
+   "smaller piece of Musk’s SpaceX, too. The promise is on the institute’s page as of",
+   "December 2026, and half goes to a charity."
+  ],
+  "grades": {
+   "between": "Nine more in between, then Elon Musk’s company",
+   "cuts": [
+    "CUT_first",
+    "CUT_last"
+   ],
+   "over": "The institute’s report, December 2026",
+   "words": [
+    "Grade overall and score. Anthropic C, 2.20.",
+    "SpaceXSI F, 0.59."
+   ]
+  },
+  "high": 3711,
+  "kind": "gradesheet",
+  "last": {
+   "cut": "CUT_panel",
+   "marks": [
+    [
+     1545,
+     112,
+     2627,
+     198
+    ]
+   ],
+   "over": "What the report says about the seven people who gave the grades",
+   "wide": 2240,
+   "words": "Panel members were selected for their domain expertise and absence of conflicts of interest."
+  },
+  "left": [
+   {
+    "cut": "CUT_board",
+    "marks": [
+     [
+      5,
+      475,
+      1935,
+      593
+     ]
+    ],
+    "over": "The institute’s own page about him",
+    "wide": 1190,
+    "words": "Jaan Tallinn Position Organisation Member of Board of Directors Future of Life Institute"
+   },
+   {
+    "cut": "CUT_lead",
+    "marks": [
+     [
+      1439,
+      0,
+      2618,
+      146
+     ]
+    ],
+    "over": "Anthropic’s own news, May 2021",
+    "wide": 1270,
+    "words": "The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype."
+   }
+  ],
+  "none": {
+   "number": "0 times",
+   "over": "It has 175 pages. His name is in it",
+   "under": ""
+  },
+  "owns": {
+   "number": "$18 billion",
+   "over": "Jaan Tallinn’s piece of Anthropic, about",
+   "under": "By Forbes’s count, November 2026"
+  },
+  "sums": {
+   "over": "Three of the seven, on a public list of grants with Tallinn as the source",
+   "parts": [
+    [
+     "$1,000,000",
+     [
+      "for one’s research group, 2021"
+     ]
+    ],
+    [
+     "$779,000",
+     [
+      "for another one’s center, 2020"
+     ]
+    ],
+    [
+     "$311,000",
+     [
+      "for a third one’s program, 2025"
+     ]
+    ]
+   ]
+  },
+  "title": [
+   "Do your PhD on this institute’s money, go straight to work",
+   "for Anthropic, and you give away half of your pay.",
+   "One of its directors owns about $18 billion of Anthropic."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2747,
+    220
+   ],
+   "text": "Do your PhD on this institute’s money, go straight to work"
+  },
+  {
+   "box": [
+    130,
+    254,
+    2383,
+    349
+   ],
+   "text": "for Anthropic, and you give away half of your pay."
+  },
+  {
+   "box": [
+    130,
+    383,
+    2675,
+    488
+   ],
+   "text": "One of its directors owns about $18 billion of Anthropic."
+  },
+  {
+   "box": [
+    130,
+    3528,
+    1473,
+    3596
+   ],
+   "text": "December 2026, and half goes to a charity."
+  },
+  {
+   "box": [
+    130,
+    3434,
+    2609,
+    3502
+   ],
+   "text": "smaller piece of Musk’s SpaceX, too. The promise is on the institute’s page as of"
+  },
+  {
+   "box": [
+    130,
+    3341,
+    2806,
+    3408
+   ],
+   "text": "more of the seven was a PhD student on the institute’s own money. Tallinn has a much"
+  },
+  {
+   "box": [
+    130,
+    3247,
+    2757,
+    3315
+   ],
+   "text": "groups and research, not for grading, and the list doesn’t say what was paid out. One"
+  },
+  {
+   "box": [
+    130,
+    3153,
+    2828,
+    3221
+   ],
+   "text": "Seven outside experts gave the grades, and Tallinn isn’t one of them. The grants are for"
+  },
+  {
+   "box": [
+    130,
+    559,
+    1688,
+    614
+   ],
+   "text": "What its PhD students have to promise, on its own website"
+  },
+  {
+   "box": [
+    1530,
+    1148,
+    2545,
+    1203
+   ],
+   "text": "The institute’s report, December 2026"
+  },
+  {
+   "box": [
+    1538,
+    1714,
+    2617,
+    1761
+   ],
+   "text": "Nine more in between, then Elon Musk’s company"
+  },
+  {
+   "box": [
+    1574,
+    2063,
+    2407,
+    2116
+   ],
+   "text": "It has 175 pages. His name is in it"
+  },
+  {
+   "box": [
+    1566,
+    2139,
+    2375,
+    2313
+   ],
+   "text": "0 times"
+  },
+  {
+   "box": [
+    174,
+    1248,
+    1178,
+    1301
+   ],
+   "text": "Jaan Tallinn’s piece of Anthropic, about"
+  },
+  {
+   "box": [
+    166,
+    1306,
+    1379,
+    1519
+   ],
+   "text": "$18 billion"
+  },
+  {
+   "box": [
+    174,
+    1531,
+    937,
+    1579
+   ],
+   "text": "By Forbes’s count, November 2026"
+  },
+  {
+   "box": [
+    130,
+    1708,
+    1061,
+    1763
+   ],
+   "text": "The institute’s own page about him"
+  },
+  {
+   "box": [
+    130,
+    2088,
+    999,
+    2143
+   ],
+   "text": "Anthropic’s own news, May 2021"
+  },
+  {
+   "box": [
+    130,
+    2397,
+    1892,
+    2452
+   ],
+   "text": "What the report says about the seven people who gave the grades"
+  },
+  {
+   "box": [
+    130,
+    2754,
+    1973,
+    2809
+   ],
+   "text": "Three of the seven, on a public list of grants with Tallinn as the source"
+  },
+  {
+   "box": [
+    130,
+    2847,
+    877,
+    2975
+   ],
+   "text": "$1,000,000"
+  },
+  {
+   "box": [
+    132,
+    2986,
+    808,
+    3036
+   ],
+   "text": "for one’s research group, 2021"
+  },
+  {
+   "box": [
+    1063,
+    2847,
+    1691,
+    2975
+   ],
+   "text": "$779,000"
+  },
+  {
+   "box": [
+    1065,
+    2986,
+    1739,
+    3032
+   ],
+   "text": "for another one’s center, 2020"
+  },
+  {
+   "box": [
+    1996,
+    2847,
+    2624,
+    2975
+   ],
+   "text": "$311,000"
+  },
+  {
+   "box": [
+    1998,
+    2986,
+    2688,
+    3036
+   ],
+   "text": "for a third one’s program, 2025"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    630,
+    2870,
+    1099
+   ],
+   "name": "the print CUT_pledge"
+  },
+  {
+   "box": [
+    1530,
+    1219,
+    2870,
+    1691
+   ],
+   "name": "the print CUT_first"
+  },
+  {
+   "box": [
+    1530,
+    1775,
+    2870,
+    1978
+   ],
+   "name": "the print CUT_last"
+  },
+  {
+   "box": [
+    1530,
+    2018,
+    2870,
+    2348
+   ],
+   "holds": [
+    "It has 175 pages. His name is in it",
+    "0 times"
+   ],
+   "name": "the field with the count"
+  },
+  {
+   "box": [
+    130,
+    1145,
+    1470,
+    1665
+   ],
+   "holds": [
+    "Jaan Tallinn’s piece of Anthropic, about",
+    "$18 billion",
+    "By Forbes’s count, November 2026"
+   ],
+   "name": "the field with his piece"
+  },
+  {
+   "box": [
+    130,
+    1779,
+    1470,
+    2045
+   ],
+   "name": "the print CUT_board"
+  },
+  {
+   "box": [
+    130,
+    2159,
+    1470,
+    2348
+   ],
+   "name": "the print CUT_lead"
+  },
+  {
+   "box": [
+    130,
+    2468,
+    2870,
+    2705
+   ],
+   "name": "the print CUT_panel"
+  },
+  {
+   "box": [
+    130,
+    2825,
+    1003,
+    2831
+   ],
+   "holds": [
+    "$1,000,000",
+    "for one’s research group, 2021"
+   ],
+   "name": "the sum $1,000,000"
+  },
+  {
+   "box": [
+    1063,
+    2825,
+    1936,
+    2831
+   ],
+   "holds": [
+    "$779,000",
+    "for another one’s center, 2020"
+   ],
+   "name": "the sum $779,000"
+  },
+  {
+   "box": [
+    1996,
+    2825,
+    2869,
+    2831
+   ],
+   "holds": [
+    "$311,000",
+    "for a third one’s program, 2025"
+   ],
+   "name": "the sum $311,000"
+  }
+ ],
+ "size": 1
+}

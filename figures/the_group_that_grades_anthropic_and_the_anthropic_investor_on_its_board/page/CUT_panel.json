@@ -1,0 +1,56 @@
+{
+ "sha256": "f23fd9b102a93f564dd3a5c7eace0380be8ec665e6d45a984b9b2d93195e0c88",
+ "box": null,
+ "document": "Future of Life Institute, AI Safety Index, Winter 2026, page 15",
+ "words": "Panel members were selected for their domain expertise and absence of conflicts of interest.",
+ "marked_words": "absence of conflicts of interest.",
+ "marks": [
+  [
+   1545,
+   112,
+   2627,
+   198
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   577,
+   86
+  ],
+  [
+   0,
+   112,
+   2632,
+   198
+  ]
+ ],
+ "row_words": [
+  "Panel members",
+  "were selected for their domain expertise and absence of conflicts of interest."
+ ],
+ "places": [
+  [
+   3322,
+   57,
+   3899,
+   143
+  ],
+  [
+   66,
+   177,
+   2698,
+   263
+  ]
+ ],
+ "address": "https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf",
+ "page_sha256": "c3c445a0fc424fd18706ff27666d132a071c07ea9d5f714ef81ca235b824d4fc",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, what stands beside the sentence in its first and last line is left out",
+ "seen": "2026-12-25T10:57:19Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

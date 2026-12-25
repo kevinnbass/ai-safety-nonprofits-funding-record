@@ -1,0 +1,24 @@
+{
+ "sha256": "a3ea5a006814fc3f687096a4583acefcc72117778d8ab072306e41c391e74805",
+ "box": [
+  303,
+  3303,
+  1368,
+  207
+ ],
+ "resolution": 576,
+ "page": 3,
+ "document": "Future of Life Institute, AI Safety Index, Winter 2026, page 2",
+ "says": "SpaceXSI F, 0.59.",
+ "words": "SpaceXSI F, 0.59.",
+ "marks": [],
+ "address": "https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf",
+ "page_sha256": "c3c445a0fc424fd18706ff27666d132a071c07ea9d5f714ef81ca235b824d4fc",
+ "how": "as pdftoppm draws page 3 of the saved PDF, its first three columns, one piece of the table",
+ "seen": "2026-12-25T10:57:19Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,37 @@
+id	source_id	who	page	words
+Q1	S1	the report	16	FLI selected a group of seven leading independent experts to grade company performance on the set of indicators.
+Q2	S1	the report	16	Panel members were selected for their domain expertise and absence of conflicts of interest.
+Q3	S5	the report of July 2026	14	absence of conflicts of interest
+Q4	S8	the report of December 2024	4	to minimize potential conflicts of interest
+Q5	S1	the report, question 18 of its survey	165	the evaluator holds no board position, equity stake, investment relationship, or formal advisory role with your company
+Q6	S1	the report	4	evaluator independence remains a key gap
+Q7	S1	the report	128	have no financial stake in Anthropic
+Q8	S1	the report, words of one reviewer	3	accepting an unacceptable level of risk by not slowing down or devoting serious effort to coordinating a slow down
+Q9	S1	the report	3	formerly xAI
+Q10	S1	the report	8	Director of the Center for Human-Compatible AI
+Q11	S1	the report	8	Director of the Oxford Martin AI Governance Initiative
+Q12	S1	the report	8	International Governance Lead
+Q13	S1	the report	8	He earned his PhD at MIT
+Q14	S18	Anthropic	-	The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype.
+Q15	S19	Forbes Chile	-	situó el valor de la participación de Tallinn en unos 18.300 millones de dólares
+Q16	S9	the institute	-	He is also an active angel investor
+Q17	S9	the institute	-	former investor director
+Q18	S11	the institute	-	FLI does not accept donations from Big Tech, or from companies seeking to build artificial general intelligence.
+Q19	S11	the institute	-	This includes Anthropic
+Q20	S11	the institute	-	Jaan Tallinn, who has served on FLI's Board of Directors since its founding, has donated to FLI in the past. He takes part in decisions as one of five directors, under the same conflict-of-interest policy as every other director.
+Q21	S12	the institute	-	Donors have no role in deciding FLI's policy positions, other than Jaan Tallin, who has served on FLI's board of directors since it's founding.
+Q22	S13	the institute	1	A potential conflict also exists when there is an appearance that an interested person's actions may be influenced by a competing interest or duty.
+Q23	S14	the institute	-	FLI offers Buterin Fellowships in pursuit of a vibrant AI existential safety research community free from financial conflicts of interest.
+Q24	S14	the promise of the fellows	-	I am aware of FLI's assessment that moving from a Buterin Fellowship to working (even on a safety team) for a company that is a) racing to build AGI/ASI, and b) not pushing for strong binding AI regulation is a net negative for humanity.
+Q25	S14	the promise of the fellows	-	I therefore agree that, if I accept a Buterin Fellowship and take a job at any such company (including Anthropic, GoogleDeepMind, Meta, OpenAI, or xAI) within 2 years of completing my Buterin Fellowship, I will donate half of my gross compensation each month to a charity mutually agreeable to me and FLI, including half of any stock options or bonuses.
+Q26	S14	the institute	-	to reflect on the program and reassess its direction for the future
+Q27	S14	the promise of the fellows	-	a net negative for humanity
+Q28	S20	the fund	-	currently primarily funded by Jaan Tallinn
+Q29	S21	the fund	-	a list of grants we have recommended
+Q30	S23	the fund	-	Some of the grants below might not happen if they are logistically difficult or time-consuming for the Funders
+Q31	S23	the fund	-	In support of the work of Robert Trager and Joslyn Barnhart on AI governance in collaboration with GovAI
+Q32	S17	the institute	-	Support for the Berkeley Existential Risk Initiative's (BERI) collaboration with The Center for Human-Compatible Artificial Intelligence (CHAI).
+Q33	S25	Max Tegmark	-	suppose you go to this public health conference
+Q34	S25	Max Tegmark	-	But nobody told you about that: it doesn't say in the bio, and they didn't say when they introduced it.
+Q35	S25	Max Tegmark	-	You would never tolerate that.
+Q36	S25	Max Tegmark	-	And they forget to mention that they got all these grants from Big Tech.

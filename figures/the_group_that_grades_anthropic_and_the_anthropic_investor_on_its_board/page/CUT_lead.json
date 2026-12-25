@@ -1,0 +1,56 @@
+{
+ "sha256": "65ca04d59b5cdb39d55ffb3cac4653346b64f70a14b6bcbf181a6426ffb13d34",
+ "box": null,
+ "document": "Anthropic, news of May 28, 2021",
+ "words": "The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype.",
+ "marked_words": "led by Jaan Tallinn,",
+ "marks": [
+  [
+   1439,
+   0,
+   2618,
+   146
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3325,
+   146
+  ],
+  [
+   0,
+   172,
+   2041,
+   318
+  ]
+ ],
+ "row_words": [
+  "The Series A round was led by Jaan Tallinn, technology",
+  "investor and co-founder of Skype."
+ ],
+ "places": [
+  [
+   66,
+   61,
+   3391,
+   207
+  ],
+  [
+   66,
+   258,
+   2107,
+   404
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+ "page_sha256": "46194fa76cfc60e6ca24dff2f936f3da7b0a933940a42e58f32c79aca607bccd",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside the sentence in its lines is left out",
+ "seen": "2026-12-25T10:57:33Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}
