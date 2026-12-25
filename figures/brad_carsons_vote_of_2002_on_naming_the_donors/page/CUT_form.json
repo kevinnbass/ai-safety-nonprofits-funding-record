@@ -1,0 +1,62 @@
+{
+ "sha256": "faeb2678c83bdf632fb52d7cb1306c83e3777bf2c5486194d5f9bfbc1542ae5e",
+ "box": null,
+ "document": "Public First Action, FEC Form 9, report 1952561, filed March 10, 2026",
+ "words": "9. Total Donations This Statement: $0.00 Name of Person Completing Form: Brad Carson",
+ "marked_words": "Total Donations This Statement: $0.00 Brad Carson",
+ "marks": [
+  [
+   139,
+   0,
+   2242,
+   132
+  ],
+  [
+   1965,
+   158,
+   2688,
+   290
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2247,
+   132
+  ],
+  [
+   0,
+   158,
+   2693,
+   290
+  ]
+ ],
+ "row_words": [
+  "9. Total Donations This Statement: $0.00",
+  "Name of Person Completing Form: Brad Carson"
+ ],
+ "places": [
+  [
+   58,
+   43,
+   2305,
+   175
+  ],
+  [
+   58,
+   1883,
+   2751,
+   2015
+  ]
+ ],
+ "address": "https://docquery.fec.gov/cgi-bin/forms/C30003586/1952561/",
+ "page_sha256": "4c6f90939e82a785bb74eab6aa3abf88f9a27421673e7f7ce4b256973c9404dd",
+ "how": "as a browser shows the saved page, two lines, point 9 and the name of the person who completed the form",
+ "seen": "2026-12-25T08:02:30Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

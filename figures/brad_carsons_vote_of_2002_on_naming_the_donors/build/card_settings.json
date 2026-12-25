@@ -1,0 +1,49 @@
+{
+ "card": {
+  "title": [
+   "Brad Carson voted for a law that made the groups",
+   "behind election ads name their donors.",
+   "Then his own group bought an ad."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "It's legal today. The Supreme Court later let corporations pay for such ads, and since",
+   "2007 they only have to list gifts that were made for such ads. No filing says whose",
+   "money paid for the ad. Anthropic announced $20 million for Public First Action on Feb.",
+   "12, 2026, and another $20 million on July 21. It says that its money can't be used to",
+   "influence elections."
+  ]
+ },
+ "picture": {
+  "kind": "sides",
+  "table": "the_vote_and_the_form",
+  "tables": [
+   "the_vote_and_the_form"
+  ],
+  "high": 2037,
+  "title_size": 100,
+  "sides": [
+   {
+    "color": "#3b4a5e",
+    "prints": [
+     {
+      "over": "Roll call 34 of the House:",
+      "cut": "CUT_roll",
+      "wide": 800
+     }
+    ]
+   },
+   {
+    "color": "#31736b",
+    "prints": [
+     {
+      "over": "The form of Public First Action:",
+      "cut": "CUT_form",
+      "wide": 1276
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "sha256": "150b350b9f69fda582dbcc3a7a416710f33dc74b99ed04ff5bd17c3c99a8f2ec",
+ "box": null,
+ "document": "Clerk of the House, roll call 34, February 14, 2002, H.R. 2356",
+ "words": "Carson (OK) Aye",
+ "marked_words": "Carson (OK) Aye",
+ "marks": [
+  [
+   13,
+   0,
+   628,
+   123
+  ],
+  [
+   13,
+   149,
+   208,
+   272
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   633,
+   123
+  ],
+  [
+   0,
+   149,
+   213,
+   272
+  ]
+ ],
+ "row_words": [
+  "Carson (OK)",
+  "Aye"
+ ],
+ "places": [
+  [
+   601,
+   169,
+   1234,
+   292
+  ],
+  [
+   396,
+   1474,
+   609,
+   1597
+  ]
+ ],
+ "address": "https://clerk.house.gov/Votes/200234",
+ "page_sha256": "14f7a9853d94eccfc0bf3b20c453db155429c584dd2369524a2cf7ad879d7076",
+ "how": "as a browser shows the saved page on a narrow screen, two lines of four, the name and the vote",
+ "seen": "2026-12-25T08:02:16Z",
+ "paper": [
+  245,
+  245,
+  245
+ ]
+}

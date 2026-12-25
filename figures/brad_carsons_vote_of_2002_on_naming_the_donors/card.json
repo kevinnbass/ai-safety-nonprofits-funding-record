@@ -1,0 +1,241 @@
+{
+ "card": {
+  "foot": [
+   "It’s legal today. The Supreme Court later let corporations pay for such ads, and since",
+   "2007 they only have to list gifts that were made for such ads. No filing says whose",
+   "money paid for the ad. Anthropic announced $20 million for Public First Action on Feb.",
+   "12, 2026, and another $20 million on July 21. It says that its money can’t be used to",
+   "influence elections."
+  ],
+  "high": 2037,
+  "kind": "sides",
+  "sides": [
+   {
+    "answer": "Aye.",
+    "color": "#3b4a5e",
+    "prints": [
+     {
+      "cut": "CUT_roll",
+      "end": null,
+      "hole": 0,
+      "marks": [
+       [
+        13,
+        0,
+        628,
+        123
+       ],
+       [
+        13,
+        149,
+        208,
+        272
+       ]
+      ],
+      "over": "Roll call 34 of the House:",
+      "paper": [
+       245,
+       245,
+       245
+      ],
+      "wide": 800,
+      "words": "Carson (OK) Aye"
+     }
+    ],
+    "what": "His vote, February 2002"
+   },
+   {
+    "answer": "$0.00",
+    "color": "#31736b",
+    "prints": [
+     {
+      "cut": "CUT_form",
+      "end": null,
+      "hole": 0,
+      "marks": [
+       [
+        139,
+        0,
+        2242,
+        132
+       ],
+       [
+        1965,
+        158,
+        2688,
+        290
+       ]
+      ],
+      "over": "The form of Public First Action:",
+      "paper": [
+       255,
+       255,
+       255
+      ],
+      "wide": 1276,
+      "words": "9. Total Donations This Statement: $0.00 Name of Person Completing Form: Brad Carson"
+     }
+    ],
+    "what": "Donations on his form, March 2026"
+   }
+  ],
+  "title": [
+   "Brad Carson voted for a law that made the groups",
+   "behind election ads name their donors.",
+   "Then his own group bought an ad."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2409,
+    220
+   ],
+   "text": "Brad Carson voted for a law that made the groups"
+  },
+  {
+   "box": [
+    130,
+    254,
+    1912,
+    329
+   ],
+   "text": "behind election ads name their donors."
+  },
+  {
+   "box": [
+    130,
+    363,
+    1686,
+    458
+   ],
+   "text": "Then his own group bought an ad."
+  },
+  {
+   "box": [
+    130,
+    1869,
+    729,
+    1922
+   ],
+   "text": "influence elections."
+  },
+  {
+   "box": [
+    130,
+    1768,
+    2703,
+    1843
+   ],
+   "text": "12, 2026, and another $20 million on July 21. It says that its money can’t be used to"
+  },
+  {
+   "box": [
+    130,
+    1667,
+    2813,
+    1742
+   ],
+   "text": "money paid for the ad. Anthropic announced $20 million for Public First Action on Feb."
+  },
+  {
+   "box": [
+    130,
+    1573,
+    2674,
+    1641
+   ],
+   "text": "2007 they only have to list gifts that were made for such ads. No filing says whose"
+  },
+  {
+   "box": [
+    130,
+    1479,
+    2742,
+    1547
+   ],
+   "text": "It’s legal today. The Supreme Court later let corporations pay for such ads, and since"
+  },
+  {
+   "box": [
+    130,
+    585,
+    971,
+    655
+   ],
+   "text": "His vote, February 2002"
+  },
+  {
+   "box": [
+    128,
+    699,
+    474,
+    861
+   ],
+   "text": "Aye."
+  },
+  {
+   "box": [
+    130,
+    885,
+    787,
+    929
+   ],
+   "text": "Roll call 34 of the House:"
+  },
+  {
+   "box": [
+    1530,
+    585,
+    2758,
+    652
+   ],
+   "text": "Donations on his form, March 2026"
+  },
+  {
+   "box": [
+    1530,
+    683,
+    2018,
+    840
+   ],
+   "text": "$0.00"
+  },
+  {
+   "box": [
+    1530,
+    885,
+    2356,
+    929
+   ],
+   "text": "The form of Public First Action:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    954,
+    1470,
+    1358
+   ],
+   "holds": [],
+   "name": "the print CUT_roll"
+  },
+  {
+   "box": [
+    1530,
+    954,
+    2870,
+    1151
+   ],
+   "holds": [],
+   "name": "the print CUT_form"
+  }
+ ],
+ "size": 1
+}
