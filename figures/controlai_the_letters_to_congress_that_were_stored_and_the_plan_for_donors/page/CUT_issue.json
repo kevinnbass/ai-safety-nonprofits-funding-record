@@ -1,0 +1,88 @@
+{
+ "sha256": "e2b92a5ab2122280712223468da30a4a6822eb77729801e4ef368c189e49ef9f",
+ "box": null,
+ "document": "ControlAI, newsletter of July 9, 2026, its passage on the US contact-lawmaker tool",
+ "words": "We recently discovered a technical issue with our US contact-lawmaker form tool: form submissions over recent months were saved but not delivered to congressional offices.",
+ "marked_words": "saved but not delivered to congressional offices.",
+ "marks": [
+  [
+   1449,
+   318,
+   2789,
+   451
+  ],
+  [
+   5,
+   477,
+   1392,
+   610
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2820,
+   133
+  ],
+  [
+   0,
+   159,
+   2843,
+   292
+  ],
+  [
+   0,
+   318,
+   2794,
+   451
+  ],
+  [
+   0,
+   477,
+   1397,
+   610
+  ]
+ ],
+ "row_words": [
+  "We recently discovered a technical issue with our",
+  "US contact-lawmaker form tool: form submissions",
+  "over recent months were saved but not delivered",
+  "to congressional offices."
+ ],
+ "places": [
+  [
+   66,
+   42,
+   2886,
+   175
+  ],
+  [
+   66,
+   260,
+   2909,
+   393
+  ],
+  [
+   66,
+   477,
+   2860,
+   610
+  ],
+  [
+   66,
+   695,
+   1463,
+   828
+  ]
+ ],
+ "address": "https://controlai.org/blog/we-cant-wait-for-an-ai-hiroshima",
+ "page_sha256": "6b4aa23c379174bd07562ca9c0d936be4f828d7ab0fba0bc4ad0515b403004a4",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:53:04Z",
+ "paper": [
+  255,
+  255,
+  252
+ ]
+}

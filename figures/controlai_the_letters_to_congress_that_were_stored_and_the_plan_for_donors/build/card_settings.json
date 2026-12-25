@@ -1,0 +1,89 @@
+{
+ "card": {
+  "title": [
+   "An AI safety group got people to write to Congress.",
+   "For months most of those messages weren't delivered.",
+   "It said sorry, and the counter works."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "ControlAI wrote to the people and was sending every late message by paper mail.",
+   "Under six old posts there's a note. No page says how many were late, whether they",
+   "arrived or whether the counter has them. The front page and the post count all of its",
+   "countries, the other two pages only the US."
+  ]
+ },
+ "picture": {
+  "kind": "apologyandcounters",
+  "table": "the_counter",
+  "plan": "the_plan",
+  "tables": [
+   "the_counter",
+   "the_plan"
+  ],
+  "high": 3270,
+  "title_size": 96,
+  "year": [
+   "budget for a year",
+   "$50 million"
+  ],
+  "first": [
+   {
+    "over": "ControlAI, newsletter of July 9, 2026",
+    "more": "",
+    "line": true,
+    "print": [
+     "CUT_issue",
+     0.8
+    ]
+   },
+   {
+    "over": "",
+    "more": "Its last sentence",
+    "line": false,
+    "print": [
+     "CUT_sorry",
+     0.8
+    ]
+   }
+  ],
+  "over": "What its website counts on December 25, 2026, without a word on the late ones",
+  "more": "Messages to lawmakers, on four of its pages",
+  "counters": [
+   {
+    "page": "Front page, December 25, 2026",
+    "messages": "230,000",
+    "say": "Front page",
+    "color": "#3b4a5e"
+   },
+   {
+    "page": "The page About Us, December 25, 2026",
+    "messages": "200,000",
+    "say": "About Us",
+    "color": "#3b4a5e"
+   },
+   {
+    "page": "The page Our Work in the US, December 25, 2026",
+    "messages": "200,000",
+    "say": "Our Work in the US",
+    "color": "#3b4a5e"
+   },
+   {
+    "page": "Post of November 6, 2026",
+    "messages": "200,000",
+    "say": "Post of November 6",
+    "color": "#3b4a5e"
+   }
+  ],
+  "last": {
+   "over": "Its plan for donors, April 2026: about $50 million a year",
+   "more": "On gifts of less than $100,000",
+   "line": true,
+   "print": [
+    "CUT_small",
+    0.8
+   ]
+  }
+ }
+}

@@ -1,0 +1,31 @@
+id	source_id	who	page	words
+Q1	S1	ControlAI	-	We have already built the online campaigning infrastructure for this, and our 180k email subscribers have already sent over 200k messages to their lawmakers about ASI
+Q2	S1	ControlAI	-	On the public awareness side, over 30k people have used our tools to send over 200k messages to their lawmakers about extinction risk from superintelligence, most of them in the US
+Q3	S1	ControlAI	-	After we published this post, we discovered a technical issue with our US contact-lawmaker tool: most forms submitted by supporters in the last few months had been stored but not delivered to congressional offices.
+Q4	S1	ControlAI	-	They are being delivered by physical mail in mid-2026 with a note explaining the delay.
+Q5	S4	ControlAI	-	We have helped a community of 300,000 people to send over 230,000 messages to their lawmakers, most of them in the US, asking them to pass legislation to ban Runaway Machine Intelligence.
+Q6	S5	ControlAI	-	We have mobilized more than 50,000 supporters to send over 200,000 messages to their federal lawmakers in the U.S.
+Q7	S6	ControlAI	-	People have sent over 160,000 messages to lawmakers through our contact tools.
+Q8	S7	ControlAI	-	We recently discovered a technical issue with our US contact-lawmaker form tool: form submissions over recent months were saved but not delivered to congressional offices.
+Q9	S7	ControlAI	-	If you were affected, you should already have an email from us in your inbox with the details.
+Q10	S7	ControlAI	-	We are now sending every undelivered message by physical post, unless the sender asks us to withdraw them, and we are updating our figures in posts containing these numbers to reflect the delay in deliveries.
+Q11	S7	ControlAI	-	We're sorry, and we're fixing the underlying issues so this does not happen again.
+Q12	S8	ControlAI	-	So far people have sent over 160,000 messages with these urging lawmakers to address the risk of extinction posed by superintelligence.
+Q13	S9	ControlAI	-	So far, people have used our contact tools to send lawmakers over 160,000 messages urging them to address the risk of extinction posed by superintelligence.
+Q14	S10	ControlAI	-	So far, people have sent over 160,000 messages using our tools
+Q15	S11	ControlAI	-	Using our tools, over 30,000 people have sent over 200,000 messages to their elected representatives about superintelligence extinction risk
+Q16	S12	ControlAI	-	ControlAI has helped citizens send over 200,000 messages to their federal lawmakers urging them to support legislation to ban the development of runaway machine intelligence.
+Q17	S13	ControlAI	-	So far, our supporters have sent over 200,000 messages to their representatives using our contact tools.
+Q18	S14	ControlAI	-	Using our tools, citizens have sent over 80,000 messages to US and UK lawmakers, with over 10 UK lawmakers joining our campaign as a result!
+Q19	S1	ControlAI	-	Please only consider doing so if this wouldn't significantly impact your financial situation. We don't want anyone to overextend themselves on our behalf, no matter how much they care about the issue.
+Q20	S4	ControlAI	-	If you are interested in supporting ControlAI by making a donation, or if you are looking to partner with us and support our work in other ways, please get in touch.
+Q21	S1	ControlAI	-	We estimate that it would take approximately a $50 million yearly budget in funding to give us a concrete chance at achieving this in the next few years.
+Q22	S1	ControlAI	-	Within a budget of $50 million, we expect that we can achieve on the order of magnitude of 2 billion ad impressions in the US,
+Q23	S1	ControlAI	-	Using this as a reference, and assuming we allocate $16 million to raw ad spend, we'd get somewhere between 700 million and 5.3 billion impressions.
+Q24	S1	ControlAI	-	We roughly expect that the average person will need to see each of our key messages 7 to 10 times in order to remember them, at the bare minimum.
+Q25	S1	ControlAI	-	At this $50 million budget, we estimate that we could grow this base of supporters to 2 million citizens within 1 year.
+Q26	S1	ControlAI	-	Crucially, we choose intermediate goals whose progress we can measure as hard numbers. In this way, we're approximating sales funnels, the gold standard for how companies handle sales.
+Q27	S1	ControlAI	-	With more funding, we think we can turn this into a significant grassroots movement.
+Q28	S1	ControlAI	-	If you're an individual donor who is considering a gift of $100k or more, please reach out at the same address.
+Q29	S1	ControlAI	-	We're currently not set up to receive smaller donations.
+Q30	S1	ControlAI	-	The probabilities are produced mostly by gut feeling, but the major barriers that were considered are the following.

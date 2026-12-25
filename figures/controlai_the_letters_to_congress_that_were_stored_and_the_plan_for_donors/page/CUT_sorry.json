@@ -1,0 +1,56 @@
+{
+ "sha256": "a74cb9645a23d51e2a1f1a77810f2920b22dc22f0f5fbf580d5b59ca42110711",
+ "box": null,
+ "document": "ControlAI, newsletter of July 9, 2026, its passage on the US contact-lawmaker tool",
+ "words": "We’re sorry, and we’re fixing the underlying issues so this does not happen again.",
+ "marked_words": "We’re sorry,",
+ "marks": [
+  [
+   5,
+   0,
+   699,
+   132
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2469,
+   132
+  ],
+  [
+   0,
+   158,
+   2168,
+   290
+  ]
+ ],
+ "row_words": [
+  "We’re sorry, and we’re fixing the underlying",
+  "issues so this does not happen again."
+ ],
+ "places": [
+  [
+   66,
+   47,
+   2535,
+   179
+  ],
+  [
+   66,
+   265,
+   2234,
+   397
+  ]
+ ],
+ "address": "https://controlai.org/blog/we-cant-wait-for-an-ai-hiroshima",
+ "page_sha256": "6b4aa23c379174bd07562ca9c0d936be4f828d7ab0fba0bc4ad0515b403004a4",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:53:31Z",
+ "paper": [
+  255,
+  255,
+  252
+ ]
+}

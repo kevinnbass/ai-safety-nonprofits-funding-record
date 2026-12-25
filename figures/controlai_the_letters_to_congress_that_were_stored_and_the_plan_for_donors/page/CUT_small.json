@@ -1,0 +1,43 @@
+{
+ "sha256": "326c9d4019240bb60450729e9b947c4a0c93551c693e2f26381c21b02ae2c7e8",
+ "box": null,
+ "document": "ControlAI, its plan for a $50 million yearly budget, copy of December 25, 2026",
+ "words": "We're currently not set up to receive smaller donations.",
+ "marked_words": "currently not set up to receive smaller donations.",
+ "marks": [
+  [
+   369,
+   0,
+   3138,
+   130
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3143,
+   130
+  ]
+ ],
+ "row_words": [
+  "We're currently not set up to receive smaller donations."
+ ],
+ "places": [
+  [
+   66,
+   48,
+   3209,
+   178
+  ]
+ ],
+ "address": "https://controlai.org/blog/prevent-asi-plan",
+ "page_sha256": "cf1792ffbaf0e45a6dfb515aed43ac8f35ccaad5f4615a7cd5f45c7d179ead87",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:38:08Z",
+ "paper": [
+  255,
+  255,
+  252
+ ]
+}

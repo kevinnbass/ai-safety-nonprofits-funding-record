@@ -1,0 +1,15 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	ControlAI, "Preventing extinction from ASI on a $50M yearly budget", April 20, 2026, its website on December 25, 2026	https://controlai.org/blog/prevent-asi-plan	controlai_plan_today.html	2026-12-25	cf1792ffbaf0e45a6dfb515aed43ac8f35ccaad5f4615a7cd5f45c7d179ead87
+S2	The same page on November 25, 2026	https://controlai.org/blog/prevent-asi-plan	controlai_plan_20261125.html	2026-11-25	4e968a3d799697872a3df9b891f18ea008429bf880664a118ac4a41f2785575f
+S3	The same text on LessWrong	https://www.lesswrong.com/posts/TnAR5Sf5hphfnzNTr/preventing-extinction-from-asi-on-a-usd50m-yearly-budget	lw_controlai_plan.html	2026-12-25	f6aa6672e6765b0c7f0803d476b0efddedfdd990c234da689a3def538c25ad02
+S4	ControlAI, front page on December 25, 2026	https://controlai.org/	controlai_home.html	2026-12-25	d5464a3e2cedeadc3ce58cbf79d8ab14caf2fc29c8acf47b7820b1da877b887e
+S5	ControlAI, "About Us", December 25, 2026	https://controlai.org/about	controlai_about.html	2026-12-25	967e97df7209c3b342b81f317df276e4c08b88dc541b7adecce244d9cbae6c64
+S6	ControlAI, "Building the coalition to ban superintelligence", April 2, 2026	https://controlai.org/blog/building-the-coalition-to-ban-superintelligence	controlai_coalition.html	2026-12-25	b1a631e83d601a00f7af49aead6c4edbf6037ce7d85286b7bc721392da02e9cb
+S7	ControlAI, newsletter of July 9, 2026, "We Can't Afford to Wait for an AI Hiroshima"	https://controlai.org/blog/we-cant-wait-for-an-ai-hiroshima	controlai_news_jul9.html	2026-12-25	6b4aa23c379174bd07562ca9c0d936be4f828d7ab0fba0bc4ad0515b403004a4
+S8	ControlAI, post of March 6, 2026	https://controlai.org/blog/the-exponential	controlai_mar6.html	2026-12-25	b6d45caec269849f8c396ab6f9d3a3e908d432dffb7c7d62d0622f42b5a2e7e3
+S9	ControlAI, post of March 12, 2026	https://controlai.org/blog/new-poll-people-dont-want-superintelligence	controlai_mar12.html	2026-12-25	60544e6e08013b1ad5a3331439f3d8217d6aa873b6e0e6923201de769f1e2be0
+S10	ControlAI, post of March 19, 2026	https://controlai.org/blog/were-already-losing-control-of-ai	controlai_mar19.html	2026-12-25	00c11aa1be8fa1ae1994b202ac4fdb5b04405981048324872050f913ebaa614d
+S11	ControlAI, post of April 23, 2026	https://controlai.org/blog/how-can-we-ban-superintelligence	controlai_apr23.html	2026-12-25	67f59a3cbde11dfc3365fceec1bf0bc443c6cf498f81aadcbc6a20c1ba7606e0
+S12	ControlAI, "Our Work in the US", December 25, 2026	https://controlai.org/our-work-in-us	controlai_us.html	2026-12-25	0dc1e1cb5f54a0025b99dc19390ff8f1ccee0e19e9d975c7ee92c40359f517f1
+S13	ControlAI, post of November 6, 2026	https://controlai.org/blog/125-uk-and-canadian-lawmakers-urge-a-ban-on-runaway-machine-intelligence	controlai_nov6.html	2026-12-25	92738284349a23bdacb35343f883ab3b30ed1e6e822afe22914f43dae32d8911
+S14	ControlAI, post of November 6, 2025	https://controlai.org/blog/85-uk-politicians-support-binding	controlai_nov2025.html	2026-12-25	b9b72f25a6659039e10813fc5fdb84913584b1e797d0af39ab98120de904c786
