@@ -1,0 +1,14 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	QuitGPT, the page for groups that want to endorse or partner	https://quitgpt.org/endorse	quitgpt_endorse_nov24.html	2026-11-24	39cc3a6031153f783d3be64dc59440b7cac8ae6bb258de74fa91db02dadec9d1
+S2	QuitGPT, front page	https://quitgpt.org/	quitgpt_front_nov25.html	2026-11-25	3968d5dbedc522306ba898692cc4e71fe909cdaf327c6c0a721281c31b21820a
+S3	Letter of ten groups to Leaders Schumer and Jeffries, on the site of Guardrails Action	https://guardrailsaction.org/wp-content/uploads/2026/11/Guardrails__Nvidia.pdf	guardrails_nvidia_letter.pdf	2026-11-24	9048e9ad8c8a5be3b0ccb5db62a65725a2e5651674e32a39f08d8aa28035340c
+S4	Common Dreams, Jake Johnson, November 13, 2026	https://www.commondreams.org/news/democrats-investigate-nvidia	commondreams_letter.html	2026-12-24	240c96992af99ec75815dec2c1661105d88c20257c5aa86338b73c9d52e57121
+S5	Psst.org, interview with the organizers of QuitGPT, April 27, 2026	https://psstpsst.substack.com/p/raving-against-the-machine-inside	psst.html	2026-12-24	167c263e412ff7e6b28e0ec8d9065bd484cb4aaa8c44b83f16ebf625d55e4c2a
+S6	Euronews, March 2, 2026	https://www.euronews.com/2026/03/02/cancel-chatgpt-ai-boycott-surges-after-openai-pentagon-military-deal	euronews.html	2026-12-24	8f03b8a61539ee62aea5cd01747eb4232661bfd7ea7578be923774c9243bbca0
+S7	MIT Technology Review, February 10, 2026	https://www.technologyreview.com/2026/02/10/1132577/a-quitgpt-campaign-is-urging-people-to-cancel-chatgpt-subscriptions/	techreview.html	2026-12-24	fb4885ca799c9eac3d46b78ad358499856708d5bac58b9f075838c4b8b4cda44
+S8	Berkeley Political Review, Elias S. Myers, June 15, 2026	https://berkeleypoliticalreview.org/2026/06/15/rave-against-the-machine/	bpr.html	2026-12-24	60875d98ed7140bc7c91e8b44c56880d8f44d458258ffaa86868c47b0b4496c6
+S9	Firewall Action, jobs	https://firewallaction.org/jobs	fw_jobs.html	2026-12-24	897e6f1018bfebd8ab416e684c638d0d32a3c7a967e4406a79f86b402836d8d0
+S10	Firewall Action, about	https://firewallaction.org/about	fw_about.html	2026-12-24	02a1c73dddeafa66695551ee3a7a2e862444d566915d8715d576638aa6371578
+S11	LessWrong, Eric Neyman, December 24, 2026	https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations	lw5_neyman_nonpolitical.html	2026-12-24	336b73b638d5eeb634c9a8761ff7818ab277e8697619aae0dfb0b120b24cb8bd
+S12	Senate Banking Committee, hearing of December 3, 2026	https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls	committee_hearing_dec3.html	2026-12-03	cab7dc927ba72a586d972ac53e54b534d2c18cf200bc87da8e02f0ac18f10a6a
+S13	Senator Elizabeth Warren, opening statement at the hearing of December 17, 2026	https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-hearing-with-commerce-secretary-howard-lutnick	warren_dec17.html	2026-12-18	ac0678aa127e6ff14f9d530da135742a491595246e29aac7345bdae3e8493eae

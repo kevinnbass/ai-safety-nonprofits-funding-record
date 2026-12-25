@@ -1,0 +1,99 @@
+{
+ "card": {
+  "title": [
+   "The group behind the ChatGPT boycott wrote down its goals.",
+   "One of them is about Republicans.",
+   "It also signed the letter that wants Jensen Huang under oath."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "The goal in yellow is one of three secondary goals. The main one is about OpenAI and",
+   "President Trump. The letter doesn't speak of the goal, and nothing shows that the other",
+   "nine groups share it. We found no paper that says that Anthropic had anything to do",
+   "with the boycott. QuitGPT now calls itself Firewall. Sources: quitgpt.org, Guardrails",
+   "Action, Common Dreams, U.S. Senate."
+  ]
+ },
+ "picture": {
+  "kind": "wroteit",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3750,
+  "title_size": 96,
+  "columns": {
+   "id": "id",
+   "words": "words"
+  },
+  "goals": {
+   "over": "QuitGPT's page for groups that want to join, Nov. 24, 2026 (set in our type):",
+   "said": {
+    "Q1": "Let's smash these technofascists",
+    "Q2": "QuitGPT is an anti-authoritarian, corporate campaign to impose costs on OpenAI for enabling authoritarianism. Our goal is to prevent them from enabling the Trump regime in the future. Our secondary goals include slowing AI development and deployment, pressuring other AI companies to stand with democracy, and tethering GOP authoritarians to AI scammers in the public imagination."
+   },
+   "headline": "Q1",
+   "second": "Mission and Values",
+   "paragraph": "Q2",
+   "lit": "tethering GOP authoritarians to AI scammers in the public imagination.",
+   "size": 86
+  },
+  "letter": {
+   "over": "From a letter to the Democratic leaders in Congress, Nov. 13, 2026:",
+   "cut": "CUT_demand",
+   "size": 0.346,
+   "quotation": "Q10",
+   "signed": "Ten groups signed it, QuitGPT is one of them:",
+   "who": "QuitGPT",
+   "signers": [
+    "Guardrails Action",
+    "Indivisible",
+    "American Federation of Teachers",
+    "Demand Progress Action",
+    "Irreplaceable",
+    "Who Decides",
+    "QuitGPT",
+    "Revolving Door Project",
+    "Citizens for Safe AI",
+    "Workstream Nonprofit"
+   ]
+  },
+  "days": {
+   "head": "Both men have testified since, but the letter is about the new Congress:",
+   "since": "2026-11-10",
+   "until": "2027-02-07",
+   "points": [
+    {
+     "day": "2026-11-13",
+     "says": [
+      "Nov. 13",
+      "the letter"
+     ]
+    },
+    {
+     "day": "2026-12-03",
+     "says": [
+      "Dec. 3",
+      "Huang"
+     ]
+    },
+    {
+     "day": "2026-12-17",
+     "says": [
+      "Dec. 17",
+      "Lutnick"
+     ]
+    }
+   ],
+   "span": {
+    "from": "2027-01-03",
+    "to": "2027-02-02",
+    "says": [
+     "From Jan. 3, 2027",
+     "30 days for the hearings"
+    ]
+   }
+  }
+ }
+}

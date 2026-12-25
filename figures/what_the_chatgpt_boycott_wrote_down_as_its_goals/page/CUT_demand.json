@@ -1,0 +1,58 @@
+{
+ "sha256": "acd7e55ebdcf13fc35a3d7abe658f7061be8d106de5b585598940f5d211d6bad",
+ "box": null,
+ "document": "Letter of ten groups to Leaders Schumer and Jeffries, November 13, 2026, page 1, the second of its three demands",
+ "words": "Hold public hearings within the first 30 days of the new Congress, seeking sworn testimony from former Nvidia CEO Jensen Huang, Commerce Secretary Howard Lutnick, and Under Secretary of Commerce for Industry and Security Jeffrey Kessler.",
+ "marked_words": "sworn testimony Jensen Huang, Howard Lutnick,",
+ "marks": [
+  [
+   5954,
+   4,
+   7297,
+   223
+  ],
+  [
+   1619,
+   266,
+   2747,
+   485
+  ],
+  [
+   4536,
+   266,
+   5862,
+   485
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   7740,
+   751
+  ]
+ ],
+ "row_words": [
+  "Hold public hearings within the first 30 days of the new Congress, seeking sworn testimony from",
+  "former Nvidia CEO Jensen Huang, Commerce Secretary Howard Lutnick, and Under Secretary",
+  "of Commerce for Industry and Security Jeffrey Kessler."
+ ],
+ "places": [
+  [
+   1932,
+   8370,
+   9672,
+   9121
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://guardrailsaction.org/wp-content/uploads/2026/11/Guardrails__Nvidia.pdf",
+ "page": 1,
+ "page_sha256": "9048e9ad8c8a5be3b0ccb5db62a65725a2e5651674e32a39f08d8aa28035340c",
+ "how": "three whole lines of the PDF, rendered at 1296 dots an inch, nothing set anew",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

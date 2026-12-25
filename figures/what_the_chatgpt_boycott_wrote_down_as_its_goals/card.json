@@ -1,0 +1,599 @@
+{
+ "card": {
+  "days": {
+   "head": "Both men have testified since, but the letter is about the new Congress:",
+   "points": [
+    {
+     "day": "2026-11-13",
+     "says": [
+      "Nov. 13",
+      "the letter"
+     ]
+    },
+    {
+     "day": "2026-12-03",
+     "says": [
+      "Dec. 3",
+      "Huang"
+     ]
+    },
+    {
+     "day": "2026-12-17",
+     "says": [
+      "Dec. 17",
+      "Lutnick"
+     ]
+    }
+   ],
+   "since": "2026-11-10",
+   "span": {
+    "from": "2027-01-03",
+    "says": [
+     "From Jan. 3, 2027",
+     "30 days for the hearings"
+    ],
+    "to": "2027-02-02"
+   },
+   "until": "2027-02-07"
+  },
+  "foot": [
+   "The goal in yellow is one of three secondary goals. The main one is about OpenAI and",
+   "President Trump. The letter doesn’t speak of the goal, and nothing shows that the other",
+   "nine groups share it. We found no paper that says that Anthropic had anything to do",
+   "with the boycott. QuitGPT now calls itself Firewall. Sources: quitgpt.org, Guardrails",
+   "Action, Common Dreams, U.S. Senate."
+  ],
+  "goals": {
+   "head": "Let’s smash these technofascists",
+   "lit": "tethering GOP authoritarians to AI scammers in the public imagination.",
+   "over": "QuitGPT’s page for groups that want to join, Nov. 24, 2026 (set in our type):",
+   "second": "Mission and Values",
+   "size": 86,
+   "text": "QuitGPT is an anti-authoritarian, corporate campaign to impose costs on OpenAI for enabling authoritarianism. Our goal is to prevent them from enabling the Trump regime in the future. Our secondary goals include slowing AI development and deployment, pressuring other AI companies to stand with democracy, and tethering GOP authoritarians to AI scammers in the public imagination."
+  },
+  "high": 3750,
+  "kind": "wroteit",
+  "letter": {
+   "cut": "CUT_demand",
+   "marks": [
+    [
+     5954,
+     4,
+     7297,
+     223
+    ],
+    [
+     1619,
+     266,
+     2747,
+     485
+    ],
+    [
+     4536,
+     266,
+     5862,
+     485
+    ]
+   ],
+   "over": "From a letter to the Democratic leaders in Congress, Nov. 13, 2026:",
+   "signed": "Ten groups signed it, QuitGPT is one of them:",
+   "signers": [
+    "Guardrails Action",
+    "Indivisible",
+    "American Federation of Teachers",
+    "Demand Progress Action",
+    "Irreplaceable",
+    "Who Decides",
+    "QuitGPT",
+    "Revolving Door Project",
+    "Citizens for Safe AI",
+    "Workstream Nonprofit"
+   ],
+   "size": 0.346,
+   "who": "QuitGPT",
+   "words": "Hold public hearings within the first 30 days of the new Congress, seeking sworn testimony from former Nvidia CEO Jensen Huang, Commerce Secretary Howard Lutnick, and Under Secretary of Commerce for Industry and Security Jeffrey Kessler."
+  },
+  "title": [
+   "The group behind the ChatGPT boycott wrote down its goals.",
+   "One of them is about Republicans.",
+   "It also signed the letter that wants Jensen Huang under oath."
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2821,
+    217
+   ],
+   "text": "The group behind the ChatGPT boycott wrote down its goals."
+  },
+  {
+   "box": [
+    130,
+    251,
+    1636,
+    343
+   ],
+   "text": "One of them is about Republicans."
+  },
+  {
+   "box": [
+    130,
+    377,
+    2807,
+    468
+   ],
+   "text": "It also signed the letter that wants Jensen Huang under oath."
+  },
+  {
+   "box": [
+    130,
+    3572,
+    1327,
+    3635
+   ],
+   "text": "Action, Common Dreams, U.S. Senate."
+  },
+  {
+   "box": [
+    130,
+    3478,
+    2675,
+    3546
+   ],
+   "text": "with the boycott. QuitGPT now calls itself Firewall. Sources: quitgpt.org, Guardrails"
+  },
+  {
+   "box": [
+    130,
+    3385,
+    2733,
+    3452
+   ],
+   "text": "nine groups share it. We found no paper that says that Anthropic had anything to do"
+  },
+  {
+   "box": [
+    130,
+    3292,
+    2835,
+    3359
+   ],
+   "text": "President Trump. The letter doesn’t speak of the goal, and nothing shows that the other"
+  },
+  {
+   "box": [
+    130,
+    3198,
+    2797,
+    3266
+   ],
+   "text": "The goal in yellow is one of three secondary goals. The main one is about OpenAI and"
+  },
+  {
+   "box": [
+    130,
+    530,
+    2387,
+    594
+   ],
+   "text": "QuitGPT’s page for groups that want to join, Nov. 24, 2026 (set in our type):"
+  },
+  {
+   "box": [
+    174,
+    644,
+    1894,
+    732
+   ],
+   "text": "Let’s smash these technofascists"
+  },
+  {
+   "box": [
+    174,
+    826,
+    984,
+    895
+   ],
+   "text": "Mission and Values"
+  },
+  {
+   "box": [
+    174,
+    945,
+    2651,
+    1031
+   ],
+   "text": "QuitGPT is an anti-authoritarian, corporate campaign to impose"
+  },
+  {
+   "box": [
+    174,
+    1058,
+    2523,
+    1143
+   ],
+   "text": "costs on OpenAI for enabling authoritarianism. Our goal is to"
+  },
+  {
+   "box": [
+    174,
+    1169,
+    2671,
+    1255
+   ],
+   "text": "prevent them from enabling the Trump regime in the future. Our"
+  },
+  {
+   "box": [
+    174,
+    1282,
+    2719,
+    1367
+   ],
+   "text": "secondary goals include slowing AI development and deployment,"
+  },
+  {
+   "box": [
+    174,
+    1394,
+    2506,
+    1479
+   ],
+   "text": "pressuring other AI companies to stand with democracy, and"
+  },
+  {
+   "box": [
+    174,
+    1506,
+    2425,
+    1591
+   ],
+   "text": "tethering GOP authoritarians to AI scammers in the public"
+  },
+  {
+   "box": [
+    174,
+    1619,
+    660,
+    1703
+   ],
+   "text": "imagination."
+  },
+  {
+   "box": [
+    130,
+    1802,
+    2136,
+    1864
+   ],
+   "text": "From a letter to the Democratic leaders in Congress, Nov. 13, 2026:"
+  },
+  {
+   "box": [
+    130,
+    2244,
+    1346,
+    2303
+   ],
+   "text": "Ten groups signed it, QuitGPT is one of them:"
+  },
+  {
+   "box": [
+    158,
+    2334,
+    573,
+    2377
+   ],
+   "text": "Guardrails Action"
+  },
+  {
+   "box": [
+    158,
+    2422,
+    396,
+    2464
+   ],
+   "text": "Indivisible"
+  },
+  {
+   "box": [
+    158,
+    2509,
+    960,
+    2551
+   ],
+   "text": "American Federation of Teachers"
+  },
+  {
+   "box": [
+    158,
+    2596,
+    762,
+    2649
+   ],
+   "text": "Demand Progress Action"
+  },
+  {
+   "box": [
+    158,
+    2683,
+    471,
+    2736
+   ],
+   "text": "Irreplaceable"
+  },
+  {
+   "box": [
+    1538,
+    2335,
+    1864,
+    2377
+   ],
+   "text": "Who Decides"
+  },
+  {
+   "box": [
+    1538,
+    2422,
+    1759,
+    2467
+   ],
+   "text": "QuitGPT"
+  },
+  {
+   "box": [
+    1538,
+    2509,
+    2090,
+    2562
+   ],
+   "text": "Revolving Door Project"
+  },
+  {
+   "box": [
+    1538,
+    2595,
+    2000,
+    2638
+   ],
+   "text": "Citizens for Safe AI"
+  },
+  {
+   "box": [
+    1538,
+    2683,
+    2075,
+    2736
+   ],
+   "text": "Workstream Nonprofit"
+  },
+  {
+   "box": [
+    130,
+    2795,
+    2284,
+    2857
+   ],
+   "text": "Both men have testified since, but the letter is about the new Congress:"
+  },
+  {
+   "box": [
+    1792,
+    2982,
+    2250,
+    3032
+   ],
+   "text": "From Jan. 3, 2027"
+  },
+  {
+   "box": [
+    1792,
+    3046,
+    2382,
+    3101
+   ],
+   "text": "30 days for the hearings"
+  },
+  {
+   "box": [
+    200,
+    2982,
+    380,
+    3024
+   ],
+   "text": "Nov. 13"
+  },
+  {
+   "box": [
+    200,
+    3048,
+    414,
+    3090
+   ],
+   "text": "the letter"
+  },
+  {
+   "box": [
+    816,
+    2982,
+    977,
+    3024
+   ],
+   "text": "Dec. 3"
+  },
+  {
+   "box": [
+    816,
+    3048,
+    978,
+    3101
+   ],
+   "text": "Huang"
+  },
+  {
+   "box": [
+    1247,
+    2982,
+    1425,
+    3024
+   ],
+   "text": "Dec. 17"
+  },
+  {
+   "box": [
+    1247,
+    3048,
+    1425,
+    3090
+   ],
+   "text": "Lutnick"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    612,
+    2870,
+    772
+   ],
+   "name": "the headline",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    788,
+    2870,
+    1746
+   ],
+   "name": "the goals",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1882,
+    2870,
+    2202
+   ],
+   "name": "the print CUT_demand"
+  },
+  {
+   "box": [
+    130,
+    2318,
+    1490,
+    2396
+   ],
+   "name": "the signer Guardrails Action",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2405,
+    1490,
+    2483
+   ],
+   "name": "the signer Indivisible",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2492,
+    1490,
+    2570
+   ],
+   "name": "the signer American Federation of Teachers",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2579,
+    1490,
+    2657
+   ],
+   "name": "the signer Demand Progress Action",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2666,
+    1490,
+    2744
+   ],
+   "name": "the signer Irreplaceable",
+   "under": true
+  },
+  {
+   "box": [
+    1510,
+    2318,
+    2870,
+    2396
+   ],
+   "name": "the signer Who Decides",
+   "under": true
+  },
+  {
+   "box": [
+    1510,
+    2405,
+    2870,
+    2483
+   ],
+   "name": "the signer QuitGPT",
+   "under": true
+  },
+  {
+   "box": [
+    1510,
+    2492,
+    2870,
+    2570
+   ],
+   "name": "the signer Revolving Door Project",
+   "under": true
+  },
+  {
+   "box": [
+    1510,
+    2579,
+    2870,
+    2657
+   ],
+   "name": "the signer Citizens for Safe AI",
+   "under": true
+  },
+  {
+   "box": [
+    1510,
+    2666,
+    2870,
+    2744
+   ],
+   "name": "the signer Workstream Nonprofit",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2897,
+    2870,
+    2953
+   ],
+   "name": "the days",
+   "under": true
+  }
+ ],
+ "size": 1
+}
