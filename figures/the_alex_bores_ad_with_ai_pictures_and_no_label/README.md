@@ -45,6 +45,8 @@ The memo to the first one, under his name: "Voters have a right to know when pol
 
 That bill was for "any form of media including text, image, video or sound fully or partially created or modified through the use of artificial intelligence algorithms". Google's words are "edited or generated". But it never became law, and none of the others was a rule for this ad on the day it came out.
 
+A narrower rule did become law in 2024, in the state budget. In [his newsletter](https://nyassembly.gov/write/upload/member_files/073/pdfs/20240510_0110396.pdf) of May 2024 Bores told his voters that the budget has legislation in it that he introduced: "Now, campaigns that use AI will have to disclose that on their ads". [That rule](https://newyork.public.law/laws/n.y._election_law_section_14-106) is for pictures that pass for real, and only if whoever runs the ad knows that they are deceptive. If it covers this ad is open, see [LIMITS.md](LIMITS.md).
+
 The memo to [the law of December 19, 2026](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A06540&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y): "To require companies providing synthetic content creations systems providers to apply provenance data to synthetic content produced by a generative artificial intelligence system"
 
 ## Whose ad it is
@@ -109,6 +111,8 @@ Public First Action had put a label on AI pictures before. [Its ad of February 1
 The voice: "New Yorkers know something about loyalty. We showed up for Ewing, for Marbury, and Melo, for every team that broke our hearts a different way. We're done waiting, and so is Alex Bores. In Albany, he took on the housing crisis. In Washington, he'll cap your drug costs, protect Medicare, defend reproductive freedom, stand up to Donald Trump. The people who stuck with the city deserve a congressman who'll stick with them. Alex Bores for Congress. Jobs and Democracy PAC is responsible for the content of this advertising."
 
 On the picture of the crowd a banner says "CHAMPS!", next to a logo in the shape of the Knicks' logo. The ad came out on June 5, and the Knicks won the title [on June 13](https://www.nba.com/news/4-takeaways-knicks-spurs-game-5). That alone would prove nothing, see [LIMITS.md](LIMITS.md).
+
+Corrected on Dec. 25, 2026: the rule on AI in political ads that New York put into its budget in 2024 is on the page now, with what Bores told his voters about it. Before that it only stood in the limits.
 
 ## Check the tables
 

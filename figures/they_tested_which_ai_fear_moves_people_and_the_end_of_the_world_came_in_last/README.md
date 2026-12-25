@@ -117,6 +117,9 @@ The list in the release is the center's, "a framework of common-sense safeguards
 
 - In May 2022 Will MacAskill told [80,000 Hours](https://80000hours.org/podcast/episodes/will-macaskill-ambition-longtermism-mental-health/) of message tests that weren't public yet. In them "risks from AI does quite poorly".
 - In October 2026 the PR firm Bryson Gillette put another result over [its newsletter](https://www.brysongillette.com/2026/10/15/message-received-voters-fear-extinction-more-than-layoffs/): "Voters Fear Extinction More Than Layoffs". That poll asked voters how concerned they are, a year later. This one asked which message moves people to act. Both can be true.
+- In summer 2026 the Seismic Foundation asked 8,000 voters itself, in two polls, and two of the paper's authors wrote about it on [December 15, 2026](https://thefaultlineseismic.substack.com/p/foreshocks-revealing-the-three-publics). The question was what people worry about, and not what moves them to act. There losing control of AI "with a catastrophic impact on humanity" came fourth of eight with 23 percent, one point above children, by the chart in that article. The article still says that "worries about jobs and catastrophic risk lack the ingredients of an effective social movement".
+
+Corrected on Dec. 25, 2026: the foundation's own polls of summer 2026 are on the page now. In them losing control of AI isn't last.
 
 ## Check it
 

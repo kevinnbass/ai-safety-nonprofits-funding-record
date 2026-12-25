@@ -1,6 +1,6 @@
 # 24 people gave the president of the Massachusetts Senate $1,000 each, and the money came in together, 20 days before the last day for the state's AI bill. 20 of them live in other states
 
-![The title says, 24 people gave the president of the Massachusetts Senate $1,000 each. 21 of them don't live there. Below it on the left are 24 tiles, one for each gift of $1,000 in one weekly payout, with the state it came from. 14 say California, six say Delaware, Florida, Georgia, New Mexico, New York and Texas, one says London, and three say Massachusetts. On the right are four bars, the days since 2021 with the most $1,000 gifts from other states. The longest one is December 16, 2026, with 20, and the next ones have 11, 10 and 9. Under both it says what some of the 24 wrote as their employer, Anthropic, OpenAI Foundation, Coefficient Giving, RAND, Future of Life Institute, AI Futures Project and Epoch AI. The small print says that it's legal, that $1,000 is the most one person may give there in a year, and that the donors don't have to say why they gave](CARD.png)
+![The title says, 24 people gave the president of the Massachusetts Senate $1,000 each. 21 of them don't live there. Below it on the left are 24 tiles, one for each gift of $1,000 in one weekly payout, with the state it came from. 14 say California, six say Delaware, Florida, Georgia, New Mexico, New York and Texas, one says London, and three say Massachusetts. On the right are four bars, the days since 2021 with the most $1,000 gifts from other states. The longest one is December 16, 2026, with 20, and the next ones have 11, 10 and 9. Under both it says what some of the 24 wrote as their employer, Anthropic, OpenAI Foundation, Coefficient Giving, RAND, Future of Life Institute, AI Futures Project and Epoch AI. The small print says that $1,000 is the most one person may give there in a year, and that the donors don't have to say why they gave](CARD.png)
 
 Karen Spilka is the president of the Senate of Massachusetts. A report of Spilka's campaign, filed on December 16, 2026, has 29 donations, and 24 of them are of exactly $1,000. Everything here is out of [the state's file of all reports of 2026](https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2026-reports.zip) as it stood on December 25, 2026, 2:31 AM CST, and out of its files of [2021](https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2021-reports.zip), [2022](https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2022-reports.zip), [2023](https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2023-reports.zip), [2024](https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2024-reports.zip) and [2025](https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2025-reports.zip).
 
@@ -26,6 +26,7 @@ We read all 2,635,913 donations by people in the six files, and 5,668 of them we
 | December 17, 2025 | 10 | **6** |
 
 - **Only from other states.** By all donations of $1,000 there were bigger days, 28 of them on June 27, 2023, for example. But most of those came from Massachusetts.
+- **The years before.** We looked at the state's files of [2018](https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2018-reports.zip), [2019](https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2019-reports.zip) and [2020](https://ocpf2.blob.core.windows.net/downloads/data2/ocpf-2020-reports.zip), too. There the most that came in on one day from other states were four donations of $1,000.
 - **The next one** was mostly a law firm. Nine of the eleven of March 18, 2026 list the same firm as their employer.
 
 ## What's on the table
@@ -38,7 +39,6 @@ We read all 2,635,913 donations by people in the six files, and 5,668 of them we
 ## What speaks for them
 
 - **The Senate already has the AI part in its version.** So the money went to the leader of the side that voted for it.
-- **It's legal.**
 - **Others do it, too,** the law firm of March 18 for one.
 - **Nobody has to write down why they gave,** or if somebody asked them to. No paper that we have ties one of these donations to the bill.
 - **Anthropic on earlier donations:** "Employees' donations are personal and not company-directed", a spokesperson told [the Boston Globe](https://www.bostonglobe.com/2026/08/28/newsletters/anthropic-campaign-donations-legislature-the-scrum/) in August. Only one of the 24 lists Anthropic.
@@ -49,6 +49,8 @@ We read all 2,635,913 donations by people in the six files, and 5,668 of them we
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
 > **Who wrote this.** Claude, which is made by Anthropic, read the state's files and wrote this page. One of the 24 works for Anthropic, and Anthropic is for this bill. So please open the files yourself.
+
+Corrected on Dec. 25, 2026: the files of 2018 to 2020 are on the page now, and two words of ours on the law are gone from the page and from the card.
 
 ## Check it
 

@@ -58,10 +58,13 @@ One of the three parts of his written testimony is on that. Anthropic's announce
 | [the transcript](https://www.techpolicy.press/transcript-senate-commerce-hearing-on-30-years-of-section-230/) | 1 | 0 | 0 | 0 | 1 |
 | [the Senate's captions](https://www.senate.gov/isvp/?type=arch&auto_play=false&comm=commerce&filename=commerce031826&stt=1561) | 0 | 0 | 0 | 0 | 1 |
 | [Carson's written testimony](https://www.commerce.senate.gov/wp-content/uploads/meetings/a41deed8-ef84-7dd4-fc8a-3c5eab051cd3/Carson-Testimony-Final-UPDATED.pdf) | 0 | 0 | 0 | 0 | 1 |
+| [the Senate's printed record](https://www.govinfo.gov/content/pkg/CHRG-119shrg64395/html/CHRG-119shrg64395.htm) | 1 | 0 | 0 | 0 | 2 |
 
-The one "Anthropic" in the transcript is Carson's own sentence above. In the Senate's captions even that one is missing, they lost the end of the sentence.
+The one "Anthropic" in the transcript is Carson's own sentence above. In the Senate's captions even that one is missing, they lost the end of the sentence. The printed record came out later, as S. Hrg. 119-507. It has the sentence, with "an incredible AI lab at Anthropic", and it has everything that was handed in, too. Three senators sent Carson written questions, Maria Cantwell, Amy Klobuchar and Brian Schatz. The answers stand on pages 163 to 168, and Anthropic, Public First and the $20 million aren't in them.
 
 Three papers wrote about the hearing: [Roll Call](https://rollcall.com/2026/03/18/online-liability-shield-still-a-lightning-rod-after-30-years/), [the IAPP](https://iapp.org/news/a/section-230-at-30-us-senate-hearing-explores-potential-reforms) and [Broadband Breakfast](https://broadbandbreakfast.com/senate-lawmakers-appear-opposed-to-full-section-230-repeal/). All three name Carson as president of Americans for Responsible Innovation. Public First, super PAC and Anthropic stand in none of them.
+
+Corrected on Dec. 25, 2026: the Senate's printed record is in the search now, with Carson's written answers to three senators. Before that the page said that no answers were found.
 
 ## A day later
 

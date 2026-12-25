@@ -12,3 +12,4 @@ Q10	the_check/1_the_whole_ad.txt	Google's Gemini app, on the whole ad	The visual
 Q11	the_check/2_the_crowd.txt	Google's Gemini app, on the crowd	most or all of this image was generated or edited with Google AI, based on a detected SynthID watermark.
 Q12	the_check/1_the_whole_ad.txt	Google's Gemini app, a caution	Treat provenance signals as one data point alongside trusted reporting and ad disclosures.
 Q13	the_check/2_the_crowd.txt	Google's Gemini app, a caution	it's best to treat watermark detection as one signal alongside other context.
+Q14	S24	Alex Bores, his newsletter as a member of the State Assembly, page 2	Now, campaigns that use AI will have to disclose that on their ads

@@ -23,10 +23,10 @@
    "Future of Life Institute · AI Futures Project · Epoch AI"
   ],
   "foot": [
-   "It’s legal, and $1,000 is the most that one person may give there in a year. The donors",
-   "don’t have to say why they gave. The Senate has voted for a section on AI, the House’s",
-   "version doesn’t have it. Source: the state’s campaign finance office, all reports from",
-   "2021 to December 25, 2026."
+   "$1,000 is the most that one person may give there in a year. The donors don’t have",
+   "to say why they gave. The Senate has voted for a section on AI, the House’s version",
+   "doesn’t have it. Source: the state’s campaign finance office, all reports from 2021",
+   "to December 25, 2026."
   ],
   "high": 2478,
   "key": [
@@ -178,37 +178,37 @@
    "box": [
     130,
     2300,
-    1019,
+    850,
     2363
    ],
-   "text": "2021 to December 25, 2026."
+   "text": "to December 25, 2026."
   },
   {
    "box": [
     130,
     2206,
-    2695,
+    2621,
     2274
    ],
-   "text": "version doesn’t have it. Source: the state’s campaign finance office, all reports from"
+   "text": "doesn’t have it. Source: the state’s campaign finance office, all reports from 2021"
   },
   {
    "box": [
     130,
     2112,
-    2816,
+    2720,
     2180
    ],
-   "text": "don’t have to say why they gave. The Senate has voted for a section on AI, the House’s"
+   "text": "to say why they gave. The Senate has voted for a section on AI, the House’s version"
   },
   {
    "box": [
     130,
     2011,
-    2777,
+    2699,
     2086
    ],
-   "text": "It’s legal, and $1,000 is the most that one person may give there in a year. The donors"
+   "text": "$1,000 is the most that one person may give there in a year. The donors don’t have"
   },
   {
    "box": [

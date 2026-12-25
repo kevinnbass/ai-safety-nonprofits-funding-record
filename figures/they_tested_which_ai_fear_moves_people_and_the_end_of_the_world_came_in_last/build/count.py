@@ -41,13 +41,13 @@ cell=lambda v:'not on it' if v=='-' else f'"{v}"'
 if [(u['paper_november_2025']!='-',u['release_december_2026']!='-') for u in U]!=[(True,True)]*3+[(True,False)]+[(False,True)]*2: bad('the two lists')
 need("| The rule | On the paper's list, November 2025 | In the release, December 2026 |")
 for u in U: need(f"| {u['rule']} | {cell(u['paper_november_2025'])} | {cell(u['release_december_2026']).replace('on it','in it')} |")
-if [q['source_id'] for q in Q]!='S1 S1 S1 S1 S1 S1 S1 S1 S1 S6 S6 S7 S8 S10 S12 S13 S1 S1 S1 S1 S1 S15 S15 S16 S1 S15 S15'.split() or [q['id'] for q in Q]!=[f'Q{i}' for i in range(1,28)]: bad('ids of the quotations')
+if [q['source_id'] for q in Q]!='S1 S1 S1 S1 S1 S1 S1 S1 S1 S6 S6 S7 S8 S10 S12 S13 S1 S1 S1 S1 S1 S15 S15 S16 S1 S15 S15 S18'.split() or [q['id'] for q in Q]!=[f'Q{i}' for i in range(1,29)]: bad('ids of the quotations')
 for q in Q:
     if '"'+q['words'] not in R+L and q['id']!='Q14': bad(q['id']+' is not on the page')
 if Q and Q[13]['words'].lower().rstrip('.')!=Q[1]['words'].lower(): bad("Alexander's words in the post and in the paper")
 for w in ('# They tested 18 warnings about AI on 1,063 Americans to see which one makes people act. Jobs came first, the end of the world last\n','On October 20 and 21, 2025 they asked 1,063 people','with four of the 18 messages at a time','**The paper is public and has its authors\' names on it.** Every campaign tests its messages.','made by Anthropic','They shut out thoughts of death','is about Russians who took a joke on television for true','its first year, is filed under the name Seismic Catalyst Foundation','leaves out all the others','with $87,500. The public copy',"The return doesn't say what the research was for.",'who also sits on its board','Both can be true.',"there's nothing in it about the end of the world.**","It doesn't name the paper, either.",'On December 10, 2026 the Child First',"Alan Shimel wrote about the foundation's money first","The test isn't in that piece.",'Step one of the paper\'s plan has the same two words, "emotionally resonant".',"The list in the release is the center's, "): need(w)
 for w in ('**No paper says that this test is behind the ads.**','**The ads are for rules for children.**','make sense for children alone',"**The parents' group has an aim of its own.**","**What the ads cost isn't known here.**",'Nothing here says that they were for these ads.',"**They don't make the other harms up.**",'prints three of the 18','The others stand in the paper.','Its plainest message is 17th.',"The scores aren't percent.",'by eye','**A preprint.**','Nothing says that they were for this paper.','nothing says that Anthropic has a part in the foundation','**Nobody was asked.**'): need(w,L)
-if [s['source_id'] for s in S]!=[f'S{i}' for i in range(1,18)]: bad('ids of the sources')
+if [s['source_id'] for s in S]!=[f'S{i}' for i in range(1,19)]: bad('ids of the sources')
 for x in S:
     if '('+x['address']+')' not in R+L: bad('source without a link: '+x['source_id'])
     if not re.fullmatch('[0-9a-f]{64}',x['sha256_of_the_saved_file']): bad('hash of '+x['source_id'])

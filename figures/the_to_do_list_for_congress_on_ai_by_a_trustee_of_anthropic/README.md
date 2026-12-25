@@ -37,11 +37,14 @@ Both sums were public eleven days before the list. They stand in [the first vers
 | [The report "Democracy in Africa and U.S. Policy: The Cases of Mozambique and Tanzania"](https://www.cnas.org/publications/reports/democracy-in-africa-and-u-s-policy-the-cases-of-mozambique-and-tanzania) | 2025-11-05 | two countries in Africa | yes, in the box |
 | [The report "Global Swing States and the New Great Power Competition"](https://www.cnas.org/publications/reports/global-swing-states-and-the-new-great-power-competition) | 2025-06-26 | countries like Brazil and India | yes, in the box |
 | [The report "Global Swing States: Brazil, India, Indonesia, Turkey and the Future of International Order"](https://www.cnas.org/publications/reports/global-swing-states-brazil-india-indonesia-turkey-and-the-future-of-international-order) | 2012-11-27 | four countries | yes, in the box |
+| [The report "Rising to the China Challenge", for Congress, with 19 authors](https://www.cnas.org/publications/reports/rising-to-the-china-challenge) | 2020-01-28 | China, with chips and AI in it | yes, in the box |
 | [His biography](https://www.cnas.org/people/richard-fontaine) | read December 22, 2026 | himself | yes |
 
-The box under the reports begins: "Richard Fontaine is chief executive officer of the Center for a New American Security (CNAS). He serves concurrently as a member of Anthropic's Long-Term Benefit Trust and as ..." The website fills it from the biography. It stands even under the report of November 2012, twelve years before he became a trustee. Reports get such a box. The list for Congress belongs to a series of short pieces, and they get one line. He has seven of them since April 2025, and none has the box.
+The box under the reports begins: "Richard Fontaine is chief executive officer of the Center for a New American Security (CNAS). He serves concurrently as a member of Anthropic's Long-Term Benefit Trust and as ..." The website fills it from the biography. It stands even under the report of November 2012, twelve years before he became a trustee. And it stands under an old report for Congress, of January 2020. So there a reader in Congress does get told. Reports get such a box. The list for Congress belongs to a series of short pieces, and they get one line. He has seven of them since April 2025, and none has the box.
 
 1,046 pieces that the center put online from April 1, 2025 to December 18, 2026 were searched, each page and 53 PDFs. The trust stands in two of them, his two reports of these months. 42 have the word Anthropic. The donation of $450,000 stands in none.
+
+Corrected on Dec. 25, 2026: a report for Congress of January 2020 has the box, too, and it was missing in the table.
 
 ## The line for JPMorgan
 

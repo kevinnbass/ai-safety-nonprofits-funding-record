@@ -57,7 +57,7 @@ H.B. 286 repeats whole sentences of [SB 53](https://leginfo.legislature.ca.gov/f
 
 > "Catastrophic risk" means a foreseeable and material risk that a frontier developer's development, storage, use, or deployment of a frontier model will materially contribute to the death of, or serious injury to, more than 50 people
 
-Anthropic endorsed SB 53 on September 8, 2025: "Anthropic is endorsing SB 53" ([Anthropic](https://www.anthropic.com/news/anthropic-is-endorsing-sb-53)). And its chief executive, Dario Amodei, wrote on [December 6, 2026](https://x.com/DarioAmodei/status/2129813875638100084): "And indeed passing SB 53 allowed us to then advance bills that were stronger than SB 53 in FL, TN, UT, LA, and MA." UT is Utah. The post names no bill. Shared words don't say who sent them: other states' bills repeat SB 53 as well, and nobody from Anthropic stands in the [minutes](https://le.utah.gov/interim/2026/html/00000663.htm) on H.B. 286. The Secure AI Project does: "Rep. Fiefia presented the bill with assistance of Joseph Gordon-Levitt, actor and activist, and Scott Wisor, Policy Director, Secure AI Project."
+Anthropic endorsed SB 53 on September 8, 2025: "Anthropic is endorsing SB 53" ([Anthropic](https://www.anthropic.com/news/anthropic-is-endorsing-sb-53)). And its chief executive, Dario Amodei, wrote on [December 6, 2026](https://x.com/DarioAmodei/status/2129813875638100084): "And indeed passing SB 53 allowed us to then advance bills that were stronger than SB 53 in FL, TN, UT, LA, and MA." UT is Utah. The post names no bill in Utah. Shared words don't say who sent them: other states' bills repeat SB 53 as well, and nobody from Anthropic stands in the [minutes](https://le.utah.gov/interim/2026/html/00000663.htm) on H.B. 286. The Secure AI Project does: "Rep. Fiefia presented the bill with assistance of Joseph Gordon-Levitt, actor and activist, and Scott Wisor, Policy Director, Secure AI Project."
 
 ## What the White House and the speaker said
 
@@ -89,6 +89,8 @@ The two records: [H.B. 286](https://le.utah.gov/data/2026GS/HB0286.json), [H.B. 
 Fiefia sits in the state's Senate from 2027 on. [The Financial Times](https://www.tovima.com/financial-times/the-people-who-really-write-the-rules-on-ai/) writes that Fiefia plans for the next session:
 
 > a package of "pro-family" AI bills, governing the use of chatbots by minors, addressing catastrophic risk and even regulating the use of artificial intelligence in children's toys.
+
+Corrected on Dec. 25, 2026: the page said that Dario Amodei's post names no bill. It names California's, but none in Utah.
 
 ## Check it
 

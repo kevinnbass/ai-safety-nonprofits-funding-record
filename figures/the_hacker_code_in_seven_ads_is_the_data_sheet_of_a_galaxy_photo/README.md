@@ -42,7 +42,7 @@ One of the lines says "the HST graph table". HST is the Hubble Space Telescope. 
 
 ## The galaxy
 
-[NASA](https://chandra.harvard.edu/photo/2011/n4151/) says that astronomers dubbed NGC 4151 the "Eye of Sauron", for the evil eye in "The Lord of the Rings". It's "located about 43 million light years away from the Earth", by NASA's estimate. The photo is more than 23 years older than ChatGPT, which came out on [November 30, 2022](https://en.wikipedia.org/wiki/ChatGPT).
+[NASA](https://chandra.harvard.edu/photo/2011/n4151/) says that astronomers dubbed NGC 4151 the "Eye of Sauron", for the evil eye in "The Lord of the Rings". In 2011 it was "located about 43 million light years away from the Earth", by NASA's estimate. A newer measurement with Hubble, [by Wenlong Yuan and 17 others in 2020](https://arxiv.org/abs/2007.07888), has 15.8 megaparsecs, and that's about 50 million light years. The photo is more than 23 years older than ChatGPT, which came out on [November 30, 2022](https://en.wikipedia.org/wiki/ChatGPT).
 
 ## The seven ads
 
@@ -65,6 +65,8 @@ Together that's 5,861,717 views. Views can come from paid ads.
 Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. ([The first](https://web.archive.org/web/20260212225202/https://www.anthropic.com/news/donate-public-first-action), [the second](https://www.anthropic.com/news/donation-public-first-action)) Anthropic says: "Both of our donations were made exclusively to support Public First Action's public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office." No filing says whose money paid for the ads.
 
 In March 2026 the group misspelled "Artificial Intelligence" in another ad. That has [its own page](../the_ad_about_ai_that_misspells_artificial_intelligence/).
+
+Corrected on Dec. 25, 2026: a newer measurement of the distance is on the page. Before that it only had the estimate of 2011.
 
 ## Check it
 

@@ -15,7 +15,7 @@ def table(start,want):
     if G[i+2:i+3+len(want)]!=want+['']: bad('the table '+start)
 ad=lambda i:A[i]['address'] if i in A else '?'
 table('| What | Richard',[f"| {k['what']} | {k['fontaine_2026_11_06']} | {k['amodei']} |" for k in K]); table('| Where | Day',[f"| [{l['where']}]({ad(l['source_id'])}) | {l['day']} | {l['about']} | {l['the_seat']} |" for l in L])
-if [k['source_ids'] for k in K]!=['S1 S9 S11','S1 S10 S11'] or [(l['source_id'],l['day'],l['the_seat']) for l in L]!=[('S1','2026-11-06','no, one click away'),('S4','2025-11-05','yes, in the box'),('S5','2025-06-26','yes, in the box'),('S12','2012-11-27','yes, in the box'),('S6','read December 22, 2026','yes')]: bad('the small tables')
+if [k['source_ids'] for k in K]!=['S1 S9 S11','S1 S10 S11'] or [(l['source_id'],l['day'],l['the_seat']) for l in L]!=[('S1','2026-11-06','no, one click away'),('S4','2025-11-05','yes, in the box'),('S5','2025-06-26','yes, in the box'),('S12','2012-11-27','yes, in the box'),('S15','2020-01-28','yes, in the box'),('S6','read December 22, 2026','yes')]: bad('the small tables')
 if [i['point'] for i in I]!=[str(k) for k in range(1,11)] or I[9]['headline']!='Take on AI safety and innovation.': bad('the ten points')
 if any(z[k] not in('yes','no') for z in Z for k in('with_fontaine','the_word_anthropic','the_trust','the_donation')) or len({z['address'] for z in Z})!=len(Z) or any(not re.fullmatch('[0-9a-f]{64}',z['sha256_of_the_page']) or not re.fullmatch('[0-9a-f]{64}|-',z['sha256_of_the_pdf']) or not re.fullmatch(r'202[56]-\d\d-\d\d',z['day']) or not z['address'].startswith('https://www.cnas.org/') or not z['title'] or z['kind'] not in z['address'] for z in Z): bad('a cell in the_pieces.tsv')
 y=lambda k:sum(z[k]=='yes' for z in Z); pdf=sum(z['sha256_of_the_pdf']!='-' for z in Z)
@@ -27,7 +27,7 @@ if [z['day'] for z in Z if z['address']==ad('S14')]!=['2026-08-07']: bad('the da
 for i in('S1','S4','S5','S14'):
     if [z['sha256_of_the_page'] for z in Z if z['address']==ad(i)]!=[A[i]['sha256_of_the_saved_file'] if i in A else '']: bad('the page of '+i+' in the pieces')
 need(f"{len(Z):,} pieces that the center put online from April 1, 2025 to December 18, 2026 were searched, each page and {pdf} PDFs. The trust stands in two of them, his two reports of these months. {y('the_word_anthropic')} have the word Anthropic. The donation of $450,000 stands in none."); need(f'[all {len(Z):,} pieces that were searched](tables/the_pieces.tsv)'); need(f'Of {len(Z):,} pieces only the pages and {pdf} PDFs were searched',LI)
-if [(q['id'],q['source_id']) for q in Q]!=[(f'Q{i+1}',x) for i,x in enumerate('S1 S1 S2 S2 S2 S4 S8 S2 S2 S1 S9 S10 S11 S11 S13 S14'.split())] or [s['source_id'] for s in S]!=[f'S{i}' for i in range(1,15)]: bad('ids of the quotations or sources')
+if [(q['id'],q['source_id']) for q in Q]!=[(f'Q{i+1}',x) for i,x in enumerate('S1 S1 S2 S2 S2 S4 S8 S2 S2 S1 S9 S10 S11 S11 S13 S14'.split())] or [s['source_id'] for s in S]!=[f'S{i}' for i in range(1,16)]: bad('ids of the quotations or sources')
 for q in Q:
     if q['id'] not in('Q10','Q11','Q12','Q13','Q14') and q['words'] not in X: bad(q['id']+' does not stand on the page')
 norm=lambda t:re.sub(r'[\s-]+','',t.replace('\\n',' ').replace('\u2019',"'").replace('\u2018',"'").replace('\u201c','"').replace('\u201d','"').replace('\u200b','').replace('\u2011','-').replace('\u2014','').replace('\u2026','...')).lower()
@@ -67,7 +67,7 @@ if '--papers' in sys.argv:
     if 'href="https://www.cnas.org/people/richardfontaine"' not in text('S1'): bad('the link to the biography')
     for i in I:
         if norm('<li><strong>'+i['headline']) not in text('S1'): bad('point '+i['point'])
-    for i,w in (('S1','November 06, 2026'),('S2','Richard Fontaine has served as a Trustee since April 2025'),('S3','annual cash compensation of $400,000'),('S3','we made a $450,000 charitable donation to CNAS'),('S4','spent a year teaching English in Japan'),('S5',"a member of Anthropic's Long-Term Benefit Trust"),('S12','November 27, 2012'),('S12',"He serves concurrently as a member of Anthropic's Long-Term Benefit Trust"),('S13','POLITICO newsletter'),('S6',"He serves concurrently as a member of Anthropic's Long-Term Benefit Trust"),('S7','Long-Term Benefit Trust today announced the appointment of Richard Fontaine')):
+    for i,w in (('S1','November 06, 2026'),('S2','Richard Fontaine has served as a Trustee since April 2025'),('S3','annual cash compensation of $400,000'),('S3','we made a $450,000 charitable donation to CNAS'),('S4','spent a year teaching English in Japan'),('S5',"a member of Anthropic's Long-Term Benefit Trust"),('S12','November 27, 2012'),('S15','January 28, 2020'),('S15','An independent assessment for Congress as mandated by'),('S15',"He serves concurrently as a member of Anthropic's Long-Term Benefit"),('S12',"He serves concurrently as a member of Anthropic's Long-Term Benefit Trust"),('S13','POLITICO newsletter'),('S6',"He serves concurrently as a member of Anthropic's Long-Term Benefit Trust"),('S7','Long-Term Benefit Trust today announced the appointment of Richard Fontaine')):
         if norm(w) not in text(i): bad(i+' does not have '+w)
 if '--pieces' in sys.argv:
     have={hashlib.sha256(p.read_bytes()).hexdigest():p for p in Path(sys.argv[sys.argv.index('--pieces')+1]).rglob('*') if p.is_file()}; n=0; line=[]
