@@ -34,7 +34,7 @@
 
 ## What politicians would be expected to do
 
-"We recommend that norms are established such that politicians are expected to submit to privacy-preserving auditing." That means: "People can ask you questions, and if you'd like, you can have an AI read through your private data, and report back an answer that preserves your privacy as much as possible while still answering the question." And: "You could refuse to have the AI answer any given question, but people could then judge you appropriately."
+"We recommend that norms are established such that politicians are expected to submit to privacy-preserving auditing." That means: "People can ask you questions, and if you'd like, you can have an AI read through your private data, and report back an answer that preserves your privacy as much as possible while still answering the question." And: "You could refuse to have the AI answer any given question, but people could then judge you appropriately." The lie detector isn't for politicians alone. The paper also wants it because it "would dramatically increase ability to detect covert projects and significantly improve deal stability".
 
 ## What a test for truth is
 
@@ -47,6 +47,8 @@ One more idea of the paper: "Shared epistemic infrastructure, for example knowle
 ## The Constitution
 
 The sentence stands in a list near the end. The list begins with: "Some other ideas that we think are promising but haven't fleshed out as much as the above:" The paper doesn't say which part of the Constitution.
+
+Corrected on Dec. 25, 2026: LIMITS.md said that the lie detector is meant for politicians and other public figures, and that they could refuse. The paper also wants it to find secret AI projects, and it speaks of refusing only with the look into private data.
 
 ## Check it
 

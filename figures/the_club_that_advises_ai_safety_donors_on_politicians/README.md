@@ -83,6 +83,8 @@ Scott Wiener, who got a lot of this money in California, told the [Standard](htt
 - **It's in the open.** The club has a page, anybody can open the form, and people without a reference can ask, too, and the states print the gifts.
 - **No link on paper.** The club's start is of September 2026, the checks are of March. That one founder gave first is a matter of days, and not a proof that one brought the others.
 
+Corrected on Dec. 25, 2026: the card said that one of the 13 worked at Anthropic. The federal record names an employer for three of them only, so the card says now that at least one did.
+
 ## Check it
 
 ```sh

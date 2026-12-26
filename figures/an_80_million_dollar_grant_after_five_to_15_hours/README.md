@@ -48,7 +48,7 @@ That's said about new applications. Who signs a renewal, Muehlhauser doesn't say
 
 > It's kind of funny actually how we're often the ones pushing grantees to take more money, rather than them banging down our door for money.
 
-In the sound it's "for more money", the print leaves out the one word.
+That's about groups that already get money. The show had asked how grantees feel when they're told to grow. In the sound it's "for more money", the print leaves out the one word.
 
 **What the donor knows:**
 
