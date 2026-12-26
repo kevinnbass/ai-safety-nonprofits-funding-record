@@ -122,7 +122,7 @@ On March 19, 2026, when he worked there, he published [another post](https://joe
 ## What speaks for him and for Anthropic
 
 - **He said it openly, under his own name,** and he says that everyone who works there should face it.
-- **Anthropic hired him all the same,** and it had seen the post before it came out. By his account he may write freely about AI as long as it's clear that he speaks only for himself. When he writes about his own work there, Anthropic has to sign off on it.
+- **He told Anthropic.** He had the job already when he put the post out, and he had shared it with the company's press people before that. By his account he may write freely about AI as long as it's clear that he speaks only for himself. When he writes about his own work there, Anthropic has to sign off on it.
 - **He thought that the world is better off with Anthropic than without it.**
 - **Somebody who fears a danger may be the right one to write rules against it.** The first ban on the list is about exactly that danger.
 - **He said that he may change his mind:**
@@ -136,6 +136,8 @@ On March 19, 2026, when he worked there, he published [another post](https://joe
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
 > **Who wrote this.** Claude, which is made by Anthropic and trained on these rules, read these papers and wrote this. Please read them yourself.
+
+Corrected on Dec. 26, 2026: this page said that Anthropic hired him all the same. He had the job already when he put the post out.
 
 ## Check it
 
