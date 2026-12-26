@@ -1,6 +1,6 @@
 # The plan of the people behind AI 2027 wants "tens of trillions of dollars" for AI safety work, and "very strong compensation" for work that shows more danger. More openness by the funders it doesn't want to push
 
-![A print of page 72 of the plan AI 2040 with the sentence on the money for safety work. A long bar with an open end for that sum, and on the same scale a shorter one for the $7.4 trillion that Washington spent in all of fiscal 2026. A print of the sentence in the plan's notes on work that shows more danger, under the line that work that lowers the risk gets a pool of prizes. At the end the plan's answer on more openness by the funders. It's a recommendation and not a bill, and the page doesn't say if the money is for one year or for all of them](CARD.png)
+![A print of page 72 of the plan AI 2040 with the sentence on the money for safety work. A long bar with an open end for that sum, and on the same scale a shorter one for the $7.4 trillion that Washington spent in all of fiscal 2026. A print of the sentence in the plan's notes on work that shows more danger, under the line that prizes could go to work that lowers or measures the risk. At the end the plan's answer on more openness by the funders. It's a recommendation and not a bill, and the page doesn't say if the money is for one year or for all of them](CARD.png)
 
 [AI 2040](https://ai-2040.com/AI-2040.pdf) is a plan and a story by the AI Futures Project, the group behind AI 2027. It came out in July 2026. Its Appendix Z, on page 72, is about paying for safety work: "We want to heavily incentivize high-quality safety research (both financially and by ensuring doing this work is desirable/high status)." And how much: "The total amount of funding should be very large, as in, tens of trillions of dollars by the mid-2030s." The appendix links to [a page of notes](https://docs.google.com/document/d/1sR-O1saeB-LPUz2WIpc3BfnjJDzCNUgfShAayp-ApE8/edit), with more on who should be paid for what. This page has both, sentence by sentence, with sums to compare.
 
@@ -45,6 +45,8 @@ The notes call themselves rough: "This document contains some rough notes based 
 ## Their own group
 
 "Our funding comes primarily from the Survival and Flourishing Fund and a major individual donor, along with other smaller charitable donations and grants." ([AI Futures Project, "About"](https://www.aifutures.org/about)) The big donor isn't named there.
+
+Corrected on Dec. 26, 2026: the card promised a pool of prizes for work that lowers the risk. The plan's notes only say that there could be one, and another for work that helps to understand how big the risk is.
 
 ## Check it
 

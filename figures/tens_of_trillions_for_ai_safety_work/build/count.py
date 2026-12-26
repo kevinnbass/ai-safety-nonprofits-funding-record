@@ -12,10 +12,10 @@ def need(w,t=R,k=1):
     if t.count(w)!=k: bad(f'{t.count(w)} times and not {k}: {w[:90]}')
 def table(first,want):
     if [l for l in R.split('\n') if re.match(first,l)]!=want: bad('the table that begins with '+(want or ['?'])[0][:40])
-if [s['source_id'] for s in S]!=[f'S{i}' for i in range(1,6)] or [q['id'] for q in Q]!=[f'Q{i}' for i in range(1,18)]: bad('ids of the sources or quotations')
-if ' '.join(q['source_id']+(':'+q['page'] if q['page'] else '') for q in Q)!='S1:72 S1:72 S1:72 S1:72 S1:72 S1:72 S1:10 S2 S2 S2 S2 S2 S1:17 S1:18 S1:19 S1:2 S3': bad('a quotation with another source or page')
+if [s['source_id'] for s in S]!=[f'S{i}' for i in range(1,6)] or [q['id'] for q in Q]!=[f'Q{i}' for i in range(1,19)]: bad('ids of the sources or quotations')
+if ' '.join(q['source_id']+(':'+q['page'] if q['page'] else '') for q in Q)!='S1:72 S1:72 S1:72 S1:72 S1:72 S1:72 S1:10 S2 S2 S2 S2 S2 S1:17 S1:18 S1:19 S1:2 S3 S2': bad('a quotation with another source or page')
 for q in Q:
-    need('"'+q['words']+'"',L if q['id'] in ('Q10','Q14','Q16') else R)
+    need('"'+q['words']+'"',L if q['id'] in ('Q10','Q14','Q16','Q18') else R)
 # the sums: every one against its quotation or against the Treasury
 sums=[('safety work by the mid-2030s, in the plan','"tens of trillions"',20*10**12,'Q2','tens of trillions'),("taken in by the U.S. government in 2034, in the plan's story",'$180 trillion',180*10**12,'Q13','$180T'),('spent by the U.S. government in fiscal 2026, in fact','$7.4 trillion',None,'',''),("protection against pandemics and new weapons, a year, in the plan's story",'about $1 trillion',10**12,'Q15','on the order of $1T/year'),('5 million safety researchers for a year, by the notes','$0.75 trillion',5*10**6*150000,'Q11','5 million safety researchers with an average salary of $150k per year would only cost $0.75 trillion')]
 if [(m['what'],m['as_printed'],m['quotation_id']) for m in M]!=[(a,b,d) for a,b,c,d,e in sums]: bad('the sums')
