@@ -77,13 +77,15 @@ Scott Wiener, who got a lot of this money in California, told the [Standard](htt
 
 ## What speaks against a big reading
 
-- **The other side has more.** "PACs funded by tech executives like Brockman and venture capitalist Marc Andreessen have raised more than $100 million to fight regulation" ([San Francisco Standard](https://sfstandard.com/2026/09/24/ai-safety-movement-campaign-donations/)) Neyman's own reason: "I want to make sure the people willing to stand up on this issue aren't outspent for doing so"
+- **The other side has a lot of money, too.** "PACs funded by tech executives like Brockman and venture capitalist Marc Andreessen have raised more than $100 million to fight regulation" ([San Francisco Standard](https://sfstandard.com/2026/09/24/ai-safety-movement-campaign-donations/)) In the 2026 midterms the safety side spent more, about $43 million to $37 million by Transformer's tracker as of November 20 ([passed on on LessWrong](https://www.lesswrong.com/posts/eBfuqL3YQfeM6cBEs/effective-giving-in-politics-spending-better-for-ai-safety)). Neyman's own reason: "I want to make sure the people willing to stand up on this issue aren't outspent for doing so"
 - **It's small money.** The 13 checks are $15,600 together.
 - **It doesn't always work.** Alex Bores lost, and so did Michael A. Smith.
 - **It's in the open.** The club has a page, anybody can open the form, and people without a reference can ask, too, and the states print the gifts.
 - **No link on paper.** The club's start is of September 2026, the checks are of March. That one founder gave first is a matter of days, and not a proof that one brought the others.
 
 Corrected on Dec. 25, 2026: the card said that one of the 13 worked at Anthropic. The federal record names an employer for three of them only, so the card says now that at least one did.
+
+Corrected on Dec. 26, 2026: this page said that the other side has more. It has raised more than $100 million, but in the 2026 midterms the safety side spent more.
 
 ## Check it
 

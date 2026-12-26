@@ -52,6 +52,8 @@ We read all 2,635,913 donations by people in the six files, and 5,668 of them we
 
 Corrected on Dec. 25, 2026: the files of 2018 to 2020 are on the page now, and two words of ours on the law are gone from the page and from the card.
 
+Corrected on Dec. 26, 2026: LIMITS.md said that small donations aren't in the files by name. Very many are, a campaign just doesn't have to list all of them. The count of the 15 names took in every donation, small ones too, and no number changed.
+
 ## Check it
 
 ```sh

@@ -6,7 +6,7 @@
 - **ActBlue's own rule for its payouts.** We haven't read it. The weekly payout is what we see in the state's file.
 - **That all 24 are from the world of AI.** Some of them wrote nothing about that, and one is a man from Boston who gives to many lawmakers there.
 - **Somebody's real employer.** It's what they typed.
-- **That 15 of them never gave before.** We only looked at names, in the files of 2021 to 2026. Small donations aren't in the files by name. And another person can have the same name, one of the other nine is called Michael Smith.
+- **That 15 of them never gave before.** We only looked at names, in the files of 2021 to 2026. By the state's own note to the files a campaign has to list gifts by name only once they're over $50 a year from the same giver. Very many smaller ones are listed all the same, and they're counted here, but some may be missing. And another person can have the same name, one of the other nine is called Michael Smith.
 - **That Karen Spilka is for or against the AI part,** or knows these people. The Senate passed its version with the AI part in July 2026. Nobody was asked for this page.
 - **That it's unusual for the whole state.** People who ran for governor had days with more donations from other states in 2026.
 - **Streets.** The state's files print home addresses. This page leaves the street and the ZIP code out.
