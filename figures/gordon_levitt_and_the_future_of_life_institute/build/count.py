@@ -17,7 +17,7 @@ for s in S:
     if s['source_id']!='S9' and '('+s['address']+')' not in R: bad('source without a link: '+s['source_id'])
     if not re.fullmatch('[0-9a-f]{64}',s['sha256_of_the_saved_file']): bad('hash of '+s['source_id'])
 D={m['what'].split(',')[0]+m['year']:int(m['dollars']) for m in M}
-if D!={'contributions received2025':1625000,'spent2025':467094,'pay of its president2025':0,'grant to HITRECORD AI SAFETY DIGITAL MEDIA FUND2025':1000000,'lobbying2025':865349,'lobbying2024':401201,'recommended for the Secure AI Project2025':383000}: bad('a sum in money.tsv '+str(D))
+if D!={'contributions received2025':1625000,'spent2025':467094,'pay of its president2025':0,'grant to HITRECORD AI SAFETY DIGITAL MEDIA FUND2025':1000000,'lobbying2025':865349,'lobbying2024':401201,'recommended for the Secure AI Project2025':383000,'Speculation Grant to the Secure AI Project2025':520000}: bad('a sum in money.tsv '+str(D))
 want=[f"| [{m['whose_paper']}]({ids[m['source_id']]['address']}) | {m['year']} | {m['what']} | {int(m['dollars']):,} |" for m in M[:6]]; have=[l for l in R.split('\n') if l.startswith('| [')]
 if want!=have: bad('the table on the page is not money.tsv')
 if 1625000-1000000!=625000 or 'The other $625,000 of that year' not in R: bad('the rest of the year')
@@ -26,8 +26,8 @@ c=sum(int(r['times_the_word_nonprofit'])>0 for r in W); need(f'the word nonprofi
 y=[r for r in V if r['line_on_the_institute']=='yes']
 if len(V)!=14 or len(y)!=12 or min(r['day'] for r in y)!='2026-11-25' or len({r['address'] for r in V})!=14: bad('the videos')
 need('Under 12 of 14 videos'); need('Since November 25, 2026 the institute is named'); need('stands since November 25, 2026')
-for w in ('# Joseph Gordon-Levitt asked Utah\'s lawmakers for an AI law. The year before, a group that lobbies for such laws had given $1,000,000 to a nonprofit that Gordon-Levitt runs\n','The money went to the nonprofit and not to the actor.','recommended $383,000 for it in 2025','one of the five on [the board','39-2390479','4 minutes and 34 seconds','It does not name them.','Who "they" are is not said.','are not in it.'): need(w)
-for w in ('was not paid to testify','$0 in pay from the nonprofit','that it took a side on H.B. 286 or SB 27. We looked and found no word of it.',"It is in the institute's return for 2025, so it came before the testimony.",'leaves out the names of the givers.','**It was not hidden.**','All of that is after the testimony.','The $383,000 is a recommendation.','A seat on a board is not a payment.','Posts on X were not searched.'): need(w,X)
+for w in ('# Joseph Gordon-Levitt asked Utah\'s lawmakers for an AI law. The year before, a group that lobbies for such laws had given $1,000,000 to a nonprofit that Gordon-Levitt runs\n','The money went to the nonprofit and not to the actor.','recommended $383,000 for it in 2025 and had already awarded it a grant of $520,000 before that','one of the five on [the board','39-2390479','4 minutes and 34 seconds','It does not name them.','Who "they" are is not said.','are not in it.'): need(w)
+for w in ('was not paid to testify','$0 in pay from the nonprofit','that it took a side on H.B. 286 or SB 27. We looked and found no word of it.',"It is in the institute's return for 2025, so it came before the testimony.",'leaves out the names of the givers.','**It was not hidden.**','All of that is after the testimony.','**The day of the $520,000 is not known.** It was paid out:','A seat on a board is not a payment.','Posts on X were not searched.'): need(w,X)
 body='\n'.join(l for l in A.split('\n') if not l.startswith('![')); pool=[q['words'] for q in Q]+['as a dad','they']
 for x in re.findall(r'(?<!\w)"([^"\n]+)"',body):
     if not any(x.strip('.') in w for w in pool): bad('a passage that is in no table: '+x[:80])

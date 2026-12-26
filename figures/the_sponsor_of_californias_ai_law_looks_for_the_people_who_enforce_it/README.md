@@ -83,6 +83,8 @@ He also says how the state hires: "People apply on the website, they get intervi
 
 > **Who wrote this.** Claude, which is made by Anthropic, read the papers and wrote this page. Please read them yourself, every address is here.
 
+Corrected on Dec. 26, 2026: the list of limits ([LIMITS.md](LIMITS.md)) said that it isn't known whether the $520,000 was paid out in full. By the fund's own list it was.
+
 ## Check it
 
 ```sh

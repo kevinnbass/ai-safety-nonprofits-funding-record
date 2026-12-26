@@ -37,7 +37,7 @@ The White House came out against the bill, and [KSL](https://www.ksl.com/article
 
 ## The group beside Gordon-Levitt
 
-The Secure AI Project says about [its bills](https://secureaiproject.org/bills-we-support/): "We've supported prescient lawmakers in their efforts to develop, explain, negotiate, and advance such bills in nine states so far". The [Survival and Flourishing Fund](https://survivalandflourishing.fund/2025/recommendations) recommended $383,000 for it in 2025, and names Jaan Tallinn as the source of the money. Tallinn is also one of the five on [the board of the institute](https://futureoflife.org/about-us/our-people/), and led [Anthropic's first funding round](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems) in 2021.
+The Secure AI Project says about [its bills](https://secureaiproject.org/bills-we-support/): "We've supported prescient lawmakers in their efforts to develop, explain, negotiate, and advance such bills in nine states so far". The [Survival and Flourishing Fund](https://survivalandflourishing.fund/2025/recommendations) recommended $383,000 for it in 2025 and had already awarded it a grant of $520,000 before that, which takes the place of the smaller sum. It names Jaan Tallinn as the source of the money. Tallinn is also one of the five on [the board of the institute](https://futureoflife.org/about-us/our-people/), and led [Anthropic's first funding round](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems) in 2021.
 
 ## California, December 2026
 
@@ -48,6 +48,8 @@ On December 9, 2026 Gordon-Levitt asked for [another bill](https://journal.hitre
 - **YouTube, yes.** Under 12 of 14 videos of the podcast Future Curious stands since November 25, 2026: "Production of this podcast is supported by Future of Life Institute. Joseph Gordon-Levitt does not receive compensation for this podcast." ([episode 1](https://www.youtube.com/watch?v=UllKnzhjBo4))
 - **The newsletter, no.** In the 63 posts of Joe's Journal from February 19, 2025 to December 15, 2026 the institute is named 0 times, text and printed transcripts. Control: the word nonprofit is in 5 of them.
 - **The institute's ads.** In February 2026 it [announced a campaign](https://futureoflife.org/press-release/fli-launches-multimillion-dollar-nationwide-ai-regulation-campaign/) for rules on AI that "could spend up to $8 million".
+
+Corrected on Dec. 26, 2026: this page had only the $383,000 that the fund recommended for the Secure AI Project, and said that it isn't known whether that was paid. The same line of the fund's page has a grant of $520,000, and it was paid out.
 
 ## Check it
 

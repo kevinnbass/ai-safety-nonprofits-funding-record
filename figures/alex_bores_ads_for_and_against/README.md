@@ -16,7 +16,7 @@ Alex Bores sponsored the RAISE Act, New York's law on AI safety, and ran in the 
 | --- | --- | ---: | --- |
 | Jobs and Democracy PAC | for Bores | 15,034,048 | 98 percent of what it was given came from the political group that Anthropic funds ([every gift](../where_jobs_and_democracy_pac_got_its_money/)) |
 | Think Big | against Bores | 8,155,898 | the arm of Leading the Future for Democrats |
-| You Can Push Back | for Bores | 3,338,530 | Chris Larsen of Ripple, alone, $4,514,412 |
+| You Can Push Back | for Bores | 3,338,530 | Chris Larsen of Ripple, $4,514,412, all but $1,500 of what it was given |
 | Dream NYC | for Bores | 2,482,688 | the largest gift is $1,150,000 from a group named Elevate America, the person who gave the most is Daniel Ziegler, a researcher at Anthropic, $740,000 |
 | Guardrails Alliance | for Bores | 284,975 | 27 people and 5 groups |
 | **All for Bores** | | **21,140,241** | |
@@ -57,6 +57,8 @@ NY1 wrote on May 20 that "the $4.59 million that's been spent supporting Bores n
 ## What the group said of the winner
 
 The Associated Press asked Brad Carson, who runs the group of Jobs and Democracy PAC, before the vote. "Carson said his group wants Bores to win but is comfortable with Lasher." In Carson's words: "We win either way." ([AP](https://wtop.com/business-finance/2026/06/a-new-york-house-primary-has-become-an-ai-industry-family-feud-with-millions-in-corporate-spending/)). Lasher had backed the RAISE Act, too.
+
+Corrected on Dec. 26, 2026: this page said that Chris Larsen alone gave to You Can Push Back. $1,500 stands in its report for May as a gift of the law firm Rutan & Tucker, which had paid an expense for it.
 
 ## Check it
 

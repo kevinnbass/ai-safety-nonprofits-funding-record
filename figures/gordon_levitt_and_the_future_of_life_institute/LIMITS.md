@@ -6,5 +6,5 @@
 - **It was not hidden.** Both returns are public since November 2026, the institute has the grant on its website since October 2026, and YouTube has the line since November 25, 2026. All of that is after the testimony.
 - **The recording is the testimony alone.** The state's page of the meeting has no sound of the rest. Whether somebody asked Gordon-Levitt about money that day is not known. The Deseret News writes of about four minutes, and that Gordon-Levitt then left.
 - **What is said aloud in the videos of the newsletter** was only read where a transcript is printed. Posts on X were not searched.
-- **The $383,000 is a recommendation.** Whether and when it was paid is not on that page. The Secure AI Project has other givers, and nothing here says that Tallinn had a part in the bill.
+- **The day of the $520,000 is not known.** It was paid out: by the fund's page only $0.02 million of such grants was still pending, and this one was not tied to a matching pledge. The Secure AI Project has other givers, and nothing here says that Tallinn had a part in the bill.
 - **A seat on a board is not a payment.** The institute's own large gifts came from somebody else.
