@@ -1,33 +1,54 @@
 id	source_id	who	page	words
-Q1	S18	PBS News, the Associated Press	-	Senate pulls AI regulatory ban from GOP bill after complaints from states
-Q2	S18	PBS News, the Associated Press	-	Originally proposed as a 10-year ban on states doing anything to regulate AI, lawmakers later tied it to federal funding so that only states that backed off on AI regulations would be able to get subsidies for broadband internet or AI infrastructure.
-Q3	S18	PBS News, the Associated Press	-	The Senate voted 99-1 to strike the AI provision from the legislation after weeks of criticism from both Republican and Democratic governors and state officials.
-Q4	S18	PBS News, the Associated Press	-	Led by Arkansas Gov. Sarah Huckabee Sanders, a majority of GOP governors sent a letter to Congress opposing it.
-Q5	S18	PBS News, the Associated Press	-	Cruz over the weekend tried to broker a last-ditch compromise with Blackburn to save the provision.
-Q6	S18	PBS News, the Associated Press	-	But that effort was abandoned when Sen. Marsha Blackburn, a Tennessee Republican, teamed up with Democratic Sen. Maria Cantwell of Washington on Monday night to introduce an amendment to strike the entire proposal.
-Q7	S24	Sen. Marsha Blackburn	-	the current language is not acceptable to those who need these protections the most
-Q8	S25	Common Sense Media, Encode AI, ARI and over 130 other organizations	1	Senators Ted Cruz and Marsha Blackburn released a new version of the AI state law moratorium which continues to threaten children's online safety legislation, artist protections, and a range of tech and AI safeguards in all fifty states.
-Q9	S25	a signer of the letter	2	Americans for Responsible Innovation (ARI)
-Q10	S19	The Texas Tribune	-	On former Trump aide Steve Bannon's podcast Tuesday, Hawley vowed to remove the moratorium out of the bill.
-Q11	S19	The Texas Tribune	-	Blackburn sent a letter to Senate Majority Leader John Thune Wednesday outlining her opposition to the provision
-Q12	S19	The Texas Tribune	-	Americans for Responsible Innovation, a nonprofit public policy advocacy organization, has been lobbying members of Congress against the AI provision
-Q13	S19	The Texas Tribune	-	meaning only a handful of the chamber's 53 Republicans would need to defect from Cruz to pass the amendment
-Q14	S20	Sen. Josh Hawley	-	I'll try to do everything I can to kill that
-Q15	S20	NOTUS	-	one of the main proponents of the provision in the House bill
-Q16	S21	IAPP	-	speaking out in the hours before the bill advanced out of the House
-Q17	S21	Sen. Marsha Blackburn	-	And until we pass something that is federally preemptive, we can't call for a moratorium.
-Q18	S22	Punchbowl News	-	GOP Sens. Rick Scott (Fla.) and Ron Johnson (Wis.) said Tuesday they oppose putting limits on states' AI policies.
-Q19	S23	Punchbowl News	-	Sen. Rick Scott (R-Fla.) has expressed reservations about restricting states' ability to regulate AI.
-Q20	S23	Punchbowl News	-	reservations
-Q21	S23	Punchbowl News	-	Sen. Kevin Cramer (R-N.D.) told us he's also against Sen. Ted Cruz's (R-Texas) proposal
-Q22	S23	Punchbowl News	-	And Sen. John Curtis (R-Utah.) also said he "fundamentally" doesn't like restrictions on states, but hasn't decided if he supports the AI proposal.
-Q23	S26	Brad Carson	-	raised money for people like that
-Q24	S28	Public First Action	-	Chris Stewart, Brad Carson Announce New Organization and Bipartisan Super PACs to Support AI Safeguards
-Q25	S29	Public First Action	-	The ad thanks Blackburn for her leadership on the Kids Online Safety Act (KOSA) and the TRUMP America AI Act, which focus on child safety, transparency, and accountability in the AI sector.
-Q26	S32	Dario Amodei	-	We (and many other organizations) respectfully disagreed with a single proposed amendment in the One Big Beautiful Bill: the 10-year moratorium on state-level AI laws, which would have blocked any action without offering a federal alternative.
-Q27	S32	Dario Amodei	-	That specific provision was voted down by Republicans and Democrats in a 99-1 vote in the Senate.
-Q28	S33	Record of Record, after Blackburn's spokesperson	-	Sen. Marsha Blackburn (R-Tenn.) is, per her spokesperson, "spearheading the negotiation with the White House to finalize legislative text of an AI preemption package," Axios and The Hill reported June 8 and 9.
-Q29	S33	Brad Carson, in Record of Record	-	generational mistake
-Q30	S39	METR	-	We have previously partnered with OpenAI, Anthropic, Google DeepMind, Meta and Amazon to pilot frontier risk assessments.
-Q31	S40	Brad Carson, president of ARI	-	The Trump AMERICA AI Act offers a federal framework for AI policy that prioritizes the urgent issues families and workers are facing at a moment of rapid technological change.
-Q32	S34	Chattanooga Times Free Press	-	backing her bid
+Q1	S19	PBS News, the Associated Press	-	Senate pulls AI regulatory ban from GOP bill after complaints from states
+Q2	S19	PBS News, the Associated Press	-	Originally proposed as a 10-year ban on states doing anything to regulate AI, lawmakers later tied it to federal funding so that only states that backed off on AI regulations would be able to get subsidies for broadband internet or AI infrastructure.
+Q3	S19	PBS News, the Associated Press	-	The Senate voted 99-1 to strike the AI provision from the legislation after weeks of criticism from both Republican and Democratic governors and state officials.
+Q4	S19	PBS News, the Associated Press	-	Led by Arkansas Gov. Sarah Huckabee Sanders, a majority of GOP governors sent a letter to Congress opposing it.
+Q5	S19	PBS News, the Associated Press	-	Cruz over the weekend tried to broker a last-ditch compromise with Blackburn to save the provision.
+Q6	S19	PBS News, the Associated Press	-	But that effort was abandoned when Sen. Marsha Blackburn, a Tennessee Republican, teamed up with Democratic Sen. Maria Cantwell of Washington on Monday night to introduce an amendment to strike the entire proposal.
+Q7	S25	Sen. Marsha Blackburn	-	the current language is not acceptable to those who need these protections the most
+Q8	S26	Common Sense Media, Encode AI, ARI and over 130 other organizations	1	Senators Ted Cruz and Marsha Blackburn released a new version of the AI state law moratorium which continues to threaten children's online safety legislation, artist protections, and a range of tech and AI safeguards in all fifty states.
+Q9	S26	a signer of the letter	2	Americans for Responsible Innovation (ARI)
+Q10	S20	The Texas Tribune	-	On former Trump aide Steve Bannon's podcast Tuesday, Hawley vowed to remove the moratorium out of the bill.
+Q11	S20	The Texas Tribune	-	Blackburn sent a letter to Senate Majority Leader John Thune Wednesday outlining her opposition to the provision
+Q12	S20	The Texas Tribune	-	Americans for Responsible Innovation, a nonprofit public policy advocacy organization, has been lobbying members of Congress against the AI provision
+Q13	S20	The Texas Tribune	-	meaning only a handful of the chamber's 53 Republicans would need to defect from Cruz to pass the amendment
+Q14	S21	Sen. Josh Hawley	-	I'll try to do everything I can to kill that
+Q15	S21	NOTUS	-	one of the main proponents of the provision in the House bill
+Q16	S22	IAPP	-	speaking out in the hours before the bill advanced out of the House
+Q17	S22	Sen. Marsha Blackburn	-	And until we pass something that is federally preemptive, we can't call for a moratorium.
+Q18	S23	Punchbowl News	-	GOP Sens. Rick Scott (Fla.) and Ron Johnson (Wis.) said Tuesday they oppose putting limits on states' AI policies.
+Q19	S24	Punchbowl News	-	Sen. Rick Scott (R-Fla.) has expressed reservations about restricting states' ability to regulate AI.
+Q20	S24	Punchbowl News	-	reservations
+Q21	S24	Punchbowl News	-	Sen. Kevin Cramer (R-N.D.) told us he's also against Sen. Ted Cruz's (R-Texas) proposal
+Q22	S24	Punchbowl News	-	And Sen. John Curtis (R-Utah.) also said he "fundamentally" doesn't like restrictions on states, but hasn't decided if he supports the AI proposal.
+Q23	S27	Brad Carson	-	raised money for people like that
+Q24	S29	Public First Action	-	Chris Stewart, Brad Carson Announce New Organization and Bipartisan Super PACs to Support AI Safeguards
+Q25	S30	Public First Action	-	The ad thanks Blackburn for her leadership on the Kids Online Safety Act (KOSA) and the TRUMP America AI Act, which focus on child safety, transparency, and accountability in the AI sector.
+Q26	S33	Dario Amodei	-	We (and many other organizations) respectfully disagreed with a single proposed amendment in the One Big Beautiful Bill: the 10-year moratorium on state-level AI laws, which would have blocked any action without offering a federal alternative.
+Q27	S33	Dario Amodei	-	That specific provision was voted down by Republicans and Democrats in a 99-1 vote in the Senate.
+Q28	S34	Record of Record, after Blackburn's spokesperson	-	Sen. Marsha Blackburn (R-Tenn.) is, per her spokesperson, "spearheading the negotiation with the White House to finalize legislative text of an AI preemption package," Axios and The Hill reported June 8 and 9.
+Q29	S34	Brad Carson, in Record of Record	-	generational mistake
+Q30	S40	METR	-	We have previously partnered with OpenAI, Anthropic, Google DeepMind, Meta and Amazon to pilot frontier risk assessments.
+Q31	S41	Brad Carson, president of ARI	-	The Trump AMERICA AI Act offers a federal framework for AI policy that prioritizes the urgent issues families and workers are facing at a moment of rapid technological change.
+Q32	S35	Chattanooga Times Free Press	-	backing her bid
+Q33	S47	Privacy Daily, of Sen. Chuck Grassley	-	leaning toward supporting the moratorium
+Q34	S47	Sen. Cynthia Lummis	-	probably going to stay with the Cruz line of thinking on this
+Q35	S48	Privacy Daily, of Sen. Susan Collins	-	agreed with Blackburn's position from the start
+Q36	S48	Privacy Daily, of Sen. Deb Fischer	-	said she voted against the proposal because she didn't think it was "necessary" to freeze state AI regulations for 10 years.
+Q37	S48	Sen. Thom Tillis	-	But I was a yes going into it.
+Q38	S43	ML Strategies	-	Other Republican Senators, including Sen. Josh Hawley (R-MO) and Sen. Jerry Moran (R-KS), have expressed that a 10-year pause is a "giveaway to Big Tech"
+Q39	S44	Sen. Rand Paul	-	I'm not much on the federal government telling the states what to do on any issue, so I'm not in favor of
+Q40	S24	Punchbowl News	-	Sen. Jim Banks (R-Ind.) told us he's still "torn" on the issue.
+Q41	S44	Privacy Daily	-	Sen. Katie Britt, R-Ala., said she's undecided on the AI proposal
+Q42	S23	Punchbowl News	-	GOP Sens. Ted Budd (N.C.), Jim Justice (W.Va.) and Jim Banks (Ind.) all stopped short of endorsing the reconciliation approach.
+Q43	S20	The Texas Tribune	-	has also "been concerned" about the provision
+Q44	S47	Sen. Steve Daines	-	I think both sides have a good argument on it, frankly
+Q45	S47	Sen. Lindsey Graham	-	So between Sen. Cruz and Sen. Blackburn, I'm seeing if they can find a resolution.
+Q46	S22	Sen. Ted Cruz	-	I think it's terrific policy
+Q47	S47	Sen. Chuck Grassley	-	So, I think I'm going to support the effort to preempt.
+Q48	S23	Punchbowl News	-	But he'd rather focus on just the moratorium, which he supports.
+Q49	S47	Sen. Cynthia Lummis	-	I am almost 100% of the time in favor of states' rights, and on this one, I'm not
+Q50	S45	Broadband Breakfast	-	and Sen. Bernie Moreno, R-Ohio, have expressed support for the provision
+Q51	S21	Sen. Mike Rounds	-	I support the concept
+Q52	S46	PYMNTS	-	Thune backs the moratorium.
+Q53	S43	ML Strategies	-	Some Republican Senators support the provision as it aligns with Congress's constitutional power to "regulate interstate commerce," according to Sen. Todd Young (R-IN).
