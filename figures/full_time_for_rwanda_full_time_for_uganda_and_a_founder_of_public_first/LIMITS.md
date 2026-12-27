@@ -12,6 +12,6 @@
 - **Who is a client today.** The register showed no end date for any of the five on Dec. 27, 2026. Azerbaijan's newest contract in the register ran to Dec. 31, 2025, and the firm reported fees through May 2026. Turkey's newest contract ends on Dec. 31, 2026, unless it's renewed.
 - **What the firm does for Rwanda in detail.** The contract points to a proposal, and the proposal isn't in the register.
 - **Anything against Taiwan.** Its office is here because the count would be wrong without it.
-- **Whom the firm met.** All four half-year reports describe the work in general words. The table for dates and contacts is empty in them.
+- **Whom the firm met.** Three of the four half-year reports describe the work in general words. The one of August 19, 2025 only points to the attached service agreements. The table for dates and contacts is empty in all four.
 - **That Stewart is the group's treasurer today.** The return is for 2025.
 - **That Stewart never spoke about both jobs.** We found no such words about the foreign clients and Public First Action together. An article of the Salt Lake Tribune of May 27, 2026, on the foreign clients was closed to us.
