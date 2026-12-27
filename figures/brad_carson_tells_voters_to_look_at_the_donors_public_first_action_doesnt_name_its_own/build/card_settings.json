@@ -1,0 +1,87 @@
+{
+ "card": {
+  "title": [
+   "Look at the donors, Brad Carson tells voters.",
+   "His Public First Action doesn't name its own."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "Carson was asked about candidates and said that no single point decides it. A",
+   "nonprofit of this kind mostly doesn't have to name its donors. In October he told a",
+   "reporter that other multimillion-dollar donors of Public First Action are anonymous.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. It says that its money can't be used to influence",
+   "elections. Sources: Lever Time, ABC News, Inside Political Money, 52 U.S.C. 30104."
+  ]
+ },
+ "picture": {
+  "kind": "threelists",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3330,
+  "title_size": 126,
+  "question": {
+   "row": "Q1",
+   "over": "The journalist David Sirota on candidates for president:",
+   "words": [
+    "\"Should they be looking at who specifically",
+    "are these candidates' donors?\""
+   ]
+  },
+  "answer": {
+   "row": "Q2",
+   "over": "First on the list of Brad Carson, a former congressman:",
+   "words": [
+    "\"who your donors are going to be\""
+   ]
+  },
+  "talk": "the podcast Lever Time, out on December 3, 2026",
+  "print": {
+   "cut": "CUT_abc",
+   "size": 0.55,
+   "label": [
+    "And Public First Action,",
+    "which Carson runs?",
+    "Its spokesperson, April 2:"
+   ]
+  },
+  "asks": "Who has to name the donors?",
+  "lists": [
+   {
+    "name": "A candidate",
+    "rule": "yes, everybody over $200",
+    "full": true,
+    "rows": [
+     "name and amount",
+     "name and amount",
+     "name and amount",
+     "name and amount",
+     "name and amount"
+    ]
+   },
+   {
+    "name": "A super PAC",
+    "rule": "yes, everybody over $200",
+    "full": true,
+    "rows": [
+     "name and amount",
+     "name and amount",
+     "name and amount",
+     "name and amount",
+     "name and amount"
+    ]
+   },
+   {
+    "name": "Public First Action",
+    "rule": "mostly not",
+    "full": false,
+    "rows": [
+     "Anthropic said so itself"
+    ]
+   }
+  ]
+ }
+}

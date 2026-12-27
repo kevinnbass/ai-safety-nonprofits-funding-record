@@ -1,0 +1,489 @@
+{
+ "card": {
+  "answer": {
+   "over": "First on the list of Brad Carson, a former congressman:",
+   "words": [
+    "“who your donors are going to be”"
+   ]
+  },
+  "asks": "Who has to name the donors?",
+  "foot": [
+   "Carson was asked about candidates and said that no single point decides it. A",
+   "nonprofit of this kind mostly doesn’t have to name its donors. In October he told a",
+   "reporter that other multimillion-dollar donors of Public First Action are anonymous.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. It says that its money can’t be used to influence",
+   "elections. Sources: Lever Time, ABC News, Inside Political Money, 52 U.S.C. 30104."
+  ],
+  "high": 3330,
+  "kind": "threelists",
+  "lists": [
+   {
+    "full": true,
+    "name": "A candidate",
+    "rows": [
+     "name and amount",
+     "name and amount",
+     "name and amount",
+     "name and amount",
+     "name and amount"
+    ],
+    "rule": "yes, everybody over $200"
+   },
+   {
+    "full": true,
+    "name": "A super PAC",
+    "rows": [
+     "name and amount",
+     "name and amount",
+     "name and amount",
+     "name and amount",
+     "name and amount"
+    ],
+    "rule": "yes, everybody over $200"
+   },
+   {
+    "full": false,
+    "name": "Public First Action",
+    "rows": [
+     "Anthropic said so itself"
+    ],
+    "rule": "mostly not"
+   }
+  ],
+  "print": {
+   "cut": "CUT_abc",
+   "label": [
+    "And Public First Action,",
+    "which Carson runs?",
+    "Its spokesperson, April 2:"
+   ],
+   "marks": [
+    [
+     1246,
+     0,
+     2291,
+     151
+    ],
+    [
+     5,
+     177,
+     728,
+     328
+    ]
+   ],
+   "size": 0.55,
+   "words": "“Public First Action doesn’t disclose its donors,” Rivera-Rodriguez told ABC News."
+  },
+  "question": {
+   "over": "The journalist David Sirota on candidates for president:",
+   "words": [
+    "“Should they be looking at who specifically",
+    "are these candidates’ donors?”"
+   ]
+  },
+  "talk": "the podcast Lever Time, out on December 3, 2026",
+  "title": [
+   "Look at the donors, Brad Carson tells voters.",
+   "His Public First Action doesn’t name its own."
+  ],
+  "title_size": 126,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2684,
+    238
+   ],
+   "text": "Look at the donors, Brad Carson tells voters."
+  },
+  {
+   "box": [
+    130,
+    272,
+    2692,
+    367
+   ],
+   "text": "His Public First Action doesn’t name its own."
+  },
+  {
+   "box": [
+    130,
+    3147,
+    2716,
+    3215
+   ],
+   "text": "elections. Sources: Lever Time, ABC News, Inside Political Money, 52 U.S.C. 30104."
+  },
+  {
+   "box": [
+    130,
+    3046,
+    2571,
+    3121
+   ],
+   "text": "another $20 million on July 21. It says that its money can’t be used to influence"
+  },
+  {
+   "box": [
+    130,
+    2945,
+    2532,
+    3020
+   ],
+   "text": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and"
+  },
+  {
+   "box": [
+    130,
+    2852,
+    2678,
+    2919
+   ],
+   "text": "reporter that other multimillion-dollar donors of Public First Action are anonymous."
+  },
+  {
+   "box": [
+    130,
+    2758,
+    2654,
+    2826
+   ],
+   "text": "nonprofit of this kind mostly doesn’t have to name its donors. In October he told a"
+  },
+  {
+   "box": [
+    130,
+    2664,
+    2553,
+    2732
+   ],
+   "text": "Carson was asked about candidates and said that no single point decides it. A"
+  },
+  {
+   "box": [
+    180,
+    487,
+    1697,
+    543
+   ],
+   "text": "The journalist David Sirota on candidates for president:"
+  },
+  {
+   "box": [
+    180,
+    578,
+    2056,
+    669
+   ],
+   "text": "“Should they be looking at who specifically"
+  },
+  {
+   "box": [
+    180,
+    687,
+    1510,
+    758
+   ],
+   "text": "are these candidates’ donors?”"
+  },
+  {
+   "box": [
+    180,
+    837,
+    1681,
+    893
+   ],
+   "text": "First on the list of Brad Carson, a former congressman:"
+  },
+  {
+   "box": [
+    180,
+    951,
+    2770,
+    1108
+   ],
+   "text": "“who your donors are going to be”"
+  },
+  {
+   "box": [
+    180,
+    1150,
+    1318,
+    1200
+   ],
+   "text": "the podcast Lever Time, out on December 3, 2026"
+  },
+  {
+   "box": [
+    130,
+    1358,
+    905,
+    1421
+   ],
+   "text": "And Public First Action,"
+  },
+  {
+   "box": [
+    130,
+    1452,
+    792,
+    1507
+   ],
+   "text": "which Carson runs?"
+  },
+  {
+   "box": [
+    130,
+    1546,
+    962,
+    1613
+   ],
+   "text": "Its spokesperson, April 2:"
+  },
+  {
+   "box": [
+    130,
+    1726,
+    1174,
+    1783
+   ],
+   "text": "Who has to name the donors?"
+  },
+  {
+   "box": [
+    170,
+    1866,
+    525,
+    1914
+   ],
+   "text": "A candidate"
+  },
+  {
+   "box": [
+    170,
+    1939,
+    714,
+    1989
+   ],
+   "text": "yes, everybody over $200"
+  },
+  {
+   "box": [
+    252,
+    2048,
+    662,
+    2088
+   ],
+   "text": "name and amount"
+  },
+  {
+   "box": [
+    252,
+    2132,
+    662,
+    2172
+   ],
+   "text": "name and amount"
+  },
+  {
+   "box": [
+    252,
+    2216,
+    662,
+    2256
+   ],
+   "text": "name and amount"
+  },
+  {
+   "box": [
+    252,
+    2300,
+    662,
+    2340
+   ],
+   "text": "name and amount"
+  },
+  {
+   "box": [
+    252,
+    2384,
+    662,
+    2424
+   ],
+   "text": "name and amount"
+  },
+  {
+   "box": [
+    1100,
+    1866,
+    1467,
+    1926
+   ],
+   "text": "A super PAC"
+  },
+  {
+   "box": [
+    1100,
+    1939,
+    1644,
+    1989
+   ],
+   "text": "yes, everybody over $200"
+  },
+  {
+   "box": [
+    1182,
+    2048,
+    1592,
+    2088
+   ],
+   "text": "name and amount"
+  },
+  {
+   "box": [
+    1182,
+    2132,
+    1592,
+    2172
+   ],
+   "text": "name and amount"
+  },
+  {
+   "box": [
+    1182,
+    2216,
+    1592,
+    2256
+   ],
+   "text": "name and amount"
+  },
+  {
+   "box": [
+    1182,
+    2300,
+    1592,
+    2340
+   ],
+   "text": "name and amount"
+  },
+  {
+   "box": [
+    1182,
+    2384,
+    1592,
+    2424
+   ],
+   "text": "name and amount"
+  },
+  {
+   "box": [
+    2030,
+    1866,
+    2569,
+    1914
+   ],
+   "text": "Public First Action"
+  },
+  {
+   "box": [
+    2030,
+    1945,
+    2249,
+    1989
+   ],
+   "text": "mostly not"
+  },
+  {
+   "box": [
+    2112,
+    2048,
+    2621,
+    2098
+   ],
+   "text": "Anthropic said so itself"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    435,
+    2870,
+    1229
+   ],
+   "holds": [
+    "The journalist David Sirota on candidates for president:",
+    "First on the list of Brad Carson, a former congressman:",
+    "the podcast Lever Time, out on December 3, 2026",
+    "“Should they be looking at who specifically",
+    "are these candidates’ donors?”",
+    "“who your donors are going to be”"
+   ],
+   "name": "the question and the answer"
+  },
+  {
+   "box": [
+    1535,
+    1299,
+    2870,
+    1657
+   ],
+   "name": "the print CUT_abc"
+  },
+  {
+   "box": [
+    130,
+    1827,
+    1010,
+    2491
+   ],
+   "holds": [
+    "A candidate",
+    "yes, everybody over $200",
+    "name and amount",
+    "name and amount",
+    "name and amount",
+    "name and amount",
+    "name and amount"
+   ],
+   "name": "the list A candidate"
+  },
+  {
+   "box": [
+    1060,
+    1827,
+    1940,
+    2491
+   ],
+   "holds": [
+    "A super PAC",
+    "yes, everybody over $200",
+    "name and amount",
+    "name and amount",
+    "name and amount",
+    "name and amount",
+    "name and amount"
+   ],
+   "name": "the list A super PAC"
+  },
+  {
+   "box": [
+    1990,
+    1827,
+    2870,
+    2491
+   ],
+   "holds": [
+    "Public First Action",
+    "mostly not",
+    "Anthropic said so itself"
+   ],
+   "name": "the list Public First Action"
+  }
+ ],
+ "size": 1
+}
