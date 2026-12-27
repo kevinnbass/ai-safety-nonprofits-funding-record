@@ -1,6 +1,6 @@
 # 14 people. Six Republican senators. $191,500 in six days
 
-![A chart of the days from Tuesday, June 24, to Tuesday, July 1, 2025, with the money that 14 people gave to six Republican senators, $191,500 in six days. On June 24: Hawley $36,000, Johnson $28,000, Hagerty $30,000. On June 25: Hagerty $10,000, Blackburn $27,500. On June 27: Cramer $28,000. On June 28: Rick Scott $23,000, and on June 29: Rick Scott $9,000. At the right a dark bar for July 1: 99-1, the Senate strikes the ban. Below it two bars for the givers of $1,000 or more to these six committees who are on our list: 20 of 41 in these six days, 6 of 1,093 in all other weeks of 2025](CARD.png)
+![A chart of the days from Tuesday, June 24, to Tuesday, July 1, 2025, with the money that 14 people gave to six Republican senators, $191,500 in six days. On June 24: Hawley $36,000, Johnson $28,000, Hagerty $30,000. On June 25: Hagerty $10,000, Blackburn $27,500. On June 27: Cramer $28,000. On June 28: Rick Scott $23,000, and on June 29: Rick Scott $9,000. At the right a dark bar for July 1: 99-1, the Senate strikes the ban. Below it two bars for the givers of $1,000 or more to these six committees who are on our list: 20 of 41 in these six days, 7 of 1,093 in all other weeks of 2025](CARD.png)
 
 From June 24 to 29, 2025, 14 people paid $191,500 to committees of Bill Hagerty, Josh Hawley, Rick Scott, Kevin Cramer, Ron Johnson and Marsha Blackburn. On July 1 the Senate voted on a provision in the big tax bill that was meant to keep states from regulating AI, and struck it, 99 to 1. Nine of the 14 work in AI safety or at an AI lab, or pay the PACs of that field. The gifts, the days and the names are in the senators' own reports to the Federal Election Commission.
 
@@ -56,9 +56,11 @@ We counted places: one giver at one committee in one week, with $1,000 or more i
 | At the six committees in 2025 | Places | Of them on our list | Share |
 |---|---:|---:|---:|
 | June 24 to 29 | 41 | 20 | 49 percent |
-| all other weeks together | 1,093 | 6 | 0.5 percent |
+| all other weeks together | 1,093 | 7 | 0.6 percent |
 
-Nine people hold the 20 places. All six of the other weeks' places are at Hawley's committee. [Week by week](tables/the_places.tsv), out of [our copy of the FEC's file of gifts](https://www.fec.gov/files/bulk-downloads/2026/indiv26.zip).
+Nine people hold the 20 places. All seven of the other weeks' places are at Hawley's committee. [Week by week](tables/the_places.tsv), out of [our copy of the FEC's file of gifts](https://www.fec.gov/files/bulk-downloads/2026/indiv26.zip).
+
+Corrected on December 27, 2026: one giver, who prints AI Lab Watch, was missing on our list. So it's 7 of 1,093 and 7 of 940, and not 6.
 
 **Is it the end of the quarter?** To all Republican senators together, people on our list gave $500 in the last full week of March 2025 and $19,500 in the last full week of September, and nothing in the weeks that hold March 31 and September 30. In the last week of June it was $146,000, the most of any week that year ([all 53 weeks](tables/weeks_all_republican_senators.tsv), from [the same file](https://www.fec.gov/files/bulk-downloads/2026/indiv26.zip)).
 
@@ -169,7 +171,7 @@ In 2026 Blackburn ran for governor of Tennessee. From June 23 to 29, 2026, 11 pe
 
 [Every gift](tables/june_2026.tsv). Nine of the 11 print Anthropic or a group that we count in the field. The other two print a software company and "Self-Employed", and we count them for other papers: one gave to a PAC of the field, one printed the AI Policy Network in an older report.
 
-- **How unusual:** 23 people gave the campaign $5,000 or more in that week, and 11 of them are these. In the 63 other weeks together it was 6 of 940 ([week by week](tables/blackburn_campaign_weeks.tsv), out of [the same register](https://apps.tn.gov/tncamp/public/ceresults.htm)).
+- **How unusual:** 23 people gave the campaign $5,000 or more in that week, and 11 of them are these. In the 63 other weeks together it was 7 of 940 ([week by week](tables/blackburn_campaign_weeks.tsv), out of [the same register](https://apps.tn.gov/tncamp/public/ceresults.htm)).
 - **Not the same people:** none of the five who paid Blackburn's fund in June 2025 is among the 11. Three of the five had given to the campaign before, from November 2025 to April 2026, if two names with one address are one person.
 - **One gave in both Junes:** one person who prints Anthropic as the employer paid Hagerty and Cramer in June 2025 and Blackburn in June 2026. It's the same one who gave Public First $999,900.
 
