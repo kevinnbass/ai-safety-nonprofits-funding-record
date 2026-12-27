@@ -1,6 +1,6 @@
-# Of the 533 members of Congress only Tom Cotton, Pete Ricketts and Brian Mast have four of the five kinds of money that we checked, from Anthropic's workers to Brad Carson's ads. Each of them leads one of the three chip bills that the head of Anthropic asked Congress for
+# Of the 533 members of Congress only Tom Cotton, Pete Ricketts and Brian Mast have four of the five kinds of money that we checked, from Anthropic's workers to Brad Carson's ads. Each of them led one of the three chip bills that the head of Anthropic asked Congress for
 
-![The title says, 533 members of Congress, five kinds of money, only three have four, each leads a chip bill. Every member is a small square, sorted by how many of the five kinds there are: three members have four kinds, 43 have three, 83 have two, 147 have one and 257 have none. Under it are the three with a dot for each kind. Tom Cotton leads the Chip Security Act in the Senate and brought the package into the Senate, Pete Ricketts leads the MATCH Act in the Senate and is the package's first cosponsor, Brian Mast leads the AI OVERWATCH Act in the House and moved the package in the House. A print has the sentence in which the head of Anthropic urges Congress to pass the three acts](CARD.png)
+![The title says, 533 members of Congress, five kinds of money, only three have four, each led a chip bill. Every member is a small square, sorted by how many of the five kinds there are: three members have four kinds, 43 have three, 83 have two, 147 have one and 257 have none. Under it are the three with a dot for each kind. Tom Cotton led the Chip Security Act in the Senate and brought the package into the Senate, Pete Ricketts led the MATCH Act in the Senate and is the package's first cosponsor, Brian Mast led the AI OVERWATCH Act in the House and moved the package in the House. A print has the sentence in which the head of Anthropic urges Congress to pass the three acts](CARD.png)
 
 We looked for five kinds of money at every member, since January 1, 2025:
 
@@ -28,7 +28,7 @@ Every member stands in the [table by name](tables/members.tsv), every gift and e
 
 | | Tom Cotton | Pete Ricketts | Brian Mast |
 |---|---|---|---|
-| Leads | Chip Security Act in the Senate, S. 1705 | MATCH Act in the Senate, S. 4281 | AI OVERWATCH Act in the House, H.R. 6875 |
+| Led | Chip Security Act in the Senate, S. 1705 | MATCH Act in the Senate, S. 4281 | AI OVERWATCH Act in the House, H.R. 6875 |
 | since | May 8, 2025 | April 13, 2026 | December 18, 2025 |
 | For the package | its sponsor | its first cosponsor | moved to pass it in the House |
 | People at Anthropic | October 25, 2025 to October 28, 2026 | May 1, 2026 to October 5, 2026 | October 6, 2025 to May 11, 2026 |
@@ -68,7 +68,7 @@ The words of the two ads come from [an older page of ours](https://github.com/ke
 
 ## The six sponsors
 
-Each act has a version in both houses, so six members lead the three acts.
+Each act has a version in both houses, so six members led the three acts.
 
 | Act | Bill | Sponsor | Brought in on | Kinds of money |
 |---|---|---|---|---:|
@@ -81,17 +81,17 @@ Each act has a version in both houses, so six members lead the three acts.
 
 Five of the six have three kinds or more. Of all 533 members it's 46.
 
-**How rare is it that all three members with four kinds are among the six?** Take only the Republicans who lead at least one bill on AI, chips or data centers: 29 in the Senate and 91 in the House ([the bills](tables/ai_bills.tsv)). Draw three sponsors in each house by lot. Then all three are among them once in 4,105 draws. With the campaigns alone, where only Ricketts and Mast have four kinds, it's once in 293. Nobody deals out bills by lot, and it isn't the only way to count that we tried, so that's a measure of how rare it is and no proof of anything.
+**How rare is it that all three members with four kinds are among the six?** Take only the Republicans who led at least one bill on AI, chips or data centers: 29 in the Senate and 91 in the House ([the bills](tables/ai_bills.tsv)). Draw three sponsors in each house by lot. Then all three are among them once in 4,105 draws. With the campaigns alone, where only Ricketts and Mast have four kinds, it's once in 293. Nobody deals out bills by lot, and it isn't the only way to count that we tried, so that's a measure of how rare it is and no proof of anything.
 
 ## What speaks against this page
 
 - **With Cotton it's close.** His fourth kind is one gift of $1,500 from ARI PAC, and it went to a joint fund. If you count only the money of the campaigns themselves, Cotton has three kinds, Ricketts and Mast have four, and nobody else does.
-- **The essay's links go to the House versions.** Two of them are led by Bill Huizenga (three of the five kinds) and Michael Baumgartner (one).
+- **The essay's links go to the House versions.** Two of them were led by Bill Huizenga (three of the five kinds) and Michael Baumgartner (one).
 - **OpenAI supports the three bills, too.** On [its website](https://openai.com/index/combatting-adversarial-distillation/) it says: "We’ve also told Congress we support the Chip Security Act, the AI OVERWATCH Act, and the MATCH Act." And among the cosponsors of the package are Chuck Schumer and Elizabeth Warren.
 - **The days have no order.** Cotton's bill is older than all of Cotton's money here. ARI PAC gave to Mast and to Ricketts before they had brought in theirs, and most of the gifts of the workers came after. The reports end a week before the essay, so we can't see what came after it.
-- **The group did it openly.** It put its reasons into the titles of its ads and into its releases. It also ran ads for 18 other members, for some of them on other subjects. The words at the end of Mast's ad stand in the ads for six of them, too: Moolenaar, Rogers, Shreve, Davidson, Biggs and Baird. Of the 18 ads that we could read, only Cotton's names one of the three acts on the screen. Three we couldn't read, among them the one for Jim Banks, who leads the AI OVERWATCH Act in the Senate.
+- **The group did it openly.** It put its reasons into the titles of its ads and into its releases. It also ran ads for 18 other members, for some of them on other subjects. The words at the end of Mast's ad stand in the ads for six of them, too: Moolenaar, Rogers, Shreve, Davidson, Biggs and Baird. Of the 18 ads that we could read, only Cotton's names one of the three acts on the screen. Three we couldn't read, among them the one for Jim Banks, who led the AI OVERWATCH Act in the Senate.
 - **Five kinds aren't one purse.** People at Anthropic give their own money, and AnthroPAC passes on what it's given. ARI PAC and the ads are Carson's side.
-- **43 other members have three kinds,** and 41 of them lead none of the three acts.
+- **43 other members have three kinds,** and 41 of them led none of the three acts.
 - **Giving to somebody whose bill you like is legal,** and it's as old as Washington.
 - **We found no paper that says anybody planned it together.**
 
@@ -107,11 +107,11 @@ Five of the six have three kinds or more. Of all 533 members it's 46.
 - **The reports go up to November 23, 2026.** The next ones are due in January 2027. The [table of the reports](tables/reports.tsv) has the addresses of the PACs' own.
 - **Marsha Blackburn's yes** for an ad of the nonprofit comes from [its own release](https://publicfirstaction.us/news/public-first-action-and-defending-our-values-pac-launch-first-ads-supporting-responsible-ai-regulation), without a sum. Eight lines of the study's table have no report number. We leave them out, because the same gifts stand in the reports.
 - **The givers' names** aren't in our table. They stand in the reports, under the number of the line.
-- **The bills on AI, chips or data centers** are 548 of this Congress, by words in their official titles and summaries. Six more have a sponsor who isn't among the 533 any more.
+- **The bills on AI, chips or data centers** are 548 of the 119th Congress, by words in their official titles and summaries. Six more have a sponsor who isn't among the 533 any more.
 
 ## The tables and the sources
 
-- [The 533 members](tables/members.tsv), [every gift and ad](tables/lines.tsv), [the three](tables/the_three.tsv), [the six sponsors](tables/bills.tsv), [who leads a bill on AI, chips or data centers](tables/ai_bills.tsv), [the reports of the PACs](tables/reports.tsv), [every quotation](tables/quotations.tsv).
+- [The 533 members](tables/members.tsv), [every gift and ad](tables/lines.tsv), [the three](tables/the_three.tsv), [the six sponsors](tables/bills.tsv), [who led a bill on AI, chips or data centers](tables/ai_bills.tsv), [the reports of the PACs](tables/reports.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256. The gifts of the workers come out of the [study's table](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/main/data/money/frozen_employee_gifts.tsv) and the [bulk file](https://www.fec.gov/files/bulk-downloads/2026/indiv26.zip) of the election commission, the members and their committees out of [the same](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/main/data/members/members.tsv) [study](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/main/data/controls/reference_committee_coverage.tsv), the ads of the nonprofit out of [this table](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/how_much_of_public_first_actions_money_went_to_politics/tables/ads_by_member.tsv). The bills: [S. 1705](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml), [H.R. 3447](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3447.xml), [H.R. 6875](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6875.xml), [S. 4456](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4456.xml), [H.R. 8170](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8170.xml), [S. 4281](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4281.xml). Carson and the two super PACs with ads for members: [release of November 25, 2025](https://publicfirstaction.us/news/chris-stewart-brad-carson-announce-new-organization-and-bipartisan-super-pacs-to-support-ai-safeguards).
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 

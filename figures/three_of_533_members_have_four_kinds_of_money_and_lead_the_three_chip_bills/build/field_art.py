@@ -768,7 +768,7 @@ def spec(settings, tables, pictures):
         three = rows(tables[p["three"]])
         need({r["name"] for r in three} == set(top_) and len(three) == steps[most], "who has the most kinds")
         out.update(high=p["high"], title_size=p["title_size"], steps=[dict(words=curl(w), n=steps[v], kinds=v) for v, w in zip(range(most, -1, -1), p["steps"])], heads=[[curl(z) for z in k["words"]] for k in kinds],
-            rows=[dict(name=curl(p["names"].get(r["name"], r["name"])), leads=curl(f"leads the {r['act']} in the {r['house']}"), carried=curl(r["for_the_package"]), has=[top_[r["name"]][k["column"]] == "yes" for k in kinds]) for r in three],
+            rows=[dict(name=curl(p["names"].get(r["name"], r["name"])), leads=curl(f"led the {r['act']} in the {r['house']}"), carried=curl(r["for_the_package"]), has=[top_[r["name"]][k["column"]] == "yes" for k in kinds]) for r in three],
             whose=curl(p["whose"]), package=[curl(z) for z in p["package"]], over=curl(p["print"]["over"]), essay=dict(cut=p["print"]["cut"], size=p["print"]["size"], words=curl(json.loads(pictures[p["print"]["cut"] + ".json"])["words"]), marks=json.loads(pictures[p["print"]["cut"] + ".json"])["marks"]))
         need(len(p["steps"]) == most + 1, "a word for each block")
     else:
