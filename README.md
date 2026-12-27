@@ -52,6 +52,7 @@ Grants to organizations that work on AI safety and AI policy, taken from the gra
 
 ## Coefficient Giving, formerly Open Philanthropy
 
+- [The editor who led Time magazine's first AI list joined Cari Tuna's group in July 2024. In September Tuna was on the second list, on the only one of its 99 pages without a writer's name](figures/the_editor_of_times_ai_list_and_the_donor_on_it/) · All 99 pages of the list with their writers and disclosure notes, the 97 pages of the first list, the staff pages, what Time prints about the money and what it doesn't mention, and who pays the fellowship of two of the writers.
 - ["Almost the entire field" of AI safety has one donor, Dustin Moskovitz says. The same donor has Anthropic shares](figures/one_donor_almost_the_entire_field_and_the_anthropic_shares/) · Moskovitz's own posts of 2026 with the questions before them, the 291 recipients of the fund's AI money as squares, who signed against Anthropic all the same, and what Max Tegmark, Dan Hendrycks and Holden Karnofsky say about the money.
 ![Coefficient Giving's AI safety commitments: $351 million in all of 2025, $352 million in August 2026 alone](figures/coefficient_giving_ai_safety_352_million_in_august/CARD.png)
 
