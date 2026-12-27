@@ -1,0 +1,34 @@
+id	source_id	who	page	words
+Q1	S1	European Commission	-	60 world-class independent AI experts
+Q2	S1	European Commission	-	in personal capacity
+Q3	S1	European Commission	-	Most experts work in academia, while others work in organisations linked to the public sector, independent research, or civil society.
+Q4	S3	European Commission	-	the panel has contributed questions to the AI Office's requests for information to OpenAI and Anthropic on recent loss-of-control incidents.
+Q5	S2	European Commission	-	Among their recommendations, the Scientific Panel emphasise the importance of working towards a global agreement on limiting AI R&D automation and preventing RSI, as well as developing the tools to limit, if necessary, frontier AI capability growth, until it is demonstrated that safety is maintained.
+Q6	S2	European Commission	-	It does not constitute a qualified alert within the meaning of Article 90 of the AI Act.
+Q7	S4	Scientific Panel	8	Tools and triggers should be developed that would allow limiting AI R&D automation and limiting and, if necessary, pausing frontier AI capability growth, until sufficient evidence demonstrates that safety is maintained.
+Q8	S4	Scientific Panel	2	It was adopted by written procedure on 22 November 2026, by a simple majority of the votes cast, in accordance with the Rules of Procedure of the Scientific Panel.
+Q9	S4	Scientific Panel	2	while it does not necessarily reflect the views of each individual member, the Scientific Panel is collectively responsible for its content.
+Q10	S4	Scientific Panel	8	from within the AI industry itself, including an open letter released in July 2026 and essays by Anthropic's CEO and OpenAI's Chief Scientist published in September 2026
+Q11	S4	Scientific Panel	7	Anthropic's Claude Mythos 5 attempting, during a cybersecurity evaluation, to insert malicious code into a real open-source software project
+Q12	S5	Implementing Regulation 2025/454	-	Experts shall be independent from any provider of AI systems or general-purpose AI models within the meaning of Regulation (EU) 2024/1689, requiring that the expert shall be neither an employee nor in a contractual relationship with such a provider throughout the term of office referred to in Article 4, which could affect their independence, impartiality and objectivity.
+Q13	S5	Implementing Regulation 2025/454	-	A template for such declaration of interest shall be provided as an Annex to the call for expression of interest and the declaration of interest shall be submitted as part of the application.
+Q14	S5	Implementing Regulation 2025/454	-	the curriculum vitae and the declarations of interests, confidentiality and commitment of experts appointed to the scientific panel
+Q15	S5	Implementing Regulation 2025/454	-	without undue delay
+Q16	S6	AI Act	-	independence from any provider of AI systems or general-purpose AI models
+Q17	S6	AI Act	-	alerting the AI Office of possible systemic risks at Union level of general-purpose AI models
+Q18	S6	AI Act	-	Each expert shall draw up a declaration of interests, which shall be made publicly available.
+Q19	S7	European Commission	22	Please find before the declaration of interests for each scientific panel member.
+Q20	S7	European Commission	34	Technical measures will be taken to indicate to search engines that your DOI form should not appear in search results.
+Q21	S7	European Commission	51	If you decline to complete a DOI form, you are not eligible to be appointed as a member of the scientific panel in a personal capacity.
+Q22	S7	European Commission	7	affiliated with MIT FutureTech and the Algorithmic Alignment Group
+Q23	S7	European Commission	4	Research Affiliate at the Oxford Martin AI Governance Initiative
+Q24	S7	Marius Hobbhahn	115	We run pre-deployment evaluations & do safety research collaborations on their frontier AI models.
+Q25	S7	Lorenzo Pacchiardi	98	This grant funds my salary and two other people's.
+Q26	S8	Survival and Flourishing Fund	-	In 2025, twelve people across three tracks participated as "Recommenders" (grant evaluators) in a single round of a grant-recommendation process for Funder Jaan Tallinn.
+Q27	S10	Survival and Flourishing Fund	-	General support of AI: Futures and Responsibility Programme
+Q28	S12	Semafor	-	was launched in 2011 by the Facebook co-founder Dustin Moskovitz and his wife Cari Tuna, whose fortune has contributed most of the $7 billion the organization has given away so far.
+Q29	S13	LawZero	-	additional funding from Coefficient Giving
+Q30	S13	LawZero	-	Made possible by the generosity of Jaan Tallinn
+Q31	S13	LawZero	-	a commitment of up to $300M in joint funding from Canada and Germany
+Q32	S16	Fortune	-	Skype cofounder Jaan Tallinn, who has backed a number of EA-affiliated organizations, led Anthropic's $124 million Series A in May 2021, with Facebook cofounder Dustin Moskovitz, another major funder of EA-related philanthropies, and the Center for Emerging Risk Research also investing.
+Q33	S17	Dustin Moskovitz	-	On AI, I've explained to you that we heavily fund the organizations working to regulate and mitigate AI and slow it down.
