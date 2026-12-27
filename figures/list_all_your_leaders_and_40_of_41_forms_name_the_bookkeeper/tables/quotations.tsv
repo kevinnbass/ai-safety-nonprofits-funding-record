@@ -1,0 +1,21 @@
+id	source_id	who	page	words
+Q1	S1	the trade group's form PB-19	1	ALL QUESTIONS/BLOCKS MUST BE COMPLETED
+Q2	S1	the trade group's form PB-19	1	List ALL of the chief executive officers or members of the executive committee or board of directors or other governing group(s) of the advertiser/sponsor (Use separate page if necessary.):
+Q3	S1	the trade group's form PB-19	1	By signing below, advertiser/sponsor represents that those listed above are the only executive officers, members of the executive committee and board of directors or other governing group(s).
+Q4	S1	the trade group's form PB-19	2	If only one officer, executive committee member or director is listed above, station should ask the advertiser/sponsor in writing if there are any other officers, executive committee members or directors, maintain records of inquiry and update this form if additional officers, members or directors are provided.
+Q5	S1	the trade group's form PB-19	2	Date and nature of follow-ups, if any:
+Q6	S4	KSHB	1	List of the Sponsor's Chief Executive Officers or Members of its Executive Committee, or Members of its Board of Directors
+Q7	S4	KSHB	2	The Communications Act requires that broadcasters who receive a non-candidate request for the purchase of political advertising must disclose in their public files a list of the prospective purchaser's: chief executive officers; members of its executive committee; or members of its board of directors.
+Q8	S4	KSHB	2	The information we have received thus far concerning your organization appears incomplete.
+Q9	S4	KSHB	2	Please promptly provide us with the names and titles of any appropriate additional persons so that we may fulfill this legal requirement.
+Q10	S8	the law	-	in the case of any other request, the name of the person purchasing the time, the name, address, and phone number of a contact person for such person, and a list of the chief executive officers or members of the executive committee or of the board of directors of such person.
+Q11	S8	the law	-	the term “broadcasting station” includes a community antenna television system
+Q12	S10	the rule	-	is paying for or furnishing the broadcast matter
+Q13	S10	the rule	-	require that a list of the chief executive officers or members of the executive committee or of the board of directors of the corporation, committee, association or other unincorporated group, or other entity shall be made available for public inspection
+Q14	S9	the rule	-	In the case of any other request, the name of the person purchasing the time, the name, address, and phone number of a contact person for such person, and a list of the chief executive officers or members of the executive committee or of the board of directors of such person.
+Q15	S11	Wiley	-	the station has an affirmative duty to question the advertiser if the station has a reasonable basis to believe the list is incomplete – for example, if the advertiser provides the station with only a single name.
+Q16	S11	Wiley	-	The FCC does not require that the station receive a response, only that the station make the inquiry.
+Q17	S12	Sunlight Foundation	-	lists only the group's treasurer
+Q18	S12	Sunlight Foundation	-	doesn't list a candidate (although the group supported Democratic candidate Val Demings)
+Q19	S13	Campaign Legal Center	-	violations occurred without regard to the political leanings of the sponsor, the geographic location, or the station's network affiliation.
+Q20	S14	Issue One	-	Groups that failed to disclose properly included Democratic-affiliated groups Patriot Majority USA and House Majority PAC, as well as the Republican-tied National Congressional Committee (NRCC).
