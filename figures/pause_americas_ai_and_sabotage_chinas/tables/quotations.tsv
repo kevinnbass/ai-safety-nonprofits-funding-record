@@ -1,0 +1,65 @@
+id	source_id	who	page	words
+Q1	S1	Eli Lifland and four others, footnote 7	-	Our current best guess is that we should slow down as much as possible; we think that pausing AI R&D immediately would be the best course of action. Once paused, we think the US should try hard to do international coordination (which we think would be more likely under the level of seriousness signaled by a pause), while planning for the case in which it doesn't work out. This might look like (a) sprinting to get good security (while being conscious of tradeoffs with safety from e.g. fewer people knowing safety-relevant secrets), (b) preparing to spend the lead well on safety e.g. developing and practicing better risk assessment methodologies, (c) preparing to sabotage and steal IP from China, and (d) improving intelligence on Chinese AI companies. If a deal didn't work out, then we'd advocate for resuming development at the minimum speed needed to keep pace with China (which might be quite slow, if we can sabotage them and steal their IP).
+Q2	S1	Eli Lifland and four others, footnote 7	-	Our current best guess
+Q3	S1	Eli Lifland and four others, footnote 7	-	we think that pausing AI R&D immediately would be the best course of action
+Q4	S1	Eli Lifland and four others, footnote 7	-	sabotage them and steal their IP
+Q5	S1	Eli Lifland and four others, footnote 7	-	preparing to sabotage and steal IP from China
+Q6	S1	Eli Lifland and four others, footnote 7	-	at the minimum speed needed to keep pace with China
+Q7	S1	Eli Lifland and four others, footnote 7	-	if we can sabotage them and steal their IP
+Q8	S1	Eli Lifland and four others	-	If China does get close to building such AIs (whether the US is ahead, behind, or level with them), then we should expend vast effort to slow them down, first via diplomacy, then via sabotage if that fails.
+Q9	S2	Eli Lifland	-	If, and only if, the deal negotiation doesn't work and the CCP seems determined to race to superintelligence come what may, then we should resume development as slowly as possible without losing to China, while pursuing various strategies to slow down China in order to buy time (Plan B).
+Q10	S1	Eli Lifland and four others	-	Our preferred solution is to pause development and aggressively negotiate an agreement with China.
+Q11	S2	Eli Lifland	-	then try very hard to negotiate an international slowdown deal (e.g., Plan A or Plan S).
+Q12	S1	Eli Lifland and four others	-	(d) sabotaging China if coordination doesn't work out.
+Q13	S1	Eli Lifland and four others	-	it's quite likely that they could slow China substantially via a deal and/or sabotage.
+Q14	S6	AI Futures Project	-	Plan B — Sabotage
+Q15	S6	AI Futures Project	-	Even a well-executed version of Plan B would be significantly worse than Plan A or Plan S.
+Q16	S6	AI Futures Project	-	the risk of war is high under Plan B
+Q17	S6	AI Futures Project	-	Daniel thinks that a good version of Plan B is unlikely.
+Q18	S6	AI Futures Project	-	Eli, by contrast, is more optimistic
+Q19	S6	AI Futures Project	-	The Alternative Plans
+Q20	S6	AI Futures Project	-	our unpublished Plan B scenario
+Q21	S6	AI Futures Project	-	limited cyberwar
+Q22	S6	AI Futures Project	-	handoff and war
+Q23	S6	AI Futures Project	-	Note that in any Plan, including Plan A, militaries would be preparing options for things like this.
+Q24	S1	Eli Lifland and four others	-	giving us more time to transition to a durable slowdown (like Plan A or Plan S, or to a lesser extent Plan B) and do more safety research.
+Q25	S7	AI Futures Project, AI 2040, as quoted on our page	-	Make almost all AI research fully visible to the public.
+Q26	S7	Daniel Kokotajlo, as quoted on our page	-	The transparency is a gift to China, to some extent.
+Q27	S7	Daniel Kokotajlo, as quoted on our page	-	personally, I think they're probably being pretty successful with their spying anyway
+Q28	S3	Daniel Kokotajlo	8	However, I also think that the US government should intervene and require them to do so.
+Q29	S3	Daniel Kokotajlo	8	The most compelling argument against slowing down now is the risk that China surpasses us in AI development.
+Q30	S3	Daniel Kokotajlo	8	My main reply at present is that slowing down Anthropic and OpenAI in their
+Q31	S3	Daniel Kokotajlo	9	race towards RSI would also slow down China.
+Q32	S3	Daniel Kokotajlo	9	First, a significant portion of Chinese AI progress seems to come from fast-follower effects, including but not limited to distillation.
+Q33	S3	Daniel Kokotajlo	9	Second, AI companies currently do not have nearly the necessary security to prevent the model weights and AI algorithms from being stolen by China.
+Q34	S3	Daniel Kokotajlo	9	For a suggestion as to what that ambitious action might look like, see AI 2040: Plan A, a positive vision co-authored by me and others at AI Futures Project.
+Q35	S3	Daniel Kokotajlo	9	If you want a simpler plan, there's always "Plan S:" Shut it all down.
+Q36	S1	Eli Lifland and four others	-	Since China currently has the ability to steal weights or training recipes from US companies but doesn't seem to have been doing so (or hasn't been giving the secrets to their companies), the US lead is only as large as China chooses to let it be: any progress we make can be stolen as soon as they decide to.
+Q37	S1	Eli Lifland and four others	-	We've provided advice to the Secure AI Project, a co-sponsor of SB 27, regarding the bill and are in ongoing conversations with them.
+Q38	S5	AI Futures Project	-	we predicted that this would result in either extinction or irreversible concentration of power.
+Q39	S1	Eli Lifland and four others	-	conditional on an existential catastrophe having happened if there were no pacing, for which our team estimates a ~67-90% chance
+Q40	S9	AI Futures Project	-	Our funding comes primarily from the Survival and Flourishing Fund and a major individual donor, along with other smaller charitable donations and grants.
+Q41	S14	AI Futures Project	-	We've recently received a $1.44M grant from the Survival and Flourishing Fund (SFF) and another $3.05M in funding from private donors.
+Q42	S18	Anthropic	-	The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype.
+Q43	S2	Dario Amodei, as quoted by Eli Lifland	-	I continue to think that stopping or pausing AI development is both infeasible and undesirable
+Q44	S6	AI Futures Project	-	The US and China had already been conducting cyberespionage against each other; now they escalate to limited cyberwar focused on AI projects.
+Q45	S6	AI Futures Project	-	They also start preparing options for physical sabotage and kinetic strikes, and continue yelling at each other through diplomatic channels in the hopes that the other side will concede.
+Q46	S6	AI Futures Project	-	Note that in any Plan, including Plan A, militaries would be preparing options for things like this. Supporting a credible deterrence posture with a spectrum of offensive options is just part of what militaries do, and it contributes leverage in negotiations.
+Q47	S6	AI Futures Project	-	After another round of failed negotiations, physical sabotage begins. Datacenters go dark as their power is cut; expensive fab equipment gets wrecked by saboteurs.
+Q48	S6	AI Futures Project	-	Chinese forces get ready to blockade Taiwan and prepare the option to hit mainland US datacenters; US forces get ready to defend Taiwan and bomb Chinese datacenters and fabs.
+Q49	S6	AI Futures Project	-	the President is being pressured by his advisors to choose between one of two unpleasant options, handoff and war.
+Q50	S6	AI Futures Project	-	Handoff. Easing off the brakes on autonomous AI R&D, letting the AIs become broadly superhuman, and integrating the "army of geniuses in the datacenters" into the military—is looking increasingly likely. At that point, the AIs will be so capable that they could take over the world if they want to, so it'll be extremely important that they are aligned. If this path is chosen, the spread of possible results is similar to what is explored in AI 2027. If the AIs are misaligned, they will take over and permanently disempower humanity, causing extinction or something similarly bad. If the AIs are aligned, the power will be massively concentrated into some combination of politicians and/or CEOs.
+Q51	S6	AI Futures Project	-	War. Analysts inform the president that despite the existing cyberattacks and supply chain attacks, China is on track to build superintelligence itself by the end of the year. So for the US to slow down more—and avoid an imminent handoff, even more drastic sabotage is needed. Escalating further into full-scale conventional conflict is on the table, and sadly might happen anyway even if the President opts for handoff, because China might not be bluffing; perhaps they really do view allowing the US to reach superintelligence first as similarly bad to losing World War II. This would probably result in very costly US victory, but could also result in very costly Chinese victory or mutually assured destruction.
+Q52	S6	AI Futures Project	-	Even a well-executed version of Plan B would be significantly worse than Plan A or Plan S. At the end of this scenario, we would advise that the President rejects the choice between handoff and war and instead opts to transition to Plan A or another actually good plan.
+Q53	S6	AI Futures Project	-	A well-executed version of Plan B could be better than Plan C (don't sabotage China but still slow down a little) because a well-executed Plan B would be like Plan C except with a longer period of slowdown/pause before China catches up due to the aggressive actions to slow down China. This longer period could be used to conduct more alignment research, pursue costlier but safer AI designs, and implement more domestic reforms to prevent power concentration.
+Q54	S6	AI Futures Project	-	That said, the risk of war is high under Plan B for the obvious reason that Plan B calls for aggressive actions to slow down China's AI program. So even the best-executed version of Plan B isn't a clear improvement over Plan C.
+Q55	S6	AI Futures Project	-	More importantly, we think that Plan B is very easy to mess up or distort, and a badly distorted or incompetent version of it would be catastrophic.
+Q56	S6	AI Futures Project	-	Daniel in particular thinks that this is actually what a typical attempt to implement Plan B would look like, rather than an unusually bad version of it. Daniel thinks that a good version of Plan B is unlikely. Eli, by contrast, is more optimistic and thinks that while the median implementation would be much less competent than ideal, it would still be substantially better than Plan D because there would be more focus and resources spent on safety and more of a slowdown.
+Q57	S6	AI Futures Project	-	For example, the US might do the sabotage part of Plan B, but not the "let's actually slow down" part. This would incur all the downsides of the status quo (Plan D), plus an extra helping of power-concentration and an early escalation against China making it harder to switch to Plan A later.
+Q58	S6	AI Futures Project	-	That said in other ways the early escalation might make it 'easier' to switch to Plan A later, because it might cause other countries to 'wake up' faster and demand a deal.
+Q59	S6	AI Futures Project	-	Here are some reasons why even a genuine attempt to do Plan B may end up in practice more like Plan D:
+Q60	S6	AI Futures Project	-	The high-level focus on beating China will cause security to be prioritized; this will limit transparency; the result will be a very small population of alignment researchers with access to up-to-date information and models.
+Q61	S6	AI Futures Project	-	The race dynamics still continue and will feel increasingly intense over time; this creates bad incentives, corner-cutting, rationalization.
+Q62	S6	AI Futures Project	-	Consolidating companies and securitizing AI development concentrates power immensely in the President, unless very strong measures are implemented to give Congress and the Judiciary thorough oversight over what The Project is doing.
+Q63	S6	AI Futures Project	-	The race dynamics will also contribute to China, Russia, and numerous other countries becoming increasingly afraid, which contributes to escalation, plus in Plan B the US takes escalatory actions to slow down China's AI program!
+Q64	S6	AI Futures Project	-	We have complicated feelings about Plan B.
