@@ -1,0 +1,63 @@
+{
+ "card": {
+  "title": [
+   "TechNet names its members.",
+   "Carson's Public First Action doesn't name its givers."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "TechNet and NetChoice, Carson's two examples, show their members, not what each",
+   "one pays. Google, Meta and Amazon are on both lists, Anthropic is on TechNet's.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
+   "another $20 million on July 21. It says that its money can't be used to influence",
+   "elections. Carson was on the show for the lobbying group Americans for Responsible",
+   "Innovation, and has said elsewhere that Anthropic is a contributor to the super",
+   "PAC network he runs. Sources: TechNet, NetChoice, ABC News."
+  ]
+ },
+ "picture": {
+  "kind": "twodoors",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3090,
+  "title_size": 108,
+  "over": "Brad Carson on other groups in Washington:",
+  "quotation": {
+   "row": "Q1",
+   "words": [
+    "\"you have a lot of groups in DC that are really",
+    "funded by the technology sector itself, Google,",
+    "Meta, Amazon, but do kind of public policy work",
+    "for them with a front door that's labeled",
+    "something differently, like an example being",
+    "NetChoice or TechNet\""
+   ],
+   "marked": [
+    "a front door that's labeled",
+    "something differently,"
+   ],
+   "under": "the podcast Bricks and Clicks, September 3, 2026"
+  },
+  "prints": [
+   {
+    "cut": "CUT_technet",
+    "size": 0.42,
+    "label": [
+     "TechNet, Carson's own example,",
+     "on June 6, 2024:"
+    ]
+   },
+   {
+    "cut": "CUT_abc",
+    "size": 0.55,
+    "label": [
+     "Public First Action, Carson runs it,",
+     "on April 2, 2026:"
+    ]
+   }
+  ]
+ }
+}

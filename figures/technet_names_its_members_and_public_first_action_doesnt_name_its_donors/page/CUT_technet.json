@@ -1,0 +1,70 @@
+{
+ "sha256": "ea1ff105accd415195f49e88ba486dbec3c12e025cf86c5926d6e7297b19c022",
+ "box": null,
+ "document": "TechNet, release of June 6, 2024",
+ "words": "TechNet Welcomes Four New Members: Anthropic, Block, Rover, and SV Angel",
+ "marked_words": "Anthropic,",
+ "marks": [
+  [
+   1711,
+   273,
+   2912,
+   520
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2668,
+   247
+  ],
+  [
+   0,
+   273,
+   2917,
+   520
+  ],
+  [
+   0,
+   546,
+   3024,
+   793
+  ]
+ ],
+ "row_words": [
+  "TechNet Welcomes Four",
+  "New Members: Anthropic,",
+  "Block, Rover, and SV Angel"
+ ],
+ "places": [
+  [
+   0,
+   84,
+   2668,
+   331
+  ],
+  [
+   0,
+   380,
+   2917,
+   627
+  ],
+  [
+   0,
+   676,
+   3024,
+   923
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.technet.org/media/technet-welcomes-four-new-members-anthropic-block-rover-and-sv-angel/",
+ "page_sha256": "6dd0b195b0240e55d5bdd0be515b42294f4bccc90975bdd74d93f7b9c6368d8e",
+ "how": "whole lines of the saved page in a narrow window, nothing set anew",
+ "seen": "2026-12-24T17:58:21Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

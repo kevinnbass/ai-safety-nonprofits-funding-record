@@ -1,0 +1,44 @@
+{
+ "sha256": "041de054e471ae14d19d09c66ebe71f24002cd64285d76f8a7956a9f9edea05a",
+ "box": null,
+ "document": "Lobbying report of Mindset Advocacy for Meta Platforms, first quarter of 2026, line 16",
+ "words": "manipulated media; continued conversations on Artificial Intelligence; Section 230 of the Communications Decency Act",
+ "marked_words": "Artificial Intelligence;",
+ "marks": [
+  [
+   1844,
+   0,
+   2717,
+   101
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4645,
+   101
+  ]
+ ],
+ "row_words": [
+  "manipulated media; continued conversations on Artificial Intelligence; Section 230 of the Communications Decency Act"
+ ],
+ "places": [
+  [
+   72,
+   55,
+   4717,
+   156
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://lda.gov/filings/public/filing/ab1582f9-42ef-486b-b11f-a4dd9a005702/print/",
+ "page_sha256": "3cbe3e9b7778782f732a4a576b0ade7dc3efe9f5c9ff261c5f944d9b927efd0b",
+ "how": "one whole line of the saved form in the width of a page, nothing set anew",
+ "seen": "2026-12-24T19:15:46Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

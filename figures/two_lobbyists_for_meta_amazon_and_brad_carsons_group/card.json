@@ -1,0 +1,378 @@
+{
+ "card": {
+  "foot": [
+   "It’s legal, and the firm reported for 110 clients in the second quarter of 2026. For",
+   "Meta and Amazon it has more people on the reports. The printed lines are from",
+   "January to March 2026. The group paid the firm, and no form says that Google, Meta",
+   "or Amazon pays the group. Carson says that it takes no money from the tech sector.",
+   "For the third quarter of 2026 the firm reported no activity for the group. A",
+   "lobbyist at the group’s second firm is on the reports for Google, too. Sources:",
+   "lobbying reports at lda.gov, the podcast Bricks and Clicks."
+  ],
+  "heads": [
+   "April-June 2025",
+   "July-Sept. 2025",
+   "Oct.-Dec. 2025",
+   "Jan.-March 2026",
+   "April-June 2026"
+  ],
+  "high": 3400,
+  "kind": "samepair",
+  "legend": "The same two people at the lobbying firm Mindset Advocacy, on every report",
+  "quotation": {
+   "marked": [
+    "Google, Meta, Amazon"
+   ],
+   "over": "Brad Carson on other groups in Washington:",
+   "under": "the podcast Bricks and Clicks, September 3, 2026",
+   "words": [
+    "“a lot of groups in DC that are really funded by",
+    "the technology sector itself, Google, Meta, Amazon”"
+   ]
+  },
+  "rows": [
+   {
+    "cells": [
+     "3e7e9c34",
+     "e5d029bb",
+     "0b1c3890",
+     "06cab230",
+     "27d49724"
+    ],
+    "cut": "CUT_group",
+    "marks": [
+     [
+      1806,
+      0,
+      2621,
+      101
+     ]
+    ],
+    "name": "Carson’s group, Americans for Responsible Innovation",
+    "pays": "paid $80,000 a quarter",
+    "words": "Issues related to the responsible governance of artificial intelligence and other emerging technologies"
+   },
+   {
+    "cells": [
+     "d30d75d3",
+     "286af20c",
+     "f62e666a",
+     "ab1582f9",
+     "b40e7223"
+    ],
+    "cut": "CUT_meta",
+    "marks": [
+     [
+      1844,
+      0,
+      2717,
+      101
+     ]
+    ],
+    "name": "Meta",
+    "pays": "paid $50,000 a quarter",
+    "words": "manipulated media; continued conversations on Artificial Intelligence; Section 230 of the Communications Decency Act"
+   },
+   {
+    "cells": [
+     "30d3f980",
+     "3667faf8",
+     "460f35df",
+     "aa1661a0",
+     "38f945a0"
+    ],
+    "cut": "CUT_amazon",
+    "marks": [
+     [
+      1337,
+      0,
+      2152,
+      101
+     ]
+    ],
+    "name": "Amazon Web Services",
+    "pays": "paid $50,000 a quarter",
+    "words": "Issues related to cybersecurity and artificial intelligence"
+   }
+  ],
+  "size": 0.57,
+  "title": [
+   "Two lobbyists, five quarters, three clients:",
+   "Brad Carson’s group, Meta and Amazon."
+  ],
+  "title_size": 126,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2533,
+    244
+   ],
+   "text": "Two lobbyists, five quarters, three clients:"
+  },
+  {
+   "box": [
+    130,
+    278,
+    2441,
+    399
+   ],
+   "text": "Brad Carson’s group, Meta and Amazon."
+  },
+  {
+   "box": [
+    130,
+    3217,
+    1926,
+    3285
+   ],
+   "text": "lobbying reports at lda.gov, the podcast Bricks and Clicks."
+  },
+  {
+   "box": [
+    130,
+    3123,
+    2506,
+    3191
+   ],
+   "text": "lobbyist at the group’s second firm is on the reports for Google, too. Sources:"
+  },
+  {
+   "box": [
+    130,
+    3029,
+    2400,
+    3097
+   ],
+   "text": "For the third quarter of 2026 the firm reported no activity for the group. A"
+  },
+  {
+   "box": [
+    130,
+    2935,
+    2740,
+    3003
+   ],
+   "text": "or Amazon pays the group. Carson says that it takes no money from the tech sector."
+  },
+  {
+   "box": [
+    130,
+    2841,
+    2773,
+    2909
+   ],
+   "text": "January to March 2026. The group paid the firm, and no form says that Google, Meta"
+  },
+  {
+   "box": [
+    130,
+    2748,
+    2583,
+    2815
+   ],
+   "text": "Meta and Amazon it has more people on the reports. The printed lines are from"
+  },
+  {
+   "box": [
+    130,
+    2654,
+    2587,
+    2722
+   ],
+   "text": "It’s legal, and the firm reported for 110 clients in the second quarter of 2026. For"
+  },
+  {
+   "box": [
+    180,
+    517,
+    1398,
+    573
+   ],
+   "text": "Brad Carson on other groups in Washington:"
+  },
+  {
+   "box": [
+    180,
+    605,
+    2447,
+    708
+   ],
+   "text": "“a lot of groups in DC that are really funded by"
+  },
+  {
+   "box": [
+    180,
+    727,
+    2688,
+    830
+   ],
+   "text": "the technology sector itself, Google, Meta, Amazon”"
+  },
+  {
+   "box": [
+    180,
+    891,
+    1268,
+    939
+   ],
+   "text": "the podcast Bricks and Clicks, September 3, 2026"
+  },
+  {
+   "box": [
+    380,
+    1059,
+    2495,
+    1115
+   ],
+   "text": "The same two people at the lobbying firm Mindset Advocacy, on every report"
+  },
+  {
+   "box": [
+    220,
+    1185,
+    573,
+    1233
+   ],
+   "text": "April-June 2025"
+  },
+  {
+   "box": [
+    772,
+    1185,
+    1124,
+    1233
+   ],
+   "text": "July-Sept. 2025"
+  },
+  {
+   "box": [
+    1330,
+    1185,
+    1668,
+    1224
+   ],
+   "text": "Oct.-Dec. 2025"
+  },
+  {
+   "box": [
+    1861,
+    1185,
+    2240,
+    1224
+   ],
+   "text": "Jan.-March 2026"
+  },
+  {
+   "box": [
+    2424,
+    1185,
+    2778,
+    1233
+   ],
+   "text": "April-June 2026"
+  },
+  {
+   "box": [
+    130,
+    1274,
+    1719,
+    1334
+   ],
+   "text": "Carson’s group, Americans for Responsible Innovation"
+  },
+  {
+   "box": [
+    2306,
+    1273,
+    2870,
+    1333
+   ],
+   "text": "paid $80,000 a quarter"
+  },
+  {
+   "box": [
+    130,
+    1678,
+    283,
+    1726
+   ],
+   "text": "Meta"
+  },
+  {
+   "box": [
+    2306,
+    1677,
+    2870,
+    1737
+   ],
+   "text": "paid $50,000 a quarter"
+  },
+  {
+   "box": [
+    130,
+    2082,
+    794,
+    2130
+   ],
+   "text": "Amazon Web Services"
+  },
+  {
+   "box": [
+    2306,
+    2081,
+    2870,
+    2141
+   ],
+   "text": "paid $50,000 a quarter"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    467,
+    2870,
+    965
+   ],
+   "holds": [
+    "Brad Carson on other groups in Washington:",
+    "the podcast Bricks and Clicks, September 3, 2026",
+    "“a lot of groups in DC that are really funded by",
+    "the technology sector itself, Google, Meta, Amazon”"
+   ],
+   "name": "the sentence"
+  },
+  {
+   "box": [
+    130,
+    1345,
+    2870,
+    1613
+   ],
+   "name": "the row CUT_group"
+  },
+  {
+   "box": [
+    130,
+    1749,
+    2870,
+    2017
+   ],
+   "name": "the row CUT_meta"
+  },
+  {
+   "box": [
+    130,
+    2153,
+    2870,
+    2421
+   ],
+   "name": "the row CUT_amazon"
+  }
+ ],
+ "size": 1
+}

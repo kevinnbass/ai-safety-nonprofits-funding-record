@@ -1,0 +1,44 @@
+{
+ "sha256": "5ad3f91d2c74ee072f6eec2211127803c8424777fee534080f4b83e1841f1bb6",
+ "box": null,
+ "document": "Lobbying report of Mindset Advocacy for Amazon Web Services, first quarter of 2026, line 16",
+ "words": "Issues related to cybersecurity and artificial intelligence",
+ "marked_words": "artificial intelligence",
+ "marks": [
+  [
+   1337,
+   0,
+   2152,
+   101
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2157,
+   101
+  ]
+ ],
+ "row_words": [
+  "Issues related to cybersecurity and artificial intelligence"
+ ],
+ "places": [
+  [
+   72,
+   52,
+   2229,
+   153
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://lda.gov/filings/public/filing/aa1661a0-121e-4456-9fc5-8088ba07e32f/print/",
+ "page_sha256": "a12e556ae06b8c1a7f835d773e13c07bad1f7b154ed06b521c9234c1cbcd044e",
+ "how": "one whole line of the saved form in the width of a page, nothing set anew",
+ "seen": "2026-12-24T19:15:51Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
