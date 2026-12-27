@@ -1,4 +1,4 @@
-# 14 people gave $191,500 to six Republican senators in six days. Two days later the Senate struck the ban on state AI laws, 99 to 1
+# 14 people. Six Republican senators. $191,500 in six days
 
 ![A chart of the days from Tuesday, June 24, to Tuesday, July 1, 2025, with the money that 14 people gave to six Republican senators, $191,500 in six days. On June 24: Hawley $36,000, Johnson $28,000, Hagerty $30,000. On June 25: Hagerty $10,000, Blackburn $27,500. On June 27: Cramer $28,000. On June 28: Rick Scott $23,000, and on June 29: Rick Scott $9,000. At the right a dark bar for July 1: 99-1, the Senate strikes the ban. Below it two bars for the givers of $1,000 or more to these six committees who are on our list: 20 of 41 in these six days, 6 of 1,093 in all other weeks of 2025](CARD.png)
 
