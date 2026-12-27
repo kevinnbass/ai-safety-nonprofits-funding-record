@@ -51,6 +51,7 @@ Grants to organizations that work on AI safety and AI policy, taken from the gra
 
 ## Coefficient Giving, formerly Open Philanthropy
 
+- ["Almost the entire field" of AI safety has one donor, Dustin Moskovitz says. The same donor has Anthropic shares](figures/one_donor_almost_the_entire_field_and_the_anthropic_shares/) · Moskovitz's own posts of 2026 with the questions before them, the 291 recipients of the fund's AI money as squares, who signed against Anthropic all the same, and what Max Tegmark, Dan Hendrycks and Holden Karnofsky say about the money.
 ![Coefficient Giving's AI safety commitments: $351 million in all of 2025, $352 million in August 2026 alone](figures/coefficient_giving_ai_safety_352_million_in_august/CARD.png)
 
 - [Coefficient Giving announced a think tank's co-founder as its policy chief. Its list has a $10.5 million grant to that think tank, dated four days later, and Caleb Watney is still on its board](figures/coefficient_giving_10_million_to_the_think_tank_its_policy_chief_co_founded/) · One line of the charity's grant list in three saved copies: $1,000,000 dated June 9, 2026, then $10,500,000 dated July 13. Of 2,907 grants in the first and the last copy 41 have another sum and one has another date. Beside it stand the charity's own rule on board seats and what the people involved said. Watney said openly that the board seat stays. Who decided on the grant is not public.

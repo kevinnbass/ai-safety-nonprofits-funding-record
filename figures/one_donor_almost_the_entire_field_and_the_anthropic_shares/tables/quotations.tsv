@@ -1,0 +1,53 @@
+id	source_id	who	page	words
+Q1	S1	Dustin Moskovitz	-	Our Anthropic shares are entirely in our foundation - no personal benefit.
+Q2	S1	Dustin Moskovitz	-	no personal benefit
+Q3	S1	another user of Bluesky	-	because of your financial incentives
+Q4	S1	Dustin Moskovitz	-	What I want is for people to recognize reality. Society needs to react not deny.
+Q5	S2	Dustin Moskovitz	-	A very large portion of all AI safety dollars come from my foundation specifically and we also do substantial other work. It is simply not true that it is responsible for crowding out other work. It's also an actual big problem that deserves substantial funding, even though you don't agree.
+Q6	S2	another user of Bluesky	-	AGI alignment appears to be drowning in dollars
+Q7	S10	another user of Bluesky	-	Specifically, where/what/who receives your support in monitoring AI
+Q8	S10	Dustin Moskovitz	-	Check out that list.
+Q9	S10	Dustin Moskovitz	-	Generally, we support almost the entire field, so if you hear someone on a podcast who isn't from industry or govt, they are probably related to one of these nonprofits.
+Q10	S10	Dustin Moskovitz	-	We back Geoffrey Hinton too via LawZero
+Q11	S12	Dustin Moskovitz	-	Oops yes I do have that wrong!
+Q12	S11	Dustin Moskovitz	-	Presumably Jacob, formerly in industry, will now work at one of these nonprofits too. That's a good talent pipeline for us.
+Q13	S15	Jacob Coxon	-	I resigned from Anthropic today.
+Q14	S16	CBS News	-	gambling with our lives
+Q15	S13	Dustin Moskovitz	-	All equity is owned by the foundation, none personal.
+Q16	S13	Dustin Moskovitz	-	Indeed I feel they don't listen to me.
+Q17	S14	Dustin Moskovitz	-	CG, via funding from Good Ventures, is surging budgets in 2026 across all categories.
+Q18	S9	Dustin Moskovitz	-	On AI, I've explained to you that we heavily fund the organizations working to regulate and mitigate AI and slow it down.
+Q19	S9	Dustin Moskovitz	-	I don't want acceleration.
+Q20	S8	Dustin Moskovitz	-	We are also the primary funders of MIRI who believes even making the attempt is folly and condemns us for trying. We really try to play the field here.
+Q21	S22	Semafor	-	was launched in 2011 by the Facebook co-founder Dustin Moskovitz and his wife Cari Tuna, whose fortune has contributed most of the $7 billion the organization has given away so far.
+Q22	S22	Semafor	-	a favorite of Anthropic executives, is expected to be one of the two main vehicles for this new philanthropy, along with the giant new OpenAI Foundation.
+Q23	S23	Fortune	-	Skype cofounder Jaan Tallinn, who has backed a number of EA-affiliated organizations, led Anthropic's $124 million Series A in May 2021, with Facebook cofounder Dustin Moskovitz, another major funder of EA-related philanthropies, and the Center for Emerging Risk Research also investing.
+Q24	S24	Anthropic	-	The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype.
+Q25	S27	The MisAnthropic Statement	-	Anthropic is not a safe AI company, and we must reject its reckless attempt to amass power in the name of the greater good.
+Q26	S28	Dan Hendrycks	-	To clarify, the Center for AI Safety has not taken funding from Coefficient Giving / Open Philanthropy for years.
+Q27	S29	Dan Hendrycks	-	Numerous AI safety groups told us privately they agreed with this statement, yet felt unable to sign without risking relationships or future funding.
+Q28	S29	Dan Hendrycks	-	Anthropic has almost, but not entirely, captured the ecosystem meant to hold it accountable.
+Q29	S28	Dan Hendrycks	-	We believe the effective altruism movement is, unfortunately, controlled opposition.
+Q30	S18	Dan Hendrycks	-	Update: I'm no longer advising AI companies.
+Q31	S30	Max Tegmark	-	closely associated donors
+Q32	S30	Max Tegmark	-	They and closely associated donors have done more than any other AI company to co-opt and neuter much of the AI safety ecosystem to back their stance: "RSI is very dangerous but let's race to it anyway".
+Q33	S30	Max Tegmark	-	People have told me that they support today's statement but are afraid of losing funding or other opportunities if they sign.
+Q34	S7	Max Tegmark	-	philanthropy money
+Q35	S31	Max Tegmark	-	a massive amount of philanthropy money
+Q36	S30	Max Tegmark	-	and closely associated donors
+Q37	S3	Dustin Moskovitz	-	The foundation is invested in Anthropic as well.
+Q38	S4	Dustin Moskovitz	-	This is Good Ventures rather than new funders but it also reflects the fact that GV is itself a beneficiary of that wave (via Anthropic and a number of other investments).
+Q39	S4	another user of Bluesky	-	Am I right to read this is good ventures drawing down their existing pot earlier in anticipation of the new AI money, and not the new money actually landing in the ecosystem yet?
+Q40	S5	Coefficient Giving	-	Our founding and most significant partnership is with Good Ventures
+Q41	S31	Pod Save America	-	Why have they lost their way?
+Q42	S7	Max Tegmark	-	Just as you mentioned, I think in many ways, Anthropic are actually the ones who're doing the most harm right now, partly because they're the most insidious ones, right? sucking up what would otherwise be the opposition, and neutering it with massive amount of philanthropy money in the effective altruism circles in San Francisco.
+Q43	S32	Max Tegmark	-	massive amounts of philanthropy money
+Q44	S34	Future of Life Institute	-	FLI does not accept donations from Big Tech, or from companies seeking to build artificial general intelligence.
+Q45	S34	Future of Life Institute	-	This includes Anthropic, Elon Musk's SpaceXAI or any other AI company.
+Q46	S34	Future of Life Institute	-	Jaan Tallinn, who has served on FLI's Board of Directors since its founding, has donated to FLI in the past. He takes part in decisions as one of five directors, under the same conflict-of-interest policy as every other director.
+Q47	S25	Anthropic	263	Daniela Amodei, our President and Chairperson of our board of directors
+Q48	S25	Anthropic	293	the spouse of Daniela Amodei, our executive officer and Chairperson of our board of directors
+Q49	S25	Anthropic	293	has been employed by us since January 2025
+Q50	S33	Holden Karnofsky	-	For example, there's Open Philanthropy, which is a big funder, but they're connected to me even though I'm not there anymore.
+Q51	S33	Holden Karnofsky	-	And I'm connected by family and work at Anthropic.
+Q52	S33	Holden Karnofsky	-	So not everything is great to be getting money from Open Philanthropy — that can create a real and perceived conflict of interest, which I think is going away with time as I'm not there now.
