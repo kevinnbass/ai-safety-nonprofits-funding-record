@@ -1,0 +1,46 @@
+{
+ "sha256": "eeff744e23da2a8a454a4325da047004868ed8363dc297f4bd2a1d08b7db06df",
+ "box": null,
+ "document": "Meta's ad library, library ID 27933264033040655, ad of Public First Action, September 11 to October 6, 2026",
+ "top": "Sponsored • Paid for by Public First Action Inc",
+ "words": "Big Tech shouldn’t get to write the rules for AI.",
+ "marked_words": "Big Tech shouldn’t get to write the rules for AI.",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   1920,
+   206
+  ]
+ ],
+ "row_words": [
+  "Big Tech shouldn’t get to write the rules for AI."
+ ],
+ "places": [
+  [
+   24,
+   6,
+   1944,
+   107
+  ],
+  [
+   24,
+   107,
+   1862,
+   212
+  ]
+ ],
+ "address": "https://www.facebook.com/ads/library/?id=27933264033040655",
+ "page_sha256": "7e144fd41e023e224efc399f7ea8d178ddd853f8a91325b9a9c3366c7bedc008",
+ "crop_sha256": "8660027c816b4cf984e3ec87c628b2d04d287c67cbf84b409dbfb178adc168f9",
+ "how": "two lines of the finished crop, its yellow is in it, nothing set anew",
+ "seen": "2026-11-27",
+ "paper": [
+  255,
+  255,
+  255
+ ],
+ "saved_page_sha256": "3705c87e58dde2dd6df8a91c8751d0c691a04d7069c3f096b45f4c673715b294",
+ "page_sha256_is": "the table of the 21 ads, made from the saved page (S1 in sources.tsv)"
+}

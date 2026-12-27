@@ -1,0 +1,82 @@
+{
+ "sha256": "a1eb1880d45d5ad58cf1a9b5a295d2df625100e86322478508f3fd317f41a327",
+ "box": null,
+ "document": "Americans for Responsible Innovation, statement on Anthropic's proposed AI framework bill, October 19, 2026",
+ "words": "Critically, the proposed bill allows developers to set safety standards and loosen those same standards over time, leaving AI companies to write their own rules.",
+ "marked_words": "AI companies to write their own rules.",
+ "marks": [
+  [
+   5,
+   462,
+   1994,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2378,
+   128
+  ],
+  [
+   0,
+   154,
+   2038,
+   282
+  ],
+  [
+   0,
+   308,
+   1764,
+   436
+  ],
+  [
+   0,
+   462,
+   1999,
+   590
+  ]
+ ],
+ "row_words": [
+  "Critically, the proposed bill allows developers",
+  "to set safety standards and loosen those",
+  "same standards over time, leaving",
+  "AI companies to write their own rules."
+ ],
+ "places": [
+  [
+   2707,
+   50,
+   5085,
+   178
+  ],
+  [
+   5091,
+   50,
+   7129,
+   178
+  ],
+  [
+   7135,
+   50,
+   8899,
+   178
+  ],
+  [
+   8898,
+   50,
+   10897,
+   178
+  ]
+ ],
+ "address": "https://ari.us/ari-statement-on-anthropics-proposed-ai-framework-bill/",
+ "page_sha256": "bc46b048750b2639c95fccc3c80856c77bca4972f0df2fcea56488bc59576dc5",
+ "how": "as a browser shows the saved page without its style sheets, one line of it in four pieces, nothing set anew",
+ "seen": "2026-12-27T01:21:38Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

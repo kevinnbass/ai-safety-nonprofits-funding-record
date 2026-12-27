@@ -1,0 +1,37 @@
+id	source_id	who	page	words
+Q1	S1	Public First Action	-	Big Tech shouldn't get to write the rules for AI.
+Q2	S1	Public First Action	-	Sign the AI Accountability Pledge and help show Congress that Americans demand real guardrails, transparency, and accountability.
+Q3	S1	Public First Action	-	Will You Stand Up to Big Tech?
+Q4	S1	Public First Action	-	When powerful companies are helping write the rules that govern their own industry, the public deserves to know what's happening behind closed doors.
+Q5	S1	Public First Action	-	Public First Action is fighting for transparency and accountability in AI policy. Because decisions this important shouldn't be made in secret.
+Q6	S1	Public First Action	-	Because Big Tech has a multimillion-dollar political network working to block commonsense AI safeguards.
+Q7	S1	Public First Action	-	$125 million. That's how much the AI industry's political network is spending to oppose AI regulation.
+Q8	S3	Anthropic	-	Anthropic is contributing $20 million to Public First Action
+Q9	S4	Anthropic	-	We're contributing an additional $20 million to Public First Action, bringing our total support to $40 million.
+Q10	S4	Anthropic	-	Both of our donations were made exclusively to support Public First Action's public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office.
+Q11	S5	Public First Action, its spokesperson	-	Public First Action doesn't disclose its donors
+Q12	S6	Public First Action	-	BRAD CARSON PRESIDENT
+Q13	S7	Americans for Responsible Innovation and 24 others	1	Specifically, we strongly request that any AI regulatory framework empower the government, not AI companies, to set mandatory, binding, and enforceable safety standards for advanced AI. Experience has proven time and again that tech companies cannot be allowed to set their own rules when it comes to the safety of their products.
+Q14	S8	Politico	-	Representatives for the artificial intelligence giant Anthropic have quietly pitched Capitol Hill lawmakers on a draft bill to regulate frontier AI safety and security, according to three people with knowledge of the efforts who were granted anonymity to discuss private deliberations.
+Q15	S8	Anthropic, its spokesperson	-	This bill represents the proposals outlined in Anthropic's Advanced AI Framework, which we have been advocating for with federal and state lawmakers since June
+Q16	S8	Anthropic, its spokesperson	-	These are sensible policies we believe Congress should act on.
+Q17	S8	Politico	-	The legislation would also require frontier labs to create safety frameworks, publish transparency reports for new frontier models, implement protections for whistleblowers and report critical safety incidents to Commerce.
+Q18	S8	Politico	-	A federal judge for the District Court for the District of Columbia could order the suspension of a model.
+Q19	S8	Politico	-	quietly pitched
+Q20	S9	Anthropic's draft bill	-	Last edited 9/29/26
+Q21	S9	Anthropic's draft bill	-	the greater of [$1,000,000] or [__] percent of the person's global annual revenue
+Q22	S9	Anthropic's draft bill	-	the court may grant such injunctive relief as is necessary to compel compliance with a requirement of this Act
+Q23	S9	Anthony Cimino of Anthropic	-	It is worth saying where we stand on some of these issues, and we agree there are areas where the draft could be improved.
+Q24	S10	Brad Carson	-	A lot of discussion about Anthropic's proposal for an AI framework. Let me start by saying, it's hard to put pen to paper and offer a detailed vision for a comprehensive framework. Credit to Anthropic for their serious effort. That said, parts of the draft raise real concerns.
+Q25	S10	Brad Carson	-	Critically, the proposed bill allows developers to set safety standards and loosen those same standards over time, leaving AI companies to write their own rules. This represents a status quo that we know doesn't work. The responsibility for crafting binding federal safety standards must rest with the government.
+Q26	S11	Brad Carson	-	In a high-stakes debate over AI regulation with so many stakeholders, it's not easy to put pen to paper and offer a detailed vision for a comprehensive framework. It's worth acknowledging the seriousness with which Anthropic has approached this issue and some strong sections in their draft text
+Q27	S11	Brad Carson	-	Critically, the proposed bill allows developers to set safety standards and loosen those same standards over time, leaving AI companies to write their own rules. This represents a status quo that we already know is insufficient to meet the moment. We believe the responsibility for crafting binding federal safety standards must rest with the government, and those standards should be strengthened as AI systems become more capable.
+Q28	S11	Brad Carson	-	There are strong points in this draft bill that should not be overlooked. The legislation includes the strongest proposal to date for evaluator access rights. It writes real obligations into statute rather than leaving them to guidance. As lawmakers look for a path forward on AI regulation, it is worth recognizing these strong ideas as part of any federal AI guardrails that Congress considers.
+Q29	S11	Brad Carson	-	leaving AI companies to write their own rules
+Q30	S13	Dario Amodei	-	The federal "bill" that you saw leaked a couple months ago was simply an attempt to turn the AAIF into legislative language. We'd received requests from some congressional offices to formalize the AAIF, and I told the team to go ahead, that we wanted to lean forward and show we were serious and not just posturing in public with the AAIF
+Q31	S13	Dario Amodei	-	Second, the text was too broad on preemption. I didn't actually read it myself, precisely because this wasn't a major effort to pass an actual bill.
+Q32	S13	Dario Amodei	-	wasn't a major effort to pass an actual bill
+Q33	S14	Sulat.com	-	This piece covers a reply Dario Amodei posted on X, since deleted.
+Q34	S15	Brad Carson	-	They have to be regulated by government, not just some kind of self-imposed rules they're happy to bend or change at will.
+Q35	S15	Brad Carson	-	have to be regulated by government
+Q36	S15	Brad Carson	-	they're happy to bend or change at will

@@ -1,0 +1,85 @@
+{
+ "card": {
+  "title": [
+   "\"Big Tech shouldn't get to write",
+   "the rules for AI,\" said the ad.",
+   "Meanwhile, Anthropic had its own bill"
+  ],
+  "under": "",
+  "foot_size": 72,
+  "foot": [
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another",
+   "$20 million on July 21. It says that its money can't be used to influence elections. No",
+   "filing says whose money paid for the ad. The ad means the companies that want fewer",
+   "rules. Carson also found good parts in the bill."
+  ]
+ },
+ "picture": {
+  "kind": "reasonprints",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "the_days"
+  ],
+  "high": 2932,
+  "title_size": 140,
+  "sheets": [
+   {
+    "over": "Ad by Public First Action, September 11 to October 6, 2026",
+    "more": "",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_ad",
+     1.37
+    ],
+    "inside": false,
+    "after": false
+   },
+   {
+    "line": true,
+    "color": "#3b4a5e",
+    "bar": "The ad runs, Sept. 11 to Oct. 6",
+    "until": "2026-10-06",
+    "days": [
+     {
+      "day": "2026-09-11",
+      "says": "",
+      "color": "#3b4a5e",
+      "up": true
+     },
+     {
+      "day": "2026-09-29",
+      "says": "Sept. 29: Anthropic's bill last edited",
+      "color": "#c96442",
+      "up": true
+     },
+     {
+      "day": "2026-10-16",
+      "says": "Oct. 16: the bill gets out",
+      "color": "#c96442",
+      "up": false
+     },
+     {
+      "day": "2026-10-19",
+      "says": "Oct. 19: Carson",
+      "color": "#3b4a5e",
+      "up": true
+     }
+    ]
+   },
+   {
+    "over": "Brad Carson, who runs the group, on Anthropic's own bill, October 19, 2026",
+    "more": "",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_own",
+     1.08
+    ],
+    "inside": false,
+    "after": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "anchor": "the leaf \"Library ID: 2106863979906176\", then the nearest parent holding \"Sponsored\"",
+ "crop_css_px": {
+  "height": 57,
+  "width": 516,
+  "x": 2,
+  "y": 11369
+ },
+ "library_id": "2106863979906176",
+ "marked_rects_css_px": [
+  {
+   "h": 17,
+   "w": 484.734375,
+   "x": 8,
+   "y": 11387
+  },
+  {
+   "h": 17,
+   "w": 4,
+   "x": 492.734375,
+   "y": 11387
+  },
+  {
+   "h": 17,
+   "w": 490.4375,
+   "x": 8,
+   "y": 11403
+  }
+ ],
+ "marked_sentence": "When powerful companies are helping write the rules that govern their own industry, the public deserves to know what’s happening behind closed doors.",
+ "png_sha256": "32852ef8a49ecd4488824355994de46b1e6885a7e7f9a7155604db791f71ab66",
+ "printed_on_the_page": {
+  "days": "Sep 15, 2026 - Sep 30, 2026",
+  "impressions": "9K - 10K",
+  "multiple_versions": true,
+  "spend": "$300 - $399",
+  "sponsor_line": "Sponsored • Paid for by Public First Action Inc"
+ },
+ "rendered": "headless Chrome, 520 CSS px wide, device scale 6, scripts off, every request but the page blocked (47 blocked), served as utf-8; its one meta refresh tag removed from a scratch copy (1)",
+ "saved_page_sha256": "3705c87e58dde2dd6df8a91c8751d0c691a04d7069c3f096b45f4c673715b294",
+ "source": "saved browser page of Meta's ad library, read Nov. 27, 2026, held by the Congress study; not in this entry"
+}

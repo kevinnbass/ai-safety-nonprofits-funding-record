@@ -1,0 +1,30 @@
+{
+ "anchor": "the leaf \"Library ID: 27933264033040655\", then the nearest parent holding \"Sponsored\"",
+ "crop_css_px": {
+  "height": 73,
+  "width": 516,
+  "x": 2,
+  "y": 1795
+ },
+ "library_id": "27933264033040655",
+ "marked_rects_css_px": [
+  {
+   "h": 17,
+   "w": 304.015625,
+   "x": 8,
+   "y": 1813
+  }
+ ],
+ "marked_sentence": "Big Tech shouldn’t get to write the rules for AI.",
+ "png_sha256": "8660027c816b4cf984e3ec87c628b2d04d287c67cbf84b409dbfb178adc168f9",
+ "printed_on_the_page": {
+  "days": "Sep 11, 2026 - Oct 6, 2026",
+  "impressions": ">1M",
+  "multiple_versions": false,
+  "spend": "$15K - $20K",
+  "sponsor_line": "Sponsored • Paid for by Public First Action Inc"
+ },
+ "rendered": "headless Chrome, 520 CSS px wide, device scale 6, scripts off, every request but the page blocked (47 blocked), served as utf-8; its one meta refresh tag removed from a scratch copy (1)",
+ "saved_page_sha256": "3705c87e58dde2dd6df8a91c8751d0c691a04d7069c3f096b45f4c673715b294",
+ "source": "saved browser page of Meta's ad library, read Nov. 27, 2026, held by the Congress study; not in this entry"
+}
