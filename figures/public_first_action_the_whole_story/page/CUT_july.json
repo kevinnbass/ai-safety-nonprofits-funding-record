@@ -1,0 +1,102 @@
+{
+ "sha256": "d5f3dbc7484c6607a471142aa64c3dcf7fc56f54c3b836dbb1c4c6bd9ce9a45b",
+ "box": null,
+ "document": "Anthropic, July 21, 2026",
+ "words": "Both of our donations were made exclusively to support Public First Action’s public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office.",
+ "marked_words": "cannot be used to influence the election of any candidate",
+ "marks": [
+  [
+   2134,
+   312,
+   2646,
+   442
+  ],
+  [
+   5,
+   468,
+   2401,
+   598
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1429,
+   130
+  ],
+  [
+   0,
+   156,
+   2552,
+   286
+  ],
+  [
+   0,
+   312,
+   2651,
+   442
+  ],
+  [
+   0,
+   468,
+   2587,
+   598
+  ],
+  [
+   0,
+   624,
+   1493,
+   754
+  ]
+ ],
+ "row_words": [
+  "Both of our donations were",
+  "made exclusively to support Public First Action’s",
+  "public education and policy mission, and cannot be",
+  "used to influence the election of any candidate for",
+  "federal, state, or local office."
+ ],
+ "places": [
+  [
+   1262,
+   49,
+   2691,
+   179
+  ],
+  [
+   50,
+   193,
+   2602,
+   323
+  ],
+  [
+   50,
+   337,
+   2701,
+   467
+  ],
+  [
+   50,
+   481,
+   2637,
+   611
+  ],
+  [
+   50,
+   625,
+   1543,
+   755
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.anthropic.com/news/donation-public-first-action",
+ "page_sha256": "81642db84aec9f17367488dd59f2b1b4f7b62a795950719405f1240c92f1254f",
+ "how": "whole lines of the saved page in a narrow window, nothing set anew",
+ "seen": "2026-12-24T19:11:02Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

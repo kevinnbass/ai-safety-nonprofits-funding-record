@@ -1,0 +1,74 @@
+{
+ "card": {
+  "title": [
+   "43 + 20 + 20 = 83"
+  ],
+  "under": "million dollars for Brad Carson's political network",
+  "foot_size": 54,
+  "foot": [
+   "By \"we\" Carson may mean the whole network, the nonprofit Public First Action and its",
+   "three super PACs, whose reports name no gift of the company. Anthropic announced",
+   "$20 million for Public First Action on Feb. 12, 2026, and another $20 million on",
+   "July 21. It says that its money can't be used to influence elections. No filing says",
+   "whose money paid for most of the ads. Sources: the two podcasts, Anthropic, FEC."
+  ]
+ },
+ "picture": {
+  "kind": "sumbar",
+  "table": "carsons_sum",
+  "tables": [
+   "carsons_sum",
+   "quotations"
+  ],
+  "quoted": "quotations",
+  "high": 2771,
+  "title_size": 290,
+  "whole": {
+   "row": [
+    "Q4"
+   ],
+   "over": "Brad Carson on the $83 million, to Chuck Todd:",
+   "words": [
+    "\"We spent $83 million to help elect people",
+    "who were good on the question of AI regulation.\""
+   ],
+   "marked": [
+    "spent $83 million to help elect people"
+   ],
+   "under": "The Chuck ToddCast, December 7, 2026"
+  },
+  "parts": [
+   {
+    "name": "from individuals",
+    "company": false
+   },
+   {
+    "name": "Anthropic, Feb. 12",
+    "company": true
+   },
+   {
+    "name": "Anthropic, July 21",
+    "company": true
+   }
+  ],
+  "left": {
+   "row": [
+    "Q24"
+   ],
+   "over": "Carson on the podcast Lever Time, December 3:",
+   "words": [
+    "\"we raised 43 million",
+    "from individuals\""
+   ]
+  },
+  "print": {
+   "cut": "CUT_july",
+   "size": 0.43,
+   "label": "Anthropic on its part, July 21:"
+  },
+  "so": [
+   "By Carson's numbers either not all of the $83 million",
+   "went into the election, or Anthropic's money did, too."
+  ]
+ }
+}
