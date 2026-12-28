@@ -1,0 +1,18 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Open Philanthropy's own file of its awards	https://www.openphilanthropy.org/grants/	cg_grants_archive.csv	2026-12-27	915b7988a89dc47d85fc5d66a336c479351eef9b465357466940004538d36cf2
+S2	Prometheus Science Bowl, packet of 2023, Ignis, round 3	https://www.prometheus.science/s/Ignis_RR3.pdf	packet_ignis_round3.pdf	2026-12-27	28a6559c2723b8741425f10772bf487fd40c74ce60ee80d0e5135f2e595444ef
+S3	Prometheus Science Bowl, questions and answers on the quiz	https://www.prometheus.science/faq	quiz_faq.txt	2026-12-27	816c1a4dcb25e7cb338da32bf3d94616702d8cf401e992cdff13ec3c8b02ff27
+S4	Coefficient Giving, page on Dustin Moskovitz	https://coefficientgiving.org/team/dustin-moskovitz/	moskovitz_team_page.txt	2026-11-24	0ae730037e48843573dc7e68348247716c4a10e0ee0e347570c7c316d8828134
+S5	FTX Future Fund, its awards, archived December 11, 2022	https://web.archive.org/web/20221211230625id_/https://ftxfuturefund.org/our-grants/	ftx_future_fund_grants.txt	2026-12-27	5a4af2278466e7e2782adf6d2337a2414cbdfc74f016b8ba7b0f6d2f115c4cba
+S6	FTX Foundation, Announcing the Future Fund, February 28, 2022	https://forum.effectivealtruism.org/posts/2mx6xrDrwiEKzfgks/announcing-the-future-fund-1	futurefund_20220228.html	2026-12-25	3312240f90110553ab0c43079cb3a2772e816346c81c1af53ab606bbbb490f58
+S7	Open Philanthropy Action Fund, tax return for 2022, two lines	https://www.irs.gov/charities-non-profits/form-990-series-downloads	action_fund_2022_quiz.tsv	2026-12-27	b9aa20b2ac1e168c0df3ac56cd4281abff7c4a528e33ebf8968e101698bce098
+S8	Prometheus Science Bowl, all packets, the text of the 45	https://www.prometheus.science/packets	quiz_packets_all.txt	2026-12-27	94590980401fd4536b0a79ca684cfa5280df2929e6d33be25f81ef2846a82229
+S9	Prometheus Science Bowl, home page	https://www.prometheus.science/	quiz_home.txt	2026-12-27	2477e742855caa0d41fbba64fb5e2b907476a82475871f8beceacc2e98688887
+S10	Prometheus Science Bowl, packet of 2022, round 3	https://www.prometheus.science/s/Prometheus_RR3.pdf	packet_2022_round3.pdf	2026-12-27	208cab93394297835f92ba9e0888b2c7ced61b939c268b87146360172cfd3719
+S11	Prometheus Science Bowl, packet of 2023, Olympus, double elimination 6	https://www.prometheus.science/s/Olympus_DE6.pdf	packet_olympus_de6.pdf	2026-12-27	1af7dee54a81d283078dd556350ebdf4fd171798324274b85e724352c22398e3
+S12	Prometheus Science Bowl, the page on its goals	https://www.prometheus.science/mission	quiz_mission.html	2026-12-27	7bdcb382d6592dc97535de094c45b47c70bf8ea715a35893ac2546c31dad2006
+S13	LessWrong, July 18, 2022	https://www.lesswrong.com/posts/pRkFkzwKZ2zfa3R6H/without-specific-countermeasures-the-easiest-path-to	lesswrong_takeover.txt	2026-12-27	f651dcab4e379b49ead855ca97e48c9f67857f93c1e9c60332e6591d9d4ff8ee
+S14	Cold Takes, a guest post	https://www.cold-takes.com/why-ai-alignment-could-be-hard-with-modern-deep-learning/	coldtakes_alignment.txt	2026-12-27	fa849b228241c950a008766a9e457d6635ebd95ef050ee30c29686c06ac4ecd4
+S15	Open Philanthropy, the award for SPARC, May 2016, archived June 21, 2024	https://web.archive.org/web/20240621165352/https://www.openphilanthropy.org/grants/center-for-applied-rationality-sparc/	op_sparc_2016.html	2026-12-28	88010838c9d7a7e471f24d753b2e941c9fff910c5d90bf1c48b15179630ebdb4
+S16	SPARC, page "Sponsors"	https://www.sparc.camp/podcast	sparc_sponsors.html	2026-12-27	76b31f1871b37f30780020a0a47723a34f59d8dcde3a89e25a6dac9a0762d1f2
+S17	The same packets, one row a question, made by us out of the text	https://www.prometheus.science/packets	quiz_questions.tsv	2026-12-27	156f59ade3138e6c80ad77d2176f02c3264677211513383a88c51a44347ade5d
