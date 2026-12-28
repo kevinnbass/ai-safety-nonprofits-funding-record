@@ -1,0 +1,23 @@
+id	source_id	who	page	words
+Q1	S1	Open Philanthropy	-	mission is to advocate on behalf of volunteers for COVID-19 human challenge trials (HCTs)
+Q2	S1	Open Philanthropy	-	HCTs, which involve exposing volunteers to a controlled dose of a pathogen, require fewer participants and can be completed on a significantly shorter timeline than standard randomized control trials, and have been historically used for smallpox, influenza, malaria, and other potentially fatal diseases.
+Q3	S1	Open Philanthropy	-	Grant Investigator: Holden Karnofsky
+Q4	S11	Carnegie Endowment	-	co-founder and CEO (and later co-CEO)
+Q5	S3	Health Research Authority	-	Generally, in challenge studies there is an existing treatment for the infection, so if the vaccine being tested doesn’t work, then treatment can be given. This wasn’t the case with coronavirus.
+Q6	S3	Health Research Authority	-	18 became infected, confirmed by PCR testing, and 16 showed symptoms. All 36 participants finished the study healthy.
+Q7	S2	Imperial College London	-	Thirteen infected volunteers reported temporarily losing their sense of smell (anosmia), but this returned to normal within 90 days in all but three participants – the remainder continue to show improvement after three months.
+Q8	S4	the study of 2024	-	can be followed by small changes in cognition and memory that persist for at least a year. The mechanistic basis and clinical implications of these small changes remain unclear.
+Q9	S4	the study of 2024	-	No volunteers reported persistent subjective cognitive symptoms.
+Q10	S4	the study of 2024	-	Written informed consent was obtained from all volunteers before screening and study enrollment.
+Q11	S4	the study of 2024	-	Volunteers were given up to £4565 to compensate for the time and inconvenience of taking part in the study
+Q12	S5	Health Research Authority	-	treatment and vaccine candidates in follow-on trials
+Q13	S10	Rutgers University	-	an open letter signed by 15 Nobel Prize winners
+Q14	S4	the study of 2024	-	Six of the initial volunteers were assigned to receive pre-emptive remdesivir (100 mg intravenously for 5 days) to mitigate risk of severe illness.
+Q15	S14	Anthropic	17	while maintaining our commitment not to train or deploy models unless we have implemented adequate safeguards
+Q16	S16	Holden Karnofsky	-	the move away from a “hard commitments”/”binding ourselves to the mast” vibe
+Q17	S16	Holden Karnofsky	-	has always had the ability to revise the RSP
+Q18	S13	Anthropic	4	We commit to pause training before a model's capability level outstrips the Containment Measures we have implemented.
+Q19	S15	Anthropic	17	we would strongly consider pausing development and/or deployment to improve the safety profiles of our models even in cases not covered below
+Q20	S16	Holden Karnofsky	-	I take significant responsibility for this change. I have been pushing for this change for about a year now, and have led the way in developing the new RSP.
+Q21	S16	Holden Karnofsky	-	It’s not good, and not part of the model of RSPs as I see (and have seen) it, to get responsible actors to unilaterally slow down when others won’t.
+Q22	S12	Anthropic	293	has been employed by us since January 2025
