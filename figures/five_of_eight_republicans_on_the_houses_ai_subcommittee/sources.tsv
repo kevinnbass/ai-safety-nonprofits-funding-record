@@ -1,0 +1,16 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	The Clerk of the House, the list of members and committees of December 3, 2026	https://clerk.house.gov/xml/lists/MemberData.xml	MemberData_20261223.xml	2026-12-23	9e86e5b543004ad7653c67c684f47ac4cdac1e9095f9534a61e375824f839152
+S2	Federal Election Commission, report 2023512 of Team Fry	https://docquery.fec.gov/dcdev/posted/2023512.fec	2023512.fec	2026-12-28	1cac32f53536f638cc81dafe33b55fd1160ff92d88d1d8e74b0ec1c7af2e42aa
+S3	Federal Election Commission, report 2027580 of the Scott Fitzgerald Victory Fund	https://docquery.fec.gov/dcdev/posted/2027580.fec	2027580.fec	2026-12-28	b68d0a09113cada8c6cbc674834a3786e99c35875a99d6ba3c6a743df6d2d037
+S4	Federal Election Commission, report 2027215 of the Cline Victory Committee	https://docquery.fec.gov/dcdev/posted/2027215.fec	2027215.fec	2026-12-28	3fe4b8e73a1d372146b6ba6a724090e55700884e517c8dbc891981a8c7126cd5
+S5	Federal Election Commission, report 2047032 of Ben Cline for Congress	https://docquery.fec.gov/dcdev/posted/2047032.fec	2047032.fec	2026-12-28	5395ef607e91685c583abf10ac1597e7753f4ed8dcb132affaec7cf26362ccde
+S6	Federal Election Commission, report 2026064 of the Laurel Lee Victory Fund	https://docquery.fec.gov/dcdev/posted/2026064.fec	2026064.fec	2026-12-28	ddcb895a267ae0c3125f36c38670a31ba2bb6ce18853da2504044f083fc3d214
+S7	Federal Election Commission, report 2020813 of the Gooden Victory Fund	https://docquery.fec.gov/dcdev/posted/2020813.fec	2020813.fec	2026-12-28	33c75afd534b69b11b3f12721f10d57a12cf4d213d36005a01ca3712b4c61085
+S8	Federal Election Commission, report 2028429 of the Carolina Victory Fund, the PAC of Deborah Ross	https://docquery.fec.gov/dcdev/posted/2028429.fec	2028429.fec	2026-12-28	66a327b1930bb9d34e6d67fb4601afae568d1e627c867ea6dd90df8cfc0583e1
+S9	Federal Election Commission, report 1887567 of Laurel Lee for Congress	https://docquery.fec.gov/dcdev/posted/1887567.fec	1887567.fec	2026-12-28	6e4feb764a0e0e0afc3d8f871078450d445f65c9016bd172b0b049fc8142a406
+S10	Federal Election Commission, report 1965933 of Laurel Lee for Congress	https://docquery.fec.gov/dcdev/posted/1965933.fec	1965933.fec	2026-12-28	d3e217cb6a842c9dff0660e07e1bd6ddf47d0e5091e3ee4f2b0677c0253cd817
+S11	Federal Election Commission, report 1969708 of Double L PAC	https://docquery.fec.gov/dcdev/posted/1969708.fec	1969708.fec	2026-12-28	8745027401f1f63441ae00a0c41393e1a2a610105491f026dbc129941135702a
+S12	Federal Election Commission, report 1963651 of Thomas Massie for Congress	https://docquery.fec.gov/dcdev/posted/1963651.fec	1963651.fec	2026-12-28	c90f5be87c4d6022aafe287f28539e38c69741ee1f142ccee99d3726cd469676
+S13	Federal Election Commission, report 2002247 of Laurel Lee for Congress	https://docquery.fec.gov/dcdev/posted/2002247.fec	2002247.fec	2026-12-28	c6fa5a764b9e58d012bd1aac22b55a1b7d598e6125cb9f33fdb0f22d6eafb656
+S14	Federal Election Commission, report 1990398 of Making a Sensible Shift in Elections PAC	https://docquery.fec.gov/dcdev/posted/1990398.fec	1990398.fec	2026-12-28	28535afb5713f25da5a8cf34e040cbf9af180571f7cf1ce6cf65774b22fe6d99
+S15	Legis1, December 18, 2026, on the hearing of December 10	https://legis1.com/news/house-ai-hearing-artificial-intelligence-ends	legis1_dec18.html	2026-12-28	722a193aca5c8eeb83cd0dc54f217fb07e36c11a3855815259cc2146145774d4
