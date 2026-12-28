@@ -1,4 +1,4 @@
-"""Draws CARD.png out of the tables the_55 and the_forms, the two cuts chair.png and vice.png, and the fonts in build.
+"""Draws CARD.png out of the tables the_55, the_forms and the_chair, the cut paper.png and the fonts in build.
 python3 -IB build/draw_card.py          draws the card again and compares every pixel with CARD.png, the last line is "card: PASS"
 python3 -IB build/draw_card.py --write  writes CARD.png"""
 import sys
@@ -6,16 +6,16 @@ from pathlib import Path
 O = Path(__file__).resolve().parent.parent
 PAPER, INK, SEC, MUT, HAIR, ACC, ACCT, GREY = '#faf9f5', '#141413', '#4a4843', '#77736a', '#e1dcd0', '#c96442', '#9a3e20', '#dedacd'
 YELLOW = '#ffe27a'
-W, H = 3600, 4300
+W, H = 3600, 4400
 mx = 110
-HEAD = ('Europe\'s "independent" AI experts.', "17 of 55 tied to Anthropic investors' grants.")
-SUB = "The European Union's expert panel against the grant lists of Dustin Moskovitz and Jaan Tallinn, two early investors in Anthropic."
-WANT = ('a global agreement on limiting AI R&D automation', 'limiting and, if necessary, pausing frontier AI capability growth, until sufficient evidence demonstrates that safety is maintained')
-LAW = 'without undue delay'
-FOOT = ("What is fair: grants are legal and public, and most members have none of these ties. No paper that we have says that a donor asked the panel for anything. The panel also wrote questions to "
-        "Anthropic. The fund's list shows recommended sums, and it doesn't say who recommended whom. Counted: lines after May 28, 2021 for a group that the expert leads, works at or advises, by the EU's own "
-        "biography, or for the expert by name. Coefficient Giving, where Moskovitz's grants go out, has other donors, too.")
-SOURCES = "Sources: European Commission, the panel's page, opinion and file of the experts, Dec. 27, 2026; Regulation 2025/454, article 12; Coefficient Giving; Survival and Flourishing Fund."
+HEAD = ("Europe's AI chair also works for", "an Anthropic investor's grant-makers.")
+SUB = "Seán Ó hÉigeartaigh, a professor at Cambridge, chairs the European Union's expert panel on AI and is also an adviser at the company that runs the grants of Jaan Tallinn's fund."
+MORATORIUM = ('Ideally, I mean, I would say', 'we need a moratorium at this point.')
+WANT = 'limiting and, if necessary, pausing frontier AI capability growth'
+G = ('should be paused as soon as possible', 'My p(doom)=85%', 'Collaborator, Pause AI Poland', "one of the key contributors to the panel's opinion")
+FOOT = ("The chair names the job in the paper, and the company names the chair on its website. Second jobs and grants are legal. No paper that we have says that Tallinn "
+        "asked for the opinion. It's advice, it was adopted by a majority, it names Anthropic's own CEO among those who call for limits, and they would hit Anthropic, too. Growiec isn't one of the 18. The fund has other donors, too.")
+SOURCES = "Sources: Cambridge Forum on Technology and Global Affairs, Dec. 11, 2026; The Generalist, Oct. 8, 2026; Survival and Flourishing Corp and Fund; European Commission, the panel's page, opinion and file of the experts; the EU's climate board; Growiec's website; Coefficient Giving."
 
 
 def table(name):
@@ -25,18 +25,13 @@ def table(name):
 
 def numbers():
     people = table('the_55.tsv')
-    forms = table('the_forms.tsv')
+    forms = [r for r in table('the_forms.tsv') if r['on_the_list_of_55'] == 'yes']
     if [int(r['place']) for r in people] != list(range(1, 56)):
         raise ValueError('the list')
     hot = sum(r['on_a_list'] == 'yes' for r in people)
-    if HEAD[1].split()[:3] != [str(hot), 'of', str(len(people))]:
-        raise ValueError('the headline')
+    if (hot, len(forms)) != (18, 5):
+        raise ValueError('the counts of the card')
     return people, hot, len(forms)
-
-
-def surname(n):
-    two = {'Seán Ó hÉigeartaigh': 'Ó hÉigeartaigh', 'José Hernández-Orallo': 'Hernández-Orallo'}
-    return two.get(n, n.split()[-1])
 
 
 def draw():
@@ -60,7 +55,7 @@ def draw():
     serif = lambda s, w=640: font('newsreader.woff2', s, w)
     sans = lambda s, w: font('inter.woff2', s, w)
 
-    def lines(t, f, width):
+    def wrap(t, f, width):
         out, cur = [], ''
         for z in t.split():
             k = (cur + ' ' + z).strip()
@@ -72,7 +67,7 @@ def draw():
         return out + [cur]
 
     def para(x, y, t, f, width, fill, lh):
-        for line in lines(t, f, width):
+        for line in wrap(t, f, width):
             D.text((x, y), line, font=f, fill=fill)
             y += lh
         return y
@@ -81,90 +76,94 @@ def draw():
         D.line((x, y, x2, y), fill=INK, width=5)
         D.text((x, y + 26), t, font=sans(62, 700), fill=INK)
 
-    def fit(t, name, size, weight, width):
-        while D.textlength(t, font=font(name, size, weight)) > width:
-            size -= 1
-        return font(name, size, weight)
+    def marked(x, y, t, f, width, lh, h):
+        for line in wrap(t, f, width):
+            D.rectangle((x - 6, y + 4, x + D.textlength(line, font=f) + 6, y + h), fill=YELLOW)
+            D.text((x, y), line, font=f, fill=INK)
+            y += lh
+        return y
 
-    D.text((mx, 80), 'WHO POLICES AI IN EUROPE?', font=sans(58, 600), fill=MUT)
-    D.line((mx, 172, W - mx, 172), fill=HAIR, width=4)
-    D.text((mx, 206), HEAD[0], font=serif(182), fill=INK)
-    D.text((mx, 398), HEAD[1], font=fit(HEAD[1], 'newsreader.woff2', 182, 640, W - 2 * mx), fill=ACCT)
-    y = para(mx, 634, SUB, sans(58, 400), W - 2 * mx, SEC, 74)
-    # ---- panel 1: the 55, in the EU's own order
-    top = y + 36
-    title(top, "1  All 55, in the order of the EU's list. In color: a tie to one of the two lists")
-    cols, gap = 8, 18
-    pw = (W - 2 * mx - (cols - 1) * gap) // cols
-    ph = 148
-    gy = top + 136
-    for r in people:
-        k = int(r['place']) - 1
-        x, yy = mx + (k % cols) * (pw + gap), gy + (k // cols) * (ph + gap)
-        if r['on_a_list'] == 'yes':
-            top2 = r['name'] in ('Seán Ó hÉigeartaigh', 'Nicolas Moës')
-            D.rectangle((x, yy, x + pw, yy + ph), fill=ACCT if top2 else ACC)
-            D.text((x + 20, yy + 18), surname(r['name']), font=fit(surname(r['name']), 'inter.woff2', 50, 700, pw - 40), fill='white')
-            more = {'Seán Ó hÉigeartaigh': 'THE CHAIR', 'Nicolas Moës': 'THE VICE-CHAIR'}.get(r['name'], r['label_on_the_card'])
-            D.text((x + 20, yy + 82), more, font=sans(46, 700 if top2 else 400), fill='white')
+    def box(x, y, x2, y2, a, b, fill, ink, size=60):
+        D.rectangle((x, y, x2, y2), fill=fill)
+        yy = para(x + 34, y + 24, a, sans(size, 700), x2 - x - 60, ink, size + 14) + 6
+        para(x + 34, yy, b, sans(50, 400), x2 - x - 60, ink, 62)
+
+    def arrow(pts, fill):
+        D.line(pts, fill=fill, width=10, joint='curve')
+        (xa, ya), (xb, yb) = pts[-2], pts[-1]
+        s = 26
+        if xa == xb:
+            q = 1 if yb > ya else -1
+            D.polygon((xb - s, yb - q * 6, xb + s, yb - q * 6, xb, yb + q * 38), fill=fill)
         else:
-            D.rectangle((x, yy, x + pw, yy + ph), fill=GREY)
-    rows = -(-len(people) // cols)
-    y = gy + rows * (ph + gap) - gap
-    # ---- panel 2: the two at the top, cuts of the fund's own pages
-    top = y + 56
-    title(top, "2  The two at the top, on the web pages of the fund that hands out Tallinn's money")
-    y = top + 132
-    lw = 1500
-    a = Image.open(O / 'build' / 'chair.png').convert('RGB')
-    s = lw / a.width
-    a = a.resize((lw, round(a.height * s)), Image.LANCZOS)
-    D.text((mx, y), 'The chair helped to decide who gets the money, 2025', font=sans(50, 700), fill=ACCT)
-    D.rectangle((mx - 3, y + 80, mx + lw + 3, y + 86 + a.height), outline=HAIR, width=3, fill='white')
-    im.paste(a, (mx, y + 83))
-    rx = mx + lw + 70
-    rw = W - mx - rx
-    D.text((rx, y), "The vice-chair's think tank is on the list, 2026", font=sans(50, 700), fill=ACCT)
-    b = Image.open(O / 'build' / 'vice.png').convert('RGB')
-    left, money = b.crop((56, 40, 1510, 590)), b.crop((2250, 40, 3010, 590))
-    b2 = Image.new('RGB', (left.width + money.width + 20, left.height), 'white')
-    b2.paste(left, (0, 0))
-    b2.paste(money, (left.width + 20, 0))
-    b2 = b2.resize((rw, round(b2.height * rw / b2.width)), Image.LANCZOS)
-    D.rectangle((rx - 3, y + 80, rx + rw + 3, y + 86 + b2.height), outline=HAIR, width=3, fill='white')
-    im.paste(b2, (rx, y + 83))
-    y = max(y + 86 + a.height, y + 86 + b2.height)
-    # ---- panel 3: what they want, and the forms
-    top = y + 56
-    title(top, '3  What the panel wants, Dec. 17, 2026', mx, mx + 1640)
-    yy = top + 130
-    f = serif(92, 600)
-    for w in WANT:
-        for i, line in enumerate(lines('"' + w + '"', f, 1600)):
-            D.rectangle((mx - 6, yy + 4, mx + D.textlength(line, font=f) + 6, yy + 98), fill=YELLOW)
-            D.text((mx, yy), line, font=f, fill=INK)
-            yy += 106
-        yy += 26
-    x3 = mx + 1720
-    title(top, "4  Six forms of interests for 60 experts", x3)
-    sw, sh, sg = 72, 92, 14
-    n = 20
-    zy = top + 136
-    for k in range(60):
-        x, z = x3 + (k % n) * (sw + sg - 4), zy + (k // n) * (sh + sg)
-        D.rectangle((x, z, x + sw - 6, z + sh), fill=ACC if k < forms else 'white', outline=ACC if k < forms else '#bdb8aa', width=3)
-        if k < forms:
-            for q in range(4):
-                D.line((x + 12, z + 20 + q * 18, x + sw - 18, z + 20 + q * 18), fill='white', width=5)
-    z = zy + 3 * (sh + sg) + 14
-    z = para(x3, z, 'The EU\'s own rule: every expert\'s form goes on a public website "' + LAW + '". In the file on the panel\'s page there were six on Dec. 27, 2026. The chair\'s and the vice-chair\'s aren\'t there.', sans(48, 400), W - mx - x3, INK, 63)
-    y = max(yy, z) + 20
-    # ---- the foot
+            q = 1 if xb > xa else -1
+            D.polygon((xb - q * 6, yb - s, xb - q * 6, yb + s, xb + q * 38, yb), fill=fill)
+
+    D.text((mx, 80), 'WHO POLICES AI IN EUROPE? A PANEL OF "INDEPENDENT" EXPERTS', font=sans(58, 600), fill=MUT)
+    D.line((mx, 172, W - mx, 172), fill=HAIR, width=4)
+    s = 172
+    while max(D.textlength(t, font=serif(s)) for t in HEAD) > W - 2 * mx:
+        s -= 2
+    D.text((mx, 212), HEAD[0], font=serif(s), fill=INK)
+    D.text((mx, 212 + round(s * 1.1)), HEAD[1], font=serif(s), fill=ACCT)
+    para(mx, 640, SUB, sans(56, 400), W - 2 * mx, SEC, 74)
+    # ---- panel 1: the two jobs and what each side wants
+    top = 850
+    title(top, '1  Two jobs, and what each side wants')
+    L1, L2, R1, R2 = mx, mx + 1200, W - mx - 1200, W - mx
+    c1, c2 = L2 + 230, R1 - 230
+    box(c1, 1010, c2, 1290, 'The chair', 'Seán Ó hÉigeartaigh', ACC, 'white', 66)
+    box(L1, 1010, L2, 1290, 'Survival and Flourishing Corp', '"Our primary client is philanthropist Jaan Tallinn." The chair "advises on AI policy and strategy".', '#efc9ba', INK)
+    box(R1, 1010, R2, 1290, "The EU's expert panel on AI", '"60 world-class independent AI experts" who can raise the alarm on ChatGPT, Claude and Grok', INK, 'white')
+    arrow([(c1, 1130), (L2 + 44, 1130)], ACC)
+    D.text((L2 + 120 - D.textlength('adviser', font=sans(46, 700)) / 2, 1054), 'adviser', font=sans(46, 700), fill=ACCT)
+    D.text((L2 + 120 - D.textlength('part-time', font=sans(46, 700)) / 2, 1156), 'part-time', font=sans(46, 700), fill=ACCT)
+    arrow([(c2, 1130), (R1 - 44, 1130)], INK)
+    D.text((c2 + 115 - D.textlength('chair', font=sans(46, 700)) / 2, 1054), 'chair', font=sans(46, 700), fill=INK)
+    arrow([((L1 + L2) // 2, 1290), ((L1 + L2) // 2, 1400)], ACC)
+    D.text(((L1 + L2) // 2 + 50, 1312), 'runs the grants of', font=sans(50, 700), fill=ACCT)
+    arrow([((R1 + R2) // 2, 1290), ((R1 + R2) // 2, 1400)], INK)
+    D.text(((R1 + R2) // 2 + 50, 1312), 'adopted Nov. 22, 2026', font=sans(50, 700), fill=INK)
+    half = 1600
+    D.text((mx, 1462), "Tallinn, who led Anthropic's first big round, Oct. 8, 2026:", font=sans(54, 700), fill=INK)
+    D.text((mx, 1564), '"' + MORATORIUM[0], font=serif(80, 560), fill=INK)
+    yl = marked(mx, 1674, MORATORIUM[1] + '"', serif(104), half, 128, 112)
+    x3 = W - mx - half
+    D.text((x3, 1462), 'What the panel wants tools for:', font=sans(54, 700), fill=INK)
+    yy = marked(x3, 1556, '"' + WANT + '"', serif(104), half, 128, 112)
+    # ---- panel 2: the paper
+    top = max(yl, yy) + 50
+    title(top, "2  Where the job stands: a paper by the chair and others, Dec. 11, 2026")
+    with Image.open(O / 'build/paper.png') as f:
+        cut = f.convert('RGB')
+    w = W - 2 * mx
+    h = round(cut.size[1] * w / cut.size[0])
+    im.paste(cut.resize((w, h), Image.LANCZOS), (mx, top + 124))
+    D.rectangle((mx, top + 124, mx + w, top + 124 + h), outline=HAIR, width=4)
+    y = para(mx, top + 124 + h + 24, "In the EU's own biography of the chair the job isn't mentioned.", sans(56, 700), w, ACCT, 70)
+    # ---- panel 3: another expert, panel 4: all 55
+    top = y + 36
+    x2 = mx + 1600
+    title(top, '3  Another expert on the panel', mx, x2)
+    y3 = para(mx, top + 124, 'Jakub Growiec, economist in Warsaw. To Brussels, in the application, on the most advanced AI:', sans(50, 400), x2 - mx, SEC, 64) + 10
+    f = serif(74, 600)
+    y3 = marked(mx, y3, '"' + G[0] + '"', f, x2 - mx, 92, 84) + 14
+    y3 = para(mx, y3, "On Growiec's own website:", sans(50, 400), x2 - mx, SEC, 64) + 10
+    for q in G[1:]:
+        y3 = marked(mx, y3, '"' + q + '"', f, x2 - mx, 92, 84) + 14
+    title(top, '4  All 55 experts', x3, W - mx)
+    y4 = top + 138
+    cw, ch, gap = 92, 92, 14
+    order = sorted(people, key=lambda r: r['on_a_list'] != 'yes')
+    for k, r in enumerate(order):
+        a, b = x3 + (k % 15) * (cw + gap), y4 + (k // 15) * (ch + gap)
+        D.rectangle((a, b, a + cw, b + ch), fill=ACC if r['on_a_list'] == 'yes' else GREY)
+    y4 += 4 * (ch + gap) + 12
+    y4 = para(x3, y4, f"{hot} of 55 have a tie to the grants of Tallinn's fund or of Dustin Moskovitz, another early investor in Anthropic.", sans(54, 700), half, INK, 70) + 20
+    y4 = para(x3, y4, f"{forms} of 55 have their form on jobs and grants in the EU's file. The chair's isn't there. The EU's climate board has all 15 online, and its newest member joined on Dec. 11.", sans(54, 400), half, INK, 70)
+    y = max(y3, y4) + 30
     D.line((mx, y, W - mx, y), fill=INK, width=5)
-    k = len(lines(FOOT, sans(46, 400), W - 2 * mx))
-    if k > 6:
-        raise ValueError(f'the foot has {k} lines')
-    y = para(mx, y + 26, FOOT, sans(46, 400), W - 2 * mx, MUT, 59) + 8
+    y = para(mx, y + 28, FOOT, sans(46, 400), W - 2 * mx, MUT, 59) + 6
     y = para(mx, y, SOURCES, sans(46, 600), W - 2 * mx, SEC, 59)
     print('the last line ends at', round(y), 'of', H)
     if y + 50 > H:
