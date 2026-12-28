@@ -1,0 +1,14 @@
+day	family	name_on_the_county_form	dollars	form	page	line_in_the_states_file	source_id
+2019-09-17	Hastings and Quillin	Reed Hastings	$25,000	5170	4	Patty Quillin, September 19, 2019	S1
+2019-09-19	Tuna	Cari Tuna	$25,000	5170	4	no line found	S1
+2020-01-22	Hastings and Quillin	Patty Quillin	$1,000,000	7060	4	Patty Quillin, January 22, 2020	S2
+2020-02-07	Tuna	Cari Tuna	$70,000	7060	5	no line found	S2
+2020-02-07	Krieger	Kaitlyn J. Trigger Krieger	$42,500	7060	5	Kaitlyn Krieger, February 7, 2020	S2
+2020-02-24	Tuna	Cari Tuna	$30,000	7061	5	no line found	S3
+2020-07-23	Krieger	Kaitlyn J. Krieger	$100,000	7286	5	Kaitlyn Krieger, July 23, 2020	S4
+2020-07-30	Hastings and Quillin	Reed Hastings	$500,000	7286	5	Patty Quillin, July 30, 2020	S4
+2020-09-09	Hastings and Quillin	Patty Quillin	$250,000	7286	6	Patty Quillin, September 9, 2020	S4
+2020-09-10	Tuna	Cari Tuna	$45,000	7286	7	Cari Tuna, September 10, 2020	S4
+2020-10-15	Hastings and Quillin	Patty Quillin	$250,000	7077	8	Patty Quillin, October 15, 2020	S6
+2020-10-23	Hastings and Quillin	not opened	$150,000	not opened	-	Patty Quillin, October 23, 2020	S21
+2020-10-23	Krieger	not opened	$31,000	not opened	-	Kaitlyn Krieger, October 23, 2020	S21
