@@ -6,13 +6,14 @@ from pathlib import Path
 O = Path(__file__).resolve().parent.parent
 PAPER, INK, SEC, MUT, HAIR, ACC, ACCT, GREY = '#faf9f5', '#141413', '#4a4843', '#77736a', '#e1dcd0', '#c96442', '#9a3e20', '#cfc9ba'
 YELLOW = '#ffe27a'
-W, H = 3600, 4300
+W, H = 3600, 4700
 mx = 110
 KICK = "WHO PAYS FOR AMERICA'S SUPER PACS?"
 HEAD = ("AI safety's super PACs: 85% dark money.", 'The typical super PAC: 7%.')
 SUB = "Dark money: it comes from a nonprofit that doesn't have to name its givers. January 2025 to November 2026."
 SAYS = '"Public First Action doesn\'t disclose its donors"'
-ANTH = ('Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.', "It says that its money can't be used to influence elections.")
+ANTH = ('Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.', "It says that its money can't be used to influence elections.", "That is Anthropic's word. No report shows how its money was used, or whose money Public First Action passed on.")
+THREE = "Up to Nov. 23, 2026. Public First passed $4,599,000 on to the other two, so the three rows add up to more than the last. An ad firm's refund of $1,037,128 is out."
 FOOT = ("What is fair: it's legal, and both parties do it. Of the 21 networks at 60% or more 13 are on the Democratic side and 5 on the Republican. The 85% is a share of what the super PACs took in, and not of "
         "what the nonprofit spends. Leading the Future's own nonprofit doesn't name its givers either. 5.4% of all the money couldn't be classified. Unions aren't counted as dark money, trade and "
         "environmental groups are. Which super PACs belong together is our own reading. Among the 43 with $20 million or more the one in the middle has 24%. Of all the dollars 26% are dark money. "
@@ -133,10 +134,35 @@ def draw():
     para(hx, 1500, "Leading the Future, the AI industry's super PAC", sans(54, 700), 900, INK, 64)
     D.line((lx, ly - 28, lx, 1420), fill=INK, width=6)
     D.line((lx, 1420, hx - 30, 1420), fill=INK, width=6)
-    # ---- panel 2: the big ones
+    # ---- panel 2: the three super PACs of Public First, one by one
     top = 2010
+    title(top, "2  Public First's three super PACs, and what came from Public First Action")
+    three = table('the_three_super_pacs.tsv')
+    usd = lambda v: f'${float(v):,.0f}'
+    col = (1960, 2440, 3010, W - mx - 24)
+    y = top + 128
+    for x, t in zip(col, ('Money in', 'Money out', 'From Public First Action', 'Dark money')):
+        f = sans(48, 600)
+        D.text((x - D.textlength(t, font=f), y), t, font=f, fill=ACCT if t == 'Dark money' else MUT)
+    y += 76
+    for q, z in enumerate(three):
+        last = q == len(three) - 1
+        D.line((mx, y, W - mx, y), fill=INK if last else HAIR, width=5 if last else 4)
+        if last:
+            D.rectangle((mx, y + 3, W - mx, y + 100), fill='#ebe7dc')
+        f = sans(54, 700)
+        D.text((mx + 16, y + 18), z['super_pac'], font=f, fill=INK)
+        D.text((mx + 16 + D.textlength(z['super_pac'], font=f) + 24, y + 22), z['what_for'], font=sans(48, 400), fill=SEC)
+        for x, t, w in zip(col, (usd(z['money_in']), usd(z['money_out']), usd(z['from_Public_First_Action']), z['share'] + '%'), (700 if last else 400, 700 if last else 400, 700, 700)):
+            f = sans(62 if x == col[3] else 54, w)
+            D.text((x - D.textlength(t, font=f), y + (13 if x == col[3] else 18)), t, font=f, fill=ACCT if x in col[2:] else INK)
+        y += 100
+    D.line((mx, y, W - mx, y), fill=HAIR, width=4)
+    y = para(mx, y + 20, THREE, sans(46, 400), W - 2 * mx, MUT, 59)
+    # ---- panel 3: the big ones
+    top = round(y) + 40
     x2 = mx + 1960
-    title(top, '2  Who lives on one single nonprofit?', mx, x2)
+    title(top, '3  Who lives on one single nonprofit?', mx, x2)
     D.text((mx, top + 116), f"The {len(d['big'])} networks with $20 million or more, share from the largest one", font=sans(50, 400), fill=SEC)
     y = top + 210
     show = d['big'][:6] + [next(x for x in d['big'] if x['network'] == z) for z in ('Senate Majority PAC', 'Senate Leadership Fund', 'Leading the Future')]
@@ -153,9 +179,9 @@ def draw():
         D.text((mx + lab + v / 100 * wid + 20, y + 4), f'{v:.1f}%' if 99.5 <= v < 100 else f'{v:.0f}%', font=sans(50, 700), fill=ACCT if us else INK)
         y += 86
     y2 = y
-    # ---- panel 3: so who paid
+    # ---- panel 4: so who paid
     x3 = x2 + 110
-    title(top, '3  So who paid?', x3)
+    title(top, '4  So who paid?', x3)
     bw = W - mx - x3
     y = top + 130
 
@@ -180,7 +206,8 @@ def draw():
         D.text((x3, y), line, font=f, fill=INK)
         y += 94
     y += 22
-    y = para(x3, y, ANTH[0] + ' ' + ANTH[1], sans(48, 400), bw, INK, 61)
+    y = para(x3, y, ANTH[0] + ' ' + ANTH[1], sans(48, 400), bw, INK, 61) + 8
+    y = para(x3, y, ANTH[2], sans(48, 700), bw, ACCT, 61)
     # ---- the foot
     y = max(y, y2) + 30
     D.line((mx, y, W - mx, y), fill=INK, width=5)
