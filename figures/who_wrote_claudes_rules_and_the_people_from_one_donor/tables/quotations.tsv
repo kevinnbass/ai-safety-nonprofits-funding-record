@@ -1,0 +1,38 @@
+id	source_id	who	page	words
+Q1	S1	Anthropic	-	Amanda Askell and Joe Carlsmith are the lead authors.
+Q2	S1	Anthropic	-	Chris Olah, Harvey Lederman, Jared Kaplan, and Holden Karnofsky made significant contributions.
+Q3	S1	Anthropic	-	Amanda Askell was the primary author of the January 2026 version of the constitution, leading its development and writing the majority of the text.
+Q4	S1	Anthropic	-	Joe Carlsmith led the writing and revision of the December 2026 version.
+Q5	S1	Anthropic	-	More than 100 people outside Anthropic, from a variety of professional, political, and religious backgrounds, gave us feedback on some version of the document or discussed it with us.
+Q6	S1	Anthropic	-	gave feedback on drafts of both versions that helped shape the content
+Q7	S1	Anthropic	-	worked with Amanda Askell to create the Claude Character project in 2023, to set the direction for the January 2026 constitution
+Q8	S1	Anthropic	-	drafted a large portion of the January 2026 content on model nature, identity, and psychology
+Q9	S1	Anthropic	-	wrote first-draft text, and helped with restructuring and condensing
+Q10	S2	Anthropic	1	Amanda Askell,* Joe Carlsmith,* Chris Olah, Jared Kaplan, Holden Karnofsky, several Claude models, and many other contributors
+Q11	S2	Anthropic	83	Joe Carlsmith wrote significant parts of many sections, including the sections on concentrations of power, epistemic autonomy, good values, broad safety, honesty, hard constraints, and Claude's wellbeing.
+Q12	S3	Joe Carlsmith	-	Last Friday was my last day at Open Philanthropy. I'll be starting a new role at Anthropic in mid-November, helping with the design of Claude's character/constitution/spec.
+Q13	S3	Joe Carlsmith	-	I joined Open Philanthropy full-time at the beginning of 2019.
+Q14	S5	Open Philanthropy	-	Holden Karnofsky, who cofounded Open Philanthropy and helped to run it through July 2023
+Q15	S6	Machine Intelligence Research Institute	-	four Open Phil technical advisers, Christopher Olah (Google Brain), Dario Amodei (OpenAI), Paul Christiano (UC Berkeley), and Jacob Steinhardt (Stanford)
+Q16	S7	Open Philanthropy	-	Open Philanthropy recommended a grant of $55,000 to Johns Hopkins University to support the initial research of Professors Jared Kaplan and Brice Ménard
+Q17	S8	Joseph Carlsmith	-	This report emerged out of Open Philanthropy's engagement with some arguments suggested by one of our technical advisors, Dario Amodei
+Q18	S8	Joseph Carlsmith	-	My thanks to Dr. Amodei for prompting the investigation, and to Open Philanthropy's technical advisors Paul Christiano and Adam Marblestone for help and discussion with respect to different aspects of the report.
+Q19	S8	Joseph Carlsmith	-	my conclusions are my own
+Q20	S8	Joseph Carlsmith	-	In other fields: Eric Drexler, Owain Evans, Michael Frank, Robin Hanson, Jared Kaplan, Jess Riedel, David Wallace, and David Wolpert.
+Q21	S8	Joseph Carlsmith	-	Holden Karnofsky, Michael Levine, Luke Muehlhauser, Zachary Robinson, David Roodman, Carl Shulman, Bastian Stern, and Jacob Trefethen for valuable comments and suggestions
+Q22	S9	Anthropic	293	Holden Karnofsky, the spouse of Daniela Amodei, our executive officer and Chairperson of our board of directors, has been employed by us since January 2025.
+Q23	S14	Dustin Moskovitz	-	Cari and I invested in Anthropic to promote safety, not racing
+Q24	S10	Anthropic	-	The round included participation from James McClave, Dustin Moskovitz, the Center for Emerging Risk Research, Eric Schmidt, and others.
+Q25	S15	Vox	-	the lead grantmaker on AI governance at the effective altruism-aligned charitable group Open Philanthropy, who represents Series A shareholders
+Q26	S12	Open Philanthropy	-	Funding Partners
+Q27	S18	Open Philanthropy	-	Kaitlyn and Mike have made a financial commitment of $750,000 over the next two years.
+Q28	S20	Ethan Perez	-	I was awarded the fellowship this year (2020)
+Q29	S22	Alex Tamkin and others	8	AT is supported by an Open Phil AI Fellowship.
+Q30	S24	Collin Burns and others	10	CB is supported by an Open Philanthropy AI Fellowship.
+Q31	S26	Holden Karnofsky	-	The technical advisors I have spoken with the most on this topic are close friends I've met through GiveWell and effective altruism
+Q32	S26	Holden Karnofsky	-	they do not constitute a representative sample of researchers; there are therefore risks in leaning too heavily on their thinking
+Q33	S26	Holden Karnofsky	-	I consider all three to be clearly on the cutting edge of various aspects of AI and machine learning research
+Q34	S27	Open Philanthropy	1	Dario Amodei, PhD – Research Scientist, Baidu Silicon Valley AI Lab; Scientific Advisor, Open Philanthropy Project
+Q35	S28	Open Philanthropy	-	will join OpenAI's Board of Directors
+Q36	S29	80,000 Hours	-	it's only the largest of many funders
+Q37	S30	Dustin Moskovitz	-	Our Anthropic shares are entirely in our foundation - no personal benefit.
