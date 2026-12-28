@@ -60,10 +60,13 @@ try:
     # ---- words that must not stand
     ow=re.sub(r'\]\(http[^)]*\)',']',Y+AL)
     for z in sorted(Q,key=lambda z:-len(z['words'])): ow=ow.replace(z['words'],' ')
-    for x in (r'\b(she|her|hers|herself|himself)\b',r'\bsecret(ly)?\b|\bhidden\b|\bhid\b|\billegal|\bbribe|\breward|\bcover(ed)?[- ]up',r'\bbecause\b|in return|in exchange|for the seat',r'\$400,000|\$430,213',r'held back|\bpaid (Carnegie|for the award)|\bgave Carnegie',r'Phillips|Stephen Clare|Stosz',r'\b(Karnofsky|Moskovitz)\b[^.]{0,60}\b(he|his|him)\b'):
+    for x in (r'\b(she|her|hers|herself|himself)\b',r'\bsecret(ly)?\b|\bhidden\b|\bhid\b|\billegal|\bbribe|\breward|\bcover(ed)?[- ]up',r'\bbecause\b|in return|in exchange|for the seat',r'\$400,000|\$430,213',r'held back|\bpaid (Carnegie|for the award)|\bgave Carnegie',r'\b(Karnofsky|Moskovitz)\b[^.]{0,60}\b(he|his|him)\b'):
         m=re.search(x,ow,re.I)
         if m: bad('a word that must not stand: '+m[0])
     for w in re.finditer(r'would leave|will leave|to leave in',ow): ok('Stanford' in ow[w.start():w.start()+60],'leaving without Stanford')
+    away=['9c8dfd4e1ed8cc54', '1a922e6de7db7567', '5600df49f6ae4f2f']  # names that this page leaves away, kept as hashes
+    for w in set(re.findall(r'[a-z]+',ow.lower())):
+        if hashlib.sha256(('carnegie '+w).encode()).hexdigest()[:16] in away: bad('a name that this page leaves away')
     for p in O.rglob('*'):
         if p.is_file() and p.suffix in ('.md','.tsv','.txt'):
             t=p.read_text(encoding='utf-8')

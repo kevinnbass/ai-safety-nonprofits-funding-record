@@ -76,9 +76,12 @@ try:
     # ---- words that must not stand
     ow=re.sub(r'\]\(http[^)]*\)',']',Y+AL)
     for z in sorted(Q,key=lambda z:-len(z['words'])): ow=ow.replace(z['words'],' ')
-    for x in (r'\b(he|she|him|his|her|hers|himself|herself)\b',r'\bsecret\b|conflict of interest|in return\b|\bbought\b|\blied\b|\bhid\b|\bhidden\b|conceal|planted|coordinated|admitted|illegal|false statement|broke the law|agent of a foreign|still pays|nobody has reported|perjury|\bCarson, Julie|Julie',r'Anthropic (gave|paid|donated|runs)'):
+    for x in (r'\b(he|she|him|his|her|hers|himself|herself)\b',r'\bsecret\b|conflict of interest|in return\b|\bbought\b|\blied\b|\bhid\b|\bhidden\b|conceal|planted|coordinated|admitted|illegal|false statement|broke the law|agent of a foreign|still pays|nobody has reported|perjury',r'Anthropic (gave|paid|donated|runs)'):
         m=re.search(x,ow,re.I)
         if m: bad('a word that must not stand: '+m[0])
+    away=['167e441fd6aff0ed']  # names that this page leaves away, kept as hashes
+    for w in set(re.findall(r'[a-z]+',ow.lower())):
+        if hashlib.sha256(('full '+w).encode()).hexdigest()[:16] in away: bad('a name that this page leaves away')
     for p in O.rglob('*'):
         if p.is_file() and p.suffix in ('.md','.tsv','.txt','.py') and p.name!='count.py':
             t=p.read_text(encoding='utf-8')

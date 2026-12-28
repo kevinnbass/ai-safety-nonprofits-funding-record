@@ -59,12 +59,14 @@ try:
     # ---- words that must not stand
     ow=re.sub(r'\]\(http[^)]*\)',']',Y+AL)
     for z in sorted(Q,key=lambda z:-len(z['words'])): ow=ow.replace(z['words'],' ')
-    for x in (r'\b(she|her|hers|herself)\b',r'\bbribe|\bbought\b|in return|in exchange|\billegal|\bsecret|\bcoordinated',r'Lofgren|Cohen|Croxton|Lifland|Von Arx|Hoskin|Kaufman|Wasil|Donovan',r'PO Box|\bzip code [0-9]'):
+    for x in (r'\b(she|her|hers|herself)\b',r'\bbribe|\bbought\b|in return|in exchange|\billegal|\bsecret|\bcoordinated',r'PO Box|\bzip code [0-9]'):
         m=re.search(x,ow,re.I)
         if m: bad('a word that must not stand: '+m[0])
+    away=['0c456d4fde8fe0ad', '527ad72cb4c143a9', '401d541d1566d925', 'c0244711fb5f0a8f', '12e50dd436cac61b', '57b94ee9ea337ae7', '4110a5fe418a956c', '236f9a1add876071', '1344c313ef458314']  # names of private givers, kept as hashes: they stand in the report, not here
     for p in O.rglob('*'):
         if p.is_file() and p.suffix in ('.md','.tsv','.txt'):
             t=p.read_text(encoding='utf-8')
+            if any(hashlib.sha256(('maloy '+w).encode()).hexdigest()[:16] in away for w in set(re.findall(r'[a-z]+',t.lower()))): bad('the name of a private giver in '+p.name)
             if re.search(r'[\w.]+@[\w-]+\.\w{2,}|\(?\b\d{3}\)?[ -]\d{3}-\d{4}\b',t): bad('a telephone number or an e-mail in '+p.name)
     n=draw_card.difference(draw_card.draw()); ok(n==0,f'the card: {n} pixels differ'); print(n,'pixels of the card differ')
     if '--papers' in sys.argv:

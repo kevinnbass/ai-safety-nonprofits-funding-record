@@ -142,7 +142,7 @@ def one(P, line):
         raise ValueError(f + ': the box for the phone number')
     if ans not in (CUST, LEAD) or who == '?':
         raise ValueError(f + ': another answer')
-    if ans == CUST and re.search(r'Brad Carson|Chris Stewart|Julie Carson', ' '.join(t)):
+    if ans == CUST and re.search(r'\b(Brad|J\w+) Carson|Chris Stewart', ' '.join(t)):
         raise ValueError(f + ': an officer is named after all')
     return [day, st, form, ans, PRES if ans == LEAD else ONLY, who, sub, sic, follow, phone, how, num, FCC % num, hashlib.sha256(path.read_bytes()).hexdigest()]
 

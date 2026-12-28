@@ -42,7 +42,7 @@ try:
     ok=lambda x,w: None if x else bad(w); sys.path.insert(0,str(O/'build')); import draw_card,make_tables
     AL=(O/'ALT.txt').read_text(encoding='utf-8').strip(); MO=['','January','February','March','April','May','June','July','August']; day=lambda s:f'{MO[int(s[5:7])]} {int(s[8:10])}, {s[:4]}'
     ok(T.split('\n')[0]=='# '+'"List ALL" of the leaders. 40 of 41 forms name the bookkeeper.' and T.split('\n')[2]=='!['+AL+'](CARD.png)' and AL.startswith('Four panels under the title: '+'"List ALL" of the leaders. 40 of 41 forms name the bookkeeper.'+' '),'the title, the picture line or the words under the picture')
-    for n,x in {'CARD.png': '92ebd43c78da6c499c069ff7f49e9652209ba306c958f559e94034b7fa9182cd', 'sources.tsv': '94c602debfdfa9815286d41ebafec65324c40a3391b182701b42fb1134da2489', 'ALT.txt': 'e9561a115e5151dfcfa31fa4d1c79fd91e43a795143a3c3443cacd05e8d07b2d', 'build/draw_card.py': '00e3932e4dbd34f399501917c6c87e5d35a6155ff0456ca8c9f461921cb179ea', 'build/make_tables.py': 'fb59259a3c8d87e99d4baff3bdd15c3eae711ff735dbdf6042f497f5f71c3ce6', 'build/make_crop.py': '3463f79f8a8bb32807b79cc5c70ad34471f7d396e215d1d314343645eb139b2d', 'build/box_feb_11.png': 'a0256d8f8cc7524d58898833660f0c20d51fca6613d1d70d5c39e1984348f5cd', 'build/box_july_2.png': 'e9cc668fb3d29e234d6a6862d23828e3d6dc4554fbb16ff4f576d46709a4125b', 'build/kshb_july_9.png': 'b9dbcf277dbe48dd69bf31c31ab076a83c48eb6258dff364e59ba51251ba545d', 'build/requirements.txt': 'daa2f5551b1576335b6af9b067b957bbcc40c53e08c01447b4ebc19a0141db37'}.items(): ok(hashlib.sha256((O/n).read_bytes()).hexdigest()==x,'changed: '+n)
+    for n,x in {'CARD.png': '92ebd43c78da6c499c069ff7f49e9652209ba306c958f559e94034b7fa9182cd', 'sources.tsv': '94c602debfdfa9815286d41ebafec65324c40a3391b182701b42fb1134da2489', 'ALT.txt': 'e9561a115e5151dfcfa31fa4d1c79fd91e43a795143a3c3443cacd05e8d07b2d', 'build/draw_card.py': '00e3932e4dbd34f399501917c6c87e5d35a6155ff0456ca8c9f461921cb179ea', 'build/make_tables.py': '3128f3d130e341275d448cad75fc798febae8d11e86af8556a91a117895c39d9', 'build/make_crop.py': '3463f79f8a8bb32807b79cc5c70ad34471f7d396e215d1d314343645eb139b2d', 'build/box_feb_11.png': 'a0256d8f8cc7524d58898833660f0c20d51fca6613d1d70d5c39e1984348f5cd', 'build/box_july_2.png': 'e9cc668fb3d29e234d6a6862d23828e3d6dc4554fbb16ff4f576d46709a4125b', 'build/kshb_july_9.png': 'b9dbcf277dbe48dd69bf31c31ab076a83c48eb6258dff364e59ba51251ba545d', 'build/requirements.txt': 'daa2f5551b1576335b6af9b067b957bbcc40c53e08c01447b4ebc19a0141db37'}.items(): ok(hashlib.sha256((O/n).read_bytes()).hexdigest()==x,'changed: '+n)
     G=rows('tables/the_41_forms.tsv'); one=[r for r in G if r['answer_in_the_box']=='Custodian of Records: Jorge Badillo']; two=[r for r in G if r['answer_in_the_box']=='Brad Carson (President); Chris Stewart (Treasurer)']
     ok((len(G),len(one),len(two))==(41,40,1) and two[0]['day']=='2026-02-11' and min(r['day'] for r in one)=='2026-06-30' and len({r['fcc_file'] for r in G})==41 and len({r['sha256'] for r in G})==41,'41 forms, 40 and 1')
     ok(all(r['who_is_named']==('only a custodian of records' if r in one else 'names the president and the treasurer') for r in G),'who is named')
@@ -66,9 +66,12 @@ try:
     # ---- words that must not stand
     ow=re.sub(r'\]\(http[^)]*\)',']',Y+AL)
     for z in sorted(Q,key=lambda z:-len(z['words'])): ow=ow.replace(z['words'],' ')
-    for x in (r'\b(he|she|him|his|her|hers|himself|herself)\b',r'\bsecret\b|conflict of interest|in return\b|\bbought\b|\blied\b|\bhid\b|\bhidden\b|covered up|planted|coordinated|admitted|illegal|false statement|broke the law|every form|nobody has reported|Julie|\bCarson, Julie',r'Anthropic (gave|paid|donated|runs)'):
+    for x in (r'\b(he|she|him|his|her|hers|himself|herself)\b',r'\bsecret\b|conflict of interest|in return\b|\bbought\b|\blied\b|\bhid\b|\bhidden\b|covered up|planted|coordinated|admitted|illegal|false statement|broke the law|every form|nobody has reported',r'Anthropic (gave|paid|donated|runs)'):
         m=re.search(x,ow,re.I)
         if m: bad('a word that must not stand: '+m[0])
+    away=['9d98bf9f003d8a3b']  # names that this page leaves away, kept as hashes
+    for w in set(re.findall(r'[a-z]+',ow.lower())):
+        if hashlib.sha256(('list '+w).encode()).hexdigest()[:16] in away: bad('a name that this page leaves away')
     for p in O.rglob('*'):
         if p.is_file() and p.suffix in ('.md','.tsv','.txt','.py') and p.name!='count.py':
             t=p.read_text(encoding='utf-8')
