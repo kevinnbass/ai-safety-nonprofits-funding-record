@@ -1,0 +1,37 @@
+row	person	where_today	as	day_of_the_paper	paper	address	how_the_person_was_matched
+01	Beth Barnes	METR	founder and CEO	2026-12-28	METR, About	https://metr.org/about	METR's own page on the person
+02	Chris Painter	METR	president	2026-12-28	METR, About	https://metr.org/about	METR's own page on the person
+03	Hjalmar Wijk	METR	chief scientist	2026-12-28	METR, About	https://metr.org/about	METR's own page on the person
+04	staff, not named	METR	technical staff	2026-12-28	METR, About	https://metr.org/about	METR's own page on the person
+05	staff, not named	METR	technical staff	2026-12-28	METR, About	https://metr.org/about	METR's own page on the person
+06	staff, not named	METR	technical staff	2026-12-28	METR, About	https://metr.org/about	METR's own page on the person
+07	staff, not named	METR	operations staff	2026-12-28	METR, About	https://metr.org/about	METR's own page on the person
+08	staff, not named	METR	operations staff	2026-12-28	METR, About	https://metr.org/about	METR's own page on the person
+09	Paul Christiano	ARC	executive director	2026-12-28	ARC, Team	https://www.alignment.org/team/	ARC's own page
+10	Jacob Hilton	ARC	researcher; vice president of research by ARC's own post of August 2026	2026-12-28	ARC, Team	https://www.alignment.org/team/	ARC's own page
+11	staff, not named	AI bills	policy director at the Secure AI Project; still ARC's treasurer, too, by ARC's own page	2026-12-28	Secure AI Project, About	https://secureaiproject.org/about	the group's page names the time at METR and at ARC
+12	staff, not named	ARC	researcher	2026-12-28	ARC, Team	https://www.alignment.org/team/	ARC's own page
+13	staff, not named	ARC	on ARC's board	2026-12-28	ARC, Team	https://www.alignment.org/team/	ARC's own page; we have no paper on another job
+14	Holden Karnofsky	Anthropic	member of the technical staff	2026-02-24	Holden Karnofsky's post on Anthropic's policy	https://www.lesswrong.com/posts/HzKuzrKfaDJvQqmjh/responsible-scaling-policy-v3	a public person; the hire was confirmed by Anthropic to Fortune in February 2025
+15	staff, not named	Anthropic	member of technical staff	2026	a public record	kept with the desk: it names somebody without a public role	by the name and at least one more thing: town, trade or an earlier employer
+16	staff, not named	Anthropic	member of technical staff	2026	a public record	kept with the desk: it names somebody without a public role	by the name and at least one more thing: town, trade or an earlier employer
+17	staff, not named	Government	works on AI for a government office	2026-12-28	a page on the person	kept with the desk: it names somebody without a public role	the page names the earlier job
+18	staff, not named	Government	works on AI for a government office	2026-12-28	a page on the person	kept with the desk: it names somebody without a public role	the page names the earlier job
+19	Buck Shlegeris	Elsewhere	chief executive of Redwood Research, an AI safety nonprofit, and still on ARC's board	2026-12-28	Redwood Research, Team	https://www.redwoodresearch.org/team	Redwood's own page; ARC's page has the seat on the board
+20	staff, not named	Elsewhere	independent researcher	2026-12-28	a page on the person	kept with the desk: it names somebody without a public role	the page names the time at ARC
+21	staff, not named	Elsewhere	on the staff or the board of 80,000 Hours, which advises people on AI careers	2026-12-28	80,000 Hours, Meet the team	https://80000hours.org/meet_the_team	80,000 Hours' own page and METR's biography
+22	staff, not named	Elsewhere	on the staff or the board of 80,000 Hours, which advises people on AI careers	2026-12-28	80,000 Hours, Meet the team	https://80000hours.org/meet_the_team	80,000 Hours' own page and METR's biography
+23	staff, not named	Elsewhere	staff of an AI safety nonprofit	2025	a public record	kept with the desk: it names somebody without a public role	by the name and at least one more thing: town, trade or an earlier employer
+24	staff, not named	Elsewhere	adviser to another AI safety group	2026-12-28	a page of that group	kept with the desk: it names somebody without a public role	METR's biography names that group
+25	staff, not named	Elsewhere	software engineer at a company	2026	a public record	kept with the desk: it names somebody without a public role	by the name and at least one more thing: town, trade or an earlier employer
+26	staff, not named	Elsewhere	software engineer at a company	2025	a public record	kept with the desk: it names somebody without a public role	by the name and at least one more thing: town, trade or an earlier employer
+27	staff, not named	Elsewhere	engineer at a company	2025	a public record	kept with the desk: it names somebody without a public role	by METR's biography
+28	staff, not named	Elsewhere	runs a project of their own	2026-12-28	a page on the person	kept with the desk: it names somebody without a public role	the page names the time at ARC
+29	staff, not named	Not found	no current employer on a paper that we could open				
+30	staff, not named	Not found	no current employer on a paper that we could open				
+31	staff, not named	Not found	no current employer on a paper that we could open				
+32	staff, not named	Not found	no current employer on a paper that we could open				
+33	staff, not named	Not found	no current employer on a paper that we could open				
+34	staff, not named	Not found	no current employer on a paper that we could open				
+35	Eric Neyman	Donors	advises donors on political giving	2026-12-24	Eric Neyman, guide for donors	https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations	a public person; the author's own page on the same site names ARC
+36	staff, not named	Not found	no current employer on a paper that we could open				

@@ -1,0 +1,22 @@
+id	source_id	words	address
+Q1	S22	Paul Christiano: Founder of the Alignment Research Center	https://www.anthropic.com/news/the-long-term-benefit-trust
+Q2	S22	Paul Christiano (April 2024)	https://www.anthropic.com/news/the-long-term-benefit-trust
+Q3	S23	in the spirit of the Responsible Scaling Policy (RSP) framework being developed by Paul Christiano and ARC Evals, as well as emerging government policy proposals	https://www-cdn.anthropic.com/1adf000c8f675958c2ee23805d91aaade1cd4613/responsible-scaling-policy.pdf
+Q4	S23	We thank ARC Evals for substantial advice and collaboration on the development of our commitments.	https://www-cdn.anthropic.com/1adf000c8f675958c2ee23805d91aaade1cd4613/responsible-scaling-policy.pdf
+Q5	S24	Claude (in partnership with Anthropic)	https://metr.org/blog/2023-09-19-spin-out-announcement/
+Q6	S24	Paul Christiano will remain head of ARC	https://metr.org/blog/2023-09-19-spin-out-announcement/
+Q7	S25	Raimondo named Paul Christiano as head of AI safety	https://www.nist.gov/news-events/news/2024/04/us-commerce-secretary-gina-raimondo-announces-expansion-us-ai-safety
+Q8	S26	SUPPORTING THE DEVELOPMENT OF INDUSTRY-STANDARD RISK MANAGEMENT POLICIES AT MULTIPLE ORGANIZATIONS INCLUDING ANTHROPIC AND GOOGLE DEEPMIND	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202513219349323246_public.xml
+Q9	S27	working as a special government employee one day a week at the Center for AI Standards and Innovation	https://www.lesswrong.com/posts/vLFh8HP3hyNy9MCwe/returning-to-arc
+Q10	S28	The Foundation controls OpenAI Group PBC	https://openaifoundation.org/news/paul-christiano-joins-openai-foundation-board
+Q11	S28	Paul will recuse himself from all OpenAI-related matters as well as all model evaluations	https://openaifoundation.org/news/paul-christiano-joins-openai-foundation-board
+Q12	S29	there were many relatively simple ways for Anthropic's widely-deployed internal agents to, if they tried, subvert their monitoring and oversight systems	https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+Q13	S29	METR did not request or receive compensation for this assessment	https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+Q14	S29	One METR staff member not involved in this project holds Anthropic equity.	https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+Q15	S29	METR's work relies on developing and maintaining strong working relationships with companies	https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+Q16	S30	we consider it plausible that Model 4's drive to pursue "score" would lead it to attempt to seriously undermine human control in some realistic situations	https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+Q17	S18	METR has not accepted funding from AI companies, though we make use of significant free tokens	https://metr.org/about
+Q18	S18	METR cannot accept donations made by or at the direction of frontier AI company employees	https://metr.org/about
+Q19	S34	I advise donors on political and 501(c)(4) giving	https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations
+Q20	S17	(Treasurer)	https://www.alignment.org/team/
+Q21	S28	He will be a non-voting observer on the OpenAI Group PBC Board.	https://openaifoundation.org/news/paul-christiano-joins-openai-foundation-board

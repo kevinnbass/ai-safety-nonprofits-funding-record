@@ -1,0 +1,17 @@
+day	whose_page	people_on_it	new_people	people_so_far	address
+2022-03-17	ARC	3	3	3	https://web.archive.org/web/20220317072031/https://alignment.org/
+2022-05-18	ARC	3	0	3	https://web.archive.org/web/20220518092315/https://alignment.org/
+2022-12-19	ARC	4	1	4	https://web.archive.org/web/20221219074627/https://alignment.org/
+2023-03-01	test team	8	7	11	https://web.archive.org/web/20230301170836/https://evals.alignment.org/team/
+2023-03-20	ARC	5	1	12	https://web.archive.org/web/20230320155936/https://alignment.org/
+2023-03-24	test team	10	2	14	https://web.archive.org/web/20230324005326/https://evals.alignment.org/team/
+2023-06-09	test team	10	2	16	https://web.archive.org/web/20230609002029/https://evals.alignment.org/team/
+2023-08-20	test team	13	3	19	https://web.archive.org/web/20230820073018/https://evals.alignment.org/team/
+2023-09-12	test team	15	2	21	https://web.archive.org/web/20230912013151/https://evals.alignment.org/team/
+2023-11-27	test team	20	5	26	https://web.archive.org/web/20231127082459/https://evals.alignment.org/team/
+2023-12-28	test team	22	1	27	https://web.archive.org/web/20231228101514/https://metr.org/team/
+2024-02-22	test team	22	0	27	https://web.archive.org/web/20240222034617/https://metr.org/team/
+2024-03-24	test team	22	3	30	https://web.archive.org/web/20240324162737/https://metr.org/team/
+2024-05-26	ARC	7	2	32	https://web.archive.org/web/20240526233535/https://www.alignment.org/team/
+2024-09-15	ARC	11	3	35	https://web.archive.org/web/20240915091359/https://www.alignment.org/team/
+2024-12-08	ARC	12	1	36	https://web.archive.org/web/20241208022242/https://www.alignment.org/team/

@@ -1,0 +1,35 @@
+source_id	what	address	saved	sha256_of_the_saved_file
+S1	ARC page, 2022-03-17, copy at the Internet Archive	https://web.archive.org/web/20220317072031/https://alignment.org/	2026-12-28	d5b8ea11db3ce070778fd1fae94b8d1a20e76ade19319139c02ef378a3f9ca46
+S2	ARC page, 2022-05-18, copy at the Internet Archive	https://web.archive.org/web/20220518092315/https://alignment.org/	2026-12-28	456e2974315bff8dfa7231c4d039a3390c61437ddf8679e5f4abbd03776541ed
+S3	ARC page, 2022-12-19, copy at the Internet Archive	https://web.archive.org/web/20221219074627/https://alignment.org/	2026-12-28	a76b238e4d52865b2b7a000eb0247072e20f9228d5365371e98b1a31d2ad22ba
+S4	test team page, 2023-03-01, copy at the Internet Archive	https://web.archive.org/web/20230301170836/https://evals.alignment.org/team/	2026-12-28	173959bea57322a86c97be70b72c672ec5511091593c617ee33b62a158cf1e7b
+S5	ARC page, 2023-03-20, copy at the Internet Archive	https://web.archive.org/web/20230320155936/https://alignment.org/	2026-12-28	cca20c833f5ce5442f1fb07d4e4abe455882c854432b4b51b4011b696f3a4d5d
+S6	test team page, 2023-03-24, copy at the Internet Archive	https://web.archive.org/web/20230324005326/https://evals.alignment.org/team/	2026-12-28	1011312bd0f0e288aa8453e366fa164483021a007436c322ea046ec6cd9cdf69
+S7	test team page, 2023-06-09, copy at the Internet Archive	https://web.archive.org/web/20230609002029/https://evals.alignment.org/team/	2026-12-28	d8c86a1b439c0fdf2da3a40e1c2546e8d571aaa0867878ec4df618d67a156aa5
+S8	test team page, 2023-08-20, copy at the Internet Archive	https://web.archive.org/web/20230820073018/https://evals.alignment.org/team/	2026-12-28	2deae674dab7408a78aa1cedfa6c2219ba9b4b1765500c0c5c5876aab5bba3cb
+S9	test team page, 2023-09-12, copy at the Internet Archive	https://web.archive.org/web/20230912013151/https://evals.alignment.org/team/	2026-12-28	4d96f023f3991e53ed4aca6613275d17017bac5ce7b97caa81846d6f9586b1a1
+S10	test team page, 2023-11-27, copy at the Internet Archive	https://web.archive.org/web/20231127082459/https://evals.alignment.org/team/	2026-12-28	6fdbff8fcbcb76493372d87cd8d0ff2b324ac40566b734edd556f817cd46d6ec
+S11	test team page, 2023-12-28, copy at the Internet Archive	https://web.archive.org/web/20231228101514/https://metr.org/team/	2026-12-28	00d7b3be3d1d405691382150749fa33a4852015e5406ba69f1ca2631e47b8981
+S12	test team page, 2024-02-22, copy at the Internet Archive	https://web.archive.org/web/20240222034617/https://metr.org/team/	2026-12-28	3f79180d3a904264dc3831bc1ab57943610efee2521ca980c473fe371650a442
+S13	test team page, 2024-03-24, copy at the Internet Archive	https://web.archive.org/web/20240324162737/https://metr.org/team/	2026-12-28	b90af4e2008db4c3fef6b4cea3301f1cd31c4c1bc2d72a53c0e888aad51390ea
+S14	ARC page, 2024-05-26, copy at the Internet Archive	https://web.archive.org/web/20240526233535/https://www.alignment.org/team/	2026-12-28	25866809b2a16c0551e754a0b4efc3cc95b826bdf8fcb32e37a44c19f0ad629e
+S15	ARC page, 2024-09-15, copy at the Internet Archive	https://web.archive.org/web/20240915091359/https://www.alignment.org/team/	2026-12-28	2dc7d1e5af7eb12d49c4878232774909cf6854c591c932d2abf30bb1b45f6bea
+S16	ARC page, 2024-12-08, copy at the Internet Archive	https://web.archive.org/web/20241208022242/https://www.alignment.org/team/	2026-12-28	39c08f4fa5dc80b49ae048fa0258c50bb299e154126924bb8e3a9398b3ba8eee
+S17	ARC's team today, read Dec. 28, 2026	https://www.alignment.org/team/	2026-12-28	07db8818f7406e066234a3e2eb2e520e0eb8323db9f7899aeffa2b9514938d46
+S18	METR, About, read Dec. 28, 2026	https://metr.org/about	2026-12-28	c156185762bccae2cff01ce5c2d2825d53e78d5ad32003bd6114aed9c3c7a712
+S19	80,000 Hours, Meet the team, read Dec. 28, 2026	https://80000hours.org/meet_the_team	2026-12-28	60bbefb1afb07d3500f05b392995af37b958e5849b28eaf328becda640302cca
+S20	Holden Karnofsky, Responsible Scaling Policy v3, Feb. 24, 2026	https://www.lesswrong.com/posts/HzKuzrKfaDJvQqmjh/responsible-scaling-policy-v3	2026-12-28	77da6930f3366f5edfff05f9590f0340fbc998699fd17de3fd35bbd90dc0fb6a
+S21	ARC Evals, Update on recent evals, March 17, 2023	https://metr.org/blog/2023-03-18-update-on-recent-evals/	2026-12-28	c697c71f34e4c52bbc6581f388d2f65239dfe8dcd426946180a30b2272df989c
+S22	Anthropic, The Long-Term Benefit Trust, Sept. 19, 2023, with later notes	https://www.anthropic.com/news/the-long-term-benefit-trust	2026-12-28	5bc870c70e761e63c9bc70ba5fed22c998e5e7a87a3934d375d08e17db97df50
+S23	Anthropic, Responsible Scaling Policy 1.0, effective Sept. 19, 2023	https://www-cdn.anthropic.com/1adf000c8f675958c2ee23805d91aaade1cd4613/responsible-scaling-policy.pdf	2026-12-28	14785337769bee567dd488d346f9cf6e36fed7792da9656a0a8b55b2f6d21c43
+S24	ARC Evals, spinning out from ARC, Sept. 19, 2023	https://metr.org/blog/2023-09-19-spin-out-announcement/	2026-12-28	2d60088efb88d8cec61b771a8b2476985adeb49cee1ea3c9dbe9add9fe5cd863
+S25	NIST, April 16, 2024, on the U.S. AI Safety Institute	https://www.nist.gov/news-events/news/2024/04/us-commerce-secretary-gina-raimondo-announces-expansion-us-ai-safety	2026-12-28	fad048b4212632315e8981222a534a98ef2b4a789babaf61df2dac2640c28bb9
+S26	ARC, tax return for 2024	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202513219349323246_public.xml	2026-12-28	97afc087cee8d792cc8a1e418bcf770dbfffea8c9a2c048181d4e49df1a4d3ac
+S27	Paul Christiano, Returning to ARC, Aug. 4, 2026	https://www.lesswrong.com/posts/vLFh8HP3hyNy9MCwe/returning-to-arc	2026-12-28	411f9f39c7c642a4642e198136d76a3d932c6eec3f08284652b194bede2a46bb
+S28	OpenAI Foundation, Sept. 9, 2026	https://openaifoundation.org/news/paul-christiano-joins-openai-foundation-board	2026-12-28	ac899c42867323946c2125a92af767023609f1c6a9222523cbc3e0148634100d
+S29	METR on Anthropic's agent control, Dec. 22, 2026	https://metr.org/blog/2026-12-22-anthropic-control-assessment/	2026-12-28	0b54571c73cf867295273aab068c0d8d17fbfb4a57bde71dfbb1af909f8ce503
+S30	METR on misalignment in Anthropic's models, Dec. 22, 2026	https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/	2026-12-28	4400c75f95ab010e6a4e2d294c9cd2c224b419b2f9649ebad645c1fda97bf5fa
+S31	METR, conflict policy 1.1, projects from Oct. 9, 2026	https://metr.org/coi-policy.pdf	2026-12-28	a669fe710124d8283ec4e0b8867fc85ea50fcaff1e0f8ce8e8cac1125bb03334
+S32	Redwood Research, Team, read Dec. 28, 2026	https://www.redwoodresearch.org/team	2026-12-28	d62f4e94938086e93b0e59f9ce41e8867faef94bc2e3848d2a78f1f6f83a1976
+S33	Secure AI Project, About, read Dec. 28, 2026	https://secureaiproject.org/about	2026-12-28	760bcf12642504291b1611f15f1700c5ea69a469078f374392390faf20533b98
+S34	Eric Neyman, Non-political AI safety donation recommendations, Dec. 24, 2026	https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations	2026-12-24	336b73b638d5eeb634c9a8761ff7818ab277e8697619aae0dfb0b120b24cb8bd
