@@ -55,7 +55,7 @@ def make_register(bills):
     for r in register(bills):
         check=r['outside']
         value=('Yes' if check=='required' else 'Unknown' if check=='text not opened'
-               else 'Aim only' if check.startswith('stated') else '—')
+               else 'Check from 2028' if check.startswith('checked') else '—')
         rows.append(dict(state_and_bill=r['state']+' '+r['display'].split(' §')[0],
                          duty=r['duty'],outcome=r['outcome'],hire_or_pay=value))
     return rows
