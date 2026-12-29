@@ -1,0 +1,25 @@
+paper	address	file	day	sha256
+Table, the three investors	tables/the_three_investors.tsv		2026-12-29	695d9e96f69bcb433d313405ab93d060de3e87cedc045063c96ad776b0961933
+Table, the 33 reports	tables/thirty_three_reports.tsv		2026-12-29	6f10f66e2b08a040da52443809ea02be687050cf64dac4f75f467eac6f749bab
+Table, the payments	tables/the_payments.tsv		2026-12-29	c0548a45f34c925dcab96a17ea96e705465365b7ea28d8db50f122f2e4d64fdf
+Center for AI Safety, release	https://safe.ai/work/press-release-ai-risk	center_release_20230530.txt	2023-05-30	c806fb21d63d62bb707e0d2ee32bfc027f483bac232c9643f0bc600802edb994
+Center for AI Safety, questions and answers, read on that day	https://safe.ai/faq	center_faq.txt	2026-11-25	26e1c5758ee16675ea70e764832193875bb106f4c29a3bff572329c0e990c317
+The signers, print of the statement	https://nacmnet.org/wp-content/uploads/Statement-on-AI-Risk-_-CAIS.pdf	cais_signers_print.pdf	2023	846b111fb7a07bc01a5ef0cf4e692ca2862889fb995ea92d013fca27586618f3
+Anthropic, first round	https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems	anthropic_20210528.txt	2021-05-28	716a60f40b182d152e6653d31fbac603ea94a724326f3bfcb9c348744f67e202
+Anthropic, second round	https://www.anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai	anthropic_20220429.txt	2022-04-29	9b704c61aba0a65d3690fadd205420d6555874c968695015464c5f97d2089b79
+FTX’s motion, the passage as printed by Cointelegraph	https://www.tradingview.com/news/cointelegraph:9a6446114094b:0-ftx-probes-6-5m-in-payments-to-ai-safety-group-amid-clawback-crusade/	ftx_motion_excerpt.png	2023-10-25	58bb75a0b45450fc4af836b884215e4b763ce73958202e7dfcbbead0a1d8ec67
+FTX, disclosure statement, document 4862	https://entwistle-law.com/wp-content/uploads/2023/12/FTX-Bankr.-ECF-4862-12.16.23-Disclosure-Statement-for-Debtors-Joint-Ch-11-Plan-of-Reorganization-of-FTX-Trading-Ltd.-4861-00135484xAE895.pdf	ftx_disclosure_20231216.pdf	2023-12-16	1d34239055b4f4ecf5cf8fc5f2385d12db79238db6989ef5a0907050cbc98c1a
+Center for AI Safety, tax return for 2022	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202313199349329581_public.xml	center_return_2022.xml	2022-12-31	e96327e09656e6106c1a717bfb4ea0ef8fb6711ecaedf9918f942fd8878c21be
+Center for AI Safety, tax return for 2023	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202511609349300741_public.xml	center_return_2023.xml	2023-12-31	a072e1dac6fde87491332a692a1663148b40cd9bdf7462e2438a00aea4231781
+Good Ventures, tax return, the two rows	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202441369349105564_public.xml	tax_returns_payers.txt	2023-06-30	8ee3873822f19bd43bcff6c55ec9cfe3ba9634b5f8ed87e761862d5eb3e3c3dd
+Jaan Tallinn, list of donations	https://jaan.online/philanthropy/donations.html	tallinn_donations.html	2025-03-31	f5d377cd46f49af036caedc39b98e21069c941c68a7acb60934f7380dc3e3d26
+TIME, on Britain’s AI safety institute	https://time.com/collections/davos-2025/7204670/uk-ai-safety-institute/	time_uk_institute.txt	2025-01	bba4a0c08cdece9b8109fbacd294239c707af7aa6d881398c237ce2db69ce629
+Downing Street, the meeting	https://www.gov.uk/government/news/pm-meeting-with-leading-ceos-in-ai-24-may-2023	downing_street_20230524.txt	2023-05-24	a45a089ae915091be929fbd87b7a4d1a8117b9ed8fa0b9d97fc0fa9ae77e22fc
+Downing Street, the summit	https://www.gov.uk/government/news/uk-to-host-first-global-summit-on-artificial-intelligence	downing_street_20230607.txt	2023-06-07	a143469415862fe7371e8911888a08e80a748eafeb276d1c54e37d25793c1f7e
+crypto.news	https://crypto.news/ftx-probes-6-5m-payments-to-center-for-ai-safety/	cryptonews_20231026.txt	2023-10-26	ab306480c56f1065a0139f336be68798667b723ec226c33d79b848e6d353b0e9
+Center for AI Safety, newsletter 1	https://newsletter.safe.ai/p/ai-safety-newsletter-1	center_newsletter_20230410.txt	2023-04-10	0b4a9d5d637ae2a3dafce692090c518727cde39a34387a4fe511aea6eb13fa37
+Center for AI Safety, newsletter 25	https://newsletter.safe.ai/p/ai-safety-newsletter-25	center_newsletter_20231031.txt	2023-10-31	8d7fe23995d61f8751d79c6b47ecddef337b6c0dc90ee297547ac88ef30c26c5
+Center for AI Safety, statement of November 2026	https://safe.ai/news/anthropic-is-not-a-safe-ai-company	center_20261118.txt	2026-11-18	bdd60659467abc9a88864b9658b0ef384cf334d6aff6fbcaa9a6ac63b135c566
+The donor group’s award list, now Coefficient Giving, saved on that day		award_list.txt	2026-12-23	9d43f0e992fc873ff559cc736cc2926e7335be153ca32d3b103c6fe94090f0d2
+OpenAI, tax returns for 2023 to 2025, the three rows	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202413189349309791_public.xml	openai_gifts.txt	2023-12-31 to 2025-12-31	37a67c671ee13277153289912c7de47e601b5015d434c1723a3c02fec95eec93
+Politico, as printed by Yahoo News, text	https://www.yahoo.com/news/billionaire-backed-network-ai-advisers-090000786.html	politico_20231013.txt	2023-10-13	7e7f5fae88e269abc95539af1930fe49967b34f14fb13f486e8a0259b8081415

@@ -1,0 +1,11 @@
+row	who	known for	kind	from	to	dollars	label	paper	words in the paper
+1	Sam Bankman-Fried	founder of FTX	in Anthropic	2022-04-29	2022-04-29		led Anthropic’s $580 million round	anthropic_20220429.txt	The Series B round was led by Sam Bankman-Fried
+1	Sam Bankman-Fried	founder of FTX	to the center	2022-05-01	2022-09-30	6500000	at least $6.5 million from FTX	ftx_motion_excerpt.txt	CAIS received at least $6.5 million
+1	Sam Bankman-Fried	founder of FTX	event	2022-11-11	2022-11-11		FTX bankrupt	ftx_disclosure_20231216.txt	On November 11 and November 14, 2022
+2	Dustin Moskovitz	co-founder of Facebook	in Anthropic	2021-05-28	2021-05-28		in Anthropic’s first round	anthropic_20210528.txt	The round included participation from James McClave, Dustin Moskovitz
+2	Dustin Moskovitz	co-founder of Facebook	to the center	2022-11-16	2023-06-30	9185729	$9.2 million from Good Ventures	tax_returns_payers.txt	GOOD VENTURES FOUNDATION | CENTER FOR AI SAFETY | 5160000
+2	Dustin Moskovitz	co-founder of Facebook	signed	2023-05-30	2023-05-30		signed	cais_signers_print.txt	Dustin Moskovitz
+3	Jaan Tallinn	co-founder of Skype	in Anthropic	2021-05-28	2021-05-28		led Anthropic’s first round	anthropic_20210528.txt	The Series A round was led by Jaan Tallinn
+3	Jaan Tallinn	co-founder of Skype	in Anthropic	2022-04-29	2022-04-29		in the $580 million round, too	anthropic_20220429.txt	Nishad Singh, Jaan Tallinn
+3	Jaan Tallinn	co-founder of Skype	signed	2023-05-30	2023-05-30		signed	cais_signers_print.txt	Jaan Tallinn
+3	Jaan Tallinn	co-founder of Skype	to the center	2023-08-22	2024-12-13	4571000	$4.6 million from Tallinn	tallinn_donations.html	Center for AI Safety Action Fund
