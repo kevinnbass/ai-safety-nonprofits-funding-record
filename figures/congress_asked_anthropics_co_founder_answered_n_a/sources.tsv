@@ -1,0 +1,22 @@
+file	address	day_of_the_paper	sha256
+anthropic_series_a_20210528.txt	https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems	May 28, 2021	716a60f40b182d152e6653d31fbac603ea94a724326f3bfcb9c348744f67e202
+bsky_20260330_3miawblqk7224.txt	https://bsky.app/profile/moskov.goodventures.org/post/3miawblqk7224	March 30, 2026	9f9573dfcb119f58e6f365fb91faf2c24a38ae1ebd328f7afc76cf76c0673a8a
+funder_list_seedai.tsv	https://coefficientgiving.org/grants/ (the rows on SeedAI)	list of Dec. 23, 2026	0fe3bd868d8be0b892fb9af4fc9e64b355aa4452a2984f0c928a96fd9033641b
+funder_words_seedai.csv	https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv (the rows on SeedAI)	awards of April 2024 and March 2025	e93e720a23de8fcf56e94531b5a10e6865b4372c0d0875fcae0b70c788741f17
+gifts_to_seedai.tsv	IRS, returns of the givers, among them Good Ventures Foundation (EIN 461008520)	2023 to 2025	019f98d6fe6e35e1e21c1521064fb6fc948e44b491bdac41de20bf8f6e4e08f4
+house_bio_clark_20240206.txt	https://docs.house.gov/meetings/SY/SY15/20240206/116790/HHRG-118-SY15-Bio-ClarkJ-20240206.pdf	Feb. 6, 2024	48cb0f0af6b4d8ca0868455d4ce19b1a556dad21a60b1f64d968c63878713556
+house_charter_20240206.txt	https://docs.house.gov/meetings/SY/SY15/20240206/116790/HHRG-118-SY15-20240206-SD002.pdf	Feb. 6, 2024	012f4c1175446bb24cf8295a8e707f53727ca59a0de86606f0eb99973d0282f7
+house_form_clark_20240206.pdf	https://docs.house.gov/meetings/SY/SY15/20240206/116790/HHRG-118-SY15-TTF-ClarkJ-20240206.pdf	Feb. 6, 2024	072f88e10222351cc40a47939d910a846a2da62c2684a3f3c1f32203670c27a8
+house_form_clark_typed_words.txt	https://docs.house.gov/meetings/SY/SY15/20240206/116790/HHRG-118-SY15-TTF-ClarkJ-20240206.pdf		49780af30b0456d860fe14c663c2626c318ebba1ef83b8acf99657569e940561
+house_record_20240206.pdf	https://www.govinfo.gov/content/pkg/CHRG-118hhrg54724/pdf/CHRG-118hhrg54724.pdf	Feb. 6, 2024	f4e6cc9419f6d09a7e5de5be94a1229a8373efe8e7f6b8ebb776890dfde1f6f4
+house_record_letters_typed_words.txt	https://www.govinfo.gov/content/pkg/CHRG-118hhrg54724/pdf/CHRG-118hhrg54724.pdf		d738e6f8d8dd061061ef59035c7e1a1076358c53edcf7dc1e4b478cafa3ba8be
+house_testimony_clark_20240206.txt	https://docs.house.gov/meetings/SY/SY15/20240206/116790/HHRG-118-SY15-Wstate-ClarkJ-20240206.pdf	Feb. 6, 2024	1d49291cb193917e55620fea0cac6ff18ba4c30c97c9875218752203aeee989e
+moskovitz_team_page.txt	https://coefficientgiving.org/team/dustin-moskovitz/	saved December 2026	0ae730037e48843573dc7e68348247716c4a10e0ee0e347570c7c316d8828134
+other_witness_form_20240206.txt	https://docs.house.gov/meetings/SY/SY15/20240206/116790/HHRG-118-SY15-TTF-AbdallahC-20240206.pdf	Feb. 6, 2024	527c35799e3bdea1b7ddb43b6939ae4dcf85389e1c089db1826db84ad8b93147
+seedai_about_20250611.txt	https://web.archive.org/web/20250611035756/https://www.seedai.org/about	June 11, 2025	c5234d6cd09f6330a9976ff1fec23a9475fd673ea0f1edaeaea65aea99077535
+seedai_about_20260128.txt	https://web.archive.org/web/20260128223907/https://www.seedai.org/about	Jan. 28, 2026	a671a2377db6c913c9acd9d5c7c2558afc7f36f7db9bf959190121261212fb87
+seedai_about_20261227.txt	https://www.seedai.org/about	Dec. 27, 2026	7d8a093506a534d100ed583d78d4842827e4c554236f1cb6335748abc2bf5710
+seedai_board_by_returns.tsv	IRS, Form 990 of SeedAI Inc (EIN 872823586), Part VII	returns for 2021 to 2025	e0dc6efc563a6c7180b7adcf6e547b9a9cea232d01b6009577199a14cecfcc15
+house_china_form_clark_20250620.pdf	https://docs.house.gov/meetings/ZS/ZS00/20250625/118428/HHRG-119-ZS00-TTF-ClarkJ-20250625.pdf	June 20, 2025	c89ecce95386016fbcac310f01e892cce4cb1a7350c4e9a8ce8a79b97dd1b9ea
+house_china_form_clark_typed_words.txt	https://docs.house.gov/meetings/ZS/ZS00/20250625/118428/HHRG-119-ZS00-TTF-ClarkJ-20250625.pdf	June 20, 2025	925d197b956ea4e3d590c80974e0f314c0e454adaf1f4dd24fb8e6d39d1c806b
+create_ai_act_20230728.txt	https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-young-booker-rounds-introduce-bipartisan-bill-to-expand-access-to-artificial-intelligence-research	July 28, 2023	d8081ed3f775ac1db7885fdc2f72bd56d95054a8121c48d0cb959ea05eaec1dd
