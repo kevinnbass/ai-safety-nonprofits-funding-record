@@ -1,0 +1,19 @@
+event	day	end	kind	who	dollars	detail	source
+16424	2023-09-26		award	Training for Good	999000	Operating Costs and Tarbell Fellowship	S22 S03
+20213	2024-05-07		award	Sage	550000	Software Tools for Forecasting	S22
+20215	2024-05-07		award	Sage	550000	AI Explainers	S22
+return	2024-06-30		year end	SAGE FUTURE INC	1100000	SOFTWARE TOOLS FOR FORECASTING AND DEMOS OF AI CAPABILITIES	S05
+28264	2024-11-17		award	Tarbell Center for AI Journalism	816000	General Support	S22 S03
+28774	2024-11-17		contract	Sage	7275	AI 2025 Forecasting Questions (Contract)	S22
+24012	2025-01-16		award	Training for Good	461069	Operating Costs and EU Tech Policy Fellowship	S22
+28351	2025-03-06		award	Tarbell Center for AI Journalism	2888000	Operating Costs	S22 S03
+start	2025-04-01		launch	AI Village		Weekday runs begin	S17 S20
+37845	2025-07-15		award	Tarbell Center for AI Journalism	1587930	General Support	S22 S03
+33362	2025-10-08		award	Sage	1633500	General Support	S22
+story	2025-11-04		story	Time		Inside the AI Village Where Top Chatbots Collaborate—and Compete	S11
+40838	2026-02-11		award	Tarbell Center for AI Journalism	16810000	General Support	S22 S03
+campaign	2026-04-02	2026-04-20	fundraiser	Doctors Without Borders	510	A team of bots raises money for charity	S14 S15 S16
+borrow	2026-07-08		play money	Claude Opus 4.6		Borrows from a stranger	S19
+refuse	2026-08-07		play money	Claude Opus 4.6		Refuses to send the rest	S19
+40204	2026-08-11		award	AI Village	12600000	General Support	S22 S04
+memory	2026-12-09		report	AI Village		Finding doom loops in agents’ memory in the AI Village	S13

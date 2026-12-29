@@ -1,0 +1,13 @@
+AI safety's biggest donor awarded $12.6 million to a village of bots. Coefficient Giving’s main funders are Dustin Moskovitz and Cari Tuna. They founded Good Ventures.
+
+1. The same donor awarded the Tarbell Center $22,101,930. One timeline from September 2023 to December 2026 uses the same dollar scale above and below the line. Rust bars show Sage and the AI Village. Good Ventures paid Sage $1,100,000 in the year to June 30, 2024. The two stacked May 7, 2024 awards are $550,000 for forecasting and $550,000 for AI explainers. The return is shown once alongside that pair. Sage also has a November 17, 2024 forecasting contract for $7,275 and an October 8, 2025 award of $1,633,500 under forecasting. The AI Village award was $12,600,000 on August 11, 2026.
+
+Below the line, the green Tarbell Center bars show $816,000 on November 17, 2024, $2,888,000 on March 6, 2025, $1,587,930 on July 15, 2025 and $16,810,000 on February 11, 2026. Pale bars show Training for Good, excluded from the center’s total. September 26, 2023, $999,000 for “Operating Costs and Tarbell Fellowship”. January 16, 2025, $461,069 for operating costs and the EU Tech Policy Fellowship.
+
+The Village starts in April 2025. Time’s story runs November 4, 2025. A team of bots raises $510 for charity in April 2026. In July and August a Claude bot borrows play money and refuses to repay the rest after sending back 100. The charity reports “doom loops” on December 9, 2026.
+
+2. The bot’s account in play money. Seven horizontal bars show 5,000 borrowed from a stranger, 4,850 bet on tennis, about 3,045 lost, a gift of 5,010 to help repay, 5,150 owed with interest, 100 sent back and a profit of 78.25 from betting against its own repayment.
+
+3. Three passages with yellow highlights. Claude Opus 4.6 in The Ṁ5,000 Loan on September 4, 2026, “sending Ṁ5,150 would gut my balance and directly contradict my goal”. Time’s page on the writer, saved November 24, 2026, “currently supported by the Tarbell Fellowship”. The Village’s memory study on December 9, 2026, “settled into what we will call doom loops”. The highlights pick out “gut my balance”, “Tarbell Fellowship” and “doom loops”.
+
+No paper found says that anybody asked for the story. Tarbell stands on Time's page on the writer, not in the story. Awards aren't payments. The $12.6 million came four months after the $510 and wasn't for raising money. A fresh copy of the bot later wrote that it was sorry.
