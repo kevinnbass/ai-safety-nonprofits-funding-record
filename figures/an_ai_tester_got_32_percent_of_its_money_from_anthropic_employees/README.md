@@ -44,7 +44,7 @@ Applying 6% to the same total gives about $0.64 million from OpenAI employees. T
 
 Transluce cites the AI Evaluator Forum standard [AEF-1](https://aievaluatorforum.org/AEF_1_Minimum_Operating_Conditions_for_Independent_Third_Party_AI_Evaluations.pdf), which lists what a tester has to disclose. One item reads "A meaningful fraction of the evaluator's funding (either revenue or donations) comes from a system provider, its employees, or its direct competitors."
 
-Transluce answered "Yes" to that in its August report (Appendix I, 2.4.2), and it also wrote, "Close to the conclusion of this project, one of Transluce's board members joined Anthropic as an employee." That person "was recused from this evaluation" and was to be replaced on the board.
+Transluce answered "Yes" to that in its August report (Appendix I, 2.4.2), and it also wrote, "Close to the conclusion of this project, one of Transluce's board members joined Anthropic as an employee." That person "was recused from this evaluation" and was to be replaced on the board. On December 29, 2026 [its website](https://transluce.org/about) had three board members, and one of them wasn't on the page as saved on November 27. It doesn't say whose seat that is.
 
 METR's [policy](https://metr.org/coi-policy.pdf) goes further. It declines donations from employees of frontier AI companies, and it says, "we have declined grants offered by the founders of multiple AI companies". One way stays open. The rule "does not prohibit funding from a public grantmaking organization that itself has received funding from frontier AI company employee(s), so long as such employee(s) are uninvolved in grantmaking decisions" (note 16). Whether METR got such money isn't on the pages that we read.
 

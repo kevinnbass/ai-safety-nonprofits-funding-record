@@ -10,7 +10,7 @@ from PIL import Image, ImageChops
 # Pin the copied evidence independently of a freshly generated manifest.
 pinned = {
     'tables/excerpts.tsv': 'e1c79681c1b8bf6703204364e363914feaad9d19521047dbb285cadf2f5a7fe9',
-    'sources.tsv': '0e0be55e7c6145124c05145503a96e7e973a8b59e37395f39345e9f85d7124d5',
+    'sources.tsv': 'ea49a5106827b63d8dba6e81b553ff483e4c88fdd4996d7ae9e75547371953b4',
     'tables/quotations.tsv': 'ce41085b7d841d566ee4dec91dc16f99b3b57810a725d59a433a8247ff1ded5b',
     'tables/reports_on_claude.tsv': '534b76ad4a99d81597eec3c59f29776be5ba8305210089e0f6c0525b24e5a762',
     'tables/return_2025.tsv': 'e3705e35e31e942f2a225c77435e8e90ca186d10ac983d8ee5d5e21f8b540141',
@@ -159,6 +159,8 @@ if '--papers' in sys.argv:
         X[z['source_id']] = read(p) if p else ''
     for z in Q:
         ok(norm(z['words']) in norm(X[z['source_id']]), z['id'] + ' is not in the copy of ' + z['source_id'])
+    board = lambda k: [x.strip() for x in re.search(r'Board of Directors(.*?)Get Involved', re.sub(r'<[^>]+>', '\n', html.unescape((folder/next(z['file'] for z in S if z['source_id'] == k)).read_text(encoding='utf-8', errors='replace'))), re.S)[1].split('\n') if x.strip()]
+    ok(len(board('S27')) == len(board('S28')) == 6 and len(set(board('S27')[::2]) - set(board('S28')[::2])) == 1, 'the board of three, one of them new')
     ok(norm(said) in norm(X['S2']), 'the saved copy says it in other words')
     for r in TE:
         ok(r['its_words'] == '-' or norm(r['its_words']) in norm(X[r['source_id']]), 'the words of ' + r['tester'])
