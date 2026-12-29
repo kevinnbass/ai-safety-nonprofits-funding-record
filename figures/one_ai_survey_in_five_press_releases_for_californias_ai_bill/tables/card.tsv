@@ -1,0 +1,32 @@
+item	text
+title	AI safety's biggest donor funded the survey used for California's AI bill.
+subtitle	$345,000 from Coefficient Giving, then called Open Philanthropy, for a survey of 2,778 AI researchers. Five press releases for SB 1047 used it.
+survey_record	15548
+year	2024
+bill	SB 1047
+donor	Coefficient Giving
+old	Open Philanthropy
+second	Survival and Flourishing Fund
+senator	Senator Scott Wiener
+paper_date	January 2024
+section	8
+journal_date	October 2025
+number	2,778
+response	15%
+scenario_n	1,345
+safety_n	1329
+priority	70
+optimistic	68.3
+subset	48
+threshold	5
+low	37.8
+high	51.4
+cutoff	10
+journal	Journal of Artificial Intelligence Research
+group	Center for AI Safety Action Fund
+area_total	1169904275
+list_date	Dec. 23, 2026
+first	What the survey found, and what the press releases took
+middle	The same sentence, five times
+last	Where the funder stands
+foot	The press releases link to the paper, and the paper names its funder. The version of October 2025, on this survey and an older one, names a second funder, the Survival and Flourishing Fund. No paper found says that the senator's office knew who had paid. Nobody was asked about a law. The governor vetoed the bill. Awarded isn't paid.

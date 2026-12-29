@@ -1,0 +1,47 @@
+id	source	place	words	post_words	highlight
+works	S23	Part VI, line 2	work at the Center for AI Safety, Inc.		
+news	S20	HTML title	Will Scott Wiener find his AI regulatory voice in Congress?	Will Scott Wiener find his AI regulatory voice in Congress?	
+election	S20	opening	Congressman-elect Scott Wiener		
+speed	S11	§4.5	What rate of global AI progress over the next five years would make you feel most optimistic for humanity’s future?		
+speed_values	S11	Table 3	Much slower 4.8% Somewhat slower 29.9% Current speed 26.9% Somewhat faster 22.8% Much faster 15.6%		
+title_2024-05-21	S05	headline	In a Bipartisan Vote, Senate Passes Senator Wiener’s Landmark AI Safety and Innovation Bill		
+release_2024-05-21	S05	SB 1047	A recent survey found 70% of AI researchers believe safety should be prioritized in AI research more while 73% expressed “substantial” or “extreme” concern AI would fall into the hands of dangerous groups.	A recent survey found 70% of AI researchers believe safety should be prioritized in AI research more while 73% expressed “substantial” or “extreme” concern AI would fall into the hands of dangerous groups.	
+title_2024-06-19	S06	headline	Senator Wiener’s Landmark AI Safety and Innovation Bill Passes Assembly Privacy Committee		
+release_2024-06-19	S06	SB 1047	A recent survey found 70% of AI researchers believe safety should be prioritized in AI research more while 73% expressed “substantial” or “extreme” concern AI would fall into the hands of dangerous groups.		
+title_2024-08-15	S07	headline	Senator Wiener’s Groundbreaking Artificial Intelligence Bill Advances To The Assembly Floor With Amendments Responding To Industry Engagement		
+release_2024-08-15	S07	SB 1047	A recent survey found 70% of AI researchers believe safety should be prioritized in AI research more while 73% expressed “substantial” or “extreme” concern AI would fall into the hands of dangerous groups.		
+title_2024-08-29	S08	headline	Senator Wiener’s Landmark AI Bill Heads to the Governor		
+release_2024-08-29	S08	SB 1047	A recent survey found 70% of AI researchers believe safety should be prioritized in AI research more while 73% expressed “substantial” or “extreme” concern AI would fall into the hands of dangerous groups.		
+title_2024-09-29	S09	headline	Senator Wiener Responds to Governor Newsom Vetoing Landmark AI Bill		
+release_2024-09-29	S09	SB 1047	A recent survey found 70% of AI researchers believe safety should be prioritized in AI research more while 73% expressed “substantial” or “extreme” concern AI would fall into the hands of dangerous groups.		
+sponsors	S05	sponsors	sponsored by the Center for AI Safety Action Fund, Economic Security Action California, and Encode Justice		
+veto	S09	opening	Governor Newsom vetoed the landmark California AI safety bill, SB 1047		
+name	S14	announcement	Open Philanthropy announced it is becoming Coefficient Giving		
+launch	S12	Advocacy	In 2024, we launched the CAIS Action Fund, which cosponsored SB 1047 and helped secure congressional funding for AI safety.		
+team	S04	description	main funders	main funders	
+study	S11	running title	Thousands of AI Authors on the Future of AI	Thousands of AI Authors on the Future of AI	
+funding	S11	§8	This research project was funded by Open Philanthropy	This research project was funded by Open Philanthropy	funded by Open Philanthropy
+second	S03	Funding, p. 9:17	and by the Survival and Flourishing Fund		
+years	S03	§2	This paper reports on two surveys, one conducted between October 5 and 24, 2023 and the other between June 12 and August 3, 2022.		
+size	S11	§1	to our knowledge constitutes the largest survey of AI researchers to date		
+field	S11	§6.4	We received 2,778 responses, for a response rate of 15%		
+question	S10	Scenarios	How would you rate the level of concern these scenarios deserve over the next thirty years?		
+priority	S10	Safety resources	How much should society prioritize AI safety research, relative to how much it is currently prioritized?		
+value	S10	Value	How positive or negative do you expect the overall impact of this to be on humanity, in the long run?		
+safety	S11	Figure 14	Figure 14: 70% of respondents thought AI safety research should be prioritized more than it currently is.		
+outlook	S11	abstract	68.3% thought good outcomes from superhuman AI are more likely than bad, of these net optimists 48% gave at least a 5% chance of extremely bad outcomes such as human extinction		
+risk	S11	abstract	Between 37.8% and 51.4% of respondents gave at least a 10% chance to advanced AI leading to outcomes as bad as human extinction.		
+other	S03	§4.1	An “other” option was added by only 115 participants and thought to be of “substantial” or “extreme” concern by 75% of them.		
+anchor	S05	link text	A recent survey		
+concern	S11	§4.1	“substantial” or “extreme”		
+survey	S01	15548	Expert Survey on Progress in AI		
+exit	S01	23700	General Support (Exit Grant)		
+program	S13	areas	Navigating Transformative AI		
+scenario_1	S11	§4.1	spread of false information e.g. deepfakes	spread of false information e.g. deepfakes	
+scenario_2	S11	§4.1	manipulation of large-scale public opinion trends		
+scenario_5	S11	§4.1	AI letting dangerous groups make powerful tools (e.g. engineered viruses)		
+scenario_10	S11	§4.1	authoritarian rulers using AI to control their populations		
+scenario_3	S11	§4.1	AI systems worsening economic inequality by disproportionately benefiting certain individuals		
+tools	S10	Scenarios	AI lets dangerous groups make powerful tools (e.g. engineered viruses)		
+jobs	S03	p. 9:15	AI causing unemployment was rated to be an important concern by 50% of respondents in the YouGov poll, 68% of respondents in the Harvard Harris poll, and 47% of our respondents.		
+jobs_label	S03	p. 9:15	near-full automation of labor leaves most people economically powerless		
