@@ -1,0 +1,21 @@
+paper	address	file	sha256
+Table, awards to the tarbell center	tables/awards_to_the_tarbell_center.tsv	awards_to_the_tarbell_center.tsv	275a6f0aa0f48c657c46069da9fa04de518a2ed12d9078f4a4c848abb82eaaa9
+Table, the days	tables/the_days.tsv	the_days.tsv	c3b39b58807d0b6355fd7a6e23eeb3a64e03ffaed92f60663f670e6e53c92848
+Table, the two reporters	tables/the_two_reporters.tsv	the_two_reporters.tsv	1d77fec857045cbee9a931833cc3a6c4708ef68f76a3ae57aabb6532f815f732
+Table, who told you what	tables/who_told_you_what.tsv	who_told_you_what.tsv	9238660387071f177093a226f28f6ee5ae84fff549be6ba2b9af736047ff759b
+NBC News, September 10, 2026, in AOL's copy	https://www.aol.com/articles/two-ai-researchers-leave-anthropic-223324000.html	nbc_in_aols_copy_20260910.txt	78df43395d038e56bd0c2eff043ef84458247dd2dc030160a02138fa61854326
+TIME, September 15, 2026	https://time.com/article/2026/09/15/ai-anthropic-researcher-quits-coxon-slowdown/	time_20260915.txt	cc7b66cde84968d03b60a9dae433ce962a9b6c44b697be9bbd97c8fd3f1d8c01
+Brit Brief, September 10, 2026	https://britbrief.co.uk/tech/ai/ex-uk-ai-chief-scientist-warns-of-50-extinction-risk.html	brit_brief_20260910.txt	4aa8909531cc7867cdb113ea4d2ea118ae89361b72ce05cc6c709e947004ac06
+Reuters, September 29, 2026, at KFGO	https://kfgo.com/2026/09/29/exclusive-ai-researchers-warn-companies-rushing-self-improving-systems-despite-safety-risks/	reuters_20260929.txt	c754d106f3d7ca2af188b6d9c7f321d7521c039d30bbc468be66c92afc97f4d2
+Vox, October 27, 2026, in Yahoo's copy	https://tech.yahoo.com/ai/claude/articles/anthropic-could-just-stop-103200085.html	vox_20261027.txt	497ede3d990a6500f7ac44104f058f4c7c5a696129b6e016b546ff09922e6c8f
+Geoffrey Irving on X, September 10, 2026	https://x.com/geoffreyirving/status/2097933949200978397	irving_x_20260910.txt	bc7ad636e892cabb54a2ce2a83f6a6e0b8fc79ae0012df1664e6d6f2dd4f1c50
+Geoffrey Irving on Bluesky, May to August 2026	https://bsky.app/profile/girving.bsky.social	irving_bluesky_june_july_2026.txt	e5595cee2b4282f2c8c3471fcaf1e6018129017fae2c8cfbc021ac324354c6c5
+Resolution on its grant, July 7, 2026	https://resolution.org/post/funding	grant_20260707.txt	8467c58742e78d5cebbe07e1f25654cd8f323b3ec96f39662bd59343d36d7b0f
+Resolution on OpenAI's credits, August 31, 2026	https://resolution.org/post/openai-api-credits	openai_credits_20260831.txt	527bceca2bc670b7bd77c34b9a87a2454b36705a5c179a3bfbdd7554fae529a1
+Coefficient Giving, September 9, 2026	https://coefficientgiving.substack.com/p/were-urgently-scaling-our-work-on	donor_20260909.txt	5f08aa14c3306bd93a71abe1763cf11ef7a8b5082033736a4d4b70e8233f9661
+Coefficient Giving, page on Dustin Moskovitz	https://coefficientgiving.org/team/dustin-moskovitz/	moskovitz_team_page.txt	0ae730037e48843573dc7e68348247716c4a10e0ee0e347570c7c316d8828134
+Tarbell Center, About	https://www.tarbellcenter.org/about	tarbell_about.txt	a6e11f8c497b460e1d42ba3e64ce121d50bd66d0f56d594afbc149750151a017
+Tarbell Center, fellows and past fellows	https://www.tarbellcenter.org/fellows	tarbell_past_fellows.txt	25f9fd2f07d4b2bdeb853d2fc89de3d0c2fedd6ed83cabf9f7c3c0634c3993fd
+Tarbell Center, the fellowship	https://www.tarbellcenter.org/fellowship	tarbell_fellowship.txt	442c1c25c52303080b5df43ab4e6a0c0f00f9349e0a8de7b97875dc02d71bcd9
+80,000 Hours, episode of September 17, 2026	https://80000hours.org/podcast/episodes/max-nadeau-project-tailwind-technical-ai-grants/	hours_20260917.txt	0adb40df2da7313a8d853cbc90b4abc4994849facbd071256ea72dcfd104e0e0
+Coefficient Giving's list of awards	https://coefficientgiving.org/	new_list_20261223.tsv	1c908f2d3941680657b7266060ff9af0e5b323bc1bde6b6da0bf83887ac50cbc
