@@ -35,7 +35,12 @@ def check(args):
         equal([sum(1 for m in M if m['text'] == t and m['name'] == r['word']) for t in ('UN brief', 'paper by Lu and Bengio')], [int(r[U]), int(r[B])], 'the dots')
     equal((len(F), sum(1 for r in F if list(r.values())[2] != 'not among the named investors')), (5, 3), 'the donors')
     page, limits, alt = [(ROOT/x).read_text(encoding='utf-8') for x in ('README.md', 'LIMITS.md', 'ALT.txt')]
-    equal(page.splitlines()[0], '# A United Nations panel\u2019s AI warning omits Anthropic. Its co-chair\u2019s doesn\u2019t.', 'headline')
+    equal(page.splitlines()[0], '# A United Nations panel kept OpenAI\u2019s case and left out Claude\u2019s three.', 'headline')
+    C = rows('the_four_cases')
+    equal([(r['whose AI'].split()[0], r['in the warning']) for r in C], [('OpenAI\u2019s', 'kept'), ('Claude', 'left out'), ('Claude', 'left out'), ('An', 'left out')], 'the cases')
+    G = rows('the_two_failure_tables')
+    o, c = 'words on OpenAI\u2019s case', 'cases with Claude'
+    equal([(sum(1 for r in G if r['text'] == t), sum(1 for r in G if r['text'] == t and r[o]), sum(1 for r in G if r['text'] == t and r[c]), sum(1 for r in G if r['text'] == t and r[c].replace('Britain', '').strip('; '))) for t in ('paper by Lu and Bengio', 'UN brief')], [(10, 8, 9, 8), (7, 7, 0, 0)], 'the failure tables')
     equal((limits.startswith('# What this page does not show\n'), len(alt) < 1000), (True, True), 'limits, alt')
     if args.papers:
         import subprocess
@@ -49,6 +54,22 @@ def check(args):
                      (B, 'Anthropic later disclosed three incidents involving AI agents using different Claude models'), (B, 'gained unauthorised access to three organisations'), (B, 'LawZero, Canada'),
                      (U, 'The report does not represent the views of the United Nations'), (U, 'Agentic misalignment: How LLMs could be insider threats'), (B, 'an Australian user asked an OpenClaw agent using Claude'), (B, 'removing the person at the front of the queue'), (B, "the UK's AI Security Institute (AISI)")):
             equal(w in T[k], True, w)
+        V = {'UN brief': subprocess.run(['pdftotext', '-layout', '-f', '11', '-l', '12', str(args.papers/'un_brief.pdf'), '-'], capture_output=True, text=True).stdout,
+             'paper by Lu and Bengio': subprocess.run(['pdftotext', '-layout', str(args.papers/'lu_bengio.pdf'), '-'], capture_output=True, text=True).stdout.split('Table 1. Failure modes revealed by the incidents.')[1].split('What These Incidents Reveal')[0]}
+        equal('Table 2. Failure modes revealed by the OAI-HF incident' in V['UN brief'], True, 'the title of the panel\u2019s table')
+        # In the paper's table every cell of the first column starts with one of two words, so this counts its rows a second way.
+        equal(len(re.findall(r'(?m)^\s*(?:Model-level|System-level)\s{2,}\S|^BOTH', re.sub(r'(?m)^\s*Model-level and.*\n\s*[Ss]ystem-level', 'BOTH', V['paper by Lu and Bengio']))), 10, 'the rows of the paper\u2019s table')
+        equal(len(re.findall(r'(?m)\s{3,}(?:Goals|Environment|Capabilities)(?: and (?:environment|capabilities))?\s{3,}\S', V['UN brief'])), 7, 'the rows of the panel\u2019s table')
+        for r in G:
+            v = ' '.join(V[r['text']].replace('\u2019', "'").split())
+            for w in (r[o], r['words on such a case']):
+                equal(w in v, True, r['failure mode']+': '+w)
+        equal([len(re.findall('Anthropic|Claude|AISI|gym', V['UN brief']))], [0], 'the panel\u2019s table')
+        for r in C:
+            if r['paper'] == 'lu_bengio.pdf':
+                equal(r['words'] in T[B], True, r['case'])
+        equal([len(re.findall(w, T[U])) for w in ('AISI|Security Institute', 'waitlist|gym-|gym class', 'Mythos')], [0, 0, 0], 'the three cases in the brief')
+        equal('there is no reported evidence of this behaviour in real-world' in T[U] or 'no reported evidence of this behaviour' in T[U], True, 'the line behind the blackmail sentence')
         r = subprocess.run(['pdftotext', str(args.papers/'un_press_release.pdf'), '-'], capture_output=True, text=True).stdout
         equal((r.count('OpenAI'), r.count('Anthropic'), r.count('Claude'), 'is not an isolated observation of misaligned goals' in ' '.join(r.split())), (2, 0, 0, True), 'the press release')
     if args.papers:
@@ -69,7 +90,9 @@ def check(args):
                 ('anthropic_three_incidents.html', 'then gained unauthorized access to the real systems of three different organizations'), ('anthropic_three_incidents.html', 'Jul 30, 2026'),
                 ('lawzero_launch.html', 'Jaan Tallinn, Open Philanthropy'), ('lawzero_launch.html', 'have made donations to the project as part of its incubation phase'), ('lawzero_300m.html', 'NVIDIA, and Jaan Tallinn'),
                 ('anthropic_20210528.txt', 'The Series A round was led by Jaan Tallinn'), ('anthropic_20210528.txt', 'Dustin Moskovitz, the Center for Emerging Risk Research, Eric Schmidt, and others'), ('schmidt_about.html', 'created and funded by Eric and Wendy Schmidt'),
-                ('moskovitz_team_page.txt', 'main funders'), ('metr_bengio.html', 'Yoshua Bengio Advisor'), ('metr_about_20250107.html', 'Yoshua Bengio Advisor'), ('lawzero_300m.html', 'Jaan Tallinn via the Silicon Valley Community Foundation'),
+                ('moskovitz_team_page.txt', 'main funders'), ('metr_bengio.html', 'Yoshua Bengio Advisor'), ('aisi_incident_report.html', C[2]['words']), ('aisi_incident_report.html', 'with 2 actions involving OpenAI\'s GPT-5.6-Sol'), ('aisi_incident_report.html', 'by one agent (Mythos 5)'), ('aisi_incident_report.html', 'with access to the open internet, and with some safety filters disabled'),
+                ('anthropic_sept_9.html', 'at no point did Claude attempt to coordinate with other agents. Claude also never attempted to conceal evidence of its actions.'), ('anthropic_on_the_uk_case.html', 'this incident is of a very different nature to the OpenAI'),
+                ('anthropic_on_the_uk_case.html', 'a severe form of dishonesty'), ('anthropic_on_the_uk_case.html', 'The model then created fake user identities'), ('metr_about_20250107.html', 'Yoshua Bengio Advisor'), ('lawzero_300m.html', 'Jaan Tallinn via the Silicon Valley Community Foundation'),
                 ('anthropic_misalignment.html', 'Claude Opus 4 blackmailed the user 96% of the time'), ('anthropic_misalignment.html', 'models from all developers'), ('anthropic_misalignment.html', 'This research was a collaboration between Anthropic, Aengus Lynch'), ('arxiv_2510.html', 'Aengus Lynch')]:
             equal(w in read(f), True, f+': '+w)
         print('Papers match.')

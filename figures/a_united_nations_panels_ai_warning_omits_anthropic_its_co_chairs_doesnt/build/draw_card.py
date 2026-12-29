@@ -1,4 +1,4 @@
-"""Draws CARD.png and two previews: every mention of OpenAI, Anthropic and Claude on the pages of the UN panel's brief and of the paper behind it, two marked passages and two ties of the co-chair."""
+"""Draws CARD.png and two previews: every mention of OpenAI, Anthropic and Claude on the pages of the UN panel's brief and of the paper behind it, the four cases of the paper, a marked passage of Britain's report and two ties of the co-chair."""
 import csv
 import sys
 from functools import lru_cache
@@ -63,8 +63,8 @@ def draw():
         im.paste(c, (x+22, y+18))
         return y+c.height+36
 
-    t(L, 190, 'A United Nations panel’s AI warning', 200, 600, serif=True, width=RR-L)
-    t(L, 390, 'omits Anthropic. Its co-chair’s doesn’t.', 200, 600, RUST, serif=True, width=RR-L)
+    t(L, 190, 'A United Nations panel kept OpenAI’s case', 200, 600, serif=True, width=RR-L)
+    t(L, 390, 'and left out Claude’s three.', 200, 600, RUST, serif=True, width=RR-L)
     t(L, 486, 'The UN’s scientific panel on AI warned of “Losing Human Control” on September 21, 2026. Its brief was adapted in part', 58, 450, SEC, width=RR-L)
     t(L, 556, 'from a paper of September 9 by two of the panel’s members, one of them its co-chair. Every dot is one mention.', 58, 450, SEC, width=RR-L)
     d.line((L, 604, RR, 604), fill=INK, width=4)
@@ -88,13 +88,48 @@ def draw():
     y1 = y
     y = pages(y+44, 'paper by Lu and Bengio', 'lu_bengio', 6)
     x = L+6*(pw+gap)+30
-    t(x, y1+150, 'Three break-ins,', 118, 800, RUST, width=RR-x)
-    t(x, y1+272, 'missing from the warning', 118, 800, RUST, width=RR-x)
-    t(x, y1+350, 'Anthropic had reported them itself on July 30.', 52, 550, SEC, width=RR-x)
-    t(x, y1+416, 'The paper has four cases, the warning only OpenAI’s.', 52, 550, SEC, width=RR-x)
-    y = crop(L, y+34, 'paper_page_2.png', RR-L)
-    t(L, y+60, 'The paper, page 2. The marks are ours.', 46, 500, SEC)
-    y += 96
+    t(x, y1+150, 'One case is OpenAI’s.', 118, 800, BLUE, width=RR-x)
+    t(x, y1+272, 'Three are Claude’s.', 118, 800, RUST, width=RR-x)
+    t(x, y1+350, 'The panel’s warning kept the first', 54, 550, SEC, width=RR-x)
+    t(x, y1+418, 'and says nothing of the other three.', 54, 550, SEC, width=RR-x)
+    y += 50
+    cw = (RR-L-3*30)//4
+    for k, r in enumerate(table('the_four_cases')):
+        x, kept = L+k*(cw+30), r['in the warning'] == 'kept'
+        c = BLUE if kept else RUST
+        d.rectangle((x, y, x+cw, y+452), fill='#ffffff', outline=RULE, width=3)
+        d.rectangle((x, y, x+cw, y+14), fill=c)
+        t(x+28, y+78, r['case'], 50, 760, width=cw-56)
+        t(x+28, y+142, r['whose AI'], 50, 700, c, width=cw-56)
+        line, yy = '', y+206
+        for w in r['what happened'].split()+[None]:
+            if w is None or d.textlength(line+' '+w, font=font(44, 480)) > cw-56:
+                t(x+28, yy, line.strip(), 44, 480, SEC)
+                line, yy = w or '', yy+52
+            else:
+                line += ' '+w
+        need(yy <= y+416, 'too long: '+r['case'])
+        t(x+28, y+428, 'IN THE WARNING' if kept else 'LEFT OUT', 46, 800, c)
+    y += 492
+    F = table('the_two_failure_tables')
+    q, wide = 62, (RR-L-60)//2
+    for k, (text, label, says) in enumerate((('paper by Lu and Bengio', 'The paper’s table of failures, 10 rows', 'Claude in 9, OpenAI in 8'), ('UN brief', 'The panel’s table of failures, 7 rows', 'OpenAI in 7, Claude in 0'))):
+        R = [r for r in F if r['text'] == text]
+        o, c = sum(1 for r in R if r['words on OpenAI’s case']), sum(1 for r in R if r['cases with Claude'])
+        need((len(R), o, c) == ((10, 8, 9) if k == 0 else (7, 7, 0)), 'the failure tables')
+        x = L+k*(wide+60)
+        t(x, y+70, label, 58, 760, width=wide)
+        for i, r in enumerate(R):
+            x0 = x+i*(q+14)
+            d.rectangle((x0, y+104, x0+q, y+104+q//2), fill=BLUE if r['words on OpenAI’s case'] else '#ffffff')
+            d.rectangle((x0, y+104+q//2, x0+q, y+104+q), fill=RUST if r['cases with Claude'] else '#ffffff')
+            d.rectangle((x0, y+104, x0+q, y+104+q), outline='#bdb7a9', width=3)
+        t(x+len(R)*(q+14)+20, y+154, says, 54, 700, RUST if k == 0 else BLUE, width=wide-len(R)*(q+14)-20)
+    y += 220
+    t(L, y+70, 'The paper doesn’t say whose AI it was in', 54, 700, width=1360)
+    t(L, y+138, 'the British case. Britain’s report does,', 54, 700, width=1360)
+    t(L, y+206, 'and it was out on August 4, before the warning:', 54, 700, width=1360)
+    y = crop(L+1400, y, 'britains_report_august_4_2026.png', RR-L-1400)+44
     d.line((L, y, RR, y), fill=INK, width=4)
     x2 = 2060
     t(L, y+92, 'Bengio’s nonprofit LawZero: 3 of the 5 first donors it named', 62, 760, width=x2-L-60)
@@ -115,11 +150,11 @@ def draw():
     d.line((x2-40, y+40, x2-40, y+540), fill=RULE, width=4)
     y += 590
     d.line((L, y, RR, y), fill=INK, width=4)
-    for k, s in enumerate(('No paper found says why the three break-ins aren’t in the warning. The panel’s report of July 1, 2026 names Anthropic, and the whole panel',
-                           'agrees on a brief before it goes out. NVIDIA, the Gates Foundation and the governments of Canada and Germany back LawZero, too. Panel',
+    for k, s in enumerate(('No paper found says why the three cases aren’t in the warning. Its title names only OpenAI’s, by far the largest, and the whole panel agrees',
+                           'on a brief. The panel’s report of July 1, 2026 names Anthropic. NVIDIA, the Gates Foundation, Canada and Germany back LawZero, too. Panel',
                            'members must disclose their interests to the UN. The warning says that it isn’t the view of the United Nations. Counted without web addresses.')):
         t(L, y+68+k*62, s, 50, 500, SEC, width=RR-L)
-    t(L, y+266, 'Sources   UN scientific panel on AI, version 1 of the brief; arXiv 2609.10630; LawZero, June 3, 2025; Anthropic, May 28, 2021 and July 30, 2026; METR.', 44, 450, MUTE, width=RR-L)
+    t(L, y+266, 'Sources   UN scientific panel on AI, version 1 of the brief; arXiv 2609.10630; LawZero, June 3, 2025; Anthropic, May 28, 2021 and July 30, 2026; AI Security Institute; METR.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+312)))
 
 

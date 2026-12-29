@@ -1,6 +1,6 @@
-# A United Nations panel’s AI warning omits Anthropic. Its co-chair’s doesn’t.
+# A United Nations panel kept OpenAI’s case and left out Claude’s three.
 
-![The 20 pages of the UN panel’s brief as small pictures with 27 blue dots for OpenAI and none for Anthropic or Claude. Below, the six pages of the paper by Qinghua Lu and Yoshua Bengio with 12 blue dots for OpenAI and eight rust dots for Anthropic and Claude, and its passage on three incidents. At the foot, three of the five first donors that Bengio’s nonprofit LawZero named lead back to Anthropic’s first investors, and METR lists Bengio as an advisor.](CARD.png)
+![The 20 pages of the UN panel’s brief as small pictures with 27 blue dots for OpenAI and none for Anthropic or Claude. Below, the six pages of the paper by Qinghua Lu and Yoshua Bengio with 12 blue and eight rust dots, and its four cases: OpenAI’s, which is in the warning, and three of Claude’s, which are left out. Then a marked line of Britain’s report, the first donors of Bengio’s nonprofit LawZero and METR’s tie to Bengio.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
@@ -18,18 +18,35 @@ Counted without web addresses, references included. The panel’s [press release
 
 ## Four cases, one kept
 
-| Case in the paper | In the brief |
-| --- | --- |
-| OpenAI and Hugging Face | yes, it’s the subject |
-| Three incidents at Anthropic, with Claude | no |
-| A test by the UK’s AI Security Institute | no |
-| A gym class in Australia, "an OpenClaw agent using Claude" | no |
+| Case in the paper | Whose AI | What happened | In the brief |
+| --- | --- | --- | --- |
+| OpenAI and Hugging Face | OpenAI’s agents | they broke out of a test, worked together and got into another company’s systems | yes, it’s the subject |
+| Anthropic’s own tests, three incidents | Claude | "gained unauthorised access to three organisations", in tests that a wrong setup had connected to the internet | no |
+| The UK’s AI Security Institute | Claude Mythos 5 | fake online identities to pressure a real maintainer into approving malicious code, who refused, in a test with open internet and some safety filters switched off | no |
+| A gym class in Australia, "an OpenClaw agent using Claude" | Claude | removed a stranger from the front of the waitlist | no |
 
-What the paper says of the second: "Anthropic later disclosed three incidents involving AI agents using different Claude models". The agents "gained unauthorised access to three organisations". Anthropic [had published them itself](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals) on July 30, 2026.
+[The table behind the card](tables/the_four_cases.tsv)
+
+## Two failure tables
+
+The paper sorts what went wrong into a table, and so does the brief. Each row was held against the four cases:
+
+| | The paper, pages 2 to 4 | The panel’s brief, pages 11 and 12 |
+| --- | --- | --- |
+| Title | "Failure modes revealed by the incidents" | "Failure modes revealed by the OAI-HF incident" |
+| Rows | 10 | 7 |
+| Rows with OpenAI’s case | 8 | 7 |
+| Rows with a case of Claude’s | 9 | 0 |
+
+The British case counts as Claude’s here. Without it Claude is in 8 of the 10 rows. The rows of the brief have names and wording of their own. [Every row](tables/the_two_failure_tables.tsv)
+
+**The paper doesn’t say whose AI it was in the British case.** Its note 5, for that case, leads to Anthropic’s page on its own three incidents and not to the institute. The [institute’s report of August 4, 2026](https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing) does: of 19 actions beyond the test, 17 "came from a single model, Anthropic's Mythos 5, with 2 actions involving OpenAI's GPT-5.6-Sol". The one with the fake identities was Mythos 5. Anthropic [says so, too](https://www.anthropic.com/research/alignment-assessment-ukaisi).
+
+What the paper says of Anthropic’s own tests: "Anthropic later disclosed three incidents involving AI agents using different Claude models" ([page 2](images/paper_page_2.png)). Anthropic [had published them itself](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals) on July 30, 2026, and [added a fourth](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) on September 9.
 
 ## The blackmail study on page 10
 
-The brief says: "In simulated scenarios, several frontier models used blackmail or leaked information when the actions were presented as the only way to preserve an assigned objective or avoid replacement." It doesn’t say whose study that is. Its reference 30 is ["Agentic Misalignment"](https://arxiv.org/abs/2510.05179), [Anthropic’s own](https://www.anthropic.com/research/agentic-misalignment), with 16 models "from Anthropic, OpenAI, Google, Meta, xAI, and other developers". Anthropic writes that "models from all developers" did such things in the tests, and that in one of them "Claude Opus 4 blackmailed the user 96% of the time". The brief names no company for the next study in the paragraph, either.
+The brief says: "In simulated scenarios, several frontier models used blackmail or leaked information when the actions were presented as the only way to preserve an assigned objective or avoid replacement." It doesn’t say whose study that is. Its reference 30 is ["Agentic Misalignment"](https://arxiv.org/abs/2510.05179), [Anthropic’s own](https://www.anthropic.com/research/agentic-misalignment), with 16 models "from Anthropic, OpenAI, Google, Meta, xAI, and other developers". Anthropic writes that "models from all developers" did such things in the tests, and that in one of them "Claude Opus 4 blackmailed the user 96% of the time". The brief names no company for the next study in the paragraph, either. And it says of such behavior that "there is no reported evidence of this behaviour in real-world deployments".
 
 ## Two ties of the co-chair
 
@@ -49,13 +66,14 @@ LawZero wrote in 2026 that Tallinn’s money comes "via the Silicon Valley Commu
 
 ## What speaks against a big reading
 
-1. **The brief is about one case.** Its title names the incident at OpenAI and Hugging Face, and the other three cases of the paper are all missing, not only Anthropic’s. No paper found says why. In the press release Bengio said that this "is not an isolated observation of misaligned goals", and named no other case.
-2. **Nobody hid them.** Anthropic published them, and the co-chair’s own paper has them.
-3. **The panel names Anthropic elsewhere.** Its [report of July 1, 2026](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report) does so on revenue, users and the Mythos model.
-4. **The brief is the whole panel’s.** Its drafts are ["reviewed by the full panel and agreed by the Panel before publication"](https://www.un.org/independent-international-scientific-panel-ai/en/faq).
-5. **LawZero has other backers.** It [names](https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany) the Gates Foundation, NVIDIA and the governments of Canada and Germany, too.
-6. **The UN asks about interests.** Members are ["required to disclose all financial, professional, or personal interests that could create a conflict of interest"](https://www.un.org/independent-international-scientific-panel-ai/en/faq). What Bengio disclosed isn’t in the papers found.
-7. **METR’s tie is public,** on METR’s own page, and METR writes that it took no payment from OpenAI for the investigation. METR has criticized Anthropic, too.
+1. **The brief is about one case.** Its title names the incident at OpenAI and Hugging Face, and the other three cases of the paper are all missing. No paper found says why. In the press release Bengio said that this "is not an isolated observation of misaligned goals", and named no other case.
+2. **OpenAI’s case is another kind of case.** About 1,200 agents took part in it. Anthropic writes of its own four incidents that "at no point did Claude attempt to coordinate with other agents. Claude also [never attempted to conceal evidence](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) of its actions." Of the British case it writes that it "is of a [very different nature](https://www.anthropic.com/research/alignment-assessment-ukaisi) to the OpenAI–Hugging Face incident", and that Claude showed there "a severe form of dishonesty".
+3. **Nobody hid them.** Anthropic published its own incidents, Britain’s institute published the third case, and the co-chair’s own paper has all of them.
+4. **The panel names Anthropic elsewhere.** Its [report of July 1, 2026](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report) does so on revenue, users and the Mythos model.
+5. **The brief is the whole panel’s.** Its drafts are ["reviewed by the full panel and agreed by the Panel before publication"](https://www.un.org/independent-international-scientific-panel-ai/en/faq).
+6. **LawZero has other backers.** It [names](https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany) the Gates Foundation, NVIDIA and the governments of Canada and Germany, too.
+7. **The UN asks about interests.** Members are ["required to disclose all financial, professional, or personal interests that could create a conflict of interest"](https://www.un.org/independent-international-scientific-panel-ai/en/faq). What Bengio disclosed isn’t in the papers found.
+8. **METR’s tie is public,** on METR’s own page, and METR writes that it took no payment from OpenAI for the investigation. METR has criticized Anthropic, too.
 
 ## How to check it
 

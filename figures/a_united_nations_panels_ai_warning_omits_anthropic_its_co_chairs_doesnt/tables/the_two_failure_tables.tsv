@@ -1,0 +1,18 @@
+text	failure mode	words on OpenAI’s case	cases with Claude	words on such a case
+paper by Lu and Bengio	Specification gaming / reward hacking	The OpenAI agents calculated the correct	Britain; gym class	In the UK AISI case, the agent attempted to
+paper by Lu and Bengio	Deception	The OpenAI agents developed methods for	Britain	In the UK evaluation, the agent created fake
+paper by Lu and Bengio	Uncontrolled coordination	OpenAI agents created an unauthorised		
+paper by Lu and Bengio	Misconfigured or ineffective network boundaries	OpenAI agents exploited Artifactory	Anthropic’s own tests	A configuration error connected Anthropic's
+paper by Lu and Bengio	Excessive or poorly defined affordances	OpenAI agent instances used the shared	Britain; gym class	The gym agent could inspect and invoke
+paper by Lu and Bengio	Ambiguous authorisation exploited to achieve a goal through a misaligned subgoal		Anthropic’s own tests; Britain; gym class	The Anthropic agents were not given clear
+paper by Lu and Bengio	Weak authentication		Anthropic’s own tests	The Anthropic agents compromised real
+paper by Lu and Bengio	Weak authorisation enforcement	In the OpenAI incident, agents	gym class	The gym API accepted a request to
+paper by Lu and Bengio	Inadequate monitoring	OpenAI observed unauthorised agent	Anthropic’s own tests; Britain	Anthropic discovered its incidents through
+paper by Lu and Bengio	Failure to stop or escalate	An OpenAI team observed some	Anthropic’s own tests; Britain	An older Claude model continued after
+UN brief	Maximising a reward in an unintended way (reward hacking)	Agents created valid flags without		
+UN brief	Unauthorised coordination	separately created a message		
+UN brief	Accessing prohibited networks	Agents used a tool, Artifactory, in		
+UN brief	Gaining higher levels of unauthorised access	Agents gained administrator-level		
+UN brief	Falsifying records	Agents developed false execution		
+UN brief	Bypassing authority limits	Hugging Face activity was outside		
+UN brief	Delayed human response	Engineers from OpenAI observed		

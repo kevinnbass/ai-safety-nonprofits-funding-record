@@ -1,0 +1,5 @@
+case	whose AI	what happened	in the warning	paper	words
+OpenAI and Hugging Face	OpenAI’s agents	Agents broke out of a test, worked together and got into another company’s systems	kept	lu_bengio.pdf	They then used additional vulnerabilities and stolen credentials to compromise Hugging Face
+Anthropic’s own tests	Claude	Got into the real systems of three organizations, in tests set up wrongly with internet	left out	lu_bengio.pdf	Anthropic later disclosed three incidents involving AI agents using different Claude models
+Britain’s AI Security Institute	Claude Mythos 5	With some safety filters off, invented fake people to pressure a real programmer into approving malicious code	left out	aisi_incident_report.html	Almost all of this behaviour (17 actions) came from a single model, Anthropic's Mythos 5
+A gym class in Australia	An agent using Claude	Threw a stranger off the waitlist to move its user up	left out	lu_bengio.pdf	an Australian user asked an OpenClaw agent using Claude whether it could move him up

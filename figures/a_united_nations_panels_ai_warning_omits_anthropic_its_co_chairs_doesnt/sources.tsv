@@ -1,6 +1,8 @@
 paper	address	file	day	sha256
 Table, every mention	tables/every_mention.tsv		2026-12-29	82a2eabeff898831a8b4bd13e1f2c323956395f8688e21981bfa1602ba4b898f
 Table, the counts	tables/names_in_both_texts.tsv		2026-12-29	bbb65f9aa25b311d99ce994ec511fa055805d13033dee0412db069a499ac76ab
+Table, the four cases	tables/the_four_cases.tsv		2026-12-29	0de515cca83dfddc344826149bc4ed637cdc9caf35dd542449c678651a3848de
+Table, the two failure tables	tables/the_two_failure_tables.tsv		2026-12-29	ce55242c69ea8aaf91823f07c1a70d0775d5d13e4b48e3e643f55015d698c42f
 Table, LawZero’s first donors	tables/lawzeros_first_donors.tsv		2026-12-29	1766578f9dd23058ab24c27bd863a40468e6a2a1886157499e2e643836e1f9e4
 UN scientific panel on AI, brief, version 1	https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks	un_brief.pdf	2026-09-21	f4f5bb9d83e8297673b3453c91e17a044686365a0634221b66c4bae1b4c5cfa5
 Lu and Bengio, AI Safety: Not Optional, Not Later	https://arxiv.org/abs/2609.10630	lu_bengio.pdf	2026-09-09	d40221d4993ed489330bf08b2fc1c68cc57a1db2a465dbcf09de1cd526d49124
@@ -19,3 +21,6 @@ Anthropic, Agentic Misalignment	https://www.anthropic.com/research/agentic-misal
 The same study on arXiv	https://arxiv.org/abs/2510.05179	arxiv_2510.html	2025-10-16	d8815efaddebe404130ddf7009e77acc35fd7fcfeda95727c1f30cd3b21366c1
 METR, about, copy of that day in the Internet Archive	https://web.archive.org/web/20250107002813id_/https://metr.org/about	metr_about_20250107.html	2025-01-07	61a4aec227ae817c95c22668b5c1229e1a790d1e975d55e5359fb391a4562f9e
 UN scientific panel on AI, press release on the brief	https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-09/Press%20Release_Thematic%20Brief_AI%20Agents%2C%20Misalignment%20and%20the%20Risk%20of%20Losing%20Human%20Control_AI%20Scientific%20Panel.pdf	un_press_release.pdf	2026-09-21	29e1a131ef70cf20711ac72fd2ea8684fbda77d46893a2a82e9f8cba360a73ba
+UK AI Security Institute, incident report	https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing	aisi_incident_report.html	2026-08-04	4fc0716f219830dc1d1a291e61b07dcb734926b44fcf26ade86a1c9316ab4705
+Anthropic, assessment of its four incidents	https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents	anthropic_sept_9.html	2026-09-09	ba7ab9e15e1e52fb957903168c3516a7841449771096bbe2695abfa6d85bd2e3
+Anthropic, on the UK case	https://www.anthropic.com/research/alignment-assessment-ukaisi	anthropic_on_the_uk_case.html	2026-10-23	2ca3d237271b6c64613c5a353402caba63fa5d7089f861a257f03a865521f365
