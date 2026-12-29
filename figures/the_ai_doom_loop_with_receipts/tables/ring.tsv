@@ -1,0 +1,21 @@
+stop	item	name	when	dollars	source	detail
+stock	financing	Anthropic	2025-03-03	61500000000	S14 Q17	post-money valuation, as printed
+stock	offering	Anthropic	2026-11-18	1097230308908	S1 Q16 and p. 20	our multiplication of two printed numbers; options and unissued shares left out
+stock	investor	Anthropic	May 28, 2021		S3 Q5	The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype. The round included participation from James McClave, Dustin Moskovitz, the Center for Emerging Risk Research, Eric Schmidt, and others.
+fund	partner	Dustin Moskovitz	July 23, 2026		S5 Q24	CG, via funding from Good Ventures, is surging budgets in 2026 across all categories.
+fund	answer	Dustin Moskovitz	August 26, 2026		S5 Q6	This is Good Ventures rather than new funders but it also reflects the fact that GV is itself a beneficiary of that wave (via Anthropic and a number of other investments). We happen to be a lot more liquid given a diversified portfolio than newer funders who need to wait for a big liquidity event.
+fund	earlier	Coefficient Giving	2015–2024	517140431	S4	376 Navigating Transformative AI awards
+fund	recent	Coefficient Giving	2025–2026	653413844	S4	264 Navigating Transformative AI awards
+groups	rank1	Epoch AI	2025–2026	84238774	S4	grants-26088-0, grants-26086-0, grants-38271-0, grants-39615-0, grants-40827-0
+groups	rank2	Redwood Research	2025–2026	73994603	S4	grants-29007-0, grants-37058-0
+groups	advocacy	AI Verification and Evaluation Research Institute (AVERI)	2025-08-12	5000000	S4	grants-38528-0 Third-Party AI Auditing & Advocacy
+groups	testing	RAND Corporation	2025-09-20	10000000	S4	grants-28276-0 AI Evaluation and Testing
+groups	risks	Global Shield	2025-02-21	2320000	S4	grants-24905-0 Global Catastrophic Risks Advocacy
+groups	reporters	Tarbell Center for AI Journalism	2024–2026	22101930	S4 and S6	grants-28264-0, grants-28351-0, grants-37845-0, grants-40838-0
+groups	overlap	Tarbell Center for AI Journalism	2025-03-06	2888000	S4 and S6	grants-28351-0
+groups	independence	Tarbell Center for AI Journalism	read December 28, 2026		S6 Q8	Our donors have no editorial control over the work of Tarbell, our fellows, or our grantees.
+law	endorsement	AVERI	read December 28, 2026		S15 Q18	we provided feedback on and endorsed the legislation that became SB 315 in Illinois
+law	audit	Illinois	July 6, 2026		S10 Public Act 104-0538 §10(d)	Beginning on January 1, 2028 or 90 days after a developer first qualifies as a large frontier developer, whichever is later, a large frontier developer shall annually retain a third party to perform an independent audit of compliance with the requirements of this Section.
+law	lab	Cesar Fernandez, Anthropic	July 2026		S19 Q28	Anthropic is proud to have been the first AI lab to support this bill
+law	other_lab	WTTW	July 6, 2026		S20 Q29	OpenAI and Anthropic both supported the bill on its path through the Illinois General Assembly
+return	unproved	the law to the stock			none	dashed, no receipt

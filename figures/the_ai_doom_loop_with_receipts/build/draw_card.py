@@ -1,162 +1,260 @@
-"""Draws CARD.png out of the tables and the fonts in build.
-python3 -IB build/draw_card.py          draws the card again and compares every pixel with CARD.png, the last line is "card: PASS"
-python3 -IB build/draw_card.py --write  writes CARD.png"""
-import math
-import sys
+"""Typeset the card directly from the tables. --write refreshes card and previews."""
 from pathlib import Path
-O = Path(__file__).resolve().parent.parent
-PAPER, INK, SEC, MUT = '#faf9f5', '#141413', '#4a4843', '#77736a'
-ACC, ACCT, GREY = '#c96442', '#9a3e20', '#b9b4a7'
-W, H = 3000, 3060
-mx = 130
-HEAD = ('The AI doom loop,', 'with receipts')
-NONE = 'no receipt'
-MIDDLE = ('Who still', 'gets paid', 'if nobody\u2019s', 'afraid of AI?')
-FOOT = 'Also not shown: that the money changed a story, a test or a law.'
-CX, CY, R = 1500, 1750, 640     # the ring: its middle and how wide it is
+from functools import lru_cache
+import sys, re
+from PIL import Image, ImageDraw, ImageFont, ImageChops
+sys.dont_write_bytecode=True
+O=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(O/'build'))
+from evidence import table, RANK, PROOF, RING
+F={r["item"]:r for r in table(RING)}
 
-
-def table(name):
-    lines = [x.split('\t') for x in (O / 'tables' / name).read_text(encoding='utf-8').rstrip('\n').split('\n')]
-    return [dict(zip(lines[0], x)) for x in lines[1:]]
-
-
-def stops():
-    """the numbers on the card, made out of the tables"""
-    ipo = [r for r in table('anthropic_stock.tsv') if r['day'] == '2026-11-18'][0]
-    grants = table('coefficient_ai_grants.tsv')
-    late = sum(int(r['dollars']) for r in grants if r['day'] >= '2025')
-    averi = sum(int(r['dollars']) for r in grants if '(AVERI)' in r['grantee'])
-    tb = sum(int(r['dollars']) for r in table('coefficient_to_tarbell.tsv'))
-    return {'stock': ('', f"${int(ipo['shares']) * int(ipo['dollars_a_share']) / 1e12:.1f} trillion", 'Anthropic\u2019s stock'),
-            'fund': ('', f'${late / 1e6:.0f} million', 'investor\u2019s fund, AI awards, 2025\u201326'),
-            'reporters': ('', f'${tb / 1e6:.0f} million', 'for AI reporters since 2024, most of it on top'),
-            'auditors': ('', f'${averi / 1e6:.0f} million', 'for AI audit advocates'),
-            'law': ('', 'Illinois', 'requires yearly audits'),
-            'anthropic': ('Anthropic\u2019s CEO:', '\u201cinstrumental\u201d', 'in passing that law')}
-
-
-def words():
-    t = ' '.join(HEAD) + ' ' + ' '.join(' '.join(v) for v in stops().values()) + ' ' + ' '.join(MIDDLE) + ' ' + NONE + ' ' + FOOT
-    return len(t.split())
-
+W,H=3000,3744
+BG,INK,SEC,MUT,LINE,OLD='#faf9f5','#141413','#4a4843','#716e65','#d9d4c8','#ada89b'
+RUST,FLOW,GREEN,MARK='#9a3e20','#c8603f','#2f6b4a','#ffe486'
+LEFT,RIGHT,MID,EDGE=90,2910,1485,1405
+SERIF,SANS='newsreader.woff2','inter.woff2'
+E={r['item']:r['text'] for r in table(PROOF)}
+Q={r['id']:r for r in table('quotations.tsv')}
+HEAD=E['title'].split(', ')
+NONE=F['unproved']['detail'].split(', ')[1]
+FOOT='No record here shows that the money changed a story, a test or a law.'
+YEARS=[r for r in table('awards_by_year.tsv') if r['period'].isdigit()]
+LATE=table('awards_by_year.tsv')[-2]
+ALL=table('coefficient_ai_grants.tsv')
+TB=table('coefficient_to_tarbell.tsv')
+RANKED=table(RANK)
+ANT=F['offering']['name']
+CG=F['recent']['name']
+GV=E['partner'].split(' with ')[-1]
+IL=F['audit']['name']
+AI=E['scope'].split()[-1]
+DUSTIN=Q['Q6']['who']
+AV=F['advocacy']
+AVERI=AV['name'].split('(')[1].strip(')')
+TARB=Q['Q8']['who'].split(' for ')[0]
+OPEN=Q['Q29']['words'].split()[0]
+TEST=F['testing']
+YR=LATE['period'].split(' and ')
+SPAN=YR[0]+'–'+YR[1][-2:]
+LAST=DUSTIN.split()[-1]
+FUNDERS=f'Main funders: {DUSTIN} and Cari Tuna'   # coefficientgiving.org/team/dustin-moskovitz/
+WHOIS='GV is Good Ventures, the couple’s foundation.'
+START=re.search(r'January \d+, (\d+)',F['audit']['detail'])[1]
+FIRST=F['lab']['detail'].split(' is ')[1]
+ANSWER=F['answer']['detail']
+MARKED=ANSWER[ANSWER.index('GV is'):ANSWER.index(')')+1]   # the whole clause, with the other investments
+ASK=f"Who still gets paid if nobody’s afraid of {AI}?"
+SUB=f"{DUSTIN} invested in {ANT}’s first round. {CG} lists {len(ALL)} {AI} awards for {YEARS[0]['period']}–{YEARS[-1]['period']}."
+D=lambda r:int(r['dollars'])
+total=lambda rows:sum(map(D,rows))
+money=lambda n:f'${n:,}'
+mil=lambda n:f'${n/1e6:.0f} million'
+def date(s):
+    a,b=s.split(' ',1)
+    return (a[:3]+'.' if len(a)>4 else a)+' '+b
+lateids={r['record_id'] for r in ALL if r['day'][:4] in YR}
+overlap=total(r for r in TB if r['record_id'] in lateids)
+BILLION=f"${D(F['financing'])/1e9:.1f} billion"
+TRILLION=f"${D(F['offering'])/1e12:.1f} trillion"
+month=lambda q: ' '.join(Q[q]['day'].split()[::2])
+short=lambda n:mil(n).replace(' million','M')
+old=D(F['earlier'])
+new=D(F['recent'])
+TBNAME=TARB.split()[0]
+SUPPORT=f'{OPEN} backed the bill too.'
+OUTSIDE=f'Most of {TBNAME}’s money falls outside the {mil(new)}.'
+HEADINGS=['More in two years than in the ten before',f'Where the {mil(new)} goes','The investor, asked in '+Q['Q6']['day'].split()[0]]
+labels=[]
+bounds=[]
+arcs=[]
+@lru_cache(None)
+def font(s,w=500,serif=False):
+    f=ImageFont.truetype(str(O/'build'/'fonts'/(SERIF if serif else SANS)),s)
+    f.set_variation_by_axes([w if b'eight' in a['name'] else a['maximum'] for a in f.get_variation_axes()])
+    return f
 
 def draw():
-    from PIL import Image, ImageDraw, ImageFont
-    im = Image.new('RGB', (W, H), PAPER)
-    D = ImageDraw.Draw(im)
-    cache = {}
+    labels.clear()
+    bounds.clear()
+    arcs.clear()
+    im=Image.new('RGB',(W,H),BG)
+    d=ImageDraw.Draw(im)
+    def line(x,y,r,c=LINE,width=3):
+        d.line((x,y,r,y),c,width=width)
+    def text(x,y,t,s=52,w=500,c=INK,align='l',ser=False,maxw=None,minimum=40):
+        if maxw:
+            while s>minimum and font(s,w,ser).getlength(t)>maxw: s-=1
+        f=font(s,w,ser)
+        if maxw and f.getlength(t)>maxw: raise ValueError((t,f.getlength(t),maxw))
+        box=d.textbbox((x,y),t,font=f,anchor=align+'s')
+        bounds.append((box,t,s))
+        labels.append(t)
+        d.text((x,y),t,font=f,fill=c,anchor=align+'s')
+        return f.getlength(t)
+    def quote(x,y,width,t,mark,s,step):
+        f=font(s,470)
+        words=('“'+t+'”').split()
+        a=t.index(mark)+1
+        b=a+len(mark)
+        k=0
+        while words:
+            row=words.pop(0)
+            while words and words[0]!=mark.split()[0] and f.getlength(row+' '+words[0])<=width:
+                row+=' '+words.pop(0)
+            # Avoid a single word stranded at the end of a passage.
+            if len(words)==1 and ' ' in row:
+                row,tail=row.rsplit(' ',1)
+                words.insert(0,tail)
+            i,j=max(0,a-k),min(len(row),b-k)
+            if i<j:
+                l=x+f.getlength(row[:i])
+                r=x+f.getlength(row[:j])
+                d.rectangle((l-2,y-.79*s,r+2,y+.14*s),fill=MARK)
+            text(x,y,row,s,470)
+            k+=len(row)+1
+            y+=step
+        return y
+    def arrow(start,control,tip,dash=False):
+        # Draw each quadratic arc on its own oversampled patch. Interpolate
+        # in arc length so that the breaks on the return stay equally spaced.
+        x0,y0=[min(v)-50 for v in zip(start,control,tip)]
+        x1,y1=[max(v)+50 for v in zip(start,control,tip)]
+        a,b,c=[complex(x-x0,y-y0) for x,y in (start,control,tip)]
+        k=3
+        tile=Image.new('L',((x1-x0)*k,(y1-y0)*k),0)
+        p=ImageDraw.Draw(tile)
+        xy=lambda z:(round(k*z.real),round(k*z.imag))
+        z=lambda t:a*(1-t)**2+2*b*(1-t)*t+c*t**2
+        color=MUT if dash else FLOW
+        u=(c-b)/abs(c-b)
+        path=0
+        hi,lo=[],[]
+        def stroke():
+            if len(hi)>1:
+                p.polygon(hi+lo[::-1],255)
+            hi.clear()
+            lo.clear()
+        v=z(0)
+        for i in range(1201):
+            t=i/1200
+            w=z(t)
+            if abs(c-w)<46:break
+            path+=abs(w-v)
+            v=w
+            if dash and path%59>34:
+                stroke()
+                continue
+            tangent=(b-a)*(1-t)+(c-b)*t
+            normal=6j*tangent/abs(tangent)
+            hi.append(xy(w+normal))
+            lo.append(xy(w-normal))
+        stroke()
+        p.polygon([xy(c),xy(c-u*63+u*28j),xy(c-u*51),xy(c-u*63-u*28j)],255)
+        mask=tile.resize((x1-x0,y1-y0),Image.Resampling.LANCZOS)
+        arcs.append((x0,y0,mask))
+        im.paste(color,(x0,y0,x1,y1),mask)
+    def heading(x,y,n,width):
+        z=text(x,y,str(n),70,750,RUST)
+        text(x+z+25,y,HEADINGS[n-1],70,720,maxw=width-z-25)
+    a,b=HEAD
+    sz=204
+    while font(sz,630,True).getlength(E['title'])>RIGHT-LEFT: sz-=1
+    xx=text(LEFT,198,a+', ',sz,630,INK,'l',True)
+    text(LEFT+xx,198,b,sz,630,RUST,'l',True)
+    text(LEFT,314,SUB,68,485,SEC,maxw=RIGHT-LEFT)
+    line(LEFT,369,RIGHT,INK,5)
 
-    def font(name, size, weight):
-        if (name, size, weight) not in cache:
-            f = ImageFont.truetype(str(O / 'build' / 'fonts' / name), size)
-            v = []
-            for q in f.get_variation_axes():
-                n = q['name'].decode() if isinstance(q['name'], bytes) else q['name']
-                v.append(weight if 'eight' in n else min(max(size, q['minimum']), q['maximum']))
-            f.set_variation_by_axes(v)
-            cache[name, size, weight] = f
-        return cache[name, size, weight]
-
-    serif = lambda s, w=640: font('newsreader.woff2', s, w)
-    sans = lambda s, w: font('inter.woff2', s, w)
-
-    y = 80
-    for t, c in zip(HEAD, (INK, ACCT)):
-        D.text((mx, y), t, font=serif(250, 620), fill=c)
-        y += 262
-
-    # the ring, drawn three times as large and made smaller, so that its edge is smooth
-    k, wide = 3, 20
-    side = 2 * R + 400
-    big = Image.new('RGB', (side * k, side * k), PAPER)
-    B = ImageDraw.Draw(big)
-    m = side * k // 2
-
-    def at(deg, r):
-        a = math.radians(deg)
-        return m + r * k * math.cos(a), m + r * k * math.sin(a)
-
-    def piece(a, b, c):
-        n = max(2, int(abs(b - a) * 4))
-        out = [at(a + (b - a) * i / n, R + wide / 2) for i in range(n + 1)]
-        inn = [at(b - (b - a) * i / n, R - wide / 2) for i in range(n + 1)]
-        B.polygon(out + inn, fill=c)
-
-    def head(deg, c):
-        """a small tip that ends at deg, clockwise"""
-        B.polygon([at(deg, R), at(deg - 5.6, R + 32), at(deg - 5.6, R - 32)], fill=c)
-
-    off = 11
-    for q in (-90, 0, 90):
-        piece(q + off, q + 90 - off - 5, ACC)
-        head(q + 90 - off, ACC)
-    a = 180 + off
-    while a < 270 - off - 6:
-        piece(a, min(a + 4.2, 270 - off - 5), GREY)
-        a += 7.4
-    head(270 - off, GREY)
-    for q, c in ((-90, ACCT), (0, ACCT), (90, ACCT), (180, ACCT)):
-        x, y = at(q, R)
-        B.ellipse((x - 30 * k, y - 30 * k, x + 30 * k, y + 30 * k), fill=c)
-    im.paste(big.resize((side, side), Image.LANCZOS), (CX - side // 2, CY - side // 2))
-    D = ImageDraw.Draw(im)
-
-    def fit(t, make, size, width):
-        while D.textlength(t, font=make(size)) > width:
-            size -= 2
-        return make(size)
-
-    S = stops()
-    num = lambda q=160: serif(q, 660)
-    lab = lambda q=76: sans(q, 600)
-    # above, right, below, left of the ring
-    D.text((CX, CY - R - 178), S['stock'][1], font=num(), fill=INK, anchor='ms')
-    D.text((CX, CY - R - 86), S['stock'][2], font=lab(), fill=SEC, anchor='ms')
-    x = CX + R + 90
-    room = W - mx - x
-    D.text((x, CY - 20), S['fund'][1], font=fit(S['fund'][1], num, 150, room), fill=INK, anchor='ls')
-    for i, t in enumerate(('investor\u2019s fund,', 'AI awards, 2025\u201326')):
-        D.text((x, CY + 74 + 88 * i), t, font=lab(66), fill=SEC, anchor='ls')
-    D.text((x, CY + 330), S['reporters'][1], font=fit(S['fund'][1], num, 150, room), fill=INK, anchor='ls')
-    for i, t in enumerate(('for AI reporters since', '2024, most of it on top')):
-        D.text((x, CY + 420 + 88 * i), t, font=fit('2024, most of it on top', lab, 66, room), fill=SEC, anchor='ls')
-    D.text((CX, CY + R + 208), S['auditors'][1], font=num(), fill=INK, anchor='ms')
-    D.text((CX, CY + R + 306), S['auditors'][2], font=lab(), fill=SEC, anchor='ms')
-    x = CX - R - 90
-    D.text((x, CY - 20), S['law'][1], font=num(140), fill=INK, anchor='rs')
-    for i, t in enumerate(('requires', 'yearly audits')):
-        D.text((x, CY + 74 + 88 * i), t, font=lab(66), fill=SEC, anchor='rs')
-    D.text((x, CY + 330), S['anthropic'][0], font=lab(62), fill=SEC, anchor='rs')
-    D.text((x, CY + 420), S['anthropic'][1], font=fit(S['anthropic'][1], num, 150, room), fill=INK, anchor='rs')
-    D.text((x, CY + 505), S['anthropic'][2], font=lab(62), fill=SEC, anchor='rs')
-    D.text((CX - 0.7072 * R - 70, CY - 0.7072 * R - 40), NONE, font=sans(80, 700), fill=MUT, anchor='rs')
-    y = CY - 224
-    for t in MIDDLE:
-        D.text((CX, y), t, font=serif(152, 620), fill=ACCT, anchor='mm')
-        y += 158
-    D.text((mx, H - 100), FOOT, font=sans(66, 450), fill=SEC, anchor='ls')
+    # Clockwise connections. Each stop occupies the gap between two arcs.
+    arrow((1125,494),(1500,368),(1875,494))
+    arrow((2550,883),(3080,1125),(2550,1334))
+    arrow((1985,1788),(1500,1930),(1015,1788))
+    arrow((450,1334),(-80,1125),(450,883),True)
+    def center(x,y,t,s,w=540,c=INK,ser=False,limit=1230):
+        text(x,y,t,s,w,c,'m',ser,limit,48)
+    lx,rx=697,2303
+    center(lx,506,ANT+'’s stock',88,735,RUST)
+    center(lx,590,f'{BILLION} in {month("Q17")}',66,555)
+    center(lx,746,TRILLION,154,660,INK,True)
+    center(lx,834,'at the '+month('Q16')+' IPO price',63,545,SEC)
+    center(rx,506,CG,88,735,RUST)
+    center(rx,590,FUNDERS,64,555)
+    center(rx,746,mil(new),154,660,GREEN,True)
+    center(rx,834,f'for {AI} in {SPAN} · {mil(old)} in {YEARS[0]["period"]}–{YEARS[-3]["period"][-2:]}',62,545,SEC)
+    center(390,1129,NONE,62,715,MUT)
+    for j,t in enumerate(ASK.replace(' if ','\nif ').splitlines()):
+        center(W//2,1065+j*162,t,151,645,INK,True,1930)
+    center(lx,1440,IL,88,735,RUST)
+    center(lx,1563,'Yearly outside audits from '+START,99,640,INK,True)
+    words=FIRST.split(' first ')
+    center(lx,1658,ANT+' is “'+words[0],63,530)
+    center(lx,1732,'first '+words[1]+'”',63,530)
+    center(rx,1440,'Groups that test, study and report',80,735,RUST)
+    epoch,red=RANKED[:2]
+    center(rx,1563,f"{epoch['who']} {short(D(epoch))} · {red['who'].split()[0]} {short(D(red))}",94,660,GREEN,True,1220)
+    center(rx,1658,f'{AVERI} {short(D(AV))} for audit advocacy',63,580)
+    center(rx,1732,f'{TBNAME} {short(total(TB))} since {TB[0]["day"][:4]} for {AI} reporters',63,530)
+    center(1500,1797,AVERI+' backed the bill',52,680,RUST)
+    line(LEFT,1905,EDGE,INK,5)
+    line(MID,1905,RIGHT,INK,5)
+    heading(LEFT,2005,1,EDGE-LEFT)
+    heading(MID,2005,2,RIGHT-MID)
+    # All labels show exact dollars. Use one linear scale per chart.
+    peak=max(map(D,YEARS))
+    for i,row in enumerate(YEARS):
+        y=2095+64*i
+        recent=row['period'] in YR
+        col=GREEN if recent else SEC
+        text(LEFT,y,row['period'],52,710 if recent else 530,col)
+        x=LEFT+165
+        line(x,y-18,x+(EDGE-380-x)*D(row)/peak,GREEN if recent else OLD,35)
+        text(x+(EDGE-380-x)*D(row)/peak+25,y,money(D(row)),53,700 if recent else 560,col)
+    top=RANKED[:10]
+    start,bar=MID+768,338
+    for j,row in enumerate(top):
+        y=2095+j*70
+        text(MID,y,row['who'],53,695 if j<2 else 515,INK,maxw=start-MID-15,minimum=48)
+        line(start,y-18,start+bar*D(row)/D(top[0]),GREEN,32)
+        text(RIGHT,y,money(D(row)),50,645,INK,'r')
+    line(MID,2759,RIGHT)
+    text(MID,2812,'All other recipients',50,560,SEC)
+    text(RIGHT,2812,money(total(RANKED[10:])),50,640,SEC,'r')
+    line(LEFT,2868,RIGHT,INK,5)
+    heading(LEFT,2968,3,1370)
+    text(RIGHT,2968,f"{DUSTIN} · {E['platform']} · {date(Q['Q6']['day'])}",55,570,SEC,'r')
+    quote(LEFT,3078,RIGHT-LEFT,ANSWER,MARKED,73,88)
+    text(RIGHT,3342,WHOIS,55,570,SEC,'r')
+    line(LEFT,3415,RIGHT,INK,4)
+    text(LEFT,3493,FOOT+' '+SUPPORT,60,690,maxw=RIGHT-LEFT)
+    text(LEFT,3570,OUTSIDE+f' {TBNAME} says donors have no editorial control. The list lags. No award is traced to a stock sale.',54,500,SEC,maxw=RIGHT-LEFT)
+    text(LEFT,3660,f"{ANT} filings and releases · {CG}, {date(E['list_read'])} · {AVERI} · {TBNAME} · {E['statute']} · {E['release']} · {Q['Q29']['who']}",49,555,MUT,maxw=RIGHT-LEFT)
     return im
 
+def check_layout():
+    for i,(a,t,s) in enumerate(bounds):
+        if s<40 or a[0]<55 or a[2]>W-55 or a[1]<0 or a[3]>H-55: raise ValueError((a,t,s))
+        for x,y,mask in arcs:
+            if mask.crop((a[0]-x-16,a[1]-y-16,a[2]-x+16,a[3]-y+16)).getbbox():
+                raise ValueError(('arrow near text',a,t))
+        for b,u,_ in bounds[:i]:
+            if min(a[2],b[2])-max(a[0],b[0])>2 and min(a[3],b[3])-max(a[1],b[1])>0:
+                raise ValueError(('overlap',a,t,b,u))
 
-def difference(im):
-    from PIL import Image, ImageChops
-    with Image.open(O / 'CARD.png') as f:
-        old = f.convert('RGB')
-    if old.size != im.size:
-        return -1
-    d = ImageChops.difference(old, im).convert('L')
-    return sum(d.histogram()[1:])
+def preview(im,w):
+    return im.resize((w,round(im.height*w/im.width)),Image.Resampling.LANCZOS)
+def difference(im,name='CARD.png'):
+    with Image.open(O/name) as old:
+        if old.size!=im.size:return -1
+        d=ImageChops.difference(im,old.convert('RGB'))
+        return sum(ImageChops.lighter(ImageChops.lighter(*d.split()[:2]),d.split()[2]).histogram()[1:])
 
-
-if __name__ == '__main__':
-    im = draw()
-    print(words(), 'words on the card')
+if __name__=='__main__':
+    im=draw()
+    print(len(' '.join(labels).split()),'words')
     if '--write' in sys.argv:
-        im.save(O / 'CARD.png', optimize=True)
-        print('written', im.size)
-    else:
-        n = difference(im)
-        print(n, 'pixels differ')
-        print('card: PASS' if n == 0 else 'card: FAIL')
-        sys.exit(n != 0)
+        im.save(O/'CARD.png')
+        for w in (390,1000):preview(im,w).save(O/f'preview{w}.png')
+    check_layout()
+    n=difference(im)
+    print('card: PASS' if n==0 else 'card: FAIL')
+    sys.exit(n!=0)

@@ -1,0 +1,14 @@
+part	text	support
+headline	An AI tester got 32% of its money from Anthropic employees	S1
+deck	Transluce tests Claude and ChatGPT. Its 2025 revenue was $10,675,358.	S3 + S11
+funds	Employees of two labs gave 38 cents of every dollar	S1
+compare	Only one of 16 testers prints the number	testers.tsv
+measure	Revenue share from lab staff on pages checked	testers.tsv
+refusal	METR allows gifts from public grantmakers if employee donors stay out of grant decisions.	S6 note 16
+proof	In its own words	S1
+credit	Transluce  ·  Independence and Transparency Policy  ·  Nov. 3, 2026	S1
+reports	What it found in Claude	reports_on_claude.tsv
+report_credit	5 reports by date	reports_on_claude.tsv
+caution	Estimates assume the same revenue base. A missing figure needn’t mean zero.	S1 + S3 + testers.tsv
+sources	Transluce policy and reports, Form 990, EU AI Office report and testers’ pages checked Dec. 28, 2026.	sources.tsv
+effect	No evidence here that gifts changed findings.	LIMITS.md
