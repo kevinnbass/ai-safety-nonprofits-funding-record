@@ -1,0 +1,5 @@
+rule	returns	groups	took_in	giver_named	no_giver_named	share
+careful	all returns, to March 2026	47	670565990	471389918	199176072	29.7%
+careful	returns to December 2024 alone	36	362698175	254674531	108023644	29.8%
+strict	all returns, to March 2026	47	670565990	428091860	242474130	36.2%
+strict	returns to December 2024 alone	36	362698175	220575583	142122592	39.2%
