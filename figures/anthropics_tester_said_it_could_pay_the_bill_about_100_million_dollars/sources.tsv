@@ -1,0 +1,12 @@
+paper	address	file	day	sha256
+Table, the four sums	tables/the_sums.tsv		2026-12-29	871b964975aff7badf9e542c006b1141932b6b97de6201a30af2e89b550c21dc
+Table, words in the rule text	tables/words_in_the_rule.tsv	words_in_the_rule.tsv	2026-12-29	cf962f09d99f1088e68312e33cd1b064e89505cb6acaac55b7112b24f4b6cc12
+METR, Our approach to risk assessment	https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/	metr_approach_20261014.html	2026-10-14	39fdfe615ef088c872b113ba75b4f33d62fc7c6fdf7e67a1ec2a1ba22d9afd5f
+METR, report on Anthropic	https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/	metr_report_20261222.html	2026-12-22	fd2b89bd1b65402c4d7a6c1546ac5a0c33da8b39bf091e930298d9eb1e0376b6
+METR, funding update	https://metr.org/blog/2026-08-14-funding-update/	metr_funding_20260814.html	2026-08-14	54d0cf689fdb80f3e001e9de97a50ea65d27504148421aa0795ae4a3326b009d
+METR, page on risk assessment, read on that day	https://metr.org/risk-assessment/	metr_risk_page.html	2026-12-10	bd1764532a11e7180c3250b99eb7a14a01408c10c523ff343965cfd2db24e184
+METR, tax return for 2025, Form 990	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202613159349303791_public.xml	metr_return_2025.xml	2025-12-31	4b4a0482dc429f7a224634259f34a6ea2e3b0af69d4ac89eb16b563c991b2549
+Long-Term Stock Exchange, filing SR-LTSE-2026-33, on the exchange’s page of filings	https://longtermstockexchange.com/regulation/rule-filings/	the_whole_filing_rule_text_on_pages_145_to_153.pdf	2026-11-19	26ee2b8393a30ded317a755b5570680d5b1efa1fce0384dc8136dbdfd483024d
+The notice in the Federal Register, 91 FR 80009	https://www.federalregister.gov/documents/full_text/text/2026/12/07/2026-24702.txt	notice_federal_register.txt	2026-12-07	c9ced27822a8e33e2750ad03c16915cb2ae68cedf9f4e76bace3df2142cdf74c
+METR, conflict of interest policy, version 1.0, text	https://metr.org/coi-policy-v1-0.pdf	metr_policy_1_0.txt	2026-08-28	b0ce68cf72520cb4b72bca162a310aa18a0d18932fd73ae1251d34024f6d0605
+METR, conflict of interest policy, version 1.1, text	https://metr.org/coi-policy-v1-1.pdf	metr_policy_1_1.txt	2026-10-09	e99d10fed3c62d0e28c64fc93adaf726032ac0c0b9a9cdecf156f6fe94b63603

@@ -1,0 +1,5 @@
+day	dollars	what	words	paper
+2025	13267251	spent by METR in the whole year	<CYTotalExpensesAmt>13267251</CYTotalExpensesAmt>	metr_return_2025.xml
+2025-12-31	21381516	net assets of METR at the end of the year	<NetAssetsOrFundBalancesEOYAmt>21381516</NetAssetsOrFundBalancesEOYAmt>	metr_return_2025.xml
+2026-08-14	71000000	commitments raised in six months, "around"	In the last 6 months, METR raised commitments of around $71 million.	metr_funding_20260814.html
+2026-12-22	100000000	free AI used in one investigation at Anthropic, "on the order of", at public list prices	used tokens on the order of $100M at public API prices during our investigation	metr_report_20261222.html
