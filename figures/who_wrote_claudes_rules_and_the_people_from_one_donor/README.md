@@ -53,8 +53,8 @@ On September 11, 2020 Open Philanthropy published [a report by Joseph Carlsmith]
 | Joseph Carlsmith | author | lead author of Claude's constitution | since November 2025 |
 | Dario Amodei | technical adviser of the donor, "for prompting the investigation" | co-founder and CEO | since January 2021 |
 | Jared Kaplan | one of the outside experts who talked with the author | co-founder | since January 2021 |
-| Paul Christiano | technical adviser of the donor, for "help and discussion" | one of the first trustees | September 2023 to April 2024 |
-| Zachary Robinson | for "comments and suggestions" | one of the first trustees | September 2023 to January 2026 |
+| Paul Christiano | technical adviser of the donor, for "help and discussion" | one of the first trustees | until April 2024 |
+| Zachary Robinson | for "comments and suggestions" | one of the first trustees | until January 2026 |
 | Luke Muehlhauser | for "comments and suggestions" | director | until May 28, 2024 |
 | Holden Karnofsky | for "comments and suggestions" | employee | since January 2025 |
 
@@ -71,8 +71,8 @@ A role at the donor group means staff, president, funder, funding partner, techn
 | Dustin Moskovitz | main funder with Cari Tuna | [paper](https://coefficientgiving.org/research/the-open-philanthropy-project-is-now-an-independent-organization/) | investor in the first big round, May 2021 | [paper](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems) |
 | Cari Tuna | president, on paper 2016 to 2023 | [paper](https://web.archive.org/web/20160111014138id_/http://www.openphilanthropy.org/about/team) | investor with Moskovitz | [paper](https://indianexpress.com/article/technology/artificial-intelligence/anthropic-ipo-dustin-moskovitz-ai-moving-too-fast-10970766/) |
 | Luke Muehlhauser | lead grantmaker on AI governance | [paper](https://www.vox.com/future-perfect/23794855/anthropic-ai-openai-claude-2) | director until May 28, 2024 | [paper](https://lukemuehlhauser.com/why-i-resigned-from-the-anthropic-board/) |
-| Paul Christiano | technical adviser, on paper 2016 to 2020 | [paper](https://coefficientgiving.org/research/how-much-computational-power-does-it-take-to-match-the-human-brain/) | trustee, September 2023 to April 2024 | [paper](https://www.anthropic.com/news/the-long-term-benefit-trust) |
-| Zach Robinson | chief of staff, on paper in January 2023 | [paper](https://web.archive.org/web/20230101005829id_/https://www.openphilanthropy.org/team/) | trustee, September 2023 to January 2026 | [paper](https://www.anthropic.com/news/the-long-term-benefit-trust) |
+| Paul Christiano | technical adviser, on paper 2016 to 2020 | [paper](https://coefficientgiving.org/research/how-much-computational-power-does-it-take-to-match-the-human-brain/) | one of the first trustees, until April 2024 | [paper](https://www.anthropic.com/news/the-long-term-benefit-trust) |
+| Zach Robinson | chief of staff, on paper in January 2023 | [paper](https://web.archive.org/web/20230101005829id_/https://www.openphilanthropy.org/team/) | one of the first trustees, until January 2026 | [paper](https://www.anthropic.com/news/the-long-term-benefit-trust) |
 | Mike Krieger | funding partner with Kaitlyn Trigger, 2015 | [paper](https://web.archive.org/web/20191208133643/https://www.openphilanthropy.org/blog/co-funding-partnership-kaitlyn-trigger-and-mike-krieger) | chief product officer, May 2024 | [paper](https://www.anthropic.com/news/mike-krieger-joins-anthropic) |
 | Holden Karnofsky | co-founder, helped to run it through July 2023 | [paper](https://coefficientgiving.org/research/holden-karnofsky-is-leaving-open-phil-for-the-carnegie-endowment-for-international-peace/) | employee since January 2025 | [paper](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) |
 | Joe Carlsmith | staff, 2018 to October 31, 2025 | [paper](https://joecarlsmith.com/2025/11/03/leaving-open-philanthropy-going-to-anthropic) | led the writing of Claude's constitution of December 2026 | [paper](https://www.anthropic.com/constitution) |
