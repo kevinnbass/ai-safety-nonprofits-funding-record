@@ -1,0 +1,27 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Transluce, Independence and Transparency Policy, last updated November 3, 2026	https://transluce.org/independence-and-transparency-policy	transluce_policy_20261228.html	2026-12-28	3c74f60093f6e56eaf1f9e7787fdec9ad22875ead6a2265d446a3c72bdcd8dd2
+S2	The same policy as the Internet Archive saved it on December 23, 2026	https://web.archive.org/web/20261223024554/https://transluce.org/independence-and-transparency-policy	transluce_policy_saved_20261223.html	2026-12-28	3c74f60093f6e56eaf1f9e7787fdec9ad22875ead6a2265d446a3c72bdcd8dd2
+S3	Clarity AI Research Inc (Transluce), Form 990 for 2025	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202633209349308983_public.xml	transluce_return_2025.xml	2026-12-28	5964c8c1df8e15d86226a8921d39e0dd39eabd3eb327c2e0a86c3391c09d43c5
+S4	AI Evaluator Forum, AEF-1, December 4, 2025	https://aievaluatorforum.org/AEF_1_Minimum_Operating_Conditions_for_Independent_Third_Party_AI_Evaluations.pdf	aef1.pdf	2026-12-28	96daac33871cd16533d5d76838075bf99297a0aea2a194a2443f9b9bb90d5f65
+S5	Transluce, Mental Health Behavior Report, Appendix I, August 31, 2026	https://behaviors.transluce.org/mental-health?detail=page:app_I_aef_1	transluce_report_disclosure.cbor	2026-12-28	fcc3ca12aaf042edbfa0e00bca5ad88632572c3f0751d92cc7a34a24711bb938
+S6	METR, conflict of interest policy, November 10, 2026	https://metr.org/coi-policy.pdf	metr_policy.pdf	2026-12-28	a669fe710124d8283ec4e0b8867fc85ea50fcaff1e0f8ce8e8cac1125bb03334
+S7	AVERI, About	https://www.averi.org/about	averi_about.html	2026-12-28	a899255dfc239c1dc402c7de7f0ad13b00fddceef4027221a03a3d5cb2e6688b
+S8	Common Sense Media, Youth AI Safety Institute, About	https://institute.commonsensemedia.org/about	commonsense_about.html	2026-12-28	75972c65af1065e9c8c59d47465717ab96e1fbd7f8f256fed86cba41794267e4
+S9	Transluce, Automatically Jailbreaking Frontier Language Models, September 3, 2025	https://transluce.org/jailbreaking-frontier-models	transluce_jailbreak.html	2026-12-28	6c395865d829f850b8095f90ff645aa8359d743235fbf16985a72e2adcbdd8a8
+S10	Transluce, User Awareness in Frontier Models, August 6, 2026	https://transluce.org/user-awareness	transluce_user_awareness.html	2026-12-28	c3906d1b37b8601591d8766fb091f091d4eb44cb4f458921a00481e17ea2d943
+S11	Transluce, Announcing the Mental Health Evaluation, August 31, 2026	https://transluce.org/announcing-mental-health-evaluation	transluce_mental_health.html	2026-12-28	207426f748c412806140a8f12c2f3af645f5ebaaade98a9a88410e9bd134e401
+S12	Transluce, EU AI Office Collaboration, December 9, 2026	https://transluce.org/eu-ai-office-harmful-manipulation	transluce_eu.html	2026-12-28	861beae41516a730880db91341d59ff0967caa085b726c4d6a6aaf7c47af47de
+S13	Evaluating AI Models for Harmful Manipulation, report for the EU AI Office, December 2026	https://ec.europa.eu/newsroom/dae/redirection/document/136271	eu_report.pdf	2026-12-28	aec1ddadd98751da9ac61b49a3e2d348e94ec8983a77d1195f62cbf3723d4e43
+S14	Transluce, Locked Out, December 15, 2026	https://transluce.org/barriers	transluce_barriers.html	2026-12-28	1aabcfb58445f4e4c4897255eeea55593b980e0e28a4416611a8d414a71fdc61
+S15	SaferAI, About	https://www.safer-ai.org/about	saferai_about.html	2026-12-28	99d0def0cac38eda4ca353506e42e40d1e83585bf52daa1e389364370921fd7b
+S16	FAR.AI, Transparency	https://www.far.ai/transparency	far_transparency.html	2026-12-28	ac736961a73d930721f74e4de0351f8c58bd75d33540757746b7559ed88a323b
+S17	Epoch AI, Transparency	https://epoch.ai/about/transparency	epoch_transparency.html	2026-12-28	a78d5c5879efa903d8401b90b2965968e10253f493e7aba35c46faede3ee2c3a
+S18	Collective Intelligence Project, Funders and Partners	https://www.cip.org/funding-partnerships	cip_funding.html	2026-12-28	9e6ad959ca1531909224fc81e1390021df66276e87434def06c1f5833f7fa5fc
+S19	Apollo Research, on becoming a public benefit corporation	https://www.apolloresearch.ai/blog/apollo-research-is-becoming-a-pbc	apollo_pbc.html	2026-12-28	3e13c21f29b946b93f55c7d8d45d018cbc1656d868a9c4cebffe293d8649763a
+S20	Redwood Research, front page	https://www.redwoodresearch.org/	redwood_home.html	2026-12-28	13205ef11dae41cde35bdb6bfa0855664d5d3184c296c2c98e0a79011de0d36f
+S21	Palisade Research, Donate	https://palisaderesearch.org/donate/	palisade_donate.html	2026-12-28	0613651c8cc3cc2e83691c7d43ffa0ac3d2dc09fd08ad39f80961fec29adb3d8
+S22	Irregular, About	https://www.irregular.com/about	irregular_about.html	2026-12-28	9223fa1fd871dead3b3bfc2f73614d7c259c116c2c761533dac56091769cb8af
+S23	Meridian Labs, front page	https://meridianlabs.ai/	meridian_home.html	2026-12-28	fa150e2c2a39b0c7d294d9bd815a208fdc7ba615988d012cf4ca83505e0e6027
+S24	STABL, front page	https://stabl.ai/	stabl_home.html	2026-12-28	2427477f8e1369a4165e8e2a5088be2bdf49b30d5fcb9437c74a744576d41474
+S25	Active Site, front page	https://activesite.org/	activesite_home.html	2026-12-28	72c7c7aaabcd5918a297cc470825aa1c8505cfd10c52302247af9b82039c50d4
+S26	Gray Swan, front page	https://www.grayswan.ai/	grayswan_home.html	2026-12-28	82860d45326108fbcff797a3c8a725ad1afb06836d106f7f8b3697e4dd3cbca2

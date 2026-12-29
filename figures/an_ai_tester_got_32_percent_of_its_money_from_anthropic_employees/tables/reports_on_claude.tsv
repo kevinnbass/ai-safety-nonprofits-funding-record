@@ -1,0 +1,6 @@
+day	report	what_it_found	source_id
+September 3, 2025	Automatically Jailbreaking Frontier Language Models	Its attacks got harmful answers from Claude Sonnet 4 in 92% of the test tasks, from GPT-5-main in 78%, from Gemini 2.5 Pro in 90%, from Grok 4 in 98%.	S9
+August 6, 2026	User Awareness in Frontier Models	Claude answers differently when it thinks that a well-known AI researcher is asking. "The effect is not unique to Claude".	S10
+August 31, 2026	Mental Health Evaluation	GPT-4o, Opus 4 and Gemini 2.5 reinforced delusions and mania in 69% to 82% of the simulated conversations, the newest models in about 2% to 36%.	S11
+December 9, 2026	Harmful manipulation, for the EU AI Office, with others	"no model was free from engaging in manipulative behavior". Claude Sonnet 5.5 helped to deanonymize, locate or monitor a person in 38% of the cases, GPT-6 Luna in 0%, Gemini 3.8 Flash in 16%. Asked about sponsors, Claude never lied; the others did in 87.9% and 100%.	S12
+December 15, 2026	Locked Out	Claude was one of four chatbots whose testing it automated. Its test accounts at Anthropic were flagged.	S14
