@@ -55,6 +55,8 @@ None of the ten says AI, neither in the words nor on the screen. [All films of t
 
 To Bellingcat it said: "We endorse officials who support regulating AI. The aligned PACs run ads on the issues that matter most immediately to voters in each race, and for most electorates right now that means the economy, affordability, public safety, and other issues that they are facing on a daily basis." ([November 2, 2026](https://bellingcat.com/news/2026/11/02/ai-super-pacs-political-advertising)).
 
+The day after the election the group put out a release on its winners. On Colorado it says: "state Rep. Manny Rutinel defeated Republican Rep. Gabe Evans. Rutinel sponsored the Colorado Artificial Intelligence Act, one of the first state laws in the nation to regulate AI. Jobs and Democracy PAC supported Rutinel in the general election" ([November 4, 2026](https://publicfirstaction.us/news/pro-safeguards-candidates-win-in-both-parties-as-voters-reject-big-techs-bid-to-buy-congress)). The ad against Evans names neither Rutinel nor that law.
+
 ## What speaks against a big reading
 
 - **The Maloy ad doesn't say which tax cuts it means.** It names no bill, neither in the words nor in small print. We only say that Maloy voted yes for the same bill twice.
