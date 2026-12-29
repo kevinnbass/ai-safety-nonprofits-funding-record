@@ -1,1 +1,58 @@
-A card. Title: Nearly $200 million in AI safety money has no giver's name. Below it one bar, as wide as all the money. The larger part, seven tenths, is green: $471 million, giver named. The smaller part, three tenths, is empty with a red frame: $199 million, no giver's name. Under the bar: 47 AI safety and policy groups, $671 million in contributions, tax returns of 2015 to early 2026. Leaving names out is legal. Not counted: the Future of Life Institute, which names its biggest giver.
+Nearly $200 million in AI safety money has no giver’s name.
+47 AI safety and policy groups   ·   136 tax returns   ·   Jan. 2015–March 2026   ·   Contributions less government grants.
+1. Horizon had the most money with no giver’s name. Ranked by contributions. Solid green shows dollars with a giver named. An open rust frame shows the rest. The right column uses 10 times the scale.
+Rank. Group. Total / no giver’s name.
+1. FAR.AI. $71,094,991 / $3,421,697.
+2. Machine Intelligence Research Institute. $54,312,691 / $15,592,829.
+3. Redwood Research. $46,009,954 / $0.
+4. Horizon Institute for Public Service. $45,924,422 / $31,674,147.
+5. METR. $42,242,808 / $15,972,609.
+6. Center for AI Safety. $42,036,198 / $24,972,261.
+7. MATS. $39,993,986 / $0.
+8. Berkeley Existential Risk Initiative. $33,118,256 / $6,639,738.
+9. Constellation. $25,525,610 / $0.
+10. GovAI. $23,899,883 / $0.
+11. Fathom. $22,379,459 / $22,280,159.
+12. Alignment Research Center. $20,222,553 / $11,614,553.
+13. Epoch AI. $18,476,852 / $0.
+14. Americans for Responsible Innovation. $15,847,183 / $3,117,583.
+15. Ought. $14,577,902 / $5,209,569.
+16. Institute for Law & AI. $14,420,455 / $6,487,790.
+17. OpenMined. $13,930,759 / $0.
+18. Transluce. $13,420,000 / $12,584,820.
+19. EleutherAI Institute. $8,539,207 / $4,491,176.
+20. Frontier Model Forum. $7,875,000 / $0.
+21. AI Verification and Evaluation Research Institute (AVERI). $7,685,000 / $2,485,000.
+22. Cambridge Boston Alignment Initiative. $7,127,783 / $0.
+23. SeedAI. $6,993,238 / $2,768,060.
+24. AI Futures Project. $6,466,209 / $4,116,209.
+25. Palisade Research. $6,393,165 / $0.
+26. Tarbell Center for AI Journalism. $6,268,279 / $0.
+27. Center for AI Safety Action Fund. $6,037,913 / $2,044,913.
+28. Secure AI Project. $5,540,879 / $5,020,879.
+29. Safe AI Forum. $5,284,335 / $1,800,489.
+30. Center for Responsible Innovation. $4,743,897 / $1,510,397.
+31. Encode (Encode AI Corporation). $4,532,585 / $3,497,585.
+32. Sage Future (AI Village). $4,513,186 / $775,411.
+33. AI Objectives Institute. $4,300,125 / $1,479,104.
+34. AI Now Institute. $4,296,025 / $213,525.
+35. CivAI. $3,954,604 / $3,245,419.
+36. Timaeus. $3,515,752 / $0.
+37. Tech Integrity Project. $2,387,715 / $2,387,715.
+38. Collective Intelligence Project. $2,006,413 / $634,953.
+39. Encode (Research Foundation). $1,070,143 / $953,143.
+40. The Midas Project. $929,660 / $908,660.
+41. PauseAI US. $739,455 / $476,455.
+42. Center for AI Policy. $673,197 / $223,197.
+43. BlueDot Impact US. $571,693 / $0.
+44. Alliance for Secure AI Action. $300,000 / $289,457.
+45. Public First Action. $150,000 / $150,000.
+46. Control AI US. $136,570 / $136,570.
+47. MLCommons. $100,000 / $0.
+Fathom has $99,300 with a giver named.
+2. The trust’s return omits the giver’s name. National Philanthropic Trust   ·   Form 990, Schedule I. July 2023–June 2024   ·   XML excerpt   ·   May 13, 2025. Recipient “HORIZON INSTITUTE FOR PUBLIC SERVICE”, cash grant $7,527,232, purpose “HEALTH”. One of eight headings for all 18,583 of its grants.
+3. 47 groups: no name for 29.7% of $670,565,990. $471,389,918 named and $199,176,072 without a name. The stricter count leaves $242,474,130 without a name.
+Leaving names off public returns is generally legal. The Future of Life Institute, which names its biggest giver, is excluded.
+Public First Action’s row covers 2025 only. Anthropic announced $20 million on Feb. 12, 2026, and another $20 million on July 21.
+Anthropic says the money can’t be used to influence elections. Tarbell’s amendment would add $100,000 to named funds.
+Sources include IRS returns of the groups and their payers, funders’ grant lists, group websites and Anthropic’s announcements.

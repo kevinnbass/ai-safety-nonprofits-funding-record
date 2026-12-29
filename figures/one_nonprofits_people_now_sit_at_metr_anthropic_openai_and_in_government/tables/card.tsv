@@ -1,0 +1,17 @@
+key	text	sources
+title_left	One nonprofit’s people now sit at	S28
+title_right	METR, Anthropic, OpenAI and in government.	flow S28
+subtitle	36 people on 16 team pages of the Alignment Research Center (ARC) and its test team, 2022–2024	S1–S16
+flow	8 at METR were on ARC’s test team	S4 S7–S13 S18
+total	36	where_the_36_are
+origin	ARC + ARC Evals	S1 S4
+who	Staff, advisers and directors	S1–S16
+overlap	ARC still lists 6	S17
+note_refs	11,19	where_the_36_are
+note	4 at ARC, plus its treasurer and a director listed elsewhere.	rows 11,19 S17 S32 S33
+day	One day, September 19, 2023	S22 S23 S24
+timeline	ARC founder Paul Christiano joined the OpenAI Foundation board	S1 S17 S22 S28
+recusal	The Foundation says Christiano will sit out all OpenAI matters and model evaluations in government.	S28 Q11
+limit	METR, ARC’s test team until 2024, reports no AI company funding but uses free tokens.	S18 S24 S26
+limit2	ARC transferred assets on April 30, 2024. Some job records are from 2025.	S26 where_the_36_are
+sources	Sources   ARC, METR, Anthropic, NIST, Paul Christiano, OpenAI Foundation, job records.	S1–S36

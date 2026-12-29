@@ -1,0 +1,5 @@
+<ReturnTs>2026-11-19T13:55:11-08:00</ReturnTs>
+<EIN>333721895</EIN>
+<TaxPeriodEndDt>2025-12-31</TaxPeriodEndDt>
+<CYContributionsGrantsAmt>6368279</CYContributionsGrantsAmt>
+<AmendedReturnInd>X</AmendedReturnInd>

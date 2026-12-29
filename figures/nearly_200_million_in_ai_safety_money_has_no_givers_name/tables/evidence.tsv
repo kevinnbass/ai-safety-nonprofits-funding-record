@@ -1,0 +1,30 @@
+source	field	value
+S250	payer	National Philanthropic Trust
+S250	recipient	HORIZON INSTITUTE FOR PUBLIC SERVICE
+S250	group	Horizon Institute for Public Service
+S250	cash	7527232
+S250	purpose	HEALTH
+S250	date	2025-05-13
+S250	form	990
+S250	schedule	I
+S250	start	2023-07-01
+S250	end	2024-06-30
+S344	company	Anthropic
+S344	beneficiary	Public First Action
+S344	amount	$20 million
+S344	date	2026-02-12
+S343	company	Anthropic
+S343	beneficiary	Public First Action
+S343	amount	$20 million
+S343	date	2026-07-21
+S343	restriction	Both of our donations were made exclusively to support Public First Action’s public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office.
+S339	excluded	Future of Life Institute
+S339	statement	our largest donor by far, has no formal or informal role in our decision-making.
+S340	disclosure	A tax-exempt organization is generally not required to disclose publicly the names or addresses of its contributors set forth on its annual return
+S340	exceptions	This general exclusion for contributor information on annual returns does not apply to private foundations , or to political organizations described in section 527 of the Internal Revenue Code.
+S129	group	Tarbell Center for AI Journalism
+S129	date	2026-10-08
+S129	contributions	6268279
+S345	group	Tarbell Center for AI Journalism
+S345	date	2026-11-19
+S345	contributions	6368279

@@ -1,0 +1,16 @@
+<RecipientTable>
+        <RecipientBusinessName>
+          <BusinessNameLine1Txt>HORIZON INSTITUTE FOR PUBLIC SERVICE</BusinessNameLine1Txt>
+        </RecipientBusinessName>
+        <USAddress>
+          <AddressLine1Txt>1201 CONNECTICUT AVE NW200H</AddressLine1Txt>
+          <CityNm>WASHINGTON</CityNm>
+          <StateAbbreviationCd>DC</StateAbbreviationCd>
+          <ZIPCd>20036</ZIPCd>
+        </USAddress>
+        <RecipientEIN>874657441</RecipientEIN>
+        <IRCSectionDesc>501(C)(3)</IRCSectionDesc>
+        <CashGrantAmt>7527232</CashGrantAmt>
+        <NonCashAssistanceAmt>0</NonCashAssistanceAmt>
+        <PurposeOfGrantTxt>HEALTH</PurposeOfGrantTxt>
+      </RecipientTable>

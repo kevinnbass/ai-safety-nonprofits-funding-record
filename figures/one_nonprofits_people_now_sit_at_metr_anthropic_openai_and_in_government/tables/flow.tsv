@@ -1,0 +1,9 @@
+key	people	label	detail	rows	sources
+METR	8	METR, which tests AI	3 leaders, 3 technical staff, 2 in operations	01,02,03,04,05,06,07,08	S4 S7–S13 S18
+Anthropic	3	Anthropic	Technical staff	14,15,16	S10 S20 S36 and desk rows
+Government	2	Government	Work on AI for a government office	17,18	desk rows
+AI bills	1	Secure AI Project, which backs AI bills	Policy director and ARC treasurer	11	S17 S33 S35
+Donors	1	Adviser to AI donors	“I advise donors on political and 501(c)(4) giving”	35	S15 S34
+ARC	4	At ARC	Paul Christiano, 2 researchers and a board member	09,10,12,13	S17 S27
+Elsewhere	10	Other jobs	3 engineers, 2 at 80,000 Hours and 5 others	19,20,21,22,23,24,25,26,27,28	S17 S19 S32 and desk rows
+Not found	7	Employer unknown	As of Dec. 28, 2026	29,30,31,32,33,34,36	unresolved, S18 review date

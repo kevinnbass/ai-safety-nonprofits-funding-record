@@ -1,10 +1,20 @@
 # Nearly $200 million in AI safety money has no giver's name
 
-![A card. Title: Nearly $200 million in AI safety money has no giver's name. Below it one bar, as wide as all the money. The larger part, seven tenths, is green: $471 million, giver named. The smaller part, three tenths, is empty with a red frame: $199 million, no giver's name. Under the bar: 47 AI safety and policy groups, $671 million in contributions, tax returns of 2015 to early 2026. Leaving names out is legal. Not counted: the Future of Life Institute, which names its biggest giver.](CARD.png)
+![All 47 groups ranked by contributions, the trust’s grant to Horizon and the total with and without a giver’s name.](CARD.png)
 
-47 AI safety and policy groups took in $670,565,990 in contributions, by 136 tax returns for periods from January 2015 to March 2026. For $471,389,918 a giver is named somewhere in public. For $199,176,072 we found none: three dollars in ten.
+47 AI safety and policy groups took in $670,565,990 in contributions after subtracting government grants, by 136 tax returns for periods from January 2015 to March 2026. The count credits $471,389,918 to named givers. We found no name for $199,176,072, about three dollars in ten.
 
-A giver counts as named when one of three says who gave and how much: the payer's own tax return, a funder's public list, or the group itself. Leaving givers' names out is legal. The IRS says that a tax-exempt organization is "[generally not required to disclose publicly the names or addresses of its contributors](https://www.irs.gov/charities-non-profits/public-disclosure-and-availability-of-exempt-organizations-returns-and-applications-contributors-identities-not-subject-to-disclosure)".
+A giver counts as named when one of three says who gave and how much: the payer's own tax return, a funder's public list, or the group itself. Leaving contributors’ names off the public copy is generally legal. The IRS says that a tax-exempt organization is "[generally not required to disclose publicly the names or addresses of its contributors](https://www.irs.gov/charities-non-profits/public-disclosure-and-availability-of-exempt-organizations-returns-and-applications-contributors-identities-not-subject-to-disclosure)".
+
+## Reading the picture
+
+1. [All 47 groups](tables/groups.tsv) appear in order of contributions less government grants. Each row prints that amount and the dollars for which we found no giver. Green marks the amount credited to named givers. An open rust frame marks the balance. Bars for ranks 25–47 use ten times the horizontal scale. The [full text](ALT.txt) expands shortened names. Horizon had the largest balance, $31,674,147. Fathom’s $99,300 with a name is the sum of $50,000 and $49,300 in [payments](tables/payments.tsv), sources S247 and S306. The percentage in the group table rounds to a whole percent.
+2. The marked excerpt typesets three fields from the [National Philanthropic Trust grant record](papers/S250.xml), lines 129593–129608 of [the filed XML](https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202511339349301311_public.xml). The [header fields](papers/S250.txt) give the period and the return timestamp. The currency formatting, field labels and highlighting are ours. The entry identifies the trust and Horizon. It does not identify the original donor, the type of account behind this grant or which other records might cover the same dollars. The $7,527,232 is an example, never an addition to the total.
+3. The full-period bar uses the careful count in [results](tables/results.tsv). The [calculation](build/compute.py) compares sums across reporting periods, so it cannot assign named and unnamed amounts to individual years. The second figure gives the strict result.
+
+**Which returns.** The [136 returns](tables/returns.tsv) report $671,096,228 in contributions, including $530,238 in government grants. The card retains Tarbell’s [October filing](https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202632819349301338_public.xml) of $6,268,279. Its [November amendment](https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202623239349301167_public.xml) reports $6,368,279 for the same year. Substituting the amendment raises the careful total to $670,665,990 and the named amount to $471,489,918. The unnamed amount stays $199,176,072. Under the strict rule the unnamed amount would be $242,574,130.
+
+**Public First Action.** Its [only return in this set](https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202603219349202255_public.xml) covers 2025. Anthropic announced [$20 million on Feb. 12, 2026](https://www.anthropic.com/news/donate-public-first-action), and [another $20 million on July 21](https://www.anthropic.com/news/donation-public-first-action). Anthropic says the money can’t be used to influence elections. Neither announcement enters the 2025 row.
 
 ## Two rules, and the years to 2024 alone
 
@@ -34,7 +44,7 @@ The card uses the careful rule, the one that is easiest on the groups. It counts
 | Secure AI Project | $5,540,879 | $520,000 | $5,020,879 | 91% |
 | EleutherAI Institute | $8,539,207 | $4,048,031 | $4,491,176 | 53% |
 
-By the strict rule METR's figure is $32,972,609. All 47 are in [the table of groups](tables/groups.tsv).
+Both rules for all 47 groups appear in [the table of groups](tables/groups.tsv).
 
 ## What stands behind the count
 
@@ -43,9 +53,9 @@ By the strict rule METR's figure is $32,972,609. All 47 are in [the table of gro
 - **Advances.** The [Survival and Flourishing Fund](https://survivalandflourishing.fund/2025/recommendations) prints an advance beside some awards of 2025. Where the advance is larger than the award, only the advance was meant to be paid, by its own note, so it counts here. Of the 47 that touches the Center for AI Safety ($433,911) and the Secure AI Project ($520,000).
 - **Old names and sponsors.** An award counts for a group under its older name, too, and when it went through a sponsor: the Legal Priorities Project is the Institute for Law & AI today, the Fund for Alignment Research is FAR.AI, and Sage makes the AI Village.
 - **Never twice.** For each group and each funder the larger of two sums counts, the one on the tax returns or the one on the funder's list, and never more than the group took in.
-- **The groups' own words.** The Berkeley Existential Risk Initiative [prints a table of its givers](https://www.existence.org/transparency-donations), year by year. For each year the larger sum counts, its table or what the funders print. The Machine Intelligence Research Institute [wrote about a gift worth $4,378,159](https://intelligence.org/2021/05/13/two-major-donations/) from Vitalik Buterin. The Frontier Model Forum is ["funded by fees from its member firms"](https://www.frontiermodelforum.org/about-us/), and MLCommons [by its members](https://mlcommons.org/our-members/). All of that counts as named.
+- **The groups' own words.** The Berkeley Existential Risk Initiative [prints a table of its givers](https://www.existence.org/transparency-donations), year by year. For each year the larger sum counts, its table or what the funders print. The Machine Intelligence Research Institute [wrote about a gift worth $4,378,159](https://intelligence.org/2021/05/13/two-major-donations/) from a named donor. The Frontier Model Forum is ["funded by fees from its member firms"](https://www.frontiermodelforum.org/about-us/), and MLCommons [by its members](https://mlcommons.org/our-members/). All of that counts as named.
 - **Which 47 groups.** Every group that the public [table of tax returns of AI groups](https://kevinnbass.github.io/frontier-ledger/data/tables/safety-group-returns.csv) marks as an AI group, less one. That table was made before this count and for another purpose.
-- **The one left out.** The [Future of Life Institute](https://futureoflife.org/about-us/funding/) says that Vitalik Buterin is its "largest donor by far". It reported $670,530,459 in contributions for 2021 alone, as much as the 47 groups in eleven years. With it the dollars without a name don't shrink, but the share does.
+- **The one left out.** The [Future of Life Institute](https://futureoflife.org/about-us/funding/) names its "largest donor by far". It reported $670,530,459 in contributions for 2021 alone, as much as the 47 groups in eleven years. With it the dollars without a name don't shrink, but the share does.
 
 ## The tables and the sources
 
@@ -53,11 +63,15 @@ By the strict rule METR's figure is $32,972,609. All 47 are in [the table of gro
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
+- [Evidence from the grant record and the footnotes](tables/evidence.tsv) links each field by source ID to [sources.tsv](sources.tsv). S339 and S340 cover the excluded institute and IRS guidance. S343 and S344 cover the announcements. S129 and S345 are Tarbell’s two filings. The [extractor](build/evidence.py) checks selected passages and fields offline. To reproduce those selections from the complete saved files, use Beautiful Soup 4 and run `python3 -IB build/evidence.py --extract DIR --write` with the files under their names in the register.
+
 ## How to check it
 
 ```sh
 python3 -m pip install -r build/requirements.txt
+python3 -IB build/evidence.py
 python3 -IB build/count.py --check
+sha256sum -c MANIFEST.sha256
 ```
 
-It counts again out of the tables, draws the card again and compares every pixel, and holds the page against the tables. The last line is `count: PASS`.
+The count rebuilds the group and summary tables, checks the filing excerpts and the amendment calculation, then compares the card and both previews pixel by pixel. Its last line is `count: PASS`. Run `python3 -IB build/draw_card.py --write` to rebuild the images and full text.

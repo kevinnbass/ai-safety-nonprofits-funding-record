@@ -1,7 +1,8 @@
 """Holds this page against its tables.
 python3 -IB build/count.py --check            draws the card again, compares every pixel, counts again; the last line is "count: PASS"
-python3 -IB build/count.py --controls FOLDER  spoils copies of this page in ten ways, in a new empty FOLDER, and shows that each is caught"""
+python3 -IB build/count.py --controls FOLDER  spoils copies of this page in multiple ways, in a new empty FOLDER, and shows that each is caught"""
 import re
+import hashlib
 import shutil
 import subprocess
 import sys
@@ -81,15 +82,42 @@ def check():
     # the card
     sys.path.insert(0, str(O / 'build'))
     import draw_card
-    head = ' '.join(t for t, _ in draw_card.HEAD).replace('\u2019', "'")
-    ok(head == TITLE, 'the title of the card')
-    ok(sorted(b[0] for b in draw_card.ROWS) == sorted(PLACES), 'the lines of the card')
-    ok(all(f'{b[1]}, {n[b[0]]}.' in AL for b in draw_card.ROWS) and f'ARC, {sum(n.values())},' in AL, 'the numbers under the picture')
-    ok(all(f'{a}, {b}' in AL for a, b in draw_card.STEPS), 'the years under the picture')
-    words = len((draw_card.words() + ' ' + draw_card.SOURCES).split())
-    ok(words <= 105, f'{words} words on the card')
-    ok(draw_card.main([]) == 0, 'the card differs from what is drawn')
-    print(len(P), 'people,', len(G), 'team pages,', len(D), 'days,', len(Q), 'quotations,', len(S), 'sources,', words, 'words on the card')
+    import make_tables
+    ok(draw_card.TITLE.replace("’","'")==TITLE, 'the title of the card')
+    flow = draw_card.FLOW
+    ok(sorted(b['key'] for b in flow)==sorted(PLACES), 'eight destinations')
+    ids = []
+    for b in flow:
+        which=b['rows'].split(',')
+        ids.extend(which)
+        ok(len(which)==int(b['people'])==n[b['key']], 'changed flow count for '+b['key'])
+        ok(which==[r['row'] for r in P if r['where_today']==b['key']], 'wrong destination')
+        ok(b['label']+', '+b['people']+'.' in AL, 'alt text count for '+b['key'])
+    ok(sorted(ids)==[r['row'] for r in P], 'each person once')
+    ok(n['ARC']+len(draw_card.C['note_refs'].split(','))==6 and draw_card.C['note_refs']=='11,19', 'six listed by ARC')
+    ok(int(draw_card.C['total'])==len(P), 'wrong total')
+    ok(all(z['month']+', '+z['event'] in AL for z in draw_card.STEPS),'timeline in alt text')
+    ok(G[10]['day']=='2024-01-19' and G[10]['address']==S[10]['address'], 'capture for S11')
+    q={r['id']:r['words'] for r in Q}
+    proof=draw_card.PROOF
+    ok(q['Q1'] in proof[0]['text'] and proof[1]['text']==q['Q4'] and q['Q6'] in proof[2]['text'], 'September excerpts')
+    ok(' '.join(r['words'] for r in draw_card.STRIPS)==q['Q4'],'policy strips out of order')
+    for r in draw_card.STRIPS:
+        ok(r['page']=='1' and r['source']=='S23' and hashlib.sha256((O/'tables'/r['file']).read_bytes()).hexdigest()==r['sha256'],'policy crop '+r['file'])
+    ok(q['Q19'] in draw_card.words() and q['Q4'] in AL,'quotations')
+    ok(len(draw_card.STEPS)==5 and len(proof)==3, 'passage or date omitted')
+    words=draw_card.word_count()
+    ok(200<=words<=350, f'{words} words on the card')
+    try:
+        make_tables.generate()
+    except (ValueError,AssertionError) as err:
+        ok(False,'regeneration failed '+str(err))
+    for line in (O/'MANIFEST.sha256').read_text().splitlines():
+        expected,name=line.split('  ',1)
+        ok(hashlib.sha256((O/name).read_bytes()).hexdigest()==expected,'manifest mismatch '+name)
+    if not F:
+        ok(draw_card.main([])==0, 'card pixels differ')
+    print(len(P),'people,',len(G),'team pages,',len(proof),'passages,',len(draw_card.STEPS),'milestones,',len(S),'sources,',words,'words on the card')
 
 
 def controls(folder):
@@ -98,7 +126,9 @@ def controls(folder):
              ('tables/where_the_36_are.tsv', '04\tstaff, not named', '04\tSome Name'), ('tables/team_pages.tsv', '2023-03-01\ttest team\t8\t7', '2023-03-01\ttest team\t8\t6'),
              ('README.md', '| Anthropic | 3 |', '| Anthropic | 4 |'), ('README.md', 'METR is hard on Anthropic', 'METR is mild on Anthropic'),
              ('tables/days.tsv', '2024-04-30', '2024-05-30'), ('sources.tsv', 'https://metr.org/about\t', 'https://metr.org/abouts\t'),
-             ('ALT.txt', 'Government, 2.', 'Government, 3.'), ('build/draw_card.py', "'2026', 'OpenAI Foundation board'", "'2026', 'OpenAI board'")]
+             ('ALT.txt', 'Government, 2.', 'Government, 3.'), ('tables/timeline.tsv','Sept. 2026','Sept. 2025'),
+             ('tables/flow.tsv','METR\t8','METR\t9'), ('tables/passages.tsv','substantial advice','some advice'),
+             ('tables/strips.tsv','ARC Evals','ARC'), ('tables/card.tsv','ARC still lists 6','ARC still lists 7')]
     shutil.copytree(O, folder / 'whole')
     r = subprocess.run([sys.executable, '-IB', str(folder / 'whole' / 'build' / 'count.py'), '--check'], capture_output=True, text=True)
     if r.returncode:
@@ -124,7 +154,7 @@ def controls(folder):
 if __name__ == '__main__':
     if len(sys.argv) == 3 and sys.argv[1] == '--controls':
         sys.exit(controls(Path(sys.argv[2])))
-    if sys.argv[1:] != ['--check']:
+    if sys.argv[1:] not in ([], ['--check']):
         raise SystemExit(__doc__)
     try:
         check()

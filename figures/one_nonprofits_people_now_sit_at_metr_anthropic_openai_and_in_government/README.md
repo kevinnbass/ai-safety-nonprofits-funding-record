@@ -1,21 +1,31 @@
 # One nonprofit's people now sit at METR, Anthropic, OpenAI and in government.
 
-![A flow from one bar to a list. Title: One nonprofit's people now sit at METR, Anthropic, OpenAI and in government. The 36 people on the Alignment Research Center's team pages, 2022 to 2024. From a black bar, ARC, 36, eight bands run to the right, each as broad as its number of people. In orange: METR, which tests AI, 8. Anthropic, 3. Government, 2. Group that backs AI bills, 1. Adviser to AI donors, 1. In pale gray: Still at ARC, 4. Other jobs, 10. Not found, 7. Below: The founder, Paul Christiano, one of the four at ARC: 2023, Anthropic trustee. 2024, U.S. AI Safety Institute. 2026, OpenAI Foundation board. At the foot: METR was ARC's test team until 2024. It says it takes no money from AI companies.](CARD.png)
+![One nonprofit's people now sit at METR, Anthropic, OpenAI and in government. One line per person on 16 Alignment Research Center (ARC) and ARC Evals team pages, 2022–2024. METR, which tests AI, 8. 3 leaders, 3 technical staff, 2 in operations. Anthropic, 3. Technical staff. Government, 2. Work on AI for a government office. Secure AI Project, which backs AI bills, 1. Policy director and ARC treasurer. Adviser to AI donors, 1. “I advise donors on political and 501(c)(4) giving”. At ARC, 4. Paul Christiano, 2 researchers and a board member. Other jobs, 10. 3 engineers, 2 at 80,000 Hours and 5 others. Employer unknown, 7. As of Dec. 28, 2026. All eight METR matches were on the test team. The six green lines include four people counted at ARC, the Secure AI Project policy director and a director counted in other jobs. Three documents dated September 19, 2023. Anthropic lists Paul Christiano among its initial trustees. Its Responsible Scaling Policy says “We thank ARC Evals for substantial advice and collaboration on the development of our commitments.” The policy also cites government proposals. ARC Evals announces a split from ARC after testing Claude. Mar. 2022, ARC lists Christiano as a researcher. Sept. 2023, Anthropic lists Christiano as a trustee. Apr. 2024, Leaves the trust. Named head of AI safety at the U.S. AI Safety Institute. Aug. 2026, Back leading ARC. One day a week in government. Sept. 2026, OpenAI Foundation board. Nonvoting observer at OpenAI. The Foundation says Christiano will sit out all OpenAI matters and model evaluations in government. METR was ARC’s test team until 2024 and reports no funding from AI companies but uses free tokens. ARC transferred assets on April 30, 2024. Some job records are from 2025.](CARD.png)
 
-The Alignment Research Center, ARC, is a nonprofit that Paul Christiano founded. Until 2024 it had a test team, ARC Evals, which is METR today. We opened 16 team pages of the two, from March 2022 to December 2024, the test team's up to the split. They show 36 people. This is where a public paper puts each of them now.
+The Alignment Research Center, ARC, is a nonprofit that Paul Christiano founded. Until 2024 it had a test team, ARC Evals, which is METR today. We opened 16 team pages of the two, from March 2022 to December 2024, the test team's up to the split. They show 36 people. The latest records reviewed through December 28, 2026 identify roles for 29. Seven employers remain unknown.
 
 | Where today | People | Who |
 | --- | ---: | --- |
 | METR | 8 | the group that tests AI models, once ARC's own test team |
 | ARC | 4 | Paul Christiano, Jacob Hilton, another researcher and a board member |
-| Anthropic | 3 | Holden Karnofsky, who was the test team's adviser, and two who were on its staff |
+| Anthropic | 3 | [Holden Karnofsky](https://fortune.com/2025/02/13/anthropic-hired-president-daniela-amodei-husband-ai-safety-responsible-scaling/), formerly an adviser to the test team, and two who were on its staff |
 | Government | 2 | two who work on AI for government offices |
-| AI bills | 1 | a policy director at the [Secure AI Project](https://secureaiproject.org/about), which backed AI bills in ten states. By [ARC's own page](https://www.alignment.org/team/) the same person is still ARC's treasurer, too |
+| AI bills | 1 | a policy director at the [Secure AI Project](https://secureaiproject.org/about), whose [bill list](https://secureaiproject.org/bills-we-support) covers ten states. By [ARC's own page](https://www.alignment.org/team/) the same person is still ARC's treasurer, too |
 | Donors | 1 | Eric Neyman, who writes: "I advise donors on political and 501(c)(4) giving" ([Dec. 24, 2026](https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations)) |
 | Elsewhere | 10 | Buck Shlegeris, who runs Redwood Research and is on ARC's board, two at 80,000 Hours, one at an AI safety nonprofit, one adviser to an AI safety group, five in other work |
 | Not found | 7 | no current employer on a paper that we could open |
 
 The count takes everybody on the pages: staff, advisers and board members. People are named only if they have a public role. OpenAI is in the title for the founder: Christiano sits on the board of the [OpenAI Foundation](https://openaifoundation.org/news/paul-christiano-joins-openai-foundation-board), which controls OpenAI, and is a non-voting observer on the company's own board. Everybody is counted once, by the job. Christiano is counted at ARC, and the treasurer at the Secure AI Project. The day a week for the government isn't in the two.
+
+## Reading the card
+
+Each of the 36 lines shows one person. Rust marks the METR, Anthropic and government rows. Green traces the six people still on [ARC’s page](https://www.alignment.org/team/). Four count at ARC. A treasurer counts at the Secure AI Project and a board member at Redwood Research counts in other jobs. These six are part of the 36.
+
+The [flow table](tables/flow.tsv) gives the row numbers behind each line. The eight at METR include three leaders, three technical staff and two operations staff. The ten in other jobs include three engineers and two at 80,000 Hours. The donor adviser’s words come from Q19.
+
+The [three passages](tables/passages.tsv) share a date. The first quotes the trustee list with an ellipsis for the intervening entries. The middle passage uses [four enlarged strips](tables/strips.tsv) from the last paragraph above the contents on page 1 of the policy. We split two printed lines at word boundaries and added yellow highlights. The third quotes the announcement’s title and a separate passage. September 19 was the announcement. ARC’s 2024 return gives April 30 as the asset transfer date.
+
+The [timeline](tables/timeline.tsv) gives months of public records. In March 2022 ARC already listed Christiano as a researcher. ARC’s [December 2024 roster](https://web.archive.org/web/20241208022242/https://www.alignment.org/team/) dates the founding to 2021. The trust’s later note gives only a month for the departure. The sequence of the two April events is unknown. August 2026 dates the account of the return. The Foundation describes a recusal commitment in the government role.
 
 ## The days
 
@@ -45,6 +55,8 @@ One day after another isn't one because of the other.
 
 ## The team pages
 
+S11 now points to the January 19, 2024 ARC Evals capture. The previously cited December 28, 2023 METR capture has a different archive digest. The 22-person page, the running total and the final count are unchanged.
+
 | Day | Page | People on it | New | So far |
 | --- | --- | ---: | ---: | ---: |
 | 2022-03-17 | [ARC](https://web.archive.org/web/20220317072031/https://alignment.org/) | 3 | 3 | 3 |
@@ -57,7 +69,7 @@ One day after another isn't one because of the other.
 | 2023-08-20 | [test team](https://web.archive.org/web/20230820073018/https://evals.alignment.org/team/) | 13 | 3 | 19 |
 | 2023-09-12 | [test team](https://web.archive.org/web/20230912013151/https://evals.alignment.org/team/) | 15 | 2 | 21 |
 | 2023-11-27 | [test team](https://web.archive.org/web/20231127082459/https://evals.alignment.org/team/) | 20 | 5 | 26 |
-| 2023-12-28 | [test team](https://web.archive.org/web/20231228101514/https://metr.org/team/) | 22 | 1 | 27 |
+| 2024-01-19 | [test team](https://web.archive.org/web/20240119080445/https://evals.alignment.org/team/) | 22 | 1 | 27 |
 | 2024-02-22 | [test team](https://web.archive.org/web/20240222034617/https://metr.org/team/) | 22 | 0 | 27 |
 | 2024-03-24 | [test team](https://web.archive.org/web/20240324162737/https://metr.org/team/) | 22 | 3 | 30 |
 | 2024-05-26 | [ARC](https://web.archive.org/web/20240526233535/https://www.alignment.org/team/) | 7 | 2 | 32 |
@@ -78,6 +90,8 @@ One day after another isn't one because of the other.
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
+The [card labels](tables/card.tsv), [source excerpts](tables/excerpts.tsv), [strips](tables/strips.tsv) and panel tables above refer to the source IDs in [sources.tsv](sources.tsv). Previews are available at [390](preview390.png) and [1000](preview1000.png) pixels.
+
 ## How to check it
 
 ```sh
@@ -85,4 +99,6 @@ python3 -m pip install -r build/requirements.txt
 python3 -IB build/count.py --check
 ```
 
-It draws the card again and compares every pixel, and holds the page against its tables. The last line is `count: PASS`.
+The check regenerates the panel tables in memory, compares the card pixel by pixel and tests the counts against the person rows. It also checks the SHA-256 manifest. The last line is `count: PASS`. To test deliberate errors, run `python3 -IB build/count.py --controls NEW_FOLDER` with a fresh folder outside this entry.
+
+To redraw from the supplied data, run `python3 -IB build/make_tables.py --write` and then `python3 -IB build/draw_card.py --write`. The source files for the original pages are held separately. With those originals named by source ID, `python3 -IB build/proof.py PAPERS` rechecks the available rosters and recreates the excerpts and policy strips. This optional step uses Beautiful Soup and Poppler (pdftotext and pdftoppm).
