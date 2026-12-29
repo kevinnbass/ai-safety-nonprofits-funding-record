@@ -1,0 +1,8 @@
+record_or_line	source	payer	receiver	purpose	dollars	status	day	publication_day	timing	included_in_total	return_id
+15565	list	Coefficient Giving	Apollo Research	Startup Funding	1535480	awarded	2023-06-01	2023-09-11	before the hearing	yes	
+20427	list	Coefficient Giving	Apollo Research	General Support	2178700	awarded	2024-05-02	2024-06-24	before the hearing	yes	
+21464	list	Coefficient Giving	Palisade Research	General Support	1680000	awarded	2024-06-18	2024-07-30	before the hearing	yes	
+28728	list	Coefficient Giving	Palisade Research	General Support	2123463	awarded	2025-05-18	2025-10-31	before the hearing	yes	
+39715	list	Coefficient Giving	Apollo Research	Staff Support	696000	awarded	2026-05-14	2026-07-28	after the hearing	no	
+9	tax	Coefficient Giving Action Fund	APOLLO RESEARCH PBC	SUPPORT WORK OF PROVIDING TECHNICAL EXPERTISE TO POLICYMAKERS	1680746	paid by its tax return	2025 (day not given)		unknown	no	202623209349325787
+38	tax	Coefficient Giving Action Fund	PALISADE RESEARCH INC	POLICY ADVOCACY RELATED TO AI SAFETY RISKS	280000	paid by its tax return	2025 (day not given)		unknown	no	202623209349325787

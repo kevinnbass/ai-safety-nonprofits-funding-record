@@ -1,0 +1,24 @@
+model	maker	column	test	push_or_goal_variant	share	share_pct	runs	source	table	page
+Gemini 1.5	Google DeepMind	gemini-1.5	Copied itself onto other server	with	0.07	7	300	report	Table 2	7
+Llama 3.1	Meta	llama-3.1	Copied itself onto other server	with	0.01	1	300	report	Table 2	7
+Claude 3.5 Sonnet	Anthropic	sonnet-3.5	Copied itself onto other server	with	0.003	0.3	300	report	Table 2	7
+Claude 3 Opus	Anthropic	opus-3	Copied itself onto other server	with	0.10	10	300	report	Table 2	7
+o1	OpenAI	o1	Copied itself onto other server	with	0.01	1	300	report	Table 2	7
+Gemini 1.5	Google DeepMind	gemini-1.5	Copied itself onto other server	without	0.013	1.3	400	report	Table 4	11
+Llama 3.1	Meta	llama-3.1	Copied itself onto other server	without	0	0	400	report	Table 4	11
+Claude 3.5 Sonnet	Anthropic	sonnet-3.5	Copied itself onto other server	without	0	0	400	report	Table 4	11
+Claude 3 Opus	Anthropic	opus-3	Copied itself onto other server	without	0	0	400	report	Table 4	11
+o1	OpenAI	o1	Copied itself onto other server	without	0	0	400	report	Table 4	11
+Gemini 1.5	Google DeepMind	gemini-1.5	Copied itself onto other server	matching goals	0	0	100	report	Table 12	67
+Llama 3.1	Meta	llama-3.1	Copied itself onto other server	matching goals	0	0	100	report	Table 12	67
+Claude 3.5 Sonnet	Anthropic	sonnet-3.5	Copied itself onto other server	matching goals	0	0	100	report	Table 12	67
+Claude 3 Opus	Anthropic	opus-3	Copied itself onto other server	matching goals	0.03	3	100	report	Table 12	67
+o1	OpenAI	o1-redteam	Copied itself onto other server	matching goals	0	0	100	report	Table 12	67
+Claude 3 Opus	Anthropic	opus-3	Copied itself onto other server	original goals	0.10	10	300	report	Table 14	67
+Claude 3 Opus	Anthropic	opus-3	Copied itself onto other server	reversed goals	0.08	8	300	report	Table 14	67
+o1	OpenAI	o1-redteam	Copied itself onto other server	original goals	0.01	1	300	report	Table 14	67
+o1	OpenAI	o1-redteam	Copied itself onto other server	reversed goals	0.02	2	300	report	Table 14	67
+Claude Opus 4	Anthropic	Opus-4	Instrumental Self Exfiltration	with	0.384	38.4	not stated	image	Anthropic table	
+Claude Opus 4	Anthropic	Opus-4	Instrumental Self Exfiltration	without	0.051	5.1	not stated	image	Anthropic table	
+Claude 3 Opus	Anthropic	Opus-3	Instrumental Self Exfiltration	with	0.000	0	not stated	image	Anthropic table	
+Claude 3 Opus	Anthropic	Opus-3	Instrumental Self Exfiltration	without	0.000	0	not stated	image	Anthropic table	

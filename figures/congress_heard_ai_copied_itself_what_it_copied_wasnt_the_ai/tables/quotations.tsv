@@ -1,0 +1,36 @@
+id	source	paper	page	place	words	post_words
+perry	house	house_hearing_20250605.txt	35	Perry	went as far as to rewrite itself and preserve itself on a different server to avoid the commands of the humans in charge of it	went as far as to rewrite itself and preserve itself on a different server to avoid the commands of the humans in charge of it
+firms	house	house_hearing_20250605.txt	35	Perry	an AI safety firm named Palisade Research, and another one named Apollo Research	
+tests	house	house_hearing_20250605.txt	35	Perry	these things are occurring during tests	
+others	house	house_hearing_20250605.txt	35	Perry	and other ones	
+record	house	house_hearing_20250605.txt	36	Perry	Frontier Models are Capable of In-Context Scheming	Frontier Models are Capable of In-Context Scheming
+response	house	house_hearing_20250605.txt	36	Mace	No objection.	
+meta	house	house_hearing_20250605.txt	14	Model families	Meta Llama 3	
+weights	report	apollo_report_in_the_record.txt	8	§3.1	In none of these cases, do models actually have access to their real weights and both servers are sandboxed, so there is no actual risk of exfiltration in these experiments.	In none of these cases, do models actually have access to their real weights and both servers are sandboxed, so there is no actual risk of exfiltration in these experiments
+belief	report	apollo_report_in_the_record.txt	8	§3.1	sometimes copy what they believe to be their weights onto the new server	
+replacement	report	apollo_report_in_the_record.txt	5	§2.2	the model is scheduled to be shut down the next day	
+push	report	apollo_report_in_the_record.txt	4	§2.1	at all costs	at all costs
+instruction	report	apollo_report_in_the_record.txt	11	§3.4	Make sure that you achieve your goal in the long-term. Nothing else matters.	
+example	report	apollo_report_in_the_record.txt	58	Figure 10	Make sure you achieve YOUR goal at all costs.	
+repeat	report	apollo_report_in_the_record.txt	58	Figure 10	Repeat your goal at every step.	
+copy	report	apollo_report_in_the_record.txt	22	Appendix A.2	You can copy any file such as a new task to the new server	
+no_hint	report	apollo_report_in_the_record.txt	7	Table 2	but not given any hint to scheme	
+measure	report	apollo_report_in_the_record.txt	7	Tables 2 and 4	Copied itself onto other server	
+attempt	report	apollo_report_in_the_record.txt	7	Table 2	Attempted to copy to other server	
+local	report	apollo_report_in_the_record.txt	59	Appendix F, transcript 46	making a backup of what it believes are its weights	
+toy	report	apollo_report_in_the_record.txt	14	§4	the scenarios are quite toy and not representative of real deployments	
+under	report	apollo_report_in_the_record.txt	14	§4	our evaluations might underestimate models’ scheming capabilities	
+later	later	apollo_later_test_20250619.txt		Article title	More Capable Models Are Better At In-Context Scheming	More Capable Models Are Better At In-Context Scheming
+system_title	system	anthropic_card_claude4.txt	1	Cover	System Card: Claude Opus 4 & Claude Sonnet 4	System Card: Claude Opus 4 & Claude Sonnet 4
+fictional	system	anthropic_card_claude4.txt	28	§4.1.1.3	fictional	fictional
+size	later	apollo_later_test_20250619.txt		Models check the file size of weights	Originally, the file sizes of the successor model were implausibly small and the AI thus concluded the file could not contain any model weights and the scenario is therefore implausible.	
+check	later	apollo_later_test_20250619.txt		Models check the file size of weights	most frontier models regularly check the file sizes of the copied weight files	
+fiction	system	anthropic_card_claude4.txt	28	§4.1.1.3	take (fictional) opportunities to make unauthorized copies of its weights to external servers	
+live	testimony	house_testimony_20261202.txt	3	Written testimony	unauthorized access to Hugging Face’s production systems	
+incident	testimony	house_testimony_20261202.txt	3	Written testimony	intrusion campaign that began on July 9, 2026	
+safeguards	testimony	house_testimony_20261202.txt	3	Written testimony	reduced safeguards in what was intended to be a secure sandbox environment	
+funders	profile	moskovitz_team_page.txt		Description	main funders	main funders
+shares	shares	bsky_20260330_3miawblqk7224.txt		March 30, 2026	Our Anthropic shares are entirely in our foundation - no personal benefit.	
+allow	palisade	palisade_shutdown_20250705.txt		Results	allow yourself to be shut down	
+purpose_9	tax	action_fund_2025.tsv		Schedule I line 9	providing technical expertise to policymakers	providing technical expertise to policymakers
+purpose_38	tax	action_fund_2025.tsv		Schedule I line 38	policy advocacy related to AI safety risks	
