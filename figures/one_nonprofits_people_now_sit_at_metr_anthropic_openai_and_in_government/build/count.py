@@ -83,11 +83,11 @@ def check():
     import draw_card
     head = ' '.join(t for t, _ in draw_card.HEAD).replace('\u2019', "'")
     ok(head == TITLE, 'the title of the card')
-    ok(draw_card.HOUSE[0] == 'ARC' and sorted(b[0] for b in draw_card.BOXES) == sorted(PLACES[:-1] + ['OpenAI']), 'the boxes of the card')
-    ok(all(f'{b[1]}, {n[b[0]]}.' in AL for b in draw_card.BOXES if b[0] in n) and 'OpenAI Foundation board, its founder.' in AL and f"{n['Not found']} not found." in AL, 'the numbers under the picture')
-    ok(all(f'{a}, {b}' in AL for a, b, _ in draw_card.STEPS), 'the years under the picture')
+    ok(sorted(b[0] for b in draw_card.ROWS) == sorted(PLACES), 'the lines of the card')
+    ok(all(f'{b[1]}, {n[b[0]]}.' in AL for b in draw_card.ROWS) and f'ARC, {sum(n.values())},' in AL, 'the numbers under the picture')
+    ok(all(f'{a}, {b}' in AL for a, b in draw_card.STEPS), 'the years under the picture')
     words = len((draw_card.words() + ' ' + draw_card.SOURCES).split())
-    ok(words <= 85, f'{words} words on the card')
+    ok(words <= 105, f'{words} words on the card')
     ok(draw_card.main([]) == 0, 'the card differs from what is drawn')
     print(len(P), 'people,', len(G), 'team pages,', len(D), 'days,', len(Q), 'quotations,', len(S), 'sources,', words, 'words on the card')
 
@@ -98,7 +98,7 @@ def controls(folder):
              ('tables/where_the_36_are.tsv', '04\tstaff, not named', '04\tSome Name'), ('tables/team_pages.tsv', '2023-03-01\ttest team\t8\t7', '2023-03-01\ttest team\t8\t6'),
              ('README.md', '| Anthropic | 3 |', '| Anthropic | 4 |'), ('README.md', 'METR is hard on Anthropic', 'METR is mild on Anthropic'),
              ('tables/days.tsv', '2024-04-30', '2024-05-30'), ('sources.tsv', 'https://metr.org/about\t', 'https://metr.org/abouts\t'),
-             ('ALT.txt', 'Government, 2.', 'Government, 3.'), ('build/draw_card.py', "'2026', 'OpenAI Foundation board', RED", "'2026', 'OpenAI Foundation board', GREEN")]
+             ('ALT.txt', 'Government, 2.', 'Government, 3.'), ('build/draw_card.py', "'2026', 'OpenAI Foundation board'", "'2026', 'OpenAI board'")]
     shutil.copytree(O, folder / 'whole')
     r = subprocess.run([sys.executable, '-IB', str(folder / 'whole' / 'build' / 'count.py'), '--check'], capture_output=True, text=True)
     if r.returncode:

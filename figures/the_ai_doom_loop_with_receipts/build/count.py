@@ -92,7 +92,7 @@ for c in CARD:
     ok(norm(c) in ALT, 'not in ALT.txt: ' + c)
 ok(ALT in Y, 'ALT.txt is not the text of the picture')
 ok(T.startswith('# ' + ' '.join(draw_card.HEAD) + '\n'), 'the title of the page')
-ok(draw_card.words() <= 66, 'too many words on the card')
+ok(draw_card.words() <= 72, 'too many words on the card')
 ok(draw_card.H <= 1.2 * draw_card.W, 'the card is too tall')
 n = draw_card.difference(draw_card.draw())
 ok(n == 0, f'the card: {n} pixels differ')

@@ -1,26 +1,21 @@
 """Draws CARD.png out of tables/counts.tsv and the fonts in build/fonts.
 python3 -IB build/draw_card.py          draws the card again and compares every pixel with CARD.png, the last line is "card: PASS"
 python3 -IB build/draw_card.py --write  writes CARD.png"""
-import math
 import sys
 from pathlib import Path
 O = Path(__file__).resolve().parent.parent
-PAPER, INK, SEC, MUT = '#faf9f5', '#141413', '#4a4843', '#77736a'
-GREEN, RED, GREY = '#2f6b4a', '#9a3e20', '#8d887c'
-W, H = 3000, 3800
-mx = 100
-HEAD = (('One nonprofit\u2019s people now sit at', INK), ('METR, Anthropic, OpenAI', RED), ('and in government.', RED))
-HOUSE = ('ARC', 'people', '2022\u20132024', 'METR\u2019s parent', 'until 2024')
-# key in counts.tsv, words in the box, colour, left edge, top edge, width
-BOXES = (('METR', 'METR, which tests AI', GREEN, 100, 800, 830), ('Anthropic', 'Anthropic', RED, 2070, 800, 830),
-         ('Government', 'Government', GREEN, 100, 1255, 830), ('OpenAI', 'OpenAI Foundation board', RED, 2070, 1255, 830),
-         ('AI bills', 'Group backing AI bills', GREEN, 100, 1710, 830), ('Donors', 'Adviser to donors', RED, 2070, 1710, 830),
-         ('ARC', 'At ARC', GREY, 100, 2165, 830), ('Elsewhere', 'Other jobs', GREY, 2070, 2165, 830))
-BH = 376
-FOUNDS = 'Its founder'
-FOUNDER = 'ARC\u2019s founder, Paul Christiano'
-STEPS = (('2023', 'Anthropic trustee', RED), ('2024', 'U.S. AI Safety Institute', GREEN), ('2026', 'OpenAI Foundation board', RED))
-FOOT = '{} not found. METR says it takes no money from AI companies.'
+PAPER, INK, SEC, MUT, HAIR = '#faf9f5', '#141413', '#4a4843', '#77736a', '#e1dcd0'
+ACC, ACCT, GREY, BAND, PALE = '#c96442', '#9a3e20', '#b9b4a7', '#e6b9a4', '#e9e6dd'
+W, mx = 3000, 130
+HEAD = (('One nonprofit\u2019s people now sit at', INK), ('METR, Anthropic, OpenAI', ACCT), ('and in government.', ACCT))
+ORIGIN = ('ARC', 'The {} people on the Alignment Research Center\u2019s team pages, 2022 to 2024')
+# key in counts.tsv, words of the line, whether it is the point
+ROWS = (('METR', 'METR, which tests AI', True), ('Anthropic', 'Anthropic', True), ('Government', 'Government', True),
+        ('AI bills', 'Group that backs AI bills', True), ('Donors', 'Adviser to AI donors', True),
+        ('ARC', 'Still at ARC', False), ('Elsewhere', 'Other jobs', False), ('Not found', 'Not found', False))
+FOUNDER = 'The founder, Paul Christiano, one of the four at ARC:'
+STEPS = (('2023', 'Anthropic trustee'), ('2024', 'U.S. AI Safety Institute'), ('2026', 'OpenAI Foundation board'))
+FOOT = 'METR was ARC\u2019s test team until 2024. It says it takes no money from AI companies.'
 SOURCES = 'Sources: 16 team pages and later papers.'
 
 
@@ -31,15 +26,13 @@ def counts():
 
 def words():
     c = counts()
-    return ' '.join([t for t, _ in HEAD] + [HOUSE[0], str(sum(c.values())), *HOUSE[1:]] + [f'{b[1]} {c.get(b[0], FOUNDS)}' for b in BOXES]
-                    + [FOUNDER] + [f'{a} {b}' for a, b, _ in STEPS] + [FOOT.format(c['Not found'])])
+    return ' '.join([t for t, _ in HEAD] + [ORIGIN[0], ORIGIN[1].format(sum(c.values()))] + [f'{c[k]} {t}' for k, t, _ in ROWS]
+                    + [FOUNDER] + [f'{a} {b}' for a, b in STEPS] + [FOOT])
 
 
 def draw():
     from PIL import Image, ImageDraw, ImageFont
     c = counts()
-    im = Image.new('RGB', (W, H), PAPER)
-    D = ImageDraw.Draw(im)
     cache = {}
 
     def font(name, size, weight):
@@ -53,66 +46,74 @@ def draw():
             cache[name, size, weight] = f
         return cache[name, size, weight]
 
-    serif = lambda s, w=640: font('newsreader.woff2', s, w)
+    serif = lambda s, w=620: font('newsreader.woff2', s, w)
     sans = lambda s, w: font('inter.woff2', s, w)
-
-    def fit(make, t, s, width):
-        while D.textlength(t, font=make(s)) > width:
-            s -= 2
-        return make(s)
-
-    y = 50
-    f = fit(serif, HEAD[0][0], 230, W - 2 * mx)
+    im = Image.new('RGB', (W, 3400), PAPER)
+    D = ImageDraw.Draw(im)
+    size = 230
+    while D.textlength(HEAD[0][0], font=serif(size)) > W - 2 * mx:
+        size -= 2
+    y = 70
     for t, col in HEAD:
-        D.text((mx, y), t, font=f, fill=col)
-        y += round(f.size * 1.1)
+        D.text((mx, y), t, font=serif(size), fill=col)
+        y += round(size * 1.08)
 
-    # the house
-    hx, hw, top, base, eave = W // 2, 660, 900, 2440, 1290
-    # the arrows, as broad as the number of people
-    for key, _, col, x, by, w in BOXES:
-        left = x < hx
-        sx = hx - hw // 2 if left else hx + hw // 2
-        ex = x + w + 14 if left else x - 14
-        ey = by + BH // 2
-        sy = {800: 1400, 1255: 1590, 1710: 1880, 2165: 2150}[by]
-        th = 14 + 9 * c.get(key, 1)
-        a = math.atan2(ey - sy, ex - sx)
-        hl, hh = 90, th / 2 + 38
-        bx, by2 = ex - hl * math.cos(a), ey - hl * math.sin(a)
-        nx, ny = -math.sin(a), math.cos(a)
-        D.polygon([(sx + nx * th / 2, sy + ny * th / 2), (bx + nx * th / 2, by2 + ny * th / 2), (bx + nx * hh, by2 + ny * hh), (ex, ey),
-                   (bx - nx * hh, by2 - ny * hh), (bx - nx * th / 2, by2 - ny * th / 2), (sx - nx * th / 2, sy - ny * th / 2)], fill=col)
-    D.polygon([(hx - hw // 2 - 80, eave), (hx, top), (hx + hw // 2 + 80, eave)], fill=INK)
-    D.rectangle((hx - hw // 2, eave - 2, hx + hw // 2, base), fill=INK)
-    D.text((hx, 1190), HOUSE[0], font=sans(150, 800), fill=PAPER, anchor='mm')
-    D.text((hx, 1700), str(sum(c.values())), font=serif(460), fill=PAPER, anchor='mm')
-    D.text((hx, 1960), HOUSE[1], font=sans(110, 700), fill=PAPER, anchor='mm')
-    D.text((hx, 2085), HOUSE[2], font=sans(84, 600), fill='#d9d5c9', anchor='mm')
-    for i, t in enumerate(HOUSE[3:]):
-        D.text((hx, 2230 + 100 * i), t, font=sans(80, 700), fill=PAPER, anchor='mm')
-    for key, t, col, x, by, w in BOXES:
-        D.rectangle((x, by, x + w, by + BH), fill='#ffffff', outline=col, width=10)
-        D.text((x + w // 2, by + 146), str(c[key]) if key in c else FOUNDS, font=serif(240 if key in c else 132), fill=col, anchor='mm')
-        D.text((x + w // 2, by + 286), t, font=fit(lambda s: sans(s, 750), t, 96, w - 60), fill=INK, anchor='mm')
+    # where the lines come from
+    y += 90
+    D.text((mx, y), ORIGIN[1].format(sum(c.values())), font=sans(72, 450), fill=SEC, anchor='ls')
+    top = y + 90
 
-    # the founder
-    y = 2640
-    D.line((mx, y, W - mx, y), fill=INK, width=6)
-    D.text((mx, y + 40), FOUNDER, font=sans(108, 750), fill=INK)
-    y += 210
-    gap, cw = 60, (W - 2 * mx - 120) // 3
-    for i, (day, t, col) in enumerate(STEPS):
-        x = mx + i * (cw + gap)
-        D.rectangle((x, y, x + cw, y + 340), fill=col)
-        D.text((x + 45, y + 110), day, font=sans(120, 800), fill='#ffffff', anchor='lm')
-        D.text((x + 45, y + 240), t, font=sans(68, 700), fill='#ffffff', anchor='lm')
-    y += 400
-    D.text((mx, y), FOOT.format(c['Not found']), font=fit(lambda s: sans(s, 600), FOOT.format(c['Not found']), 90, W - 2 * mx), fill=SEC)
-    D.text((mx, y + 130), SOURCES, font=fit(lambda s: sans(s, 550), SOURCES, 54, W - 2 * mx), fill=MUT)
-    y += 230
-    if y > H:
-        raise ValueError(f'the card is too short: {y}')
+    # one flow: every band is as broad as its number of people
+    unit, gap, x0, x1, bar = 28, 116, mx, 1560, 26
+    high = unit * sum(c.values()) + gap * (len(ROWS) - 1)
+    k = 3     # the bands are drawn three times as large and made smaller, so that their edges are smooth
+    big = Image.new('RGB', (W * k // 1, (high + 40) * k), PAPER)
+    B = ImageDraw.Draw(big)
+    left0 = (high - unit * sum(c.values())) / 2
+    left, right, places = left0, 0.0, []
+    for key, t, point in ROWS:
+        h = unit * c[key]
+        n, up, down = 160, [], []
+        for i in range(n + 1):
+            s = i / n
+            e = s * s * s * (s * (6 * s - 15) + 10)
+            x = x0 + bar + (x1 - x0 - bar) * s
+            up.append((x * k, (left + (right - left) * e) * k))
+            down.append((x * k, (left + h + (right - left) * e) * k))
+        B.polygon(up + down[::-1], fill=BAND if point else PALE)
+        B.rectangle((x1 * k, right * k, (x1 + bar) * k - 1, (right + h) * k - 1), fill=ACC if point else GREY)
+        places.append((right + h / 2, key, t, point))
+        left += h
+        right += h + gap
+    B.rectangle((x0 * k, left0 * k, (x0 + bar) * k - 1, left * k - 1), fill=INK)
+    im.paste(big.resize((W, high + 40), Image.LANCZOS), (0, top))
+    D = ImageDraw.Draw(im)
+    y = top + round(left0) - 34
+    D.text((mx, y), str(sum(c.values())), font=serif(170), fill=INK, anchor='ls')
+    D.text((mx, y - 146), ORIGIN[0], font=sans(84, 750), fill=INK, anchor='ls')
+    for m, key, t, point in places:
+        y = top + m + 32
+        D.text((x1 + bar + 190, y), str(c[key]), font=serif(136 if point else 108), fill=ACCT if point else MUT, anchor='rs')
+        D.text((x1 + bar + 235, y), t, font=sans(84 if point else 72, 650 if point else 450), fill=INK if point else MUT, anchor='ls')
+    y = top + high + 80
+
+    # the founder, one quiet line, and the foot
+    D.line((mx, y, W - mx, y), fill=HAIR, width=4)
+    y += 56
+    D.text((mx, y), FOUNDER, font=sans(76, 700), fill=INK)
+    y += 108
+    x = mx
+    for i, (day, t) in enumerate(STEPS):
+        D.text((x, y), day, font=sans(66, 700), fill=ACCT)
+        x += D.textlength(day + ' ', font=sans(66, 700))
+        D.text((x, y), t, font=sans(66, 450), fill=INK)
+        x += D.textlength(t, font=sans(66, 450)) + 70
+    if x - 70 > W - mx:
+        raise ValueError('the line of the founder is too long')
+    y += 130
+    D.text((mx, y), FOOT, font=sans(62, 450), fill=SEC)
+    D.text((mx, y + 90), SOURCES, font=sans(54, 450), fill=MUT)
+    y += 190
     return im.crop((0, 0, W, y))
 
 
