@@ -1,0 +1,12 @@
+who	day	what	dollars	kind	paper
+Dario Amodei	2014-01-07	"We’ve recently started paying Dario for work", out of a grant from Good Ventures; advice on research in biology and medicine		paid work	donor_life_sciences_20140107.txt
+Dario Amodei	2021-05-28	Dustin Moskovitz takes part in Anthropic’s first round of investors, $124 million in all		investment	anthropic_20210528.txt
+Dario Amodei	2020-09-11	a report of the donor group calls Amodei "one of our technical advisors"; no paper we read says that this advice was paid		adviser	donor_report_20200911.txt
+Stuart Russell	2016-08-29	award "to support the launch of a Center for Human-Compatible Artificial Intelligence (AI), led by Professor Stuart Russell"	5555550	award	chai_launch_20160829.txt
+Stuart Russell	2023-06-30	payments of Good Ventures to the center, July 2016 to June 2023	9579968	paid	tax_returns_good_ventures.txt
+Stuart Russell	2020-01	award to the publicity firm Press Shop "to support expenses related to publicizing Professor Stuart Russell’s book"	17000	award	donor_old_pages.txt
+Yoshua Bengio	2017-07	"$1.6 million of this grant will support Professor Yoshua Bengio and his co-investigators"	1600000	award	donor_mila_2017.txt
+Stuart Russell	2021-01	award for five more years of the center	11955246	award	donor_awards_archive.csv
+Yoshua Bengio	2023-05	award to the institute for a workshop on human-level AI, led by Jacob Steinhardt	50000	award	donor_awards_archive.csv
+Yoshua Bengio	2025-06-30	payments of Good Ventures to the institute after the hearing	2936000	paid	tax_returns_mila.txt
+the Center for AI Safety	2023-06-30	payments of Good Ventures in the year to June 30, 2023	9185729	paid	tax_returns_good_ventures.txt
