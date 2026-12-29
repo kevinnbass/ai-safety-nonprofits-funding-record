@@ -1,0 +1,33 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	the group's list of bills	https://secureaiproject.org/bills-we-support	saip_bills.html	2026-12-28	116491d4e08ba42edc97f9939c99e8f8c128aee85d4a4a613eb81480ee07f5b0
+S2	the group's page on itself	https://secureaiproject.org/about	saip_about.html	2026-12-28	760bcf12642504291b1611f15f1700c5ea69a469078f374392390faf20533b98
+S3	the group's policy paper for California	https://secureaiproject.org/california-policy	saip_california-policy.html	2026-12-28	dfd606f2f52cec98b67d03af618c943cb464a166b2383d3dcba136b0ab10067c
+S4	staff page	https://secureaiproject.org/team/kyle-scott/	team_kyle-scott.html	2026-12-28	d037041e636bb6b731e6cf11c82a8894aaa3468de7fdd0bc6616e1117fa6b048
+S5	staff page	https://secureaiproject.org/team/becky-white/	team_becky-white.html	2026-12-28	f8640257cf12f9e6b873e7c2ce92136cbe0a7b0120a784e5b812106c8e1aa4a3
+S6	staff page	https://secureaiproject.org/team/andrew-kane/	team_andrew-kane.html	2026-12-28	63bf26eb0a7a69af1e8bf300debb11cd622e1aff195c4ed44bf6a96a4721db8d
+S7	staff page	https://secureaiproject.org/team/nick-beckstead/	team_nick-beckstead.html	2026-12-28	85b14b98f7ff4fde65a1a8cf6b163c8340ce4da0c1bf2cd00a0c989778dc5028
+S8	tax return for 2024	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202513189349205566_public.xml	saip_990_2024.xml	2026-12-28	5793c0e767fdde6f19f4f5a6111ebc47e1ec0bdd434355840480e12b3dc80e27
+S9	tax return for 2025	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202623209349331287_public.xml	saip_990_2025.xml	2026-12-28	232b48fb649e2b18849340a67978394f8145407bb798b4e06b4844a57d0d54eb
+S10	Survival and Flourishing Fund, 2025	https://survivalandflourishing.fund/2025/recommendations	sff_2025.html	2026-12-28	040789e45f8acdca974b87d19b9263fd80da9e8becc6909a68aadcda2c4260e8
+S11	California SB 53, the senator's release	https://sd11.senate.ca.gov/news/governor-newsom-signs-senator-wieners-landmark-ai-law-set-commonsense-guardrails-boost	ca_sb53_wiener.html	2026-12-28	e056a8adbd06d30e37a75b8df1f4e344a0ae2c6b3d792ed202da1fa0a8271d03
+S12	New York lobbying register	https://data.ny.gov/resource/qym9-xzj6.json?form_submission_id=737279	ny_client_737279.json	2026-12-28	f7311152ec437843d82f5478ed6589d5b114ff25644cdf2b57c340838af3e9bb
+S13	Illinois SB 315, on the signing	https://www.transparencycoalition.ai/news/illinois-gov-pritzker-signs-landmark-ai-safety-measures-act-into-law	il_tc_release.html	2026-12-28	8d2e61ef8a3ff9c3c4b4c76494bab44aa63f5e08c8d5d44a0ae1e59badf2b2d4
+S14	Illinois SB 315, the text as passed, in the Frontier Ledger's copy, since the state's site refuses our programs	https://www.ilga.gov/ftp/legislation/104/SB/10400SB0315enr.htm	il_sb315_sentences.tsv	2026-12-28	e3f67da089fa023e2bd8f3c305f008e22fd1e6e64d450da222d1059b1337f69c
+S15	California AB 1, the author's release	https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform	ca_ab1_release.html	2026-12-28	00fe2cb32146b0e76579ea3ec65750b0ab8be828171edfaa473c2fc2d16826fc
+S16	California AB 1, the text on the sponsors' site	https://assureact.org/text/	assureact_text.html	2026-12-28	de3031aa4549365a41a6096fc6957ccb8c36fa263987edfee59c363ecae8f04c
+S17	California SB 27, the author's release	https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure	ca_sb27_release.html	2026-12-28	9fdba1d5dd2375d148dd258163b0d7365bd1f7c99786909e2513798e5cc46735
+S18	California SB 27, the sponsors' guide	https://humancontrolact.org/bill/section-by-section/	humancontrol_sections.html	2026-12-28	a1c0566744b62add703356f919bbc845b72b47af7eaa02f212547740614b2a47
+S19	New Jersey A5864, the text	https://pub.njleg.state.nj.us/Bills/2026/A6000/5864_I1.HTM	nj_a5864_text.htm	2026-12-28	10422a70bd3b0616e7b12072943122e45ccf3573c4cd4e786b94779605a8653c
+S20	Massachusetts S.3228, the text	https://malegislature.gov/Bills/194/S3228.pdf	ma_s3228.pdf	2026-12-28	94d087f950452ec710641eaab55b12cd07a8e8d891ea561c9e553d34fb32d3eb
+S21	Michigan HB 4668, the text	https://www.legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2025-HIB-4668.htm	mi_hb4668_text.htm	2026-12-28	7d5b6a7061c15d8ff2b458e19317d473a5e6a357786b9a649276f8e359621f72
+S22	Utah HB 286, TechBuzz News	https://www.techbuzznews.com/utah-extends-its-child-safety-tech-playbook-to-ai-with-new-transparency-rules-for-big-developers/	ut_techbuzz.html	2026-12-28	ba1472e87344997bda4fcc72813c23c0eab8605c6bfcccb6d43fd581d2950a5f
+S23	Nebraska, lobbyists by bill	https://nebraskalegislature.gov/FloorDocs/Current/PDF/Lobby/activity_final_by_bill.pdf	ne_lobby_by_bill.pdf	2026-12-28	33779c38a3014a219c56a3ad9402b03b41b8bdfcf577776110ac17e096ea5aca
+S24	Tennessee HB 1898, StateScoop	https://statescoop.com/ai-safety-bill-tennessee-amended-by-white-house/	tn_statescoop.html	2026-12-28	ee62feaa41ede3cd11981102b0168d920571490e76d56976c7595e7fb51ecbb2
+S25	Colorado lobbying register	https://data.colorado.gov/resource/sche-yqzf.csv?billnumber=HB25-1212&clientname=Secure%20AI%20Project	co_lobby.csv	2026-12-28	59470e687a680967666745f36c4bdd8f8b28ae3197ecc909d58f1ffb6b52e66a
+S26	New York A3283, its days and its veto	https://assembly.state.ny.us/leg/?bn=A03283&term=2025&Summary=Y&Memo=Y&Text=Y&Actions=Y	ny_a3283.html	2026-12-28	5d6f08a924605d6215b356681ca26eab9e30025e09470566ce0a52f472da321e
+S27	METR on its money	https://metr.org/about	metr_about.html	2026-12-28	c156185762bccae2cff01ce5c2d2825d53e78d5ad32003bd6114aed9c3c7a712
+S28	Anthropic, first funding round	https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems	anth_seriesa.html	2026-12-28	46194fa76cfc60e6ca24dff2f936f3da7b0a933940a42e58f32c79aca607bccd
+S29	outlines of the states, U.S. Census Bureau	https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_state_20m.zip	census_states_20m.zip	2026-12-28	0fd2d6562708ff8182c00d5d25b5556d049ecf2794d97b89ed2dac4d5e9e2c8d
+S30	Nebraska, transcript of the hearing on LB 1083, Feb. 9, 2026	https://nebraskalegislature.gov/FloorDocs/109/PDF/Transcripts/Banking/2026-02-09.pdf	ne_hearing_20260209.pdf	2026-11-25	89ac4cf45fd990a6ace4c7ffc19444bc5cdf2a1ffcd23c6a2229c25ea49695c7
+S31	Alignment Research Center, Team, last changed Nov. 27, 2026	https://www.alignment.org/team/	arc_team_today.html	2026-12-28	07db8818f7406e066234a3e2eb2e520e0eb8323db9f7899aeffa2b9514938d46
+S32	METR, leaving the Alignment Research Center, Sept. 19, 2023	https://metr.org/blog/2023-09-19-spin-out-announcement/	metr_spinout.html	2026-12-28	2d60088efb88d8cec61b771a8b2476985adeb49cee1ea3c9dbe9add9fe5cd863
