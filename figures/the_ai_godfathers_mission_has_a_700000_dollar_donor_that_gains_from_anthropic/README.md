@@ -36,7 +36,7 @@ On September 16 Bernie Sanders had Hinton speak to members of both chambers [beh
 
 Open Philanthropy, now Coefficient Giving, recommends grants for Good Ventures. [The lines as printed](tables/the_gift_in_the_papers.tsv).
 
-## The other godfather
+## Another godfather
 
 Yoshua Bengio’s new nonprofit LawZero [named Open Philanthropy](https://lawzero.org/en/news/yoshua-bengio-launches-lawzero-new-nonprofit-advancing-safe-design-ai) in June 2025 among those who "have made donations to the project as part of its incubation phase".
 
