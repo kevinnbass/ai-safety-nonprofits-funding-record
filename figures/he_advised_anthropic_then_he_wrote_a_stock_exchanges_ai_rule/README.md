@@ -42,6 +42,8 @@ The proposed rule asks every company that joins for an "Embedded Evaluator", an 
 - [Juniper Ventures](https://juniperventures.xyz/) lists Apollo among its investments: "pre-seed + series A lead & board". It also lists Gray Swan, Haize Labs (sold since) and an insurer that certifies AI agents, and it has Anthropic among "previous angel investments".
 - The same page says: "We’re backed by people like Reid Hoffman, Woj Zaremba, Eric Ries, Geoff Ralston, Jan Leike, and Elizabeth Yin." [A guide for donors](https://foundation-layer.ai/getting-started) names Ries as a backer, too.
 
+Two months before the filing Dario Amodei, the head of Anthropic, had [asked for the same kind of examiner](https://darioamodei.com/post/we-must-pace-the-frontier): "Each frontier AI company commits to giving ongoing, employee-like access to a team of embedded third-party evaluators (such as METR)". The filing says that "embedded" "reflects the Evaluator’s continued access to the Segment Company’s personnel, systems, and information". It also asks for a "Pacing Policy". It doesn’t name the essay or Amodei, and no paper found says that the one comes from the other.
+
 ## One more tie
 
 On August 26, 2021 [Asana and Twilio](https://www.ltse.com/blog/welcoming-asana-and-twilio-to-the-long-term-stock-exchange/) became the exchange’s first two companies. Dustin Moskovitz headed Asana then, and had been in [Anthropic’s first round of investors](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems) three months before.

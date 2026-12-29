@@ -14,6 +14,8 @@ On May 30, 2023 the [Center for AI Safety](https://safe.ai/work/press-release-ai
 
 So two of the three backed the center before the warning, and the third began to give three months after it. Good Ventures’ two awards have the dates November 16, 2022 and April 18, 2023, and the bar begins with the first. The money itself came in 2023: the center’s return for 2022 has $6,658,500 in gifts, at least $6.5 million of it from FTX. The return of Good Ventures doesn’t say if it came before May 30. A third award, $1,433,000 of February 2, 2023 for a fellowship and prizes, isn’t in that return and isn’t counted here.
 
+After the warning came one more, $1,866,559 of October 2023. The donor group [calls it](https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv) an "exit grant" that "will provide CAIS with approximately one year of operational support". Good Ventures paid it in its year to June 30, 2024, by [its tax return](https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202501349349105365_public.xml). The list that we saved has no later award to the center.
+
 [The table behind the time line](tables/the_three_investors.tsv) · [The payments, one by one](tables/the_payments.tsv)
 
 - For 2022, its first year, the center reported [$6,658,500 in gifts](https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202313199349329581_public.xml).

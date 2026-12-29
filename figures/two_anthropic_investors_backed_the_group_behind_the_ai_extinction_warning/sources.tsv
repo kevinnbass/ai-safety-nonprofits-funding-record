@@ -23,3 +23,4 @@ Center for AI Safety, statement of November 2026	https://safe.ai/news/anthropic-
 The donor group’s award list, now Coefficient Giving, saved on that day		award_list.txt	2026-12-23	9d43f0e992fc873ff559cc736cc2926e7335be153ca32d3b103c6fe94090f0d2
 OpenAI, tax returns for 2023 to 2025, the three rows	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202413189349309791_public.xml	openai_gifts.txt	2023-12-31 to 2025-12-31	37a67c671ee13277153289912c7de47e601b5015d434c1723a3c02fec95eec93
 Politico, as printed by Yahoo News, text	https://www.yahoo.com/news/billionaire-backed-network-ai-advisers-090000786.html	politico_20231013.txt	2023-10-13	7e7f5fae88e269abc95539af1930fe49967b34f14fb13f486e8a0259b8081415
+Open Philanthropy on its award of October 2023, text	https://www.openphilanthropy.org/grants/center-for-ai-safety-exit-grant-october-2023/	donor_exit_grant_202310.txt	2023-10	377770cd90a23af07297f6d1b3cf9b9349413c0a824ec90fbe3103c01bebb900

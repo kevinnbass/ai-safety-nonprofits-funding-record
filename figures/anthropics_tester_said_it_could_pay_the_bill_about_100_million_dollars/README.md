@@ -11,7 +11,7 @@ METR is one of the groups that test how dangerous the big AI models are. It take
 | October 14, 2026 | "Though we accept a large amount of free model access, we ensure that we can afford to pay for any free tokens we receive without materially affecting our operations." ([Our approach to risk assessment](https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/)) |
 | December 22, 2026 | "We were given a very large inference budget, and used tokens on the order of $100M at public API prices during our investigation." ([Report on Anthropic](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/)) |
 
-A team of METR’s was inside Anthropic from September 28 to December 11, 2026. The sentence of October came out in the third week. Further down the report says "roughly $100M at public API prices".
+A team of METR’s was inside Anthropic from September 28 to December 11, 2026. The sentence of October came out in the third week. Other METR staff had been at it since the summer: "From August 12 to October 29, 2026, METR staff performed a high-access evaluation at Anthropic", says [a report of November 5](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/), with free tokens, too. Its checklist has this: "Note also that METR’s work with nonpublic models and use of free tokens incentivize a cordial relationship with AI companies." Further down the report says "roughly $100M at public API prices".
 
 ## METR’s own rule on free computing
 
