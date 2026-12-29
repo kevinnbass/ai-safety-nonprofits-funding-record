@@ -1,0 +1,21 @@
+paper	address	file	day	sha256
+Table, every mention	tables/every_mention.tsv		2026-12-29	82a2eabeff898831a8b4bd13e1f2c323956395f8688e21981bfa1602ba4b898f
+Table, the counts	tables/names_in_both_texts.tsv		2026-12-29	bbb65f9aa25b311d99ce994ec511fa055805d13033dee0412db069a499ac76ab
+Table, LawZero’s first donors	tables/lawzeros_first_donors.tsv		2026-12-29	1766578f9dd23058ab24c27bd863a40468e6a2a1886157499e2e643836e1f9e4
+UN scientific panel on AI, brief, version 1	https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks	un_brief.pdf	2026-09-21	f4f5bb9d83e8297673b3453c91e17a044686365a0634221b66c4bae1b4c5cfa5
+Lu and Bengio, AI Safety: Not Optional, Not Later	https://arxiv.org/abs/2609.10630	lu_bengio.pdf	2026-09-09	d40221d4993ed489330bf08b2fc1c68cc57a1db2a465dbcf09de1cd526d49124
+UN scientific panel on AI, members, read on that day	https://www.un.org/independent-international-scientific-panel-ai/en/panel-members	un_members.html	2026-12-29	5a419df008def6a3fc941329c49719af68f6475f06ead9d25a98254aef15db00
+UN scientific panel on AI, questions and answers, read on that day	https://www.un.org/independent-international-scientific-panel-ai/en/faq	un_faq.html	2026-12-29	3574ec494e636ded5cd2dc24b73c7de685389228859598cabcf403f37fe2dda9
+UN scientific panel on AI, report of July 1, 2026	https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report	un_preliminary_report.pdf	2026-07-01	7939c552f36bdc05896b90f512da3faefe32987a2d5cb83f6ee0a0f2c673ba31
+Anthropic, three incidents	https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals	anthropic_three_incidents.html	2026-07-30	22c015692234ed254d0b5ff1c7324b561e50a870deca1a237b6f62d4240570fa
+Anthropic, first round	https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems	anthropic_20210528.txt	2021-05-28	716a60f40b182d152e6653d31fbac603ea94a724326f3bfcb9c348744f67e202
+LawZero, launch	https://lawzero.org/en/news/yoshua-bengio-launches-lawzero-new-nonprofit-advancing-safe-design-ai	lawzero_launch.html	2025-06-03	768bb1b7524532422715843fbcb1022117d59397f7655f79bcdcacc0e0a363d8
+LawZero, on its backers	https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany	lawzero_300m.html	2026	7d1131d38aa1de2d1f53ffaf3e7fb3cd470c9f14e4493debc406c22a7cc65c9a
+Schmidt Sciences, about, read on that day	https://www.schmidtsciences.org/about/	schmidt_about.html	2026-12-29	0ea780d59c13db805797c5b94bbd7583cdd9cec9cd9206e732aa9179001aedf3
+Coefficient Giving on Dustin Moskovitz	https://coefficientgiving.org/team/dustin-moskovitz/	moskovitz_team_page.txt	2025-11-14	0ae730037e48843573dc7e68348247716c4a10e0ee0e347570c7c316d8828134
+METR on Yoshua Bengio, read on that day	https://metr.org/team/yoshua-bengio/	metr_bengio.html	2026-10-08	b609515c1353effc12acc9839305a5096dbaa39c8cc308970065ef925fdaedf5
+METR, investigation	https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/	metr_investigation.html	2026-08-26	44fead433c0932f5a49b388f145bdc0f99e01b56806f2993c9c676773b9669fd
+Anthropic, Agentic Misalignment	https://www.anthropic.com/research/agentic-misalignment	anthropic_misalignment.html	2025-06	6b593b7bc7f7d29bd44b34124c2557d7a9c6f0ef4513cf8e8699c819e9456d09
+The same study on arXiv	https://arxiv.org/abs/2510.05179	arxiv_2510.html	2025-10-16	d8815efaddebe404130ddf7009e77acc35fd7fcfeda95727c1f30cd3b21366c1
+METR, about, copy of that day in the Internet Archive	https://web.archive.org/web/20250107002813id_/https://metr.org/about	metr_about_20250107.html	2025-01-07	61a4aec227ae817c95c22668b5c1229e1a790d1e975d55e5359fb391a4562f9e
+UN scientific panel on AI, press release on the brief	https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-09/Press%20Release_Thematic%20Brief_AI%20Agents%2C%20Misalignment%20and%20the%20Risk%20of%20Losing%20Human%20Control_AI%20Scientific%20Panel.pdf	un_press_release.pdf	2026-09-21	29e1a131ef70cf20711ac72fd2ea8684fbda77d46893a2a82e9f8cba360a73ba

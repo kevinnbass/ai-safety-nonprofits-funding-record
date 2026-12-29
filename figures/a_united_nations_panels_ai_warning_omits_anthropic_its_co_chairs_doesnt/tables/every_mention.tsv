@@ -1,0 +1,48 @@
+text	page	name	from the left, share of the page	from the top, share of the page	word as printed
+UN brief	1	OpenAI	0.2831	0.4801	OpenAI-Hugging
+UN brief	4	OpenAI	0.1895	0.2008	OpenAI-Hugging
+UN brief	4	OpenAI	0.4291	0.2362	OpenAI’s
+UN brief	4	OpenAI	0.8325	0.2539	OpenAI’s
+UN brief	4	OpenAI	0.3254	0.3940	OpenAI
+UN brief	5	OpenAI	0.6135	0.2008	OpenAI-Hugging
+UN brief	6	OpenAI	0.7753	0.1190	OpenAI-
+UN brief	6	OpenAI	0.5540	0.2204	OpenAI
+UN brief	6	OpenAI	0.6906	0.3088	OpenAI’s
+UN brief	6	OpenAI	0.5540	0.7293	OpenAI
+UN brief	6	OpenAI	0.7274	0.8000	OpenAI
+UN brief	6	OpenAI	0.3113	0.9069	OpenAI
+UN brief	7	OpenAI	0.1325	0.4635	OpenAI’s
+UN brief	7	OpenAI	0.8534	0.4976	OpenAI
+UN brief	7	OpenAI	0.5743	0.5506	OpenAI
+UN brief	7	OpenAI	0.7478	0.5506	OpenAI
+UN brief	9	OpenAI	0.6729	0.2249	OpenAI
+UN brief	9	OpenAI	0.6648	0.2425	OpenAI
+UN brief	11	OpenAI	0.8485	0.8392	OpenAI
+UN brief	12	OpenAI	0.7753	0.3733	OpenAI
+UN brief	13	OpenAI	0.5393	0.2690	OpenAI
+UN brief	15	OpenAI	0.2280	0.4887	OpenAI,
+UN brief	16	OpenAI	0.6370	0.6554	OpenAI
+UN brief	19	OpenAI	0.1503	0.1990	OpenAI.
+UN brief	19	OpenAI	0.2353	0.2096	OpenAI.
+UN brief	19	OpenAI	0.1690	0.2528	OpenAI/Hugging
+UN brief	19	OpenAI	0.4513	0.8694	OpenAI.
+paper by Lu and Bengio	1	OpenAI	0.2308	0.5999	OpenAI
+paper by Lu and Bengio	1	OpenAI	0.3331	0.6412	OpenAI’s
+paper by Lu and Bengio	1	OpenAI	0.2924	0.6757	OpenAI
+paper by Lu and Bengio	1	OpenAI	0.3576	0.7170	OpenAI
+paper by Lu and Bengio	2	Anthropic	0.1507	0.1488	Anthropic
+paper by Lu and Bengio	2	Claude	0.6507	0.1488	Claude
+paper by Lu and Bengio	2	Claude	0.2964	0.4657	Claude
+paper by Lu and Bengio	2	OpenAI	0.6582	0.6198	OpenAI
+paper by Lu and Bengio	3	OpenAI	0.6566	0.1009	OpenAI
+paper by Lu and Bengio	3	OpenAI	0.6295	0.2081	OpenAI
+paper by Lu and Bengio	3	OpenAI	0.6296	0.3530	OpenAI
+paper by Lu and Bengio	3	Anthropic	0.8245	0.4285	Anthropic’s
+paper by Lu and Bengio	3	OpenAI	0.6297	0.4854	OpenAI
+paper by Lu and Bengio	3	Anthropic	0.6634	0.6177	Anthropic
+paper by Lu and Bengio	3	Anthropic	0.6608	0.7375	Anthropic
+paper by Lu and Bengio	3	OpenAI	0.6871	0.7818	OpenAI
+paper by Lu and Bengio	4	OpenAI	0.6303	0.1009	OpenAI
+paper by Lu and Bengio	4	Anthropic	0.6360	0.1638	Anthropic
+paper by Lu and Bengio	4	OpenAI	0.6529	0.2458	OpenAI
+paper by Lu and Bengio	4	Claude	0.6913	0.3339	Claude
