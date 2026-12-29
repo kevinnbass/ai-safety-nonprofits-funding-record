@@ -1,0 +1,23 @@
+paper	address	file	day	sha256
+Table, the steps	tables/the_steps.tsv		2026-12-29	dcad97077b36ab1bacf3f6b0955cdb011bc174c9d90cd368e9e127864d4923e7
+Table, the five trustees	tables/the_five_trustees.tsv		2026-12-29	46253a7f2813ee92bd8499aaaf18d72190802f13083e64a78f2c294f1b3ece0b
+Table, the words in the statement	tables/words_in_the_statement.tsv		2026-12-29	ff438526e6bcfea17b149aa3871fbd78b3c00a7c11199df2502f378301cb8681
+Table, the payments	tables/paid_by_good_ventures.tsv		2026-12-29	ae92baeb36ba996b15c4a3d722f06c5316063f03d66dfccfc662016dce6f9606
+Anthropic to the Commerce Department	https://assets.claude.com/257e6352c677beeffcbce24233211887173a41dc.pdf	anthropic_ntia_202306.txt	2023-06	b10a93c560b464028637c398602a6edbf17ae18b9b01a690b70f143b054536e1
+Anthropic on that paper	https://www.anthropic.com/news/charting-a-path-to-ai-accountability	anthropic_ntia_page.txt	2023-06-13	1ac1c4c196b2eaaa4a47c5187ff7b16012a3742c6a60e9bdaf97836f6d2e2107
+Trust agreement, amended and restated, exhibit 99.1 to Anthropic’s registration papers		trust_agreement.txt	2023-06-29	3a5204b81dd908c55ed8aba3413b71e0980e0c71dd29c80efad8f9c772633cee
+Vox, changed on September 25, 2023	https://www.vox.com/future-perfect/23794855/anthropic-ai-openai-claude-2	vox_20230717.txt	2023-07-17	42639ccb76c395c18111ce80f6fb5b03c185348c01a9f4a3654fb210ab5786b0
+Review that quotes the list of trustees	https://thezvi.substack.com/p/anthropic-observations	review_20230725.txt	2023-07-25	02b0e119a08b8200000839411bf3ec0b1f400f9fba8a12770a3686fa0d13b8dc
+Dario Amodei, written statement to the Senate	https://www.judiciary.senate.gov/imo/media/doc/2023-07-26_-_testimony_-_amodei.pdf	statement_amodei.txt	2023-07-25	1c68de9b3e3fd9af777bedc771e84b212a9f0ebd874dcb1a0667e4a329ab6fe7
+Hearing 118-shrg53503, printed record	https://www.govinfo.gov/content/pkg/CHRG-118shrg53503/html/CHRG-118shrg53503.htm	hearing_20230725.txt	2023-07-25	e139f665eb08ac6ce25423b0abf011ff6ab3065b5d69d691ec5afa4ff12a461e
+The same record, pages 42 and 44	https://www.govinfo.gov/content/pkg/CHRG-118shrg53503/pdf/CHRG-118shrg53503.pdf	hearing_20230725.pdf	2023-07-25	2350cd8a18036ca160cebc331334759a81b5fb504550cb50923996a0dac09481
+Jason Matheny, testimony	https://www.rand.org/content/dam/rand/pubs/testimonies/CTA2600/CTA2654-1/RAND_CTA2654-1.pdf	matheny_20230308.txt	2023-03-08	49949b07fc6b6177e44afa95cac7738d8e7e53366b8afcec4c09054a110514ac
+Podcast with Dario Amodei	https://www.dwarkesh.com/p/dario-amodei	podcast_20230808.txt	2023-08-08	c8c552476a706f483df440881719606aeffead5a616e41a304702b818257892d
+Alignment Research Center on its testers	https://evals.alignment.org/blog/2023-09-19-spin-out-announcement/	arc_spin_20230919.txt	2023-09-19	9304f43553bddb3727800cef443b6d442768d53d1cced98a5378bba9346d6445
+Anthropic on its trust, as it stood later	https://www.anthropic.com/news/the-long-term-benefit-trust	trust_page.txt	2023-09-19	a6220f3b6378d8f8e0731dd62579b580683aab0dcc84a95e04d532947d2c5137
+House hearing 118hhrg54724, page 131, written answer, typed off		clark_answer_20240311.txt	2024-03-11	92cdc14514b5912cb6170e16bfe6bebec18aa78c6efe74f1a102fa1525342d4b
+Commerce Department on the AI Safety Institute	https://content.govdelivery.com/accounts/USDOC/bulletins/396a2b0	commerce_20240416.txt	2024-04-16	70a78dd4afbac6310490b036c1fc1140ae2cc8827f8c9930204269438323cb1f
+Senate Judiciary Committee, rules, 118th Congress		senate_judiciary_rules_2023.txt	2023	d4c0d25c4e2fa456f273aa561292a7ad3b6672080a2bbf812937fe7f7dceeb53
+Good Ventures, tax returns, rows with object ids		tax_returns_good_ventures.txt	2023-06-30	fefc545df4e8cb00387f6e456f0a07142a1179b36785e4c9bdffe349298d862f
+New York Post		nypost_20260915.txt	2026-09-15	98859fff7fdca72b09c52d1253d5c082c9ccb9fcaac1068905b69e73d84e9370
+Anthropic, first round	https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems	anthropic_20210528.txt	2021-05-28	716a60f40b182d152e6653d31fbac603ea94a724326f3bfcb9c348744f67e202

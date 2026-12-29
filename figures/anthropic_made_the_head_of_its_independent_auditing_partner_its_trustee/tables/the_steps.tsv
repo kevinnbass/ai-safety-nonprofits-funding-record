@@ -1,0 +1,18 @@
+day	what happened	the paper’s own words	paper
+2022-11	Anthropic begins to work with the center on tests	Since November 2022, Anthropic has worked closely with the Alignment Research Center (ARC)	anthropic_ntia_202306.txt
+2023-06-13	Anthropic publishes its paper for the Commerce Department	Anthropic is building a fine-tuning API for ARC, our independent auditing partner.	anthropic_ntia_202306.txt
+2023-06-29	the trust takes effect	pursuant to a trust agreement effective June 29, 2023	trust_agreement.txt
+2023-07-17	date of the Vox article with the five trustees (changed on September 25, 2023)	Paul Christiano , founder of the Alignment Research Center and former senior scientist at OpenAI	vox_20230717.txt
+2023-07-17	the same list	Jason Matheny , who leads the RAND Corporation	vox_20230717.txt
+2023-07-17	Amodei sits on Anthropic’s board, says the same article	Anthropic’s board has four members: Dario Amodei	vox_20230717.txt
+2023-07-25	a review out that morning quotes the same five	Jason Matheny , who leads the RAND Corporation	review_20230725.txt
+2023-07-25	written statement to the Senate, on tests	There are already nonprofit organizations, such as the Alignment Research Center, attempting to develop such tests.	statement_amodei.txt
+2023-07-25	written statement to the Senate, on AI and biology	RAND Corporation CEO Jason Matheny mentioned some similar concerns in his March 8th, 2023 Senate Testimony.	statement_amodei.txt
+2023-07-25	Senator Hawley asks	just help me understand some of the structure of your company, of Anthropic.	hearing_20230725.txt
+2023-07-25	written statement to the Senate, on evaluators	submitted its models to independent evaluators	statement_amodei.txt
+2023-07-25	Amodei at the hearing, on the tests	including tests by third parties and national security experts	hearing_20230725.txt
+2023-08-08	Amodei explains the trust on a podcast	It was described in a recent Vox article	podcast_20230808.txt
+2023-09-19	Anthropic on how the trustees were chosen	The Anthropic board chose these initial Trustees after a year-long search and interview process	trust_page.txt
+2023-12	Matheny leaves the trust	Jason Matheny (December 2023)	trust_page.txt
+2024-04	Christiano leaves the trust	Paul Christiano (April 2024)	trust_page.txt
+2024-04-16	Christiano becomes Head of AI Safety at the institute inside NIST	Paul Christiano, Head of AI Safety	commerce_20240416.txt
