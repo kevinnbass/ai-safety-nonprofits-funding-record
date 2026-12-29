@@ -1,0 +1,22 @@
+# What this page does not show
+
+- **That such laws lift Anthropic's stock.** No paper that we opened says so, and we didn't test it. That's the dashed arrow.
+- **That the money changed a story or a test.** No paper that we opened says so.
+- **That an award was paid with Anthropic stock.** Moskovitz names Anthropic "and a number of other investments", and says in the next sentence that a diversified portfolio makes them more liquid than newer funders. The shares weren't traded on an exchange before November 2026. The arrow says that the donor names the stock as a part of the reason, not that a share was sold.
+- **That the awards grew because the stock did.** They stand side by side by the year. They grew by 75 percent in 2024, too, before the value of March 2025 was printed.
+- **Who holds Moskovitz's shares,** how many there are and what they're worth. The $1.1 trillion is the whole company, not the investor's part.
+- **That Anthropic alone passed the Illinois law.** "Instrumental" is its chief executive's own word, with "I believe" before it.
+- **What the stock is worth today.** The $1.1 trillion is 13,219,642,276 shares at the offering price of $83. The prospectus prints both numbers and not the product. Options and unissued shares are left out. The $61.5 billion of March 2025 is a post-money valuation, which is counted another way.
+- **That all of the fund's money is one couple's.** Others give to it, too.
+- **When and how much was paid.** The days are the list's, and they can run late or differ from what the receiver prints. Epoch AI's own page has $22,732,096 for October 2026, the list has $68,796,286 for August 2026.
+- **What was paid out.** All sums of the fund are awards on its own list. The list runs behind: it shows two AI awards for August 2026, and the fund says that it committed $352 million in that month.
+- **That all 640 awards are for safety.** They carry the fund's AI label. Universities, single researchers and companies are among them, OpenAI with $30 million in 2017.
+- **That the $22 million is a part of the $653 million.** Two of Tarbell's four awards carry another label, and one is from 2024. A fifth award, $999,000 in 2023 to Training for Good, had the Tarbell fellowship in its title and isn't counted. AVERI's $5 million is a part of it.
+- **That AVERI made the Illinois law.** It gave feedback and endorsed it. The Secure AI Project and Anthropic worked on that law, too, by their own words. And no paper says that the $5 million paid for AVERI's work on it.
+- **That AVERI will get the work.** It runs pilot audits. Whom the companies will hire from 2028 is open.
+- **That Illinois has what Anthropic asks for.** Illinois wants an audit of compliance, once a year. Anthropic asks for evaluators inside the companies who judge the risk themselves. That goes further, and it would bind Anthropic, too.
+- **That the staff's gifts, the fund's awards and Tallinn's grant are one pile of money.** They're three streams.
+- **That Tallinn's $520,000 came out of Anthropic stock.** No paper says so.
+- **That the Secure AI Project wrote the audit rule in Illinois.** It supported the bill. Its other givers' names are withheld in its return.
+- **Who gave the stock to Daffy,** and which charities it will reach. The $2.1 billion is an expense in the books.
+- **That anybody on the circle acts in bad faith,** or that they planned it together.

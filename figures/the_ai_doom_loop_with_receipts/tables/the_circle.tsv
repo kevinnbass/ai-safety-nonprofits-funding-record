@@ -1,0 +1,7 @@
+arrow	from	to	on_the_card	what_the_paper_shows	when	paper	kind_of_paper	what_the_paper_does_not_show
+1	the stock	the fund	$1.1 trillion	Moskovitz, who launched the fund with Cari Tuna, names Anthropic, "and a number of other investments", as what its foundation gains from	August 26, 2026	S5, S17; the value: S1	a sentence of the donor	that an award was paid out of Anthropic stock, or that a share was sold
+2	the fund	the reporters	$653 million, $22 million	four awards to the Tarbell Center, which places AI reporters in newsrooms	November 2024 to February 2026	S4, S6	awards on the fund's own list	that the money changed a story
+3	the fund	the audit advocates	$5 million	one award to AVERI, titled "Third-Party AI Auditing & Advocacy"	August 12, 2025	S4, S15	an award on the fund's own list	that the award paid for the work on the Illinois bill
+4	the audit advocates	the law	Illinois	AVERI gave feedback on the bill and endorsed it; the law makes the biggest AI companies hire an outside auditor	signed July 6, 2026, from January 1, 2028	S10, S15	a sentence of the group, a sentence in a law	that the bill passed because of AVERI, or who gets the work
+5	Anthropic	the law	"instrumental"	Amodei, its chief executive: "instrumental" in enacting the Illinois law	December 6, 2026	S16	a sentence of the chief executive	what Anthropic did for the bill, or that it wrote it
+6	the law	the stock	dashed, no receipt	nothing		none	no paper	all of it: that such laws lift the stock
