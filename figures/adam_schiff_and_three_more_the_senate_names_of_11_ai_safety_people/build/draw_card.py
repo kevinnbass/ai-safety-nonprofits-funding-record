@@ -14,7 +14,8 @@ FOUR = ('Adam Schiff', 'Josh Turek', 'Troy Jackson', 'Peggy Flanagan')
 WHERE = ('California, next up in 2030', 'Iowa', 'Maine', 'Minnesota')
 FOOT = ("It's their own money, and it's legal. Lists of candidates are normal: 679 other people gave to Turek, Sherrod Brown, James Talarico and Mary Peltola in a single day. No paper shows who put these four together or who made the donation page. "
         "Of the eleven, eight work at Anthropic, Coefficient Giving or a group in the field, two had given to a PAC for AI rules, one had listed the Center for Effective Altruism. For Reed's $6,500 there can be a plain reason that we don't know.")
-SOURCES = "Sources: 14 reports to the Federal Election Commission, one of them ActBlue's; LessWrong, March 28 and 29, 2026; San Francisco Standard, September 24, 2026."
+BOX = "The weekend before September 22 Schiff invited Jackson and Flanagan to a roundtable with AI safety researchers in San Francisco. That weekend's fundraisers brought more than $750,000 for Flanagan, Jackson, Turek and the party's Senate committee. Ten of the 11 orders are older."
+SOURCES = "Sources: 14 reports to the Federal Election Commission, one of them ActBlue's; LessWrong, March 28 and 29, 2026; San Francisco Standard, September 24, 2026; Politico, as quoted by the Republicans' Senate committee, September 22, 2026."
 
 
 def table(name):
@@ -116,6 +117,10 @@ def draw():
             D.rectangle((x + 14, yy + 2, x + cw - 14, yy + 74), fill=ACC if us else '#d9d5c9')
             mid(x + cw / 2, yy + 10, r[q], sans(48, 700), '#ffffff' if us else SEC)
         yy += 86
+    lines = wrap(BOX, sans(52, 600), W - 2 * mx - 80)
+    D.rectangle((mx, yy + 14, W - mx, yy + 14 + 66 * len(lines) + 48), fill=SOFT)
+    para(mx + 40, yy + 38, BOX, sans(52, 600), W - 2 * mx - 80, INK, 66)
+    yy += 66 * len(lines) + 72
     y = yy + 34
 
     # panel 2: Reed

@@ -8,13 +8,13 @@ PAPER, INK, SEC, MUT, HAIR, ACC, ACCT, GREY, SOFT = '#faf9f5', '#141413', '#4a48
 W, H = 3600, 5200
 mx = 110
 KICK = 'OPEN PHILANTHROPY, NOW COEFFICIENT GIVING: ITS AWARDS FOR JUSTICE REFORM, 2016 TO 2021'
-HEAD = ('$12.7 million to police and prison abolitionists', "from AI safety's biggest donor.")
-FOOT = ('No award page says that the money was for abolishing the police. Two of the eight groups said it after their last award, and four of these pages have no day. The program had $207 million in awards, and a conservative foundation had almost $1 million of it. '
-        'The program left the donor in 2021. An award is not a payment.')
+HEAD = ('$12.7 million to police or prison abolitionists', "from AI safety's biggest donor.")
+FOOT = ('No award page says that the money was for abolishing the police. The words shown for at least four of the eight groups are later than their last award. The program had $207 million in awards, and a conservative foundation had almost $1 million of it. '
+        'The program left the donor in 2021, and Project NIA closed in 2023. An award is not a payment.')
 SOURCES = "Sources: Coefficient Giving's archive of its old award pages; the groups' own pages, June 28, 2018, September 21, 2022, December 5, 2026, and four read on December 28, 2026; Mariame Kaba and Andrea J. Ritchie in The Nation, September 2, 2022."
 MONTHS = 'January February March April May June July August September October November December'.split()
 ROWS = (('National Council for Incarcerated and Formerly Incarcerated Women and Girls', 'national_council.png'), ('Dignity and Power Now', 'dignity.png'), ('Community Justice Exchange', 'exchange.png'), ('Project NIA', 'kaba.png'), ('Grassroots Leadership', 'grassroots.png'), ('HEARD', 'heard.png'), ('Texas Organizing Project', 'texas.png'), ('Mijente', 'mijente.png'))
-SAY = {'National Council for Incarcerated and Formerly Incarcerated Women and Girls': 'National Council, for women who were in prison', 'Project NIA': 'Project NIA, for the work of Mariame Kaba', 'HEARD': 'HEARD, for deaf and disabled prisoners'}
+SAY = {'National Council for Incarcerated and Formerly Incarcerated Women and Girls': 'National Council, for women in and out of prison', 'Project NIA': 'Project NIA, for the work of Mariame Kaba', 'HEARD': 'HEARD, for deaf and disabled prisoners'}
 
 
 def table(name):
@@ -111,7 +111,7 @@ def draw():
         D.rectangle((mx, y + 204, mx + (left - 90) * d / 6719900, y + 234), fill=ACC)
         return y + h + 34
 
-    title(y, '1  Six would abolish the police or prisons. $12.7 million, and their own words')
+    title(y, '1  Six would abolish the police or prisons. $12.7 million from 2016 to 2021, and their words')
     y += 140
     for name, crop in ROWS[:6]:
         y = row(y, name, crop)

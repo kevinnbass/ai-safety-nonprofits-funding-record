@@ -1,6 +1,6 @@
 # What this page does not show
 
-- **Who made the list.** ActBlue's numbers show that each of the twelve gave to all four at once. We haven't seen the donation page, and no paper names anybody who put the four names together.
+- **Who made the list.** ActBlue's numbers show that each of the twelve gave to all four at once. We haven't seen the donation page, and no paper names anybody who put the four names together. That the other three raised money in California on a weekend in September, two of them on Schiff's invitation, is from a passage of Politico that the Republicans' Senate committee printed, and most of the orders are older.
 - **That the team of Stein-Perlman and Neyman recommended these four, or Reed, or that Citizens for Safe AI did.** The two wrote how they work and named neither.
 - **That the four campaigns knew about it.** Nothing here says so.
 - **Why it was $6,500 for Reed.** We only show that nobody else gave that sum to Reed in a single day.

@@ -9,7 +9,7 @@ W, H = 3600, 5200
 mx = 110
 KICK = "A COVID TRIAL IN LONDON, ITS CAMPAIGNERS AND ANTHROPIC'S SAFETY POLICY"
 HEAD = ('18 of 36 healthy volunteers', 'got Covid. On purpose.')
-FOOT = ("The British government paid for the study, an ethics committee approved it, and the volunteers agreed in writing. Six got an antiviral drug ahead of time. All 36 finished it healthy. The smell came back within 90 days for all but three, who were getting better. "
+FOOT = ("The British government paid for the study, an ethics committee approved it, and the volunteers agreed in writing. Six got an antiviral drug once tests had found the virus. All 36 finished it healthy. The smell came back within 90 days for all but three, who were getting better. "
         "No paper says that the campaign moved the government. The new policy still has two cases in which Anthropic would delay.")
 SOURCES = "Sources: Imperial College London; Britain's Health Research Authority; eClinicalMedicine, September 21, 2024; Coefficient Giving's archive of grant pages, May and November 2020; Anthropic, Responsible Scaling Policy 1.0, page 4; Holden Karnofsky on LessWrong, February 24, 2026."
 

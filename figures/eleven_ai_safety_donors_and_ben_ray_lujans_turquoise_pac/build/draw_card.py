@@ -102,7 +102,7 @@ def draw():
         D.ellipse((cx - q, cy - q, cx + q, cy + q), fill=ACC if i < 11 else '#c9c4b6')
     yy = round(yy + 6 * step) + 26
     third = (full - 120) / 3
-    for i, (n, t) in enumerate((('762', 'people gave to the campaign.'), ('11', 'of them gave to the PAC, too: $54,000, and $38,500 to the campaign. All 11 are AI safety donors, and none lives in New Mexico.'), ('5', 'did both in one ActBlue order. Nobody else did, in about 135,000 orders since January 2025. In all five ActBlue prints Anthropic.'))):
+    for i, (n, t) in enumerate((('762', 'people are named in the campaign\'s reports.'), ('11', 'of them gave to the PAC, too: $54,000, and $38,500 to the campaign. All 11 are AI safety donors, and none lives in New Mexico.'), ('5', 'did both in one ActBlue order. Nobody else did, in about 135,000 orders since January 2025. In all five ActBlue prints Anthropic.'))):
         x = mx + i * (third + 60)
         D.text((x, yy + 6), n, font=serif(210), fill=INK if i == 0 else ACCT)
         para(x, yy + 226, t, sans(54, 500), third, INK, 70)
