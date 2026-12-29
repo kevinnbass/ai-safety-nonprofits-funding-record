@@ -19,6 +19,12 @@ At the hearing Senator Hawley asked Dario Amodei to "help me understand some of 
 
 For overseeing the tests the statement suggested NIST, an agency of the Commerce Department. In April 2024 Christiano [left the trust](https://www.anthropic.com/news/the-long-term-benefit-trust) and became [Head of AI Safety](https://content.govdelivery.com/accounts/USDOC/bulletins/396a2b0) at the AI Safety Institute inside NIST.
 
+## The testers say that it wasn’t an audit
+
+The center hired Beth Barnes in 2022 for its tests of AI models, and Barnes heads METR, the group that came out of them. On May 30, 2024 Barnes [wrote](https://www.lesswrong.com/posts/yHFhWmu3DmvXZ5Fsm/clarifying-metr-s-auditing-role): "We should not be considered to have ‘audited’ GPT-4 or Claude. Those were informal pilots of what an audit might involve, or research collaborations – not providing meaningful oversight. For example, it was all under NDA – we didn’t have any right or responsibility to disclose our findings to anyone outside the labs". And: "We also didn’t have the access necessary to perform a proper evaluation." The words "independent auditing partner" are Anthropic’s, of June 2023.
+
+Two things on the other side. The same paper of Anthropic’s says on page 9 that the center’s "work is in early stages; it is still building robust standards and developing the appropriate tooling and expertise to run its audits". And the testers themselves [wrote in September 2023](https://evals.alignment.org/blog/2023-09-19-spin-out-announcement/) that they had "completed independent evaluations" of GPT-4 and Claude. They denied the audit, not the evaluation.
+
 ## Good Ventures paid RAND and the center
 
 By June 30, 2023 Good Ventures, the foundation of Dustin Moskovitz and Cari Tuna, had paid RAND $26,666,667 (four payments in its year to June 30, 2023) and the center $1,515,000 (two payments since March 2022), by its tax returns. [The six payments](tables/paid_by_good_ventures.tsv). Moskovitz was in [Anthropic’s first round of investors](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems).
@@ -30,10 +36,11 @@ By June 30, 2023 Good Ventures, the foundation of Dustin Moskovitz and Cari Tuna
 3. **Matheny spoke in March 2023,** for himself, before there was a trust.
 4. **The center is one example,** for one kind of test: whether an AI can escape control. The statement asks for no contract for it.
 5. **Trustees get no shares** and "modest" pay. The point of the trust is that they don’t profit from the company.
-6. **Beth Barnes led the testers.** Christiano "remained focused on theory, but spent a significant minority of his time overseeing and advising on evaluations work". The testers became a group of their own, later called METR. One of its officials told the New York Post in September 2026 that the money of 2022 was "firewalled and not used for METR’s operations".
+6. **Christiano didn’t run the tests alone.** The center had hired Beth Barnes for them. Christiano "remained focused on theory, but spent a significant minority of his time overseeing and advising on evaluations work". The testers became a group of their own, later called METR. One of its officials told the New York Post in September 2026 that the money of 2022 was "firewalled and not used for METR’s operations".
 7. **No rule found asks for it.** The Judiciary Committee’s rules for 2023 don’t ask a witness for such ties.
 8. **Anthropic raised the question itself.** Its June paper says that auditors rely on people of the labs, and that this brings "conflicts of interest that must be addressed". It doesn’t mention the trust.
 9. **The House got a list** of the trustees in March 2024, after a member asked about them.
+10. **The trust’s right came in steps.** By Vox it was to elect "a fifth member of the board this fall" first, and two more directors later. Whether Christiano had a part in choosing a director isn’t in the papers found.
 
 ## How to check it
 

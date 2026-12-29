@@ -1,5 +1,5 @@
 paper	address	file	day	sha256
-Table, the steps	tables/the_steps.tsv		2026-12-29	dcad97077b36ab1bacf3f6b0955cdb011bc174c9d90cd368e9e127864d4923e7
+Table, the steps	tables/the_steps.tsv		2026-12-29	9ebd567e38bff006653e00e3a8567555d562caccfc6e577dfa244ed90e76750e
 Table, the five trustees	tables/the_five_trustees.tsv		2026-12-29	46253a7f2813ee92bd8499aaaf18d72190802f13083e64a78f2c294f1b3ece0b
 Table, the words in the statement	tables/words_in_the_statement.tsv		2026-12-29	ff438526e6bcfea17b149aa3871fbd78b3c00a7c11199df2502f378301cb8681
 Table, the payments	tables/paid_by_good_ventures.tsv		2026-12-29	ae92baeb36ba996b15c4a3d722f06c5316063f03d66dfccfc662016dce6f9606
@@ -21,3 +21,4 @@ Senate Judiciary Committee, rules, 118th Congress		senate_judiciary_rules_2023.t
 Good Ventures, tax returns, rows with object ids		tax_returns_good_ventures.txt	2023-06-30	fefc545df4e8cb00387f6e456f0a07142a1179b36785e4c9bdffe349298d862f
 New York Post		nypost_20260915.txt	2026-09-15	98859fff7fdca72b09c52d1253d5c082c9ccb9fcaac1068905b69e73d84e9370
 Anthropic, first round	https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems	anthropic_20210528.txt	2021-05-28	716a60f40b182d152e6653d31fbac603ea94a724326f3bfcb9c348744f67e202
+Beth Barnes, Clarifying METR’s Auditing Role	https://www.lesswrong.com/posts/yHFhWmu3DmvXZ5Fsm/clarifying-metr-s-auditing-role	barnes_20240530.txt	2024-05-30	fd146e74690713f7c9bc7ba06d306afb28b16cbbb1755faba1df8fccf8b06a12

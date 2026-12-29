@@ -45,16 +45,16 @@ def check(args):
     if args.papers:
         def read(f):
             s = html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'(?s)<(script|style).*?</\1>', '', (args.papers/f).read_text(encoding='utf-8', errors='replace'))))
-            return re.sub(r' ,', ',', ' '.join(s.replace('*', '').replace('\u2019', "'").replace('\u201c', '"').replace('\u201d', '"').split()))
+            return re.sub(r' ,', ',', ' '.join(s.replace('*', '').replace('\u2019', "'").replace('\u2018', "'").replace('\u201c', '"').replace('\u201d', '"').split()))
         for r in S:
-            equal(r['the paper\u2019s own words'].replace('\u2019', "'").replace(' ,', ',') in read(r['paper']), True, r['day']+': '+r['the paper\u2019s own words'])
+            equal(r['the paper\u2019s own words'].replace('\u2019', "'").replace('\u2018', "'").replace(' ,', ',') in read(r['paper']), True, r['day']+': '+r['the paper\u2019s own words'])
         s = read('statement_amodei.txt')
         equal([len(re.findall(r'\b'+r['words'], s, re.I)) for r in W], [int(r[n]) for r in W], 'the words in the statement')
         for r in F:
             equal(r['name'] in read('vox_20230717.txt') and r['name'] in read('review_20230725.txt'), True, r['name'])
         for f, w in [('hearing_20230725.txt', "They don't control any board seats"), ('vox_20230717.txt', "Dario Amodei, the company's CEO"), ('vox_20230717.txt', 'three of Anthropic\'s five corporate directors'), ('vox_20230717.txt', '"Anthropic\'s board and some observers, a cross-section'), ('vox_20230717.txt', '"modest" compensation, and no equity'),
-                ('arc_spin_20230919.txt', 'Paul remained focused on theory, but spent a significant minority of his time overseeing and advising on evaluations work'), ('arc_spin_20230919.txt', 'In 2022 it hired Beth Barnes'),
-                ('anthropic_20210528.txt', 'Dustin Moskovitz'), ('commerce_20240416.txt', 'conduct tests of frontier AI models'), ('statement_amodei.txt', 'New AI models should have to pass a rigorous battery of safety tests'), ('clark_answer_20240311.txt', 'Initial Trustees'), ('anthropic_ntia_202306.txt', 'conflicts of interest that must be addressed'), ('nypost_20260915.txt', "the funding was firewalled and not used for METR's operations")]:
+                ('arc_spin_20230919.txt', 'Paul remained focused on theory, but spent a significant minority of his time overseeing and advising on evaluations work'), ('arc_spin_20230919.txt', 'In 2022 it hired Beth Barnes'), ('arc_spin_20230919.txt', 'Beth Barnes will lead the new organization'), ('arc_spin_20230919.txt', 'has completed independent evaluations of GPT-4 (in partnership with OpenAI) and Claude (in partnership with Anthropic)'), ('barnes_20240530.txt', "it was all under NDA – we didn't have any right or responsibility to disclose our findings to anyone outside the labs"), ('anthropic_ntia_202306.txt', 'work is in early stages; it is still building robust standards and developing the appropriate tooling and expertise to run its audits'),
+                ('anthropic_20210528.txt', 'Dustin Moskovitz'), ('commerce_20240416.txt', 'conduct tests of frontier AI models'), ('statement_amodei.txt', 'New AI models should have to pass a rigorous battery of safety tests'), ('clark_answer_20240311.txt', 'Initial Trustees'), ('barnes_20240530.txt', "We should not be considered to have 'audited' GPT-4 or Claude. Those were informal pilots of what an audit might involve"), ('barnes_20240530.txt', "We also didn't have the access necessary to perform a proper evaluation"), ('vox_20230717.txt', 'it will elect a fifth member of the board this fall'), ('anthropic_ntia_202306.txt', 'conflicts of interest that must be addressed'), ('nypost_20260915.txt', "the funding was firewalled and not used for METR's operations")]:
             equal(w in read(f), True, f+': '+w)
         equal(len(re.findall(r'(?i)\btrustees?\b|benefit trust|christiano', read('hearing_20230725.txt'))), 0, 'the trust in the record of the hearing')
         equal((s.count('independent'), s.count('evaluators')), (1, 1), 'the independent evaluators')

@@ -58,8 +58,10 @@ def draw():
     t(X, y-10, 'Anthropic tells the Commerce Department who audits its AI', 66, 760, width=RR-X)
     y1 = crop(X, y+34, 'anthropic_june_2023_page_16.png', RR-X, RUST)
     t(X, y1+66, 'ARC is the Alignment Research Center, a nonprofit. Its head was Paul Christiano.', 54, 600, RUST, width=RR-X)
+    t(X, y1+146, 'Beth Barnes, head of the testers, in 2024: “We should not be considered to have ‘audited’ GPT-4 or Claude.”', 54, 700, INK, width=RR-X)
+    t(X, y1+218, 'They had no “right or responsibility to disclose our findings to anyone outside the labs”.', 54, 550, SEC, width=RR-X)
     # June 29
-    y = y1+196
+    y = y1+348
     d.line((L, y-90, RR, y-90), fill=RULE, width=4)
     t(L, y, 'June 29', 92, 800)
     t(X, y-10, 'Its new trust takes effect. Anthropic’s board chose the first five trustees', 66, 760, width=RR-X)
@@ -117,7 +119,7 @@ def draw():
     y += 480
     d.line((L, y, RR, y), fill=INK, width=4)
     for k, s in enumerate(('It was no secret: Vox had the five names in an article dated July 17, and Amodei explained the trust on a podcast on August 8. Trustees get no',
-                           'shares. The center is one example, for one kind of test. Beth Barnes led its testers, now METR, where an official says that the money of 2022',
+                           'shares. The center is one example, for one kind of test. Its testers became METR, where an official says that the money of 2022',
                            'wasn’t used for METR. No Senate rule that we read asks a witness for such ties. The papers found don’t say on which day a trustee took office.')):
         t(L, y+68+k*62, s, 50, 500, SEC, width=RR-L)
     t(L, y+266, 'Sources   Anthropic, June 2023; its trust agreement; Vox; Senate hearing 118-shrg53503, pages 42 and 44; tax returns of Good Ventures. The marks are ours.', 44, 450, MUTE, width=RR-L)

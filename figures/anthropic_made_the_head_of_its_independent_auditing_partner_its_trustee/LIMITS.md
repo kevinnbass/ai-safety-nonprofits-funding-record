@@ -8,7 +8,13 @@
 
 **Who the "independent evaluators" of the statement were.** It names the center two pages later, as an organization that develops such tests.
 
-**That Christiano ran the tests of Claude.** Beth Barnes led the testers. Christiano oversaw and advised.
+**That Christiano ran the tests of Claude.** The center had hired Beth Barnes for its tests. Christiano oversaw and advised.
+
+**That the center called itself an auditor.** The words are Anthropic’s. The head of the testers wrote in 2024 that they had audited neither GPT-4 nor Claude. In 2023 they had written of "independent evaluations".
+
+**That Anthropic called the center’s work finished.** The same paper of June 2023 says that it was "in early stages".
+
+**That Christiano chose a director.** The trust’s right came in steps.
 
 **That a test came out better for it,** or that the center was paid by Anthropic.
 
