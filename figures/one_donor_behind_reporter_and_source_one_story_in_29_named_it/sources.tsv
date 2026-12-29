@@ -1,0 +1,47 @@
+source	file	address	date	fetched	sha256	note
+S02	author_pages.tsv		saved in November and December 2026	2026-12-28	f3d74fdce45d649fe68758f746d59e347423a3160ad22888de5d14559b125422	the pages about the writers at the newsrooms, one row a story
+S04	funder_list_miri.tsv	https://coefficientgiving.org/grants/	list of Dec. 23, 2026	2026-12-28	484e06f90058868c12b73d1b67771221f8d20cbcc4e683cf3cc6b7e5f332c2e2	the rows on the institute
+S05	funder_list_tarbell.tsv	https://coefficientgiving.org/grants/	list of Dec. 23, 2026	2026-12-28	12d990f45b2729e30ecd70dd51545c2be870e805ed8ee1d7d0de46198e5ba516	the rows on Tarbell
+S06	good_ventures_sage.tsv		return to June 30, 2024	2026-12-28	658d61a204c374d5f4653ed3129d19380947948586484dd72330cf38f2208ccc	IRS, Form 990-PF of Good Ventures Foundation
+S07	moskovitz_team_page.txt	https://coefficientgiving.org/team/dustin-moskovitz/	saved December 2026	2026-12-28	0ae730037e48843573dc7e68348247716c4a10e0ee0e347570c7c316d8828134	The text records capture on November 24 UTC.
+S08	other_writers_same_rule.tsv		December 2026	2026-12-28	49de505d639f505a2946fabf3e5a1eeca9a915ca5465a1805bfb5affe7258722	our count: stories by writers without a fellowship, by the same rule
+S09	pairs.tsv		December 2026	2026-12-28	6b4ab3301eb84702eeb664e70e428fd6fb4789855ddd67a9cec3add94c370cf8	Supplied AI story pairs within newsrooms. Join both IDs to stories_read.tsv.
+S10	stories_read.tsv		December 2026	2026-12-28	85236f375ad0e3ccac0c8c559cdf8f05cebfce3f2d2828e85a636fe071c40faf	our list of the stories read whole, by fellows and by others, publisher copies only
+S11	story_2101.txt	https://fortune.com/2026/11/03/anthropics-third-quarter-results-mean-ipo-math-and-history-are-not-on-its-side-analysts-say/	2026-11-03	2026-12-28	ac53cc62421fcbd1c65ff408e5f884a05d86d2f5f4382559e3052db32905deb7	
+S12	story_2142.txt	https://sfstandard.com/2026/10/24/openai-firings-safety-signal-chats/	2026-10-24	2026-12-28	788288697b86b86401d4b883033398bb488bef0e145f3778731823f94f9569f5	
+S13	story_216.txt	https://www.defenseone.com/threats/2026/11/i-was-seriously-wrong-ai-experts-say-superintelligent-ai-may-arrive-soon-next-year/417348/	2026-11-19	2026-12-28	116fc6ccbdedc6336cb86c5472c0aa95e758eaf30268148cd00f03cd0b79c93a	
+S14	story_2175.txt	https://sfstandard.com/2026/10/17/who-watching-ai-companies-handpicked-berkeley-safety-groups/	2026-10-17	2026-12-28	4c29d72bc4760ca45e3b43f797d2bc6ffb07ba4932a884f0c3bf3d6ec101e85b	
+S15	story_2190.txt	https://www.scientificamerican.com/article/anthropics-ai-worm-research-raises-new-fears-about-smart-device-security/	2026-10-15	2026-12-28	77285391b5775745fed06f40d30bf392bfd2d2e20d87cefc9fe68649e53225a0	
+S16	story_2287.txt	https://sfstandard.com/2026/09/22/gov-newsom-wants-ai-kill-switch-even-possible/	2026-09-22	2026-12-28	19a7b72c904be7a33adb6ffdda3bfdbeac2bcc575233de0416c546587b9739c5	
+S17	story_2290.txt	https://sfstandard.com/2026/09/21/experts-ai-doom/	2026-09-21	2026-12-28	e0d1e1acb2b0799fc25121176d861a8155d6fe48c78cd8cb08911fc6ea105a01	
+S18	story_2296.txt	https://techcrunch.com/2026/09/18/ai-hallucination-nearly-triggers-us-military-operation/	2026-09-18	2026-12-28	e05dc71ba074ebc6f438cc42012a8349056945bd14849490b61cd7cf3d1d1f82	
+S19	story_2304.txt	https://techcrunch.com/2026/09/17/the-fix-for-rogue-ai-agents-could-be-more-ai/	2026-09-17	2026-12-28	7b22e78b639cac92baaa9ed0b747288f447e7954afc31f210465936c36915a12	
+S20	story_2312.txt	https://www.scientificamerican.com/article/what-would-an-ai-kill-switch-do/	2026-09-15	2026-12-28	544366151385df5a1f555f1c4394ea01e2b903f3012c72cf829e3d39416caa81	
+S21	story_2314.txt	https://techcrunch.com/2026/09/15/ai-agents-now-have-a-place-to-snitch/	2026-09-15	2026-12-28	b13ba3bb5dbe3b734605a8dfbbb4f62c3ac1971f7d8798b8a2580f8b667582da	
+S22	story_2320.txt	https://fortune.com/2026/09/14/micro1-tries-to-beat-googles-bid-to-buy-bankrupt-spirit-airlines-data-for-12-5-million-highlighting-value-of-data-to-ai-companies/	2026-09-14	2026-12-28	f6996f8d202fc8f08406a1ce532e9967738ea48ff3227a1955363f5dcf24875b	
+S23	story_2329.txt	https://www.cbsnews.com/news/openai-hugging-face-hack-ai-risks/	2026-09-10	2026-12-28	6de065e3eff9903d5db66b3f703446260704cfa1906c3a9fc6deff87ef102351	
+S24	story_241.txt	https://www.cnbc.com/2026/11/14/meet-the-seven-co-founders-of-anthropic.html	2026-11-14	2026-12-28	b58e7e103b31ee60fdc67bef653367a358901d1657a1bf183eda8f1070324e42	
+S25	story_2508.txt	https://time.com/article/2026/05/19/elon-musk-openai-trial-xai-jury-verdict/	2026-05-19	2026-12-28	324469cb292b62cbcc579e317c38b7c47fc042f4643acdd77d9626c75d35d9f5	
+S26	story_2561.txt	https://time.com/article/2026/04/24/claude-mythos-chatgpt-rosalind-release-dangerous/	2026-04-24	2026-12-28	d5636063e971b22ef77211a6657381c407e3dc6f9725b921904b32c270b52b5a	
+S27	story_2614.txt	https://www.chinatalk.media/p/how-much-compute-does-china-have	2026-04-08	2026-12-28	dde259982fb3f15b881580228efac5daf892ee91fe73274a7d69d72e25ee5f64	
+S28	story_2803.txt	https://www.understandingai.org/p/the-many-masks-that-llms-wear	2026-02-09	2026-12-28	64b5c946399a8b14c4aebb878faf86b4dfcd8bd4bb77b164cceaad6ab4942668	
+S29	story_2831.txt	https://time.com/7358519/ai-china-us-race-graphs/	2026-01-28	2026-12-28	c7b7861e91da13241a30b94911cf4b7cdcd1fa23ea33c64160607d61db33b08c	
+S30	story_2848.txt	https://time.com/7354738/claude-constitution-ai-alignment/	2026-01-21	2026-12-28	1b6eb31f1d03f1dc181f6845fd7c70d5a8da86c78b913430aa92f7e6778cf24d	
+S31	story_2854.txt	https://time.com/7346545/ai-claude-cowork-code-chatbots/	2026-01-15	2026-12-28	d0f611f959ea76f231d37acdf84ab65135e6937fd8295b97c29a490f59633c05	
+S32	story_2878.txt	https://time.com/7341954/ai-misunderstandings-2025/	2025-12-29	2026-12-28	18315f0c8b7d4f6d28a8d470d948d6e3835d0f3cd56c813178eea385ae157453	
+S33	story_2890.txt	https://time.com/7341081/openai-frontierscience-benchmark/	2025-12-16	2026-12-28	89ab792c632286f7d0c65e687801f3865a3fcd175b10e97a00a66a5a8252a0df	
+S34	story_2923.txt	https://time.com/7333431/ai-browser-openai-chatgpt-atlas-perplexity-comet/	2025-11-13	2026-12-28	a096abcfd92657cee5d659c3f32c76b33d674f1b85b55076c239e723f3f466ec	
+S35	story_2975.txt	https://time.com/7318577/ai-model-forecasting-predict-future-metaculus/	2025-09-18	2026-12-28	b937c59b10ae10b0953c5e27de1a9da6591b8d9930faf118ad1a1763d5ecab39	
+S36	story_629.txt	https://www.transformernews.ai/p/ai-expansion-could-create-lots-of-smaller-environmental-problems	2026-09-17	2026-12-28	31f43c3389e35b04fbd969eaa0c4e3ad45622c37441c176d7f12038886f9466f	
+S37	story_6392.txt	https://fortune.com/2026/10/16/ai-agents-are-going-rogue-the-labs-own-training-choices-are-to-blame-reinforcement-learning/	2026-10-16	2026-12-28	fd5b40ca35a65f06add1bcc1d3214e32388775ad2a2c8989fd7b93c95dab65e1	
+S38	story_X2.txt	https://www.understandingai.org/p/16-charts-that-explain-the-ai-boom	2025-10-27	2026-12-28	7537c31a64e314d120a2617c3f35520d4a637ce65b2636c9cb2c001aa85f11f0	
+S39	tarbell_about_20261123.txt	https://www.tarbellcenter.org/about	saved Nov. 23, 2026	2026-12-28	667c6116cba68b34e690f76dc9717ace77f90848ae8049a5500108c93559cbb8	Capture on November 24 at 03:17 UTC, November 23 in Chicago.
+S40	tarbell_ethics.txt	https://www.tarbellcenter.org/ethics-and-standards	read Dec. 28, 2026	2026-12-28	e8359180f78bcdaff599b2ba77d765bd0b2ad5c49c94bfed460602a98f8da35b	
+S41	the_29_stories.tsv		December 2026	2026-12-28	a921b736c99de81b5e1e0e0551009f765b1d903067b7c412f2660bb1fde7af5f	Initial compilation. The three institute amounts and year ends are excluded. See S04 and S47.
+S42	time_author_page.txt		saved Nov. 24, 2026	2026-12-28	406e5b6acc8a79f76f146fd10bf3dccc6c4c7c3b1f582a502378a49ae68815a1	TIME profile for November 4, 2025. Author link omitted.
+S43	time_village_20251104.txt	https://time.com/7330795/ai-village-chatgpt-gemini-claude/	2025-11-04	2026-12-28	4dbfd438a997dc9d87910f9d570ca6b106bd62c658fc3aded8aaeb4f692f8e42	Read on December 28, 2026.
+S44	202501349349105365_public.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202501349349105365_public.xml	2024-06-30		1b7151409a085e9b8bf0dd51ad8dabee8a5854b540fd5bf28f9d5d2de1a6ba09	Good Ventures Foundation, Form 990-PF. Year end. Paid grants. Two survey lines excluded from story amounts.
+S45	202623209349325787_public.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202623209349325787_public.xml	2025-12-31		82bf9ea14e0add05ea8ee086e5b26a6db4a38fff1d87b679de818f51acd0c2ec	Coefficient Giving Action Fund, Form 990, Schedule I. Year end.
+S46	open.tsv		December 2026		514754c0c8be34bf772cf43b66ef8cc037afb6bb9289cdd1da21be6515545e2e	Review notes on missing stories, fellowship windows and capture dates. Separate evidence directory.
+S47	papers/the_29_stories.tsv		December 2026	2026-12-28	8d37e17e4d10317ad91703e16817eb266300c84053fa92c7875079baa8220db4	Corrected compilation in the separate evidence directory. Replaces the amount and return end in the three institute rows of S41.
+S48	sentences.tsv		December 2026		65c2e771f3404510437ba3a35d7d4ed64f97856685fc6e71decb916c8b2bdfdd	Review notes in the separate evidence directory. Row on the 29 identifies the AI Impacts survey.

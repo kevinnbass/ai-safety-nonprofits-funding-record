@@ -53,7 +53,7 @@ The dollar bars use one scale for both recipients. Rust marks the **$345,000 sur
 | AI Impacts | 6 | $1,511,893 | August 16, 2023 |
 | Center for AI Safety | 4 | $12,485,288 | October 4, 2023 |
 
-The Center’s last award was **$1,866,559** for “General Support (Exit Grant)”. The [donor list](https://coefficientgiving.org/grants/) gives January 24, 2025 as its publication date, after the veto. [Good Ventures Foundation’s returns](tables/payments.tsv) report **$11,052,288 paid** to the Center across two tax years. Those entries match three award amounts. We do not add them to the awards.
+The Center’s last award was **$1,866,559** for “General Support (Exit Grant)”. The [donor list](https://coefficientgiving.org/grants/) gives January 24, 2025 as its publication date, after the veto. [Good Ventures Foundation’s returns](tables/payments.tsv) report **$11,052,288 paid** to the Center across two tax years. Those entries match three award amounts. We do not add them to the awards. The [return for the year ending June 30, 2024](https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202501349349105365_public.xml) also has two [payments](tables/survey_payments.tsv) for a “SURVEY ON PROGRESS IN AI”, $195,000 and $75,000, to the Machine Intelligence Research Institute.
 
 ### The sponsor and the charity
 
@@ -63,7 +63,7 @@ The [Center’s 2024 return](https://gt990datalake-rawdata.s3.amazonaws.com/Efil
 
 ## The tables and the sources
 
-[Ten awards and publication dates](tables/awards.tsv) · [Tax payments](tables/payments.tsv) · [Officer roles](tables/officers.tsv) · [Speed of progress](tables/pace.tsv) · [All eleven scenarios](tables/worries.tsv) · [Five releases and their links](tables/press_releases.tsv) · [Quotations](tables/quotations.tsv) · [Card labels and figures](tables/card.tsv) · [Addresses, dates and saved file hashes](sources.tsv)
+[Ten awards and publication dates](tables/awards.tsv) · [Tax payments](tables/payments.tsv) · [Payments for the survey](tables/survey_payments.tsv) · [Officer roles](tables/officers.tsv) · [Speed of progress](tables/pace.tsv) · [All eleven scenarios](tables/worries.tsv) · [Five releases and their links](tables/press_releases.tsv) · [Quotations](tables/quotations.tsv) · [Card labels and figures](tables/card.tsv) · [Addresses, dates and saved file hashes](sources.tsv)
 
 ## What speaks against the inference
 
@@ -84,7 +84,7 @@ sha256sum -c MANIFEST.sha256
 
 The checker adds the award and return rows separately, tests the dates, quotations and chart scales, redraws all three images in memory and verifies the [manifest](MANIFEST.sha256). Its last line on success is `count: PASS`. A change from 345000 to 345001 in record 15548 fails the award check even if the manifest is regenerated.
 
-For a comparison with the saved evidence, PAPERS holds S01–S11 and S20–S23 and EXTRA holds S12–S19 in [the index](sources.tsv). POST_FILE is the separate post. The first command checks the original files and the links in the saved HTML. The next two rebuild the tables and images. All checks run offline.
+For a comparison with the saved evidence, PAPERS holds S01–S11 and S20–S25 and EXTRA holds S12–S19 in [the index](sources.tsv). POST_FILE is the separate post. The first command checks the original files and the links in the saved HTML. The next two rebuild the tables and images. All checks run offline.
 
 ```sh
 python3 -IB build/count.py --check --papers PAPERS --extra EXTRA --post POST_FILE

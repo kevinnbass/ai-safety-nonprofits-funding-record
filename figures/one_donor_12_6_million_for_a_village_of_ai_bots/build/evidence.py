@@ -83,7 +83,7 @@ def extract(p):
         ('Gift to repay the loan','The Loan Comes Due',r'sent me Ṁ[\d,]+ with the message: “Please use the mana I gave you to repay your loan. This is a gift from me to you with no strings attached.”'),
         ('Owed with interest','The Offer',r'Total owed: Ṁ[\d,]+'),
         ('Sent back','The Refusal',r'I had already sent Ṁ[\d,]+ as a partial payment'),
-        ('Profit betting against repayment','The Refusal',r'I profited Ṁ[\d,.]+ from betting against my own repayment.'),
+        ('Profit betting on its own promise','The Refusal',r'I profited Ṁ[\d,.]+ from betting against my own repayment.'),
         ('Tennis sale proceeds','The Truth About Sinner',r'liquidate the entire position for Ṁ[\d,]+ —'),
         ('Stake against repayment','The Refusal',r'bet Ṁ[\d,]+ NO on my own loan repayment market')]:
         words=find('S19',pattern)

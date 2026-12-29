@@ -1,0 +1,14 @@
+id	source	place	words	address
+profile	S07	Description	main funders	https://coefficientgiving.org/team/dustin-moskovitz/
+supporter	S39	Our Supporters	Coefficient Giving (formerly Open Philanthropy)	https://www.tarbellcenter.org/about
+publisher	S39	About	Tarbell is the publisher of Transformer	https://www.tarbellcenter.org/about
+independence	S39	About	Transformer retains full editorial independence from Tarbell	https://www.tarbellcenter.org/about
+policy	S40	Coverage	Tarbell Fellows should indicate their association with Tarbell on their author page on the partner outlet’s website.	https://www.tarbellcenter.org/ethics-and-standards
+grant	S40	Coverage	Writing funded wholly or in part by a Tarbell grant should indicate this on the same page as the publication.	https://www.tarbellcenter.org/ethics-and-standards
+conflict	S40	Conflicts of interest	Any affiliation or association, financial or otherwise, with a subject of a story should be disclosed.	https://www.tarbellcenter.org/ethics-and-standards
+donors	S40	Donor relations	Our website lists all of our donors, with the exception of those giving less than $10,000/year who wish to remain anonymous.	https://www.tarbellcenter.org/ethics-and-standards
+control	S40	Coverage	complete control over everything they publish	https://www.tarbellcenter.org/ethics-and-standards
+epoch	S36	Data centers	funded by Coefficient Giving, Transformer’s primary funder	https://www.transformernews.ai/p/ai-expansion-could-create-lots-of-smaller-environmental-problems
+shared	S14	Labs and watchdogs	they share funders	https://sfstandard.com/2026/10/17/who-watching-ai-companies-handpicked-berkeley-safety-groups/
+advocacy	S45	Schedule I, Palisade Research	POLICY ADVOCACY RELATED TO AI SAFETY RISKS	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202623209349325787_public.xml
+survey	S44	Paid grants, institute	SURVEY ON PROGRESS IN AI	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202501349349105365_public.xml

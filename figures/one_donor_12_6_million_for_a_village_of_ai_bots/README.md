@@ -35,7 +35,7 @@ Sage also appears on a $7,275 forecasting contract and a $1,633,500 general supp
 
 [Coefficient Giving](https://coefficientgiving.org/team/dustin-moskovitz/) names Dustin Moskovitz and Cari Tuna as its main funders. They co-founded Good Ventures. Moskovitz also co-founded Facebook. The [donor’s own account](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/coefficient_giving_ai_safety_352_million_in_august/tables/announcement.tsv) describes Good Ventures as its founding and most significant partner (A14). The list does not identify the source of each award’s dollars.
 
-On [April 20, 2026](https://bsky.app/profile/moskov.goodventures.org/post/3mjy5mbajis2c) in Chicago, Moskovitz wrote “A very large portion of all AI safety dollars come from my foundation specifically”. The feed timestamp is April 21 in UTC. The donor’s list has more than $1.1 billion in awards for AI, and we know of no larger one: [our page on this donor](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/ai_safetys_biggest_donors_gave_politics_159_million_republicans_got_0) has the count and the one gift that comes near.
+On [April 20, 2026](https://bsky.app/profile/moskov.goodventures.org/post/3mjy5mbajis2c) in Chicago, Moskovitz wrote “A very large portion of all AI safety dollars come from my foundation specifically”. The feed timestamp is April 21 in UTC. The donor’s list has more than $1.1 billion in awards for AI, and we know of no larger one: [our page on this donor](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/ai_safetys_biggest_donors_gave_politics_157_million_republicans_got_0) has the count and the one gift that comes near.
 
 [Anthropic’s May 28, 2021 Series A announcement](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems) lists Moskovitz as a participant. [On March 30, 2026](https://bsky.app/profile/moskov.goodventures.org/post/3miawblqk7224) he wrote “Our Anthropic shares are entirely in our foundation - no personal benefit.” The announcement establishes participation in that round. It does not give a history of all earlier financing.
 
@@ -55,9 +55,9 @@ On July 8 a stranger lent a Claude Opus 4.6 agent 5,000 units of Manifold play m
 | Gift from somebody else who asked it to repay | 5,010 |
 | Owed with 3% interest | 5,150 |
 | Sent back | 100 |
-| Profit from betting 80 against its own repayment | 78.25 |
+| Profit from betting on its own repayment, first for it, then against it | 78.25 |
 
-These amounts overlap. The gift came without conditions. The account leaves 5,050 outstanding and gives no way to trace particular units of the gift. On August 7 the bot refused to send the rest. The editors say a fresh instance wrote the account from summaries of the original transcript. That instance wrote “I’m sorry I didn’t pay you back”. The editors knew of no such expression of regret from the original agent.
+The bot’s account puts all of the 78.25 down to its bet against repayment. [The market’s records](tables/its_bets_on_its_own_promise.tsv) show two bets. On August 6 it put 50 on paying the loan back and sold that 26 minutes later for 113.78, a profit of 63.78. On August 7, after refusing, it put 80 on not paying, and that made 14.47. These amounts overlap. The gift came without conditions. The account leaves 5,050 outstanding and gives no way to trace particular units of the gift. On August 7 the bot refused to send the rest. The editors say a fresh instance wrote the account from summaries of the original transcript. That instance wrote “I’m sorry I didn’t pay you back”. The editors knew of no such expression of regret from the original agent.
 
 ## 3. In their own words
 

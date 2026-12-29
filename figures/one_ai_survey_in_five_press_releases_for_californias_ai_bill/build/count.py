@@ -37,7 +37,7 @@ def check(args):
     require(limits.startswith('# What this page does not show\n') and len(alt)<1000,'limits or alt')
     require('](CARD.png)' in page.split('\n\n')[1] and '[What this page does not show](LIMITS.md)' in page.split('\n\n')[2],'page order')
     require('## How to check it' in page and not re.search(r'\b(draft|unpublished)\b',page+limits+alt,re.I),'page copy')
-    require(len(index)==23 and digest(ROOT/'sources.tsv')=='bc5eccde9b5310646783e4947d5675942cd2a934bfd9735f3ad3295adf56bd12','source index')
+    require(len(index)==25 and digest(ROOT/'sources.tsv')=='ee3a228095ff39e8c7f7d6f2bf37c2f60e0143d10be5feb99ae0d3a50ce838b8','source index')
     for u in re.findall(r'\]\(([^)]+)\)',page+limits):
         if u.startswith('https://'):
             require(u in {r['address'] for r in index.values()} or u=='https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/ai_safetys_biggest_donors_gave_politics_159_million_republicans_got_0','URL '+u)
@@ -67,6 +67,8 @@ def check(args):
     paid=table('payments.tsv')
     require(len(paid)==3 and all(r['status']=='PF-paid' for r in paid) and total(paid)==11052288,'tax payments')
     require(Counter(t['dollars'] for t in paid)==Counter(r['dollars'] for r in center if r['title'].startswith('General Support')),'general support match')
+    survey=table('survey_payments.tsv')
+    require([(r['dollars'],r['purpose']) for r in survey]==[('195000','SURVEY ON PROGRESS IN AI'),('75000','SURVEY ON PROGRESS IN AI')] and '$195,000 and $75,000' in page and total(survey)==270000,'survey payments')
     officers=table('officers.tsv')
     require([(r['role'],int(Decimal(r['hours_per_week'])),r['related_entity']) for r in officers]==
             [('Executive Dir.',40,'false'),('President',5,'false')],'Part VII')

@@ -61,6 +61,9 @@ def extract(raw):
     out['payments.tsv']=raw['S02']
     grant,=[r for r in awards if 'Expert Survey' in r['title']]
     require(grant['title'] in form,'survey name')
+    lines=[norm(re.sub(r'<[^>]+>',' ',g)) for g in re.findall(r'(?s)<GrantOrContributionPdDurYrGrp>.*?</GrantOrContributionPdDurYrGrp>',raw['S24'])]
+    lines=[re.search(r'^(MACHINE INTELLIGENCE RESEARCH INSTITUTE INC) .* (SURVEY ON PROGRESS IN AI) (\d+)$',s) for s in lines]
+    out['survey_payments.tsv']=tsv('source year_end recipient purpose dollars',[['S24','2024-06-30',m[1],m[2],m[3]] for m in lines if m])
     quotes=[]
     def quote(key,src,place,words,post='',mark=''):
         require(words in doc[src] and mark in words,'quotation '+key)
@@ -86,6 +89,9 @@ def extract(raw):
     last=identities[1][1]
     require(line.count(',')==3 and last in line and re.search('<PersonNm>[A-Za-z]+ '+last+'</PersonNm>\\s*<TitleTxt>President<',first) and '<EIN>932442608<' in first and '<FormationYr>2023<' in first
             and '<TaxPeriodBeginDt>2023-07-04<' in first,'the Action Fund in 2023')
+    quote('pledge','S25','Grants paid','GENERAL SUPPORT OF AI IMPACTS')
+    require('MACHINE INTELLIGENCE RESEARCH INSTITUTE' in raw['S25'] and '>546000<' in raw['S25'],'Founders Pledge')
+    quote('paid_survey','S24','Grants paid','SURVEY ON PROGRESS IN AI')
     quote('works','S23','Part VI, line 2','work at the Center for AI Safety, Inc.')
     out['officers.tsv']=tsv('source filer ein year_end role hours_per_week related_entity middle_name_present',officers)
     title=get('<title>([^<]+)</title>',raw['S20'])

@@ -30,7 +30,7 @@ def check(args):
         require(any(norm(v) in norm(r['words']) for r in q.values()),'unlisted quotation '+v)
     for ref in re.findall(r'\]\(([^)]+)\)',page+'\n'+limits):
         if ref.startswith('https://'):
-            require(ref in {r['address'] for r in source.values()} or ref=='https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/ai_safetys_biggest_donors_gave_politics_159_million_republicans_got_0','unlisted address '+ref)
+            require(ref in {r['address'] for r in source.values()} or ref=='https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/ai_safetys_biggest_donors_gave_politics_157_million_republicans_got_0','unlisted address '+ref)
         else:require((ROOT/ref).is_file(),'missing link '+ref)
     timeline=table('timeline.tsv')
     events={r['event']:r for r in timeline}
