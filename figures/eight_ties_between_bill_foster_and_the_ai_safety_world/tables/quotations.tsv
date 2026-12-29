@@ -1,0 +1,15 @@
+id	source_id	who	page	words
+Q1	S5	Anthropic	-	an independent body of five financially disinterested members with an authority to select and remove a portion of our Board that will grow over time (ultimately, a majority of our Board)
+Q2	S3	Center for Human-Compatible AI	-	meeting with Representative Bill Foster (IL)
+Q3	S1	Aspen Institute Congressional Program	7	The foundation provided grant funding for the program.
+Q4	S2	Center for Responsible Innovation	-	SUPPORT FOR AI POLICY CONFERENCE
+Q5	S1	House Committee on Ethics	17	includes three days at your personal expense
+Q6	S6	Bill Foster	-	That is why I've been so involved in trying to move the needle on hardware-enforced mechanisms. First, to determine whether or not a chip has been smuggled. And secondly, if it is determined to have been smuggled, to make sure that there's some sort of licensing mechanism in place where the chip will cease operating.
+Q7	S6	Bill Foster	-	This allows you to have what's called offline licensing, where you could get the license refreshed once every six months, and then every time the thing boots, it could look at its trusted timer, see that it has a license that's valid for the next six months, and then proceed to boot—and refuse if the license is not valid.
+Q8	S6	Bill Foster	-	Because if you say, "Okay, every six months you have to come back and make a report on what you're doing," if all of a sudden Elon Musk just decides he doesn't have to report anymore because he's Elon Musk, then you have a touchpoint. "Okay, let's talk about it next time your license is renewed."
+Q9	S6	Bill Foster	-	if we do this right, I think that we actually will start having AI safety conferences that mean something. Because the focus of those is: what are the conditions to be issued a license to operate your GPUs? That's my endgame on this.
+Q10	S6	Bill Foster	-	The concept that if you listen to the White House, their concept is the great orange one is the ultimate decider on who gets to have these and who doesn't. That is not okay with the rest of the free world.
+Q11	S6	Bill Foster	-	Because it is not okay with the rest of the free world if Donald Trump unilaterally gets to decide who gets their licenses to keep operating their GPUs.
+Q12	S6	Bill Foster	-	For example, you can say, "Okay, of these six countries, every one of them gets a key and any four of them can issue a license."
+Q13	S6	Bill Foster	-	you can kind of trust that they'll keep things under control.
+Q14	S16	Bill Foster	-	Next, Congress must turn its attention to implementing hardware-enforced time-bound licensing to ensure our advanced chips stay where they belong.
