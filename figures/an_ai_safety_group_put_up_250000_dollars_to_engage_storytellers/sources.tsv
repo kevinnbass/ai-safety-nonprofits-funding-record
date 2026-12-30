@@ -1,0 +1,14 @@
+document	address	file	day	sha256
+Table, gifts to pathos labs	tables/gifts_to_pathos_labs.tsv	gifts_to_pathos_labs.tsv	2026-12-30	a19f1b36f0c1cc1e24e701349d0aac471769e76ad292f7669457611d7eff455b
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	e4ef4cffb0b438e91c46cb176e70d319e32a10015be6af7287ee4bc4459dd464
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	8e5125df8ed594e0ffc5586abb585c295f90f8ca78bb8f5f8e8e429586de5e0d
+Future of Life Institute, grant page	https://futureoflife.org/grant/ai-narrative-project/	fli_narrative.html	2026-12-30	ff6cdb268e300d20ab6027f47aa11044ea0423898e640d50466a52fab8ff7648
+Future of Life Institute, communications page	https://futureoflife.org/our-work/outreach-work/	fli_outreach.html	2026-12-30	4e5b1943b76c1dc93fb3ed3925ffc3e335994d12d992602a7bcbde191b5702db
+PopShift, home page	https://popshift.org/	popshift_home.html	2026-12-30	8603c4da64e156234bfe12f888b3a164641cb4546eedd2a856f4e5c08fefb39f
+PopShift, AI experts	https://popshift.org/the-future-of-ai-and-humanity/	popshift_ai_experts.html	2026-12-30	6e1b0ce44010193da8204cfefcae22c27a7d09a2bd91463898060bf3f3831472
+Pathos Labs, "new era" page	https://www.pathoslabs.org/new-era/	pathos_new-era.html	2026-12-30	48a16fb13aaa6cbc24ec5f65610e59a9fb2df43662fc1c4eab459229fd742345
+Pathos Labs, "recipe" page	https://www.pathoslabs.org/recipe/	pathos_recipe.html	2026-12-30	bcc38c8699fb2fbca027ffa50c492e1006068107e3ef2e4fca31db1965d1611b
+InfluenceWatch on Pathos Labs	https://www.influencewatch.org/non-profit/pathos-labs/	iw_pathos.html	2026-12-30	bd39071f399a779da3df82a2a56fe0a9eacd778b50b6853dd1d141398cce6e6f
+George Soros's Foundation to Promote Open Society, tax return for 2023	https://projects.propublica.org/nonprofits/organizations/263753801/202413199349105961/full	lake_gifts_to_pathos_labs.tsv	2026-12-30	ec9400fc89a2eb0a47704e6dcc427e254b06b62e7f9513800f8d15f245f3f961
+Omidyar Network Fund, tax return for 2024	https://projects.propublica.org/nonprofits/organizations/201173866/202543219349106224/full	lake_gifts_to_pathos_labs.tsv	2026-12-30	ec9400fc89a2eb0a47704e6dcc427e254b06b62e7f9513800f8d15f245f3f961
+Omidyar Network Fund, tax return for 2025	https://projects.propublica.org/nonprofits/organizations/201173866/202643209349103599/full	lake_gifts_to_pathos_labs.tsv	2026-12-30	ec9400fc89a2eb0a47704e6dcc427e254b06b62e7f9513800f8d15f245f3f961
