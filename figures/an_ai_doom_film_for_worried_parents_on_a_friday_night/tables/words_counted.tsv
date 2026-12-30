@@ -1,0 +1,13 @@
+words	pitch of 2025	pitch of November 2026	pattern
+parents or parent	0	2	parents?
+kids, children or families	0	2	kids?|child(?:ren)?|famil(?:y|ies)
+audience or audiences	5	1	audiences?
+streaming, streamer or streamers	8	10	streaming|streamers?
+protest	1	0	protests?
+legislator or legislators	1	0	legislators?
+polling	1	0	polling
+constituency	1	0	constituency
+regulation	2	0	regulations?
+objective, as "without bias"	1	0	objective(?= and truth)
+risk or risks	8	20	risks?
+donors or donor	0	4	donors?
