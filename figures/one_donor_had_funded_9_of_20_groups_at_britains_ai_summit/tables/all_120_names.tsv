@@ -1,0 +1,121 @@
+number	name as printed	heading on the list	kind, by our reading	on the card
+1	Ada Lovelace Institute	Academia and civil society	research group, think tank or charity	one of the other 11 groups
+2	Advanced Research and Invention Agency	Academia and civil society	government body	everybody else
+3	African Commission on Human and People’s Rights	Academia and civil society	government body	everybody else
+4	AI Now Institute	Academia and civil society	research group, think tank or charity	one of the other 11 groups
+5	Alan Turing Institute	Academia and civil society	research group, think tank or charity	one of the other 11 groups
+6	Algorithmic Justice League	Academia and civil society	research group, think tank or charity	one of the other 11 groups
+7	Alignment Research Center	Academia and civil society	research group, think tank or charity	one of the 9 groups
+8	Berkman Center for Internet & Society, Harvard University	Academia and civil society	university or academy	everybody else
+9	Blavatnik School of Government	Academia and civil society	university or academy	everybody else
+10	British Academy	Academia and civil society	university or academy	everybody else
+11	Brookings Institution	Academia and civil society	research group, think tank or charity	one of the 9 groups
+12	Carnegie Endowment	Academia and civil society	research group, think tank or charity	one of the 9 groups
+13	Centre for AI Safety	Academia and civil society	research group, think tank or charity	one of the 9 groups
+14	Centre for Democracy and Technology	Academia and civil society	research group, think tank or charity	one of the 9 groups
+15	Centre for Long-Term Resilience	Academia and civil society	research group, think tank or charity	one of the other 11 groups
+16	Centre for the Governance of AI	Academia and civil society	research group, think tank or charity	one of the 9 groups
+17	Chinese Academy of Sciences	Academia and civil society	university or academy	everybody else
+18	Cohere for AI	Academia and civil society	research group, think tank or charity	one of the other 11 groups
+19	Collective Intelligence Project	Academia and civil society	research group, think tank or charity	one of the other 11 groups
+20	Columbia University	Academia and civil society	university or academy	everybody else
+21	Concordia AI	Academia and civil society	research group, think tank or charity	one of the other 11 groups
+22	ETH AI Center	Academia and civil society	university or academy	everybody else
+23	Future of Life Institute	Academia and civil society	research group, think tank or charity	one of the 9 groups
+24	Institute for Advanced Study	Academia and civil society	university or academy	everybody else
+25	Liverpool John Moores University	Academia and civil society	university or academy	everybody else
+26	Mila – Quebec Artificial Intelligence Institute	Academia and civil society	research group, think tank or charity	one of the 9 groups
+27	Mozilla Foundation	Academia and civil society	research group, think tank or charity	one of the other 11 groups
+28	National University of Cordoba	Academia and civil society	university or academy	everybody else
+29	National University of Singapore	Academia and civil society	university or academy	everybody else
+30	Open Philanthropy	Academia and civil society	the donor itself	the donor itself
+31	Oxford Internet Institute	Academia and civil society	university or academy	everybody else
+32	Partnership on AI	Academia and civil society	research group, think tank or charity	one of the other 11 groups
+33	RAND Corporation	Academia and civil society	research group, think tank or charity	one of the 9 groups
+34	Real ML	Academia and civil society	research group, think tank or charity	one of the other 11 groups
+35	Responsible AI UK	Academia and civil society	university or academy	everybody else
+36	Royal Society	Academia and civil society	university or academy	everybody else
+37	Stanford Cyber Policy Institute	Academia and civil society	university or academy	everybody else
+38	Stanford University	Academia and civil society	university or academy	everybody else
+39	Technology Innovation Institute	Academia and civil society	government body	everybody else
+40	Université de Montréal	Academia and civil society	university or academy	everybody else
+41	University College Cork	Academia and civil society	university or academy	everybody else
+42	University of Birmingham	Academia and civil society	university or academy	everybody else
+43	University of California, Berkeley	Academia and civil society	university or academy	everybody else
+44	University of Oxford	Academia and civil society	university or academy	everybody else
+45	University of Southern California	Academia and civil society	university or academy	everybody else
+46	University of Virginia	Academia and civil society	university or academy	everybody else
+47	Australia	Governments	government	everybody else
+48	Brazil	Governments	government	everybody else
+49	Canada	Governments	government	everybody else
+50	China	Governments	government	everybody else
+51	France	Governments	government	everybody else
+52	Germany	Governments	government	everybody else
+53	India	Governments	government	everybody else
+54	Indonesia	Governments	government	everybody else
+55	Ireland	Governments	government	everybody else
+56	Israel	Governments	government	everybody else
+57	Italy	Governments	government	everybody else
+58	Japan	Governments	government	everybody else
+59	Kenya	Governments	government	everybody else
+60	Kingdom of Saudi Arabia	Governments	government	everybody else
+61	Netherlands	Governments	government	everybody else
+62	New Zealand	Governments	government	everybody else
+63	Nigeria	Governments	government	everybody else
+64	Republic of Korea	Governments	government	everybody else
+65	Republic of the Philippines	Governments	government	everybody else
+66	Rwanda	Governments	government	everybody else
+67	Singapore	Governments	government	everybody else
+68	Spain	Governments	government	everybody else
+69	Switzerland	Governments	government	everybody else
+70	Türkiye	Governments	government	everybody else
+71	Ukraine	Governments	government	everybody else
+72	United Arab Emirates	Governments	government	everybody else
+73	United States of America	Governments	government	everybody else
+74	Adept	Industry and related organisations	company or investor	everybody else
+75	Aleph Alpha	Industry and related organisations	company or investor	everybody else
+76	Alibaba	Industry and related organisations	company or investor	everybody else
+77	Amazon Web Services	Industry and related organisations	company or investor	everybody else
+78	Anthropic	Industry and related organisations	company or investor	everybody else
+79	Apollo Research	Industry and related organisations	nonprofit or trade body under the industry heading	everybody else
+80	ARM	Industry and related organisations	company or investor	everybody else
+81	Cohere	Industry and related organisations	company or investor	everybody else
+82	Conjecture	Industry and related organisations	company or investor	everybody else
+83	Darktrace	Industry and related organisations	company or investor	everybody else
+84	Databricks	Industry and related organisations	company or investor	everybody else
+85	Eleuther AI	Industry and related organisations	nonprofit or trade body under the industry heading	everybody else
+86	Faculty AI	Industry and related organisations	company or investor	everybody else
+87	Frontier Model Forum	Industry and related organisations	nonprofit or trade body under the industry heading	everybody else
+88	Google DeepMind	Industry and related organisations	company or investor	everybody else
+89	Google	Industry and related organisations	company or investor	everybody else
+90	Graphcore	Industry and related organisations	company or investor	everybody else
+91	Helsing	Industry and related organisations	company or investor	everybody else
+92	Hugging Face	Industry and related organisations	company or investor	everybody else
+93	IBM	Industry and related organisations	company or investor	everybody else
+94	Imbue	Industry and related organisations	company or investor	everybody else
+95	Inflection AI	Industry and related organisations	company or investor	everybody else
+96	Meta	Industry and related organisations	company or investor	everybody else
+97	Microsoft	Industry and related organisations	company or investor	everybody else
+98	Mistral	Industry and related organisations	company or investor	everybody else
+99	Naver	Industry and related organisations	company or investor	everybody else
+100	Nvidia	Industry and related organisations	company or investor	everybody else
+101	Omidyar Group	Industry and related organisations	company or investor	everybody else
+102	OpenAI	Industry and related organisations	company or investor	everybody else
+103	Palantir	Industry and related organisations	company or investor	everybody else
+104	Rise Networks	Industry and related organisations	company or investor	everybody else
+105	Salesforce	Industry and related organisations	company or investor	everybody else
+106	Samsung Electronics	Industry and related organisations	company or investor	everybody else
+107	Scale AI	Industry and related organisations	company or investor	everybody else
+108	Sony	Industry and related organisations	company or investor	everybody else
+109	Stability AI	Industry and related organisations	company or investor	everybody else
+110	techUK	Industry and related organisations	nonprofit or trade body under the industry heading	everybody else
+111	Tencent	Industry and related organisations	company or investor	everybody else
+112	Trail of Bits	Industry and related organisations	company or investor	everybody else
+113	XAI	Industry and related organisations	company or investor	everybody else
+114	Council of Europe	Multilateral organisations	body of several states	everybody else
+115	European Commission	Multilateral organisations	body of several states	everybody else
+116	Global Partnership on Artificial Intelligence (GPAI)	Multilateral organisations	body of several states	everybody else
+117	International Telecommunication Union (ITU)	Multilateral organisations	body of several states	everybody else
+118	Organisation for Economic Co-operation and Development (OECD)	Multilateral organisations	body of several states	everybody else
+119	UNESCO	Multilateral organisations	body of several states	everybody else
+120	United Nations	Multilateral organisations	body of several states	everybody else
