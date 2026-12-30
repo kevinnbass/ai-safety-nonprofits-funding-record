@@ -12,9 +12,9 @@ HEAD = ('Utah gave $13,680.', 'The AI safety world gave $68,500.')
 SUB = "Every person in the campaign's report from June 4 to primary day, June 23, 2026: 14 people from Utah, 20 people from the AI safety world, and 11 others with $25,250."
 GROUPS = (('Anthropic', 10, ''), ('METR', 2, 'by a report of 2025'), ('Machine Intelligence Research Inst', 1, 'Eliezer Yudkowsky, $3,500'), ('AI Policy Network', 1, 'its president'), ('Redwood Research', 1, ''), ('Longview Philanthropy', 1, ''), ('AI Futures Project', 1, ''), ('Tarbell Center for AI Journalism', 1, 'a reporter'), ('Horizon Institute', 1, 'by a report of 2025'), ('University of California', 1, 'gave $500,000 to Public First'))
 ADS = 'One of these super PACs, Defending Our Values PAC, paid $998,739 for ads and mailers for Maloy.'
-FOOT = ("It's their own money, and it's legal. We found no paper that says that anybody arranged the gifts or that they had to do with a bill, and four of the 20 gave before the debate. PACs and other campaigns gave $129,000 in the same 20 days. "
+FOOT = ("It's their own money, and it's legal. No filing says that anybody arranged the gifts or that they had to do with a bill, and four of the 20 gave before the debate. PACs and other campaigns gave $129,000 in the same 20 days. "
         "Of the $2.1 million only $105,000 went straight to the super PAC that paid for Maloy's ads. In the middle of that network stands Public First Action. Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money can't be used to influence elections. No filing says whose money paid for the ads.")
-SOURCES = 'Sources: reports to the Federal Election Commission by the campaign, its joint fund, three super PACs and Keeping America Strong PAC; Deseret News, June 16, 2026.'
+SOURCES = 'Sources: reports to the Federal Election Commission by the campaign, three super PACs and Keeping America Strong PAC; Deseret News, June 16, 2026.'
 
 
 def table(name):
@@ -162,7 +162,7 @@ def draw():
 
     # panel 4: the whole campaign
     title(y, "4  Over the whole campaign it's the other way round")
-    D.text((mx, y + 122), 'All people named in the reports, January 2025 to primary day', font=sans(50, 400), fill=SEC)
+    D.text((mx, y + 122), "Straight gifts of all people named in the campaign's reports, January 2025 to primary day", font=sans(50, 400), fill=SEC)
     yy = y + 204
     full = W - 2 * mx - 1500
     for name, t, n, fill, ink in (('Utah', whole['utah'], whole['people_from_utah'], GREY, INK), ('The AI safety world', whole['ai_safety_world'], whole['people_from_the_ai_safety_world'], ACC, ACCT)):
