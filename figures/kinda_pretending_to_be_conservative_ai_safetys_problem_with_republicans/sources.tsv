@@ -1,0 +1,9 @@
+paper	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	0ad5c1e7cc8a7ecb4fcd20fd18cf359c9c99b9afa951af8d5b43fc8c2557f20d
+Table, political views	tables/political_views.tsv	political_views.tsv	2026-12-30	2df1ebefab639a5da3066bd52c38140ba692ffb83e47ec2c21387e14dda2acbf
+Table, effective altruists and ai safety	tables/effective_altruists_and_ai_safety.tsv	effective_altruists_and_ai_safety.tsv	2026-12-30	598377511aa0767c78284a7956a5209514159432be1c1d2d34aed976f21b112a
+AE Studio's people on LessWrong, the post	https://www.lesswrong.com/posts/rfCEWuid7fXxz4Hpa/making-a-conservative-case-for-alignment	post.html	2024-11-15	ff2ad55351d6f1c9e3edb4a5659c4de9eb98da0283419619be0b15bc948b925c
+AE Studio on LessWrong, the survey	https://www.lesswrong.com/posts/XTdByFM6cmgB3taEN/key-takeaways-from-our-ea-and-alignment-research-surveys	survey.html	2024-05-03	b09bc8845bd430341516d8790e5a116045b63a25367605e60764829b4b8aa397
+AE Studio, answers of the AI safety researchers	https://raw.githubusercontent.com/agencyenterprise/alignment-survey-dashboard/main/alignment_data.csv	alignment_data.csv	read 2026-12-30	798baba262a2a66a8034a45731943ecb1a70cca19b538b7dad7835995110d95d
+AE Studio, answers of the effective altruists	https://raw.githubusercontent.com/agencyenterprise/alignment-survey-dashboard/main/ea_data.csv	ea_data.csv	read 2026-12-30	56fffe2976b3c4bf18b5e34ec3b495093a3e334134ad5c0da494f3e4a75676f4
+AE Studio, its own website, on what it does	https://ae.studio	ae.html	read 2026-12-30	8d2f0e9444fd20b534f42db56aa3a01fde229a35dbe3445b28211f10a3820fbd
