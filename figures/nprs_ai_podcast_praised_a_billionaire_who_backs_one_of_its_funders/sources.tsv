@@ -1,0 +1,41 @@
+file	what it is	address	sha256
+80k_donors.txt	80,000 Hours, one of the five sponsors	https://80000hours.org/about/donors/	3e6ab0f0609d0c5d6990b1c015b9746413388c8936b967d23b1f29ee2e6da67d
+apple_ep10.txt	Apple Podcasts, notes to the episode of November 20, 2026	https://podcasts.apple.com/us/podcast/anthropics-record-ipo-what-kevin-got-wrong-about-the/id6812430636?i=1000803115133	c4addee9b840330773d605fce57d09546b3a6a2c2fcb7f17a1c4f45a3171dd14
+apple_ep16.txt	the notes to the episode of December 16, 2026, on Apple Podcasts	https://podcasts.apple.com/us/podcast/can-ai-cure-diseases-openais-nonprofit-is-betting-on-it/id6812430636?i=1000807834760	87ac54ce49bf6dd2a62c050132788288c640f61156880116ee2342274737db8e
+cg_moskovitz.txt	Coefficient Giving, page on Dustin Moskovitz	https://coefficientgiving.org/team/dustin-moskovitz/	0ae730037e48843573dc7e68348247716c4a10e0ee0e347570c7c316d8828134
+cnbc_ipo_nov19.txt	CNBC, November 19, 2026, the first day of trading	https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html	f55a92b433e8888435bb3f466e1ad8aecdec66610796ca1b45fba319ea8e2ed4
+coefficient_about.txt	Coefficient Giving, About	https://coefficientgiving.org/about/	6a6723d9fb1a5078508b71f2180c8161c8a02fe02daf197ff61005d8a947302f
+coefficient_giving_search_tarbell.json	Coefficient Giving, the answer of its grant search to the word Tarbell	https://coefficientgiving.org/funds/global-catastrophic-risks-opportunities/	190a4ef71898cbe24b169c7708d4ffeabec98706351aee0e996fb9f900792d38
+forbes_au.txt	Forbes Australia, November 10, 2025	https://www.forbes.com.au/news/billionaires/this-billionaire-couple-has-a-plan-to-give-away-a-20-billion-facebook-fortune/	21323f0692a05180b5899e580eb3e76b5ac1ddc78e0a79acfc75d1b454f446bf
+mg_01.txt	Machine Gods, transcript, episode 1, October 21, 2026	https://machinegods.fm/transcripts/1/	3fbfad56858b064769ae23957365eecae5b9bdc6ba0fbc910c1ea3466c797f68
+mg_02.txt	Machine Gods, transcript, episode 2, October 23, 2026	https://machinegods.fm/transcripts/2/	fc8c7065d2f9005f5990305e6e1301a2f5cf715448a3cd8e796510e747169a5e
+mg_03.txt	Machine Gods, transcript, episode 3, October 28, 2026	https://machinegods.fm/transcripts/3/	96c487bae4329c4713955a36bef9d7d40c492ec3705c2dabb811a961637a0f79
+mg_04.txt	Machine Gods, transcript, episode 4, October 30, 2026	https://machinegods.fm/transcripts/4/	823021d7c136e1a2bd1463666f21dc7c8fcb676a98671a5854691917f1c8755b
+mg_05.txt	Machine Gods, transcript, episode 5, November 4, 2026	https://machinegods.fm/transcripts/5/	13f8ccd2b8bbfeb25d0aac38b33fa0ccaeb89f08e890ef7cad761fc5343cb095
+mg_06.txt	Machine Gods, transcript, episode 6, November 6, 2026	https://machinegods.fm/transcripts/6/	3fc321ea250d400ec399578f15839409cc59396371b864b7f914bc4e8b40c797
+mg_07.txt	Machine Gods, transcript, episode 7, November 11, 2026	https://machinegods.fm/transcripts/7/	43d050068eb1c34bbe469bbc2f848745851664e92329c1e9ac1bff986623f34e
+mg_08.txt	Machine Gods, transcript, episode 8, November 13, 2026	https://machinegods.fm/transcripts/8/	fcf798b0a71cc5db35a4aff88a43deb73317b2201d81b42e2cb5c88ded69b66e
+mg_09.txt	Machine Gods, transcript, episode 9, November 18, 2026	https://machinegods.fm/transcripts/9/	6b1182bccb8acc33b399efcc8041894aa3b1ef0399b1b7cb80df94b97e98a3ec
+mg_10.txt	Machine Gods, transcript, episode 10, November 20, 2026	https://machinegods.fm/transcripts/10/	1463ac552468109f3e5a12547165eb06ae00e67021d1b14545ea435348e1dd3d
+mg_11.txt	Machine Gods, transcript, episode 11, November 25, 2026	https://machinegods.fm/transcripts/11/	c345b6f838a3ecf45445df7421b6eab8e7acdbe9fb534833aab649d70d55d71c
+mg_12.txt	Machine Gods, transcript, episode 12, December 2, 2026	https://machinegods.fm/transcripts/12/	b9d63e85f38900b74dfafdaccea6bcfa75a31b04f653ed44651b2abcadc1717c
+mg_13.txt	Machine Gods, transcript, episode 13, December 4, 2026	https://machinegods.fm/transcripts/13/	4309e5ef72ba9f12a98db7a50556879c1734878ed4a694b32ce652d690669ca6
+mg_14.txt	Machine Gods, transcript, episode 14, December 9, 2026	https://machinegods.fm/transcripts/14/	fd31bfa94c2b046ec77312357b39fe88265cdcd86079c3ba623cfd7f7664e2d6
+mg_15.txt	Machine Gods, transcript, episode 15, December 11, 2026	https://machinegods.fm/transcripts/15/	03324eb98d0684c552d9887cadb34438970fd7ff2ecbbcd110fa6332ae5f70b0
+mg_16.txt	Machine Gods, transcript, episode 16, December 16, 2026	https://machinegods.fm/transcripts/16/	8dd7e4a2640f76791adbafb4edec361afd68f843640900c09417d4db189e8f93
+mg_17.txt	Machine Gods, transcript, episode 17, December 18, 2026	https://machinegods.fm/transcripts/17/	ca69ace79c6f5e909fc4282b5608f5e50c907ce603807b451622947ccccf4ccb
+mg_index.txt	Machine Gods, list of the transcripts	https://machinegods.fm/transcripts/	01111a30fbced68c7da01f0a93374574a124f49de70e745c5d46e2313a4df142
+nhpr_public_editor.txt	NPR's public editor, November 19, 2026, at New Hampshire Public Radio	https://www.nhpr.org/2026-11-19/machine-gods-nprs-new-podcast-about-ai-is-a-unique-business-deal	61a2ce9eaa4b641341f65a7a9c512610af243189d6c098046742712e6e5eec69
+npr_org_episode10.txt	NPR, page of the episode of November 20, 2026	https://www.npr.org/2026/11/20/nx-s1-6047626/anthropics-record-ipo-and-what-kevin-got-wrong-about-the-company-in-2023	966891a07a30121154fde409e7ab069a13835275a91f67bb07700c8b6dd16d6d
+npr_sept26.txt	NPR story of September 26, 2026, at NPR Illinois	https://www.nprillinois.org/2026-09-26/the-ai-safety-debate-is-confusing-heres-our-guide-to-the-different-factions	a2d2d8bee1614110122a1390af1414c0d980e2a7494379083aeed880202155cc
+platformer_oct23.txt	the hosts in writing, October 23, 2026	https://www.platformer.news/machine-gods-manifesto-ai-realism/	895f84dae5cd316c1492d49e38366d6159d4cfa7d17b603e8cf3929cd8f0a536
+tarbell_about.txt	Tarbell Center, About	https://www.tarbellcenter.org/about	e16da3d70c9b5fad967cf2a61b09f3822fbf6c815025ddb17573633ef1b8bd16
+tarbell_grants_public_table.tsv	our table of every grant to Tarbell with a public amount	https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/who_pays_the_group_that_pays_ai_reporters/tables/grants.tsv	221caf72a9b0fe4a8a4dd1b7ed101ad90ff90e86219f086a09a8055f09a4749d
+tarbell_inst.txt	Tarbell Center, Institutional Grants	https://www.tarbellcenter.org/institutional-grants	b4d81489a5c9101f243ee3b1987afe2eacbba7f5c20a853d5b0bffa04956a95c
+tarbell_job_training.txt	Tarbell Center, job ad	https://www.tarbellcenter.org/careers/head-of-training	a0bfefacda9ee26f98a520dbc2aac47ae0cba3b9b44a038909a631636d907a06
+tarbell_oct5.txt	Tarbell Center, announcement of October 5, 2026	https://www.tarbellcenter.org/blog/tarbell-launches-10-million-institutional-grants-program-to-expand-ai-journalism	ba6da9b961c632e051f980641177b2c2a325eb500c2578c4f24a79c45f3aa01b
+money_on_record.tsv	table of this page	tables/money_on_record.tsv	75efa79e74a4449dfc5236981a07087e73eeee9edc16acc39a0040c65ee23906
+the_17_episodes.tsv	table of this page	tables/the_17_episodes.tsv	a7e36210845653c181cdaf5272752705d7e772325e5539c31914f35c52af9d3e
+the_four_awards.tsv	table of this page	tables/the_four_awards.tsv	4383cc1616d1ef2cbbd4c77c6f08b5cd269447ad7882991fd393b2f5ee2a0629
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	7668909b101c425ebc10425046889c8ef418898a629de3deef44e7d5b29db146
+the_two_grants.tsv	table of this page	tables/the_two_grants.tsv	60057738e672871a056ea8145a06efca63637ad1647c7f685c02257213cf9427
