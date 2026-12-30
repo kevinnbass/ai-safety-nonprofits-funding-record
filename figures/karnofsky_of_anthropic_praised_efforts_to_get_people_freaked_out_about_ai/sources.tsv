@@ -1,0 +1,11 @@
+file	what it is	address	sha256
+226.txt	80,000 Hours, podcast no. 226 with Holden Karnofsky, October 30, 2025, words of the published transcript	https://80000hours.org/podcast/episodes/holden-karnofsky-concrete-ai-safety-frontier-ai-companies/	9637ca8a3f674ab5001560a10a23985b626b23a811ad6f5b4084acc825c2ac50
+226.html	the page as saved on December 30, 2026	https://80000hours.org/podcast/episodes/holden-karnofsky-concrete-ai-safety-frontier-ai-companies/	0c6f3b817d3cd2f2450389fb756300a62f55a6d425b73948e4639884fd54d6e9
+v3.txt	Holden Karnofsky, "Responsible Scaling Policy v3", February 24, 2026, words of the page	https://www.lesswrong.com/posts/HzKuzrKfaDJvQqmjh/responsible-scaling-policy-v3	aa65a291428047afe7c3c9d6412f9bcb51fc86c59ad212951064c648ca049a0f
+v3.html	the page as saved on December 30, 2026	https://www.lesswrong.com/posts/HzKuzrKfaDJvQqmjh/responsible-scaling-policy-v3	a303902cfbc97c261c84ed7312c18a8110563d09f1486b9a5667f4bd39aa5695
+IRS-lines.txt	Good Ventures Foundation, Form 990-PF for July 1, 2024 to June 30, 2025, file 202641359349102829_public.xml in the IRS batch, the lines on 80000 HOURS LTD	https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip	793363ed326b0b69ccaa273f91387e04c748711af63eb233b05a87ebb6463b7d
+paid.txt	the same return, read a second time	https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_05B.zip	3ef9087c04abdc816ef4576fdb9e3acb99e698445d1d2bf48783e07eeaee9e78
+the_chapters.tsv	table of this page	tables/the_chapters.tsv	027609382a735c15e091b697eb5ae774b9cd33a463d5ed51bef9e63f041e841f
+the_grants.tsv	table of this page	tables/the_grants.tsv	e1d08edba85f28bfacae1c40151dab0ef79089b7f183e8564b7c34c2af8c12eb
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	894eb91572cf42e00817faa3fc23de69c4b9d642334835b0fd0c619fa8c0e721
+the_whole_answer.tsv	table of this page	tables/the_whole_answer.tsv	2cb51163ac0dfb4bd98301396b093b6d4b433e1058432ca26a4f7dc5409d758d
