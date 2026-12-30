@@ -1,10 +1,40 @@
 # 22 members of Congress went to Spain in May 2025 for a program on AI. Brad Carson's charity helped to pay, a co-founder of Anthropic had the hour before dinner, and Brad Carson summed up the week.
 
+## The card with the post, Dec. 30, 2026
+
+![19 House members went to Spain to learn about AI. Their relatives cost $132,790.](card_dec30/CARD.png)
+
+In May 2025 the Aspen Institute, a nonprofit, took 19 members of the House to Spain for a program on AI. 17 of them brought a spouse or a grown child. By Aspen's forms the trip came to $306,818 for all 36: $174,028 for the members and $132,790 for the relatives. That covers the House only, and it isn't the cost of the whole conference.
+
+- [card_dec30/EVIDENCE.tsv](card_dec30/EVIDENCE.tsv): every word and number on this card, the exact words of its source, the address and the place.
+- [card_dec30/tables/travelers.tsv](card_dec30/tables/travelers.tsv): the 19 members with every part of the sum and the address of each filing, and the three senators without a sum; the same table as in tables/ of this page
+
+**What stands against it**
+
+- It is legal, and it was approved in advance. The House ethics committee wrote on May 21, 2025 that it "hereby approves" the trip; 18 of the 19 filings carry such a letter. The House's own form has a row for an "Accompanying Family Member", and every sum here comes from filings that the members made themselves.
+- Nine members added days at their own cost. Those days aren't in the $306,818.
+- The card has 19 members and this page has 22. The other three are senators, each with a spouse. The forms behind the sums are those of the House.
+- Who paid: Aspen's form after the trip names Aspen alone. Before the trip Aspen also named a charity, the Center for Responsible Innovation, and wrote that it "provided grant funding for the program". Its share stands on no form.
+- The $132,790 are $119,513 for transport, $8,398 for meals and $4,879 for conference services. For lodging the forms have "-0-" for every relative.
+- John Joyce had named a relative before the trip. The form after the trip says that nobody came along.
+- The bar of all 36 and the 19 bars below it each have a scale of their own.
+
+**Sources of this card**
+
+- The 19 filings at the Clerk of the House: in the column "address" of the table, the sums always on page 2
+- The ethics committee's letter, filing of Ted Lieu, page 8: https://disclosures-clerk.house.gov/gtimages/ST/2025/500031250.pdf
+- Aspen's appendix on the charity, filing of Rick Larsen, page 7: https://disclosures-clerk.house.gov/gtimages/MT/2025/500031286.pdf
+- Aspen's report of June 2025, printed page 11: https://www.aspeninstitute.org/wp-content/uploads/2025/06/FINAL-AI.Spain_Report_2025-1.pdf
+
+**Make it again.** In the folder of this page: `python3 -m pip install -r build/requirements.txt`, then `python3 -I card_dec30/code/draw.py card_dec30 new.png`. It reads card_dec30/tables/travelers.tsv and the fonts in build/fonts. The last line is `card: SAME, pixel by pixel`. Drawn with Python 3.14.4 and pillow 12.1.1; another version of pillow may move a few pixels.
+
+The earlier card of this page stays below as `CARD.png`.
+
 ![On the left one bar for each of the 19 members of the House, as long as what the trip cost, from $24,104 for Dan Crenshaw and one more person to $7,510 for John Joyce alone, and a line on the three senators who went, too. On the right three cuts from the papers: the House ethics committee's letter with both sponsors, the hour before dinner with Jack Clark, co-founder of Anthropic, and the last session, which Brad Carson sums up.](CARD.png)
 
 The Aspen Institute ran the program in Málaga and Seville from May 26 to 31, 2025. 19 of the 22 members are from the House and three are senators. The 19 from the House filed travel forms. By those forms, transport, hotels, meals and conference services for them and their 17 companions came to $306,818. Aspen named one more payer to the House, the Center for Responsible Innovation. That is a charity, and Brad Carson is its president. The program gave one evening hour to Jack Clark of Anthropic alone, and the last session to Brad Carson and Sébastien Krier of Google DeepMind.
 
-**22 and 19:** [Aspen's report](https://www.aspeninstitute.org/wp-content/uploads/2025/06/FINAL-AI.Spain_Report_2025-1.pdf), printed page 11, lists 22 members. The three senators are Dick Durbin, Martin Heinrich and Chris Van Hollen, each with a spouse. The papers of the Senate were refused to us. So the sums, the forms and business class on this page are about the 19 from the House only.
+**22 and 19:** [Aspen's report](https://www.aspeninstitute.org/wp-content/uploads/2025/06/FINAL-AI.Spain_Report_2025-1.pdf), printed page 11, lists 22 members. The three senators are Dick Durbin, Martin Heinrich and Chris Van Hollen, each with a spouse. The sums, the forms and business class on this page are about the 19 from the House only.
 
 | Member | Party and state | Who came along | For the member | For the companion | Together | Days at own cost | Payer on the member's own form | Filing |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -42,8 +72,6 @@ Highest sum first. The sums are those on Aspen's form after the trip, page 2 of 
 - [LegiStorm](https://www.legistorm.com/pdf/trip_60597.pdf), a service that lists such trips, has the sum of Darrell Issa.
 - [Dirty Congress](https://www.dirtycongress.com/travel-by-destination/Spain) lists filings for this trip, with both payers.
 
-We found nobody who had put Brad Carson, Jack Clark and this trip together. We have not searched everywhere.
-
 ## Who came along
 
 20 of the 22 members brought somebody. For the House it is 15 spouses and two children of 18 or older, with Ami Bera and Darin LaHood. Sara Jacobs and John Joyce came alone by their forms after the trip. For the three senators it is a spouse each, by Aspen's list.
@@ -70,7 +98,7 @@ The charity's own form, signed by Brad Carson on April 15, 2025, is on [page 19 
 
 After the trip, 9 of the 19 members named the charity as a payer on their own form. Ten named only Aspen.
 
-By its tax returns the charity gave the Aspen Institute $935,000 in 2024, with the purpose "GENERAL SUPPORT", and $550,000 in 2025, with the purpose "SUPPORT FOR AI POLICY CONFERENCE". No paper we have says how much of this trip the charity paid.
+By its tax returns the charity gave the Aspen Institute $935,000 in 2024, with the purpose "GENERAL SUPPORT", and $550,000 in 2025, with the purpose "SUPPORT FOR AI POLICY CONFERENCE". The forms don't say how much of this trip the charity paid.
 
 Brad Carson is also the president of [Public First Action](https://apps.irs.gov/pub/epostcard/990/xml/), by its tax return for 2025. Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. That was after the trip. Public First Action and the charity are two organizations. The announcements: [February 12](https://www.anthropic.com/news/donate-public-first-action), "Anthropic is contributing $20 million to Public First Action", and [July 21](https://www.anthropic.com/news/donation-public-first-action), "We're contributing an additional $20 million to Public First Action".
 

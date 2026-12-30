@@ -23,10 +23,9 @@
 - **How much of it the charity paid is not known.** One grant by the charity to Aspen has the purpose "GENERAL SUPPORT". The other names an AI policy conference, and not this one by name.
 - **Nine members paid for days that they added.** The sum above does not have those days in it, by the forms.
 - **Business class** stands on the sponsor's form for the approval, not on the forms after the trip, which print no class. 13 copies of that form are signed April 10, 2025 and two are signed May 13. In four filings (Diana DeGette, Ted Lieu, Darrell Issa and Jim McGovern) the copy is signed June 12, 2025, after the trip.
-- **What the trips of the three senators cost, and how they flew, is not known to us.** The Senate's site refused us. Three names and the word spouse are all we have for them.
+- **What the trips of the three senators cost, and how they flew,** would stand in filings of the Senate and isn't on this page. Aspen's list gives their names and the word spouse.
 - **Aspen's form after the trip names only Aspen as a payer,** in all 19 filings. The charity stands on the form for the approval, on the letters of the committee and on 9 of the members' own forms.
 - **John Joyce:** a relative was named before the trip. The form after the trip says that nobody came along, and it has no sum for a companion.
 - **Two names in the program are spelled two ways.** We write Jaime Sevilla and Kayla Blomquist throughout.
 - **We leave out names of companions, telephone numbers and e-mail addresses.** They stand in the public filings.
 - **Curly quotation marks** and a few odd spaces of the papers are written plainly here.
-- **A post on X of October 2025** seems to speak about this trip, too. We have seen it only as a search result and could not open it.

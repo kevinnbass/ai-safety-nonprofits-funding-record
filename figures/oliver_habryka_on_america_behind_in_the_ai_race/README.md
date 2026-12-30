@@ -1,5 +1,38 @@
 # The man who runs LessWrong, the forum of the AI safety world, wrote that "the world would be better off if the U.S. was behind in the global race"
 
+## The card with the post, Dec. 30, 2026
+
+!["Less than 20% of humanity" is up to 1.6 billion dead](card_dec30/CARD.png)
+
+Oliver Habryka, who runs the forum LessWrong, wrote there on Nov. 2, 2026: "In practically all nuclear war scenarios less than 20% of humanity dies." In people, 20 percent of 8 billion is 1.6 billion, 16 of the 80 squares. That is the upper end, because the comment says "less than". The lower part of the card has what Habryka wrote a day later, on the very last resort to slow AI down: "Europe should invoke the threat of nuclear weapons".
+
+- [card_dec30/EVIDENCE.tsv](card_dec30/EVIDENCE.tsv): every word and number on this card, the exact words of its source, the address and the place.
+- [card_dec30/tables/the_words.tsv](card_dec30/tables/the_words.tsv): the two passages, on the card and whole, with the minute and the address
+- [card_dec30/tables/the_squares.tsv](card_dec30/tables/the_squares.tsv): the three numbers behind the squares
+
+**What stands against it**
+
+- The threat is hedged hard: "god forbid, if there is truly no other choice and all other options have been exhausted". And the sentence is about a threat, not about using the weapons.
+- The 20 percent answer somebody who had written of "being nuked back to monkeys" 13 minutes earlier. Habryka goes on: "It of course would be a really big fucking deal, but the catastrophization of WWIII and nuclear war has been kind of frustrating."
+- The three dots on the card stand for one sentence: "The vast majority of global supply chains would probably continue to exist."
+- These are two comments of two days, under two posts in one debate. Habryka didn't put the 20 percent and the threat into one sentence.
+- The comment itself names no source for the 20 percent. On Nov. 30, 2026 the user niplav answered it with "Sources for unbelievers, delivered late:" and links to three pieces, of 2012, 2019 and 2020. The card doesn't say whether the number is right.
+- The 8 billion are the United Nations' number for Nov. 15, 2022. There are more people today, so 1.6 billion is a little low.
+- LessWrong calls itself a forum "dedicated to improving human reasoning and decision-making". AI safety is a strong interest there, not the only one.
+- The days are in UTC. In the United States the comment of Nov. 2 was written on the evening of Nov. 1.
+
+**Sources of this card**
+
+- Oliver Habryka on nuclear war, Nov. 2, 2026: https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura?commentId=qBd53gxpBNRceexKv
+- Oliver Habryka on how to slow AI down, Nov. 3, 2026, footnote: https://www.lesswrong.com/posts/enzpS72uDmomiWN7a/against-strawmanning-unilateral-pauses?commentId=6civqrsnwMKBz4thf
+- The answer with the three links, Nov. 30, 2026: https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura?commentId=h8kpkXGiZdGFcA9ct
+- United Nations, Population: https://www.un.org/en/global-issues/population
+- LessWrong about itself: https://www.lesswrong.com/about
+
+**Make it again.** In the folder of this page: `python3 -m pip install -r build/requirements.txt`, then `python3 -I card_dec30/code/draw.py card_dec30 new.png`. It reads the two tables in card_dec30/tables and the fonts in build/fonts. The last line is `card: SAME, pixel by pixel`. Drawn with Python 3.14.4 and pillow 12.1.1; another version of pillow may move a few pixels.
+
+The earlier card of this page stays below as `CARD.png`.
+
 ![The title says, The man who runs LessWrong, the forum of the AI safety world: "the world would be better off if the U.S. was behind in the global race." Oliver Habryka on LessWrong, the forum that he runs, November 3, 2026: My current best guess is that (marked in yellow: the world would be better off if the U.S. was behind in the global race) due to dynamics like this, since it would spur the U.S. to action to drive a global slowdown, for which it is by far the best positioned actor in the world. What America should do, in the same comment: The U.S. (marked in yellow: should unilaterally stop), then use conventional methods to force other countries to do the same. On other countries, out of a footnote to that sentence: the European union (marked in yellow: should threaten sabotage of foreign datacenters), and god forbid, if there is truly no other choice and all other options have been exhausted, (marked in yellow: Europe should invoke the threat of nuclear weapons). Habryka, November 2, 2026. Somebody had written of "being nuked back to monkeys": In practically all nuclear war scenarios (marked in yellow: less than 20% of humanity dies). The vast majority of global supply chains would probably continue to exist. It of course would be a really big fucking deal, but the catastrophization of WWIII and nuclear war has been (marked in yellow: kind of frustrating). Who gives for his organization, by a fund's list of 2026. Both men were early investors in Anthropic. Two bands, as high as the sums, Dustin Moskovitz $3,011,000 and Jaan Tallinn $671,000, go into Lightcone Infrastructure, which runs LessWrong, together $3,682,000. The small print says that if stopping fails, America should probably start again and try to get ahead, he wrote, that he writes for himself, that the two givers didn't write any of this, and that the money is what the Survival and Flourishing Fund recommends, $493,000 of it only if others give, too](CARD.png)
 
 | Day | Who | Where | Words |

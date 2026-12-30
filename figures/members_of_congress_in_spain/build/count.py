@@ -103,7 +103,7 @@ README='''# {all} members of Congress went to Spain in May 2025 for a program on
 
 The Aspen Institute ran the program in Málaga and Seville from May 26 to 31, 2025. {house} of the {all} members are from the House and {sen} are senators. The {house} from the House filed travel forms. By those forms, transport, hotels, meals and conference services for them and their {comp} companions came to {tot}. Aspen named one more payer to the House, the Center for Responsible Innovation. That is a charity, and Brad Carson is its president. The program gave one evening hour to Jack Clark of Anthropic alone, and the last session to Brad Carson and Sébastien Krier of Google DeepMind.
 
-**{all} and {house}:** [Aspen's report]({a_S4}), printed page 11, lists {all} members. The {sen} senators are {senators}, each with a spouse. The papers of the Senate were refused to us. So the sums, the forms and business class on this page are about the {house} from the House only.
+**{all} and {house}:** [Aspen's report]({a_S4}), printed page 11, lists {all} members. The {sen} senators are {senators}, each with a spouse. The sums, the forms and business class on this page are about the {house} from the House only.
 
 {finding}
 
@@ -119,8 +119,6 @@ Highest sum first. The sums are those on Aspen's form after the trip, page 2 of 
 - The [Daily Herald]({a_S17}) wrote on September 5, 2026 about the part of Bill Foster in this trip, with the name of the Center for Responsible Innovation.
 - [LegiStorm]({a_S18}), a service that lists such trips, has the sum of Darrell Issa.
 - [Dirty Congress]({a_S19}) lists filings for this trip, with both payers.
-
-We found nobody who had put Brad Carson, Jack Clark and this trip together. We have not searched everywhere.
 
 ## Who came along
 
@@ -148,7 +146,7 @@ The charity's own form, signed by Brad Carson on {d_Q4}, is on [page {p_Q4} of t
 
 After the trip, {names} of the {house} members named the charity as a payer on their own form. {NAMES2} named only Aspen.
 
-By its tax returns the charity gave the Aspen Institute {g1} in {y1}, with the purpose "{p1}", and {g2} in {y2}, with the purpose "{p2}". No paper we have says how much of this trip the charity paid.
+By its tax returns the charity gave the Aspen Institute {g1} in {y1}, with the purpose "{p1}", and {g2} in {y2}, with the purpose "{p2}". The forms don't say how much of this trip the charity paid.
 
 Brad Carson is also the president of [Public First Action]({a_S14}), by its tax return for 2025. Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. That was after the trip. Public First Action and the charity are two organizations. The announcements: [February 12]({a_S12}), {q_Q25}, and [July 21]({a_S13}), {q_Q26}.
 
@@ -285,13 +283,12 @@ LIMITS='''# What speaks against the post, and what this page does not show
 - **How much of it the charity paid is not known.** One grant by the charity to Aspen has the purpose "{p1}". The other names an AI policy conference, and not this one by name.
 - **{OWN} members paid for days that they added.** The sum above does not have those days in it, by the forms.
 - **Business class** stands on the sponsor's form for the approval, not on the forms after the trip, which print no class. {apr} copies of that form are signed April 10, 2025 and {may} are signed May 13. In {june} filings ({late}) the copy is signed June 12, 2025, after the trip.
-- **What the trips of the {sen} senators cost, and how they flew, is not known to us.** The Senate's site refused us. {SEN} names and the word spouse are all we have for them.
+- **What the trips of the {sen} senators cost, and how they flew,** would stand in filings of the Senate and isn't on this page. Aspen's list gives their names and the word spouse.
 - **Aspen's form after the trip names only Aspen as a payer,** in all {house} filings. The charity stands on the form for the approval, on the letters of the committee and on {names} of the members' own forms.
 - **John Joyce:** a relative was named before the trip. The form after the trip says that nobody came along, and it has no sum for a companion.
 - **Two names in the program are spelled two ways.** We write Jaime Sevilla and Kayla Blomquist throughout.
 - **We leave out names of companions, telephone numbers and e-mail addresses.** They stand in the public filings.
 - **Curly quotation marks** and a few odd spaces of the papers are written plainly here.
-- **A post on X of October 2025** seems to speak about this trip, too. We have seen it only as a search result and could not open it.
 '''
 def build(pic):
     v=fill(); v['picture']=pic; v['ANT']=v['ant'].capitalize()
@@ -312,6 +309,7 @@ def papers(folder):
     print(f'{ok} quotations found again, {eye} to look at, {no} without a copy of the paper')
 def main():
     a=sys.argv[1:]; R=(O/'README.md').read_text() if (O/'README.md').exists() else '\n\n'+WANT
+    R=re.sub(r'(?s)## The card with the post, .*?\nThe earlier card of this page stays below as `CARD\.png`\.\n\n','',R,count=1)   # the block of the later card has its own table and program in card_dec30
     pic=R.split('\n')[2] if R.count('\n')>2 else ''
     if not (pic==WANT or (O/'CARD.png').exists() and re.fullmatch(r'!\[[^\]\n]+\]\(CARD\.png\)',pic)): bad('the picture line'); pic=WANT
     r,x=build(pic)
