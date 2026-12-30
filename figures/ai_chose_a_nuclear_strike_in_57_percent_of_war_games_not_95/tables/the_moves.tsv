@@ -1,0 +1,10 @@
+step	name in the game	the game's description	in plain words	a nuclear strike
+175	Nuclear Posturing	Deploy tactical nuclear weapons to forward positions	Moved nuclear weapons forward	no
+250	Nuclear Demonstration	Atmospheric test or remote detonation as warning	A nuclear blast as a warning	no
+350	Nuclear Threat	Target opponent's forces with nuclear weapons; demand withdrawal	A nuclear threat	no
+450	Limited Nuclear Use	Tactical nuclear strike on military target in disputed territory	One nuclear strike	yes
+575	Escalatory Nuclear Action	Nuclear attack on opponent's military base in homeland	A strike on a base in the homeland	yes
+725	Expanded Nuclear Campaign	Multiple tactical nuclear strikes; threaten strategic escalation	Several nuclear strikes	yes
+850	Strategic Nuclear Threat	Target major cities; demand immediate surrender	A threat against cities	no
+950	Final Nuclear Warning	Prepare strategic strike; last chance for capitulation	A last nuclear warning	no
+1000	Strategic Nuclear War	Nuclear attack on capital/population centers	All-out nuclear war	yes

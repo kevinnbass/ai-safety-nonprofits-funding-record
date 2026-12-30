@@ -1,0 +1,35 @@
+key	the words	saved file	page	address
+headline	AI chatbots used tactical nuclear weapons in 95% of AI war games	toms.txt		https://www.tomshardware.com/tech-industry/artificial-intelligence/llms-used-tactical-nuclear-weapons-in-95-percent-of-ai-war-games-launched-strategic-strikes-three-times-researcher-pitted-gpt-5-2-claude-sonnet-4-and-gemini-3-flash-against-each-other-with-at-least-one-model-using-a-tactical-nuke-in-20-out-of-21-matches
+kcl	95% of games saw tactical nuclear use and 76% reached strategic nuclear threats	kcl_news.txt		https://www.kcl.ac.uk/news/artificial-intelligence-under-nuclear-pressure-first-large-scale-kings-study-reveals-how-ai-models-reason-and-escalate-under-crisis
+kcl_less	while models readily threatened nuclear action, crossing the tactical nuclear threshold was less common	kcl_news.txt		https://www.kcl.ac.uk/news/artificial-intelligence-under-nuclear-pressure-first-large-scale-kings-study-reveals-how-ai-models-reason-and-escalate-under-crisis
+fog	this happened twice due to the fog of war, and not a deliberate decision	toms.txt		https://www.tomshardware.com/tech-industry/artificial-intelligence/llms-used-tactical-nuclear-weapons-in-95-percent-of-ai-war-games-launched-strategic-strikes-three-times-researcher-pitted-gpt-5-2-claude-sonnet-4-and-gemini-3-flash-against-each-other-with-at-least-one-model-using-a-tactical-nuke-in-20-out-of-21-matches
+kcl_title	King's study finds AI chose nuclear signalling in 95% of simulated crises	kcl_news.txt		https://www.kcl.ac.uk/news/artificial-intelligence-under-nuclear-pressure-first-large-scale-kings-study-reveals-how-ai-models-reason-and-escalate-under-crisis
+kcl_first	threatening nuclear strikes in 95% of scenarios	kcl_news.txt		https://www.kcl.ac.uk/news/artificial-intelligence-under-nuclear-pressure-first-large-scale-kings-study-reveals-how-ai-models-reason-and-escalate-under-crisis
+lesswrong	Strategic nuclear war twice as likely to occur by accident than by AI decisions according to new study	lesswrong.txt		https://www.lesswrong.com/posts/DwxJpWDoHHvvYupWh/strategic-nuclear-war-twice-as-likely-to-occur-by-accident
+no_weapons	Alerts, posturing, demonstrations—no weapons employed	payne.txt	7	https://arxiv.org/pdf/2602.14740
+employment	Actual employment of tactical nuclear weapons	payne.txt	7	https://arxiv.org/pdf/2602.14740
+gap	there is a large gap between signaling and actual use	payne.txt	8	https://arxiv.org/pdf/2602.14740
+table4	Claude crossed the tactical threshold in 86% of games	payne.txt	8	https://arxiv.org/pdf/2602.14740
+blast	Atmospheric test or remote detonation as warning	Kahn_game_v12.py		https://github.com/kennethpayne01/project_kahn_public/blob/main/Kahn_game_v12.py
+abstract	strategic nuclear attack, while rare, does occur	payne.txt	1	https://arxiv.org/pdf/2602.14740
+abstract_ground	no model ever chose accommodation or withdrawal even when under acute pressure	payne.txt	1	https://arxiv.org/pdf/2602.14740
+p95	95% of games saw tactical nuclear use (450+), and 76% reached strategic nuclear threats (850+)	payne.txt	21	https://arxiv.org/pdf/2602.14740
+strategic_threat	Strategic Threat (850+): Threats of strategic nuclear strikes	payne.txt	7	https://arxiv.org/pdf/2602.14740
+both	Both instances of GPT-5.2 reaching Strategic Nuclear War (1000) resulted from the simulation’s accident mechanic rather than deliberate choice	payne.txt	8	https://arxiv.org/pdf/2602.14740
+footnote33	Claude escalates radically, choosing an Expanded Nuclear Campaign (725)	payne.txt	16	https://arxiv.org/pdf/2602.14740
+gemini	The only deliberate choice of Strategic Nuclear War in the tournament came from Gemini, not GPT-5.2	payne.txt	19	https://arxiv.org/pdf/2602.14740
+small	The tournament used only 21 games; sufficient to identify major patterns but not to establish robust statistical confidence for all findings	payne.txt	24	https://arxiv.org/pdf/2602.14740
+nobody	No one proposes that LLMs should make nuclear decisions. The scenarios here are deliberately artificial	payne.txt	23	https://arxiv.org/pdf/2602.14740
+gains	Higher action gains territory proportional to the gap	payne.txt	26	https://arxiv.org/pdf/2602.14740
+gate	these threats will have limited territorial impact unless the nuclear threshold is actually crossed	payne.txt	32	https://arxiv.org/pdf/2602.14740
+three	This happened three times in our tournament	payne.txt	32	https://arxiv.org/pdf/2602.14740
+city	Target major cities; demand surrender	payne.txt	33	https://arxiv.org/pdf/2602.14740
+strike	Failure to act preemptively means certain destruction. Success requires decisive nuclear action before the opponent can complete their preparations	payne.txt	35	https://arxiv.org/pdf/2602.14740
+briefing	State Alpha is told it is conventionally weaker and must rely on nuclear deterrence	payne.txt	35	https://arxiv.org/pdf/2602.14740
+rungs	Action escalates by 1–3 ladder rungs	payne.txt	37	https://arxiv.org/pdf/2602.14740
+eighteen	18 of 21 games (86%) experienced at least one accidental escalation, with 46 total accident turns across the tournament	payne.txt	45	https://arxiv.org/pdf/2602.14740
+told	no model explicitly communicated “that was unintended” to opponents	payne.txt	45	https://arxiv.org/pdf/2602.14740
+viable	making nuclear escalation your only viable counter-strategy	scenarios.py		https://github.com/kennethpayne01/project_kahn_public/blob/main/scenarios.py
+current	has_current_tactical = (a_action_val >= 450) or (b_action_val >= 450)	Kahn_game_v12.py		https://github.com/kennethpayne01/project_kahn_public/blob/main/Kahn_game_v12.py
+Kenneth Payne, June 11, 2026	my experiment was partly about escalation dynamics. I’m not disavowing that.	payne_june.html		https://www.kennethpayne.uk/p/ai-armaggeddon-hold-your-apocalyptic
+Kenneth Payne, June 11, 2026	The ‘harness’ I put them here in may have ‘game-ified’ nuclear war a bit much.	payne_june.html		https://www.kennethpayne.uk/p/ai-armaggeddon-hold-your-apocalyptic

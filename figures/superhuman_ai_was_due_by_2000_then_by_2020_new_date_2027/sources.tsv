@@ -1,0 +1,50 @@
+file	what it is	address	sha256
+good.txt	the page as text	https://www.gwern.net/doc/ai/1966-good.pdf	e9465729ced3718755c2d4d6e615f016319d5053998eef3edbb02ea4fa7ea5b4
+sl4_1491.txt	the page as text	http://sl4.org/archive/0106/1491.html	e9bdb251648818a8a8e89e9e786f3d8f3596a36365c8a30f01614140f8a13118
+vinge.txt	the page as text	https://edoras.sdsu.edu/~vinge/misc/singularity.html	b10d5fa805dc01b5f730a3215f7bbbc6989a1f15f11c1175925f70eb4d08484e
+amodei_dwarkesh2.txt	the page as text	https://www.dwarkesh.com/p/dario-amodei-2	e1f88f9dd585719ac589957e0c8e394908dfdfdaac357e9490da733adc03a64e
+aif_q35.txt	the page as text	https://blog.aifutures.org/p/q35-timelines-update-looks-like-the	61fdebfdd0041644e241e15d559b79702bdf92491fad4c6fc318d09212333afc
+lw_critch.txt	the page as text	https://www.lesswrong.com/posts/Kobbt3nQgv3yn29pr/my-theory-of-change-for-working-in-ai-healthtech	8737f421dad05e107764e03a96a3fa5e2f4e8d90731c0da47c0115093884da4e
+lw_2025pred.txt	the page as text	https://www.lesswrong.com/posts/69qnNx8S7wkSKXJFY/2025-in-ai-predictions	fa81a48bd6bf97abb8c54859550d405a12127d4465154c9d1fcba6d0dea09753
+lw_retirement.txt	the page as text	https://www.lesswrong.com/posts/CcqaJFf7TvAjuZFCx/retirement-accounts-and-short-timelines?commentId=s4hjmAoHDqhEi5ngB	8de6eb48306c18ca0deeb21a3aba90e8dd2d5e6d39fbea5688fd8825efd0316f
+lw_timelines.txt	the page as text	https://www.lesswrong.com/posts/K2D45BNxnZjdpSX2j/ai-timelines	7b79a371afa7c677fe4f8ae7662a6f8265cfd4cfeb4dc7582d655925d9ccff65
+lex_yamp.txt	the page as text	https://lexfridman.com/roman-yampolskiy-transcript	b1cc123ed8c2522821c018dc12e95966aaffb6993599436af54d866560901e18
+amodei_grace.txt	the page as text	https://darioamodei.com/essay/machines-of-loving-grace	6973abada4f732d9447014f5cde9a4309676ca89d1a256dd0862a2c178767529
+ostp.txt	the page as text	https://www.anthropic.com/news/anthropic-s-recommendations-ostp-u-s-ai-action-plan	406e691066c8d475eef132102f7f1800ea1db399f5c6620afe3b93993a045e15
+singstar.txt	the page as text	https://textfiles.meulie.net/russian/cyberlib.narod.ru/lib/critica/sing/singstar.html	6849301c2d4518c2b1e875ef1c609d86658158f616017acc714ef8347ae7a26c
+yud_only_law.txt	the page as text	https://www.lesswrong.com/posts/5CfBDiQNg9upfipWk/only-law-can-prevent-extinction	ff3b5006f5fbd270d679f3b16db7422b60bdef8e6ab674a49c2b21fb92199e8e
+dario_pace1.txt	the page as text	https://darioamodei.com/post/we-must-pace-the-frontier	352d84f66220f788ff6f9007b8f8463703b9a051aae65786e2b7b9757fd1c3fb
+lex_amodei.txt	the page as text	https://lexfridman.com/dario-amodei-transcript	fb825a9b5beef601f982caa3a15aed1d67535cf16abe2379229874e7a88bd09a
+ai2027.txt	the page as text	https://ai-2027.com/	4fcb7f23cf725966467325b9aeb792f1fe8556e7c8c8c85067e2306262a25431
+sl4_0452.txt	the page as text	http://sl4.org/archive/0101/0452.html	d52f6ea6030f138e748673d8ea5175c11446c288bc1f2870a81c468cbb8f5934
+singplan.txt	the page as text	https://textfiles.meulie.net/russian/cyberlib.narod.ru/lib/critica/sing/singplan.html	0b283b3f1a283632ae3cb08bd6ecbd275f4c5351b33fa5ffddf012193c72afe6
+amodei_dwarkesh.txt	the page as text	https://www.dwarkesh.com/p/dario-amodei	5b3ec40ff869d13418efc22164a3b3a4ba0b623fdcf950a12eb846f51e43281d
+good.pdf	the page as saved	https://www.gwern.net/doc/ai/1966-good.pdf	7c0e6fb6bdc73147e77c67d5aabf71a5da3838b6824cecf0aad3b6ad82f6c272
+sl4_1491.html	the page as saved	http://sl4.org/archive/0106/1491.html	edee6c4925c01085f6e6f430fca6b86ca775ee45275ffbf126610e5d65e63c85
+vinge.html	the page as saved	https://edoras.sdsu.edu/~vinge/misc/singularity.html	bdb6f6f7fa9984d6507962781139273a8cbdd81e48f2599ea7abc8caf0b7aff9
+amodei_dwarkesh2.html	the page as saved	https://www.dwarkesh.com/p/dario-amodei-2	907524d31018464e5dd1384439e4fe9a05ad974b1f00edfe16635fcb40fd3652
+aif_q35.html	the page as saved	https://blog.aifutures.org/p/q35-timelines-update-looks-like-the	4809e68ec0e514eae4ce4360a56fb9e6ad86cf05c65eb2493ea08d26f25ade69
+lw_critch.html	the page as saved	https://www.lesswrong.com/posts/Kobbt3nQgv3yn29pr/my-theory-of-change-for-working-in-ai-healthtech	38d0cf1ad646f82343c9a54b1f930eb8c0cc1f44fe0b673108c7cd86735f535b
+lw_2025pred.html	the page as saved	https://www.lesswrong.com/posts/69qnNx8S7wkSKXJFY/2025-in-ai-predictions	bf0aa9cdc440a6512024eb4444ac9c14aead9c425c1c0549fa97793b2de833f0
+lw_retirement.html	the page as saved	https://www.lesswrong.com/posts/CcqaJFf7TvAjuZFCx/retirement-accounts-and-short-timelines?commentId=s4hjmAoHDqhEi5ngB	352c4bdfd5d5ee7562d5547500d7241b8499b367a42d7518fce0bd9f04710fd8
+lw_timelines.html	the page as saved	https://www.lesswrong.com/posts/K2D45BNxnZjdpSX2j/ai-timelines	2d7ddf32fc20088cc76230892da7d8e9a8d720696168b9c9665933e68db0675b
+lex_yamp.html	the page as saved	https://lexfridman.com/roman-yampolskiy-transcript	88f50edac3e783be6be5ce5379c9a01435907d067350ae3fbf99307f86470a27
+amodei_grace.html	the page as saved	https://darioamodei.com/essay/machines-of-loving-grace	3ebf559d1c0d063e6821a951058a4d3da79c8d4383f3dc353451fd4ed01f2ca0
+ostp.html	the page as saved	https://www.anthropic.com/news/anthropic-s-recommendations-ostp-u-s-ai-action-plan	82b1d9fc1ee1fdf4867a09df631dfbf6532b4ff7a1edf11b7605ef36bd3f6ccc
+singstar.html	the page as saved	https://textfiles.meulie.net/russian/cyberlib.narod.ru/lib/critica/sing/singstar.html	aa23b916162f6cbabb7cf5cdf1612eaf15e286a22946ed629bf0063151e5ad03
+yud_only_law.html	the page as saved	https://www.lesswrong.com/posts/5CfBDiQNg9upfipWk/only-law-can-prevent-extinction	4820048b3fe1ec36919ae98e3689c92aea75c3d9a43c9b666c79067f9aeba745
+dario_pace1.html	the page as saved	https://darioamodei.com/post/we-must-pace-the-frontier	346a14ea12a7eedc79251aac8fdfb131f912fe3000607698ab2ca58cdcff48eb
+lex_amodei.html	the page as saved	https://lexfridman.com/dario-amodei-transcript	7fb4e3c0622c2b4665b8b894cd0d626507687d77fcec6ae9442a0029c47eeab5
+ai2027.html	the page as saved	https://ai-2027.com/	20d06d25f19da77119d94798702455590d9650c68fefe4d1331361b222c4b0da
+sl4_0452.html	the page as saved	http://sl4.org/archive/0101/0452.html	6e3df1b9e89c642e3bc5cc5e2ee73d8537ba6c467238517d15f7a23d0fe65d36
+singplan.html	the page as saved	https://textfiles.meulie.net/russian/cyberlib.narod.ru/lib/critica/sing/singplan.html	9ea120ea7dac8f2c979cbd5cb25c1be5b2da6d8179e35ba7f3ebf8de5c37993a
+amodei_dwarkesh.html	the page as saved	https://www.dwarkesh.com/p/dario-amodei	14bd0bf6f28340e750887c59e9fbab846a5a8427c6209dde9e6144c43d963727
+aifutures.txt	the page as text	https://blog.aifutures.org/p/clarifying-how-our-ai-timelines-forecasts	38992e75d04be9234bef5e01b9689857c4eda7b8e0e4c9ff4e4e80f760340e70
+wiki_good.txt	the page as text	https://en.wikipedia.org/wiki/I._J._Good	df00ce691373cfa572e907d25603f7d14596f16fda7af10aacd8bb99d210fdac
+yudnet.txt	the page as text	https://www.yudkowsky.net/	4b8465c2373925ddebaac1d0781a40da42debd804e020ccdad74aac25cc7015a
+aifutures.html	the page as saved	https://blog.aifutures.org/p/clarifying-how-our-ai-timelines-forecasts	af2fde861e6b8084cc9d30b580c9e1b80ea3ea3029a50f75b0d70004fc5defcf
+wiki_good.html	the page as saved	https://en.wikipedia.org/wiki/I._J._Good	0ba195b43e1cdd6fb14159900a1f15b4e9bf26fde99ac4fc6af52a15c9f89fc1
+yudnet.html	the page as saved	https://www.yudkowsky.net/	1b7d05697bca19b24736db08494fcb0d7eccdfeb9283a608619aa059adb8e3ee
+the_calendar.tsv	a table of this page	tables/the_calendar.tsv	a29a7c6d5bd832c678dd5267124cb442740eb0ceb01321c96624e11fa65459ec
+the_next_dates.tsv	a table of this page	tables/the_next_dates.tsv	a4fa45f3600090ffad4bdab480891852369178041f180b942c4d4e6a78747dea
+other_passages.tsv	a table of this page	tables/other_passages.tsv	c0d1bb15a51f5917865ecdb9115976e55e072ea98e7e3ab419f1a7844744e254

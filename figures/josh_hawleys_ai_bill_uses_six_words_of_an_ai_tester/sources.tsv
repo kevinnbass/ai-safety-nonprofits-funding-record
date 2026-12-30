@@ -1,0 +1,38 @@
+file	what it is	address	sha256
+6usc821_cornell.txt	6 U.S. Code 821, Dec. 23, 2022	https://www.law.cornell.edu/uscode/text/6/821	5a9dc4eea4acdbd07374eb4bd80a408b39211a29aeb8b77678798b5f4bf4c380
+6usc823_cornell.txt	6 U.S. Code 823, Dec. 23, 2022	https://www.law.cornell.edu/uscode/text/6/823	4e48ae3db012d8d69d222c61e20514dd331102f17332dcd6fafbc465389bb53c
+anthropic_core_views.txt	Anthropic, March 2023	https://www.anthropic.com/news/core-views-on-ai-safety	781cf8f2d658a9f9d11f928c782112009946cfd3584dee1da82b4d68248ade12
+anthropic_sb53.txt	Anthropic, Sept. 2025	https://www.anthropic.com/news/anthropic-is-endorsing-sb-53	8dc75fb648a03eb6f89b6576c25c3b2d4a439307a32b3ff5d82241643b58d69e
+apollo_about.txt	Apollo Research, read Dec. 30, 2026	https://www.apolloresearch.ai/about	76180eac6467eb9d60e8127ef375678c3200c0b6e337f79b19d5653ca9d79df9
+apollo_evals_guide.txt	Apollo Research, read Dec. 30, 2026	https://www.apolloresearch.ai/blog/a-starter-guide-for-evals	5ca4266e2206b2f30b8a3f186b2aafbe74863128e2d61cd035a0b7888b128453
+apollo_pbc.txt	Apollo Research, Jan. 20, 2026	https://www.apolloresearch.ai/blog/apollo-research-is-becoming-a-pbc	a5741abbf98d3d82f259460af175ea5fc75114d53b17aaf0b6913e2e5b61d497
+bostrom_concept.txt	Nick Bostrom, Oxford, Feb. 2013	https://existential-risk.com/concept.pdf	06228215deef13c407cc50e394a222d347900ed0e0a0c563e6d0e5d4798229d2
+ea_intro.txt	Centre for Effective Altruism, read Nov. 25, 2026	https://www.effectivealtruism.org/articles/introduction-to-effective-altruism	da853ea43dd23709c92a51ad93378ce33936cf4ad6caa71438c172fdacd1891e
+formds_sa.txt	its report to the SEC, as printed by formds.com, June 11, 2026	https://www.formds.com/investment-advisers/situational-awareness-lp	a08500e7d614d0e8a0eea348c2655f49a13916a60ac43cb9325084d4fa9cefcb
+govai_threshold.txt	GovAI, 2024	https://www.governance.ai/research-paper/training-compute-thresholds-features-and-functions-in-ai-regulation	84be951701df5487ae91f400abb579537e0c87016a642219ccd26b4821fa4917
+hearing_transcript.txt	the transcript of the hearing, Tech Policy Press, Sept. 30, 2026	https://www.techpolicy.press/senate-hearing-on-rogue-ai-securing-the-homeland-against-ai-agent-attacks/	55b2b383c80177d8828942ae3680897e4471e4060ec774a94e2ec7db3cb4be8d
+hobbhahn_testimony.txt	the chief executive of Apollo Research, Sept. 30, 2026	https://www.hsgac.senate.gov/wp-content/uploads/Marius-Hobbhahn-Testimony.pdf	3c43270d0662d0cea1da8cb6968d20ed421997cf09cf08f6336c7a776a8ef609
+hr9925.txt	H.R. 9925, Obernolte and others, July 23, 2026	https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm	825e3dafee123654ccb80e39e514a8ee65511a431de9193c0cbf2c90c426ee60
+hr9965.txt	H.R. 9965, Maloy and Jacobs, July 27, 2026	https://www.govinfo.gov/content/pkg/BILLS-119hr9965ih/html/BILLS-119hr9965ih.htm	38a1db03008f660b9e3d8124df5b7a926b08407989ed9b7306d43fb74484992b
+kairos_50m.txt	Kairos, Sept. 2, 2026	https://forum.effectivealtruism.org/posts/6ucKLAbrnbESYguyL/kairos-has-raised-usd50m-to-build-talent-infrastructure-for	a08d62f7090d159c88be96335b073c97134b9e7d9d9c5fb8d744849e7b49ea25
+kairos_about.txt	Kairos, read Dec. 30, 2026	https://kairos-project.org/about/	a156e368b3cafbdec67a930ca0cae38b55e2689a94b097e3edcf45b63c79f7b1
+longtermism_80k.txt	80,000 Hours, March 28, 2023	https://80000hours.org/articles/future-generations/	94f96eec5bc723327c653a49242dbc33e589a7555c188ca2b23def608152fb67
+metr_rsp.txt	METR, Sept. 26, 2023	https://metr.org/blog/2023-09-26-rsp/	6e8c6f7ae798a3f7d6f0e70e9659c3f3d58ac13494965e9c792e29873151c739
+pause_letter.txt	Future of Life Institute, March 22, 2023	https://futureoflife.org/open-letter/pause-giant-ai-experiments/	2831f767dcb11e97e4e052969db7e97e6902fc4e43ddf9c58eeba403d37e7426
+pauseai_pdoom.txt	PauseAI, read Dec. 30, 2026	https://pauseai.info/pdoom	011c7ee66cc3d2ea7e71ae0a184ab72b981717d78f4cfa9a4b97eee94b570ea7
+s2938.txt	S. 2938, Hawley and Blumenthal, Sept. 29, 2025	https://www.govinfo.gov/content/pkg/BILLS-119s2938is/html/BILLS-119s2938is.htm	671141f290ea6ff677d44c9d45fab917ea1c47fccac072af36e52b6519f182ed
+s2938_billstatus.xml	the official record of S. 2938, Library of Congress, as of Dec. 23, 2026	https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2938.xml	762ebecd770d1c8a1aafa5ded7b84f19a657f9ea1159a080d18a6cb58b62be8c
+s4214.txt	S. 4214, Sanders, March 25, 2026	https://www.govinfo.gov/content/pkg/BILLS-119s4214is/html/BILLS-119s4214is.htm	a5464a05314c57bcb6dba278cf2dc05ff418ec255c57855c7f63559289b41f63
+s4784_misalignment_passage.txt	S. 4784, Senate defense bill, June 15, 2026	https://www.govinfo.gov/content/pkg/BILLS-119s4784rs/xhtml/BILLS-119s4784rs.html	e9210de4c35abbd003eb2777e79e320c338a6838b067ac0a4cb5405812c1f3a7
+s5493.txt	S. 5493, Sanders, Sept. 23, 2026	https://www.govinfo.gov/content/pkg/BILLS-119s5493is/html/BILLS-119s5493is.htm	600b12a08ba73e00accb56ad845348f2c6ce5fa9edd7847360390dcfaf50b27b
+s8828.txt	New York RAISE Act, S. 8828, signed March 27, 2026	https://legislation.nysenate.gov/pdf/bills/2025/S8828	43b188e8999c7f87041ddbd139b5297a1b55b0cc17ca6a89d6e9bf2117e61e71
+sa_lp.txt	Situational Awareness, the fund, read Dec. 30, 2026	https://www.situationalawarenesslp.com/	84f4ff16b129d412bc02dcb22fbc5f712c6a469ee2f075af696a24b389492ece
+safetycases_v1.txt	Apollo Research and others, Nov. 7, 2024	https://arxiv.org/abs/2411.03336	5457ff11b075b6b85f9d83e25a9d2a4713c87d57d00e90b3fec0eee181590343
+sb53_chaptered.txt	California SB 53, Sept. 29, 2025	https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53	458aaf1b155ed0dd37914062e3b101fccbf5e1e5408e32b2921bfd31e8354e85
+scheming_paper_v1.txt	Apollo Research, Dec. 6, 2024	https://arxiv.org/pdf/2412.04984v1	628907f7d11c7ef390ea0d46fcc7785deb708614f247b7bf9bbc8cff2746a215
+situational_awareness.txt	Leopold Aschenbrenner, June 2024	https://situational-awareness.ai/	ab1332be9043de12c543b60fd9462d7ed1c230f0ea95fbc2b8299a9904dfb225
+the_words.tsv	the twelve words	tables/the_words.tsv	8acddda7bf339d47da07cec14fcaa512a899869b515a9591b02f88cfcbe9c57e
+the_passages.tsv	every passage used	tables/the_passages.tsv	639f701a115317be9dae24f9ea425834958b16a83c5c48797f317841fba3795e
+the_bill_search.tsv	the search in the bills	tables/the_bill_search.tsv	8a97228b18d42679b6c202f2fa3e0d9c118c8605be0fc96409b8cb0313d2654c
+the_bill_steps.tsv	the last step of each bill	tables/the_bill_steps.tsv	94c3179f0dc0d3027ceead1448c0338a74dcae8b80ac2a93c1fbfd7fd81fc563
+lda_live.json	Apollo Research's four filings in the register of lobbyists, read December 30, 2026	https://lda.gov/api/v1/filings/?client_name=Apollo+Research	126103840bf78d08b66c7a549da8d1893bbcea7e259282612b7e296e7383c8b7
