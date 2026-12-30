@@ -137,7 +137,7 @@ def draw():
     # 3 what the bill does, 4 the line
     y += 112
     left, right = y, y
-    t(L, left, 'If the bill passes', 88, 720)
+    t(L, left, 'What the bill orders', 88, 720)
     left += 40
     for head, what, key, words in DOES:
         has(key, words)

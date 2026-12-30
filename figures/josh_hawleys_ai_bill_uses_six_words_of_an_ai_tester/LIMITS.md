@@ -2,7 +2,7 @@
 
 **Who wrote the definition in Hawley's bill.** I found no document that says so. That Apollo Research drafted it is not shown, and I don't say it.
 
-**That Apollo Research was first with the idea.** Others worked with it on the earlier report that has nearly the same words. In a web search I found the exact six words nowhere earlier; that is no proof.
+**That Apollo Research was first with the idea.** Others worked with it on the earlier report that has nearly the same words. Nothing here proves that the exact six words were new in December 2024.
 
 **That Apollo Research would get work from the bill.** The bill names no company. Its tests are the Energy Department's.
 
@@ -14,7 +14,7 @@
 
 **That every AI above the line has the same duties in California and New York.** The published safety plan is only for companies with more than $500 million a year.
 
-**That a word is in no bill at all.** I searched the AI bills in my index for this Congress. A bill that isn't in it wasn't searched. State bills weren't counted here.
+**That a word is in no bill at all.** The count is over 648 AI bills of the 119th Congress, as of December 30, 2026. State bills are not in it.
 
 **That a word stands in a law as a word.** Compute threshold and responsible scaling don't stand there under these names. The number and the duty do. New York's law starts on January 1, 2027.
 

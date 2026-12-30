@@ -38,7 +38,7 @@ Each as the people who use it use it, and beside it what the word does when it s
 
 | The word | Where it stands | How they use it | What it means for you |
 | --- | --- | --- | --- |
-| Scheming | in a bill in Congress | "hiding its true capabilities and objectives" ([Apollo Research](https://arxiv.org/pdf/2412.04984v1)) | If it passes, the government has to test the biggest AI models for scheming. |
+| Scheming | in a bill in Congress | "hiding its true capabilities and objectives" ([Apollo Research](https://arxiv.org/pdf/2412.04984v1)) | Hawley's bill: the government has to test the biggest AI models for scheming. |
 | Eval | in a bill in Congress | "statement about the capabilities or propensities of an AI system" ([Apollo Research](https://www.apolloresearch.ai/blog/a-starter-guide-for-evals)) | Hawley's bill: skip the test program and pay at least $1 million a day. |
 | Pause | in a bill in Congress | "immediately pause for at least 6 months" ([Future of Life Institute](https://futureoflife.org/open-letter/pause-giant-ai-experiments/)) | Bernie Sanders's bill: no end before a new federal department is "fully staffed". |
 | P(doom) | as a number in two bills | "the probability of very bad outcomes (e.g. human extinction)" ([PauseAI](https://pauseai.info/pdoom)) | A guess with a percent sign. Sanders put one, "10 to 20 percent", into two bills. |
@@ -100,7 +100,7 @@ I searched 797 texts of 648 bills of the 119th Congress that touch on AI, all th
 
 ## Where the bills stand
 
-The last step of each bill, in the record as I had it, which runs to December 23, 2026.
+The last step of each bill, in the record up to December 23, 2026. All seven are bills of the 119th Congress. A bill that has not become law when that Congress ends, on January 3, 2027, has to be filed again.
 
 | Bill | By | Day | Last step |
 | --- | --- | --- | --- |
@@ -117,7 +117,7 @@ The last step of each bill, in the record as I had it, which runs to December 23
 1. **Six words can travel without anybody carrying them.** Apollo Research's findings were public and, it says, "covered by TIME and MIT Technology Review". Somebody on a senator's staff may simply have read them. I found no document that says who wrote the definition.
 2. **The bill's definition is wider.** It begins with deceiving "human designers or operators" and adds the shutdown. The words "misaligned goals" aren't in it.
 3. **The bill names no company.** Its tests belong to the Department of Energy. Outside testers come in only "to the extent feasible".
-4. **None of the bills named here has passed.** Hawley's went to the Senate Commerce Committee, and the Homeland Security Committee held a hearing. It ends with this Congress on January 3, 2027, unless it is filed again.
+4. **None of the bills named here has passed.** Hawley's went to the Senate Commerce Committee, and the Homeland Security Committee held a hearing. It ends with the 119th Congress on January 3, 2027, unless it is filed again.
 5. **A definition is no scandal.** A law on AI needs words for what AI does, and the people who study it have them.
 6. **The line in California and New York isn't one rule for all.** Some duties are only for companies with more than $500 million a year.
 7. **The law on existential risk isn't only about AI.** It names "severe global pandemics, nuclear war, asteroid and comet impacts, supervolcanoes, sudden and severe changes to the climate, and intentional or accidental threats arising from the use and development of emerging technologies".

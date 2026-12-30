@@ -31,7 +31,7 @@ safetycases_v1.txt	Apollo Research and others, Nov. 7, 2024	https://arxiv.org/ab
 sb53_chaptered.txt	California SB 53, Sept. 29, 2025	https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53	458aaf1b155ed0dd37914062e3b101fccbf5e1e5408e32b2921bfd31e8354e85
 scheming_paper_v1.txt	Apollo Research, Dec. 6, 2024	https://arxiv.org/pdf/2412.04984v1	628907f7d11c7ef390ea0d46fcc7785deb708614f247b7bf9bbc8cff2746a215
 situational_awareness.txt	Leopold Aschenbrenner, June 2024	https://situational-awareness.ai/	ab1332be9043de12c543b60fd9462d7ed1c230f0ea95fbc2b8299a9904dfb225
-the_words.tsv	the twelve words	tables/the_words.tsv	8acddda7bf339d47da07cec14fcaa512a899869b515a9591b02f88cfcbe9c57e
+the_words.tsv	the twelve words	tables/the_words.tsv	8d8eae599b9beb6deb36ba75924483d88559c7ed14616219cff4d6b6fc0aaab2
 the_passages.tsv	every passage used	tables/the_passages.tsv	639f701a115317be9dae24f9ea425834958b16a83c5c48797f317841fba3795e
 the_bill_search.tsv	the search in the bills	tables/the_bill_search.tsv	8a97228b18d42679b6c202f2fa3e0d9c118c8605be0fc96409b8cb0313d2654c
 the_bill_steps.tsv	the last step of each bill	tables/the_bill_steps.tsv	94c3179f0dc0d3027ceead1448c0338a74dcae8b80ac2a93c1fbfd7fd81fc563

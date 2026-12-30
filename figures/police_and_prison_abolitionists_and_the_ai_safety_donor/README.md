@@ -106,3 +106,9 @@ python3 -IB build/count.py --check
 ```
 
 It draws the card again and compares every pixel, and holds the page against its tables. The last line is `count: PASS`. With copies of the sources in a folder, `python3 -IB build/count.py --papers FOLDER` looks up every quotation and counts the awards again with [this program](data/count_awards.py). The photographs on the card are cut from the saved pages by [this one](build/crop_passages.py), without the pages' own colors and pictures.
+
+## The six groups on one small card
+
+![$12.7 million to six groups of police or prison abolitionists](card_short/CARD.png)
+
+Its files: [card_short/build/draw_card.py](card_short/build/draw_card.py) · [card_short/tables/the_awards.tsv](card_short/tables/the_awards.tsv) · [card_short/tables/the_eight_groups.tsv](card_short/tables/the_eight_groups.tsv)
