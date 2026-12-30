@@ -1,5 +1,34 @@
 # One founding team. One group for conservatives. One for the left.
 
+## The card with the post, Dec. 30, 2026
+
+![One loan. One founding team. Two groups: right and left.](card_dec30/CARD.png)
+
+Humans First began with a loan from the Center for AI Safety. The sum of the loan isn't given. The lender took in $26,589,799 in gifts from 2022 to 2024, by its own tax returns: $1,398,698, $15,594,432 and $9,596,669. On April 17, 2026 the founding team announced a split: Humans First for conservatives, a new group for the left. A job ad says it: "We are the left-of-center arm, spun out of the same founding team."
+
+- [card_dec30/EVIDENCE.tsv](card_dec30/EVIDENCE.tsv): every word and number on this card, the exact words of its source, the address and the place.
+- [card_dec30/tables/money.tsv](card_dec30/tables/money.tsv): every sum on the card, with the line of the tax return or the ad
+- [card_dec30/tables/strings.tsv](card_dec30/tables/strings.tsv): every sentence on the card and the words behind it
+
+**What stands against it**
+
+- The split was public, and Humans First names its lender on its own website.
+- The lender's tax returns don't say whose gifts went into the loan, and no source on this page says that the lender pays the new group.
+- The gifts of 2022 are counted after a refund: the first return had $6,658,500, the return for 2024 takes off $5,259,802.
+- Humans First's chair says that the loan is being repaid, and that no money comes from Open Philanthropy.
+- Four of the five jobs are six-month contracts. The pay is what the ads offer, at a yearly rate.
+
+**Sources of this card**
+
+- Center for AI Safety, tax return for 2024: https://projects.propublica.org/nonprofits/full_text/202503219349323615/IRS990
+- Center for AI Safety, tax return for 2023: https://projects.propublica.org/nonprofits/full_text/202511609349300741/IRS990
+- Humans First, "Our History": https://humansfirst.com/about
+- The job ads, Transformer, Fox News and the San Francisco Standard: in the column "address" of the tables
+
+**Make it again.** `draw.py` reads the two tables in card_dec30/tables; `check.py` holds every number against the saved pages.
+
+The earlier card of this page stays below as `CARD.png`.
+
 ![Five panels. The paragraph of a job ad with its last two sentences marked. A line that starts as one group and splits into two on April 17, 2026. The same opening in two wordings. Three demands side by side, and what only Humans First wants. Who paid.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)

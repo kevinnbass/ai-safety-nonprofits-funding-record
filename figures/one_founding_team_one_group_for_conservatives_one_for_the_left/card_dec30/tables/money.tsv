@@ -1,0 +1,9 @@
+group	what	low	high	exact words	address	saved file	place
+lender	2022	1398698	1398698	<GiftsGrantsContriRcvd170Grp> <CurrentTaxYearMinus2YearsAmt>1398698</CurrentTaxYearMinus2YearsAmt>	https://projects.propublica.org/nonprofits/full_text/202503219349323615/IRS990	papers/center_return_2024.xml	return for 2024, Schedule A, Part II, line 1, 2022: the first return had 6,658,500, less the refund of 5,259,802
+lender	2023	15594432	15594432	8 Contributions and grants ( Part VIII , line 1h) ......... 6,658,500 15,594,432	https://projects.propublica.org/nonprofits/full_text/202511609349300741/IRS990	papers/center_return_2023.html	Part I, line 8, current year
+lender	2024	9596669	9596669	8 Contributions and grants ( Part VIII , line 1h) ......... 15,594,432 9,596,669	https://projects.propublica.org/nonprofits/full_text/202503219349323615/IRS990	papers/center_return_2024.html	Part I, line 8, current year
+job	Director	250000	300000	Salary Range: $250,000 - $300,000	https://jobs.johotalent.com/companies/summer-search-2/jobs/78112133-new-grassroots-ai-org-executive-director	papers/ad_director.txt	Position Details
+job	Lead organizer, Michigan	120000	120000	Salary: $120,000 annualized	https://jobs.arena.run/jobs/michigan-lead-organizer-rectr2lr-env9-xsc-wm/	papers/ad_michigan_lead_organizer.html	Compensation and benefits
+job	Organizer, Michigan	90000	90000	** Salary:** $90,000 annualized	https://jobs.arena.run/jobs/michigan-organizer-rec6q2o7e1-qv-zc-wz-u/	papers/ad_michigan_organizer.html	Compensation and benefits
+job	Organizer, New York	90000	90000	** Salary:** $90,000 annualized	https://jobs.arena.run/jobs/new-york-organizer-recqq-im-wx-ob-9-yrgbv/	papers/ad_new_york_organizer.html	Compensation and benefits
+job	Organizer, Virginia	90000	90000	** Salary:** $90,000 annualized	https://jobs.arena.run/jobs/virginia-organizer-rec2c-uh-czo-81-kcfja/	papers/ad_virginia_organizer.html	Compensation and benefits
