@@ -1,0 +1,16 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	158bf3388cbcb33332f21d07dafeadf81310965ff4291ee3ba391afaa98edc2f
+Table, words in the 56 ads	tables/words_in_the_56_ads.tsv	words_in_the_56_ads.tsv	2026-12-30	e14eb70abf45e1b955c7953b266cca6309496e95b9e64ac93756a492a166fdf1
+Table, all 56 ads	tables/all_56_ads.tsv	all_56_ads.tsv	2026-12-30	516a6eb40c1038bd1df3eaac139e10b072e383f86ca5248e6bc2c1506f461aa4
+Table, two ads of the group	tables/two_ads_of_the_group.tsv	two_ads_of_the_group.tsv	2026-12-30	3cb4c5176bc5ecd872b78065a0c5762e0fa508b26b3ecd36ebd2b06ad307d5b3
+Table, six states	tables/six_states.tsv	six_states.tsv	2026-12-30	671dde5a79c7350df82453474519b9d1ba778b1d6f7c9a337178e8c1c593ca73
+Humans in Control, State Organizer, New Hampshire or Iowa, on the board AI Safety Careers	https://www.aisafetycareers.com/jobs/370b3a8a-bd6b-42fa-9d43-43b9ebf1eb63	hic_nhia.html	2026-06-21	f5a9ed09bd56414eab564946b5210ff2d7915103790e14f4ea9aac91569217f3
+Humans in Control, State Director, South Carolina	https://humansincontrol.org/careers/state-director-sc	hic_sc2.html	2026-12-30	60356083d9b8d36ea255614bb939722b7bf18cb982c0d783e4f541a9a3a796e4
+Humans in Control introduces itself on LessWrong	https://www.lesswrong.com/posts/bs4ayLuE5aAhnBArL/announcing-humans-in-control-cross-partisan-grassroots	lw_hic.html	2026-09-04	f09570c88e6ab8448bed9ae302dca4fe13f5e03c232c4b69736180b757ef22e8
+Humans in Control, its strategy	https://humansincontrol.org/strategy	hic_strategy.html	2026-12-30	dda6132b9892251a31e3ff39b321cc6f43c249d07bc59dfceb02997f422ad0cf
+Humans in Control, its page for Iowa	https://humansincontrol.org/state/iowa	hic_stiowa.html	2026-12-30	899e2a7420e12b986f453f5f114eec9b49bc39b280b2c0caad789c8d192b8114
+Humans in Control, its three demands	https://humansincontrol.org/demands/	hic_demands.html	2026-12-30	acdc7ae6c9b0887132056998a0cc0effa0720b85889a5080825038211582a841
+Humans in Control, AI Reality Check	https://realitycheckhq.org/	hic_host.html	2026-12-30	dedc97acb9b37d8f2537263fd46abe66e6e497915cd48d2d738fd0952e136970
+Humans in Control, its team	https://humansincontrol.org/about/team/	hic_team.html	2026-12-30	5dd69b9e5ab338cb465fd1cb1ad27f0c38ada206b99b6573b043d352c54d6373
+The 56 ads in full text, one file made from the saved ads; their addresses stand in the table	see tables/all_56_ads.tsv	ads_56.json	2026-12-30	647c5f6af838c465aaa4ac1fbeb438c7e21a1ea40e696c6826f23372389a1083
+US Census Bureau, outlines of the states, 1:20,000,000	https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_state_20m.zip	cb_2023_us_state_20m.zip	2026-12-30	0fd2d6562708ff8182c00d5d25b5556d049ecf2794d97b89ed2dac4d5e9e2c8d

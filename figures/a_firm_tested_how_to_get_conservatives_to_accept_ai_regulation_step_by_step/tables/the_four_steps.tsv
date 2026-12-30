@@ -1,0 +1,5 @@
+step	name	words	marked	what the firm says about it
+1	Current problems	“jobs, data centers, harm to kids, dehumanization, privacy”	harm to kids,	On kids: “there’s widespread concern about AI’s impacts on education and development.”
+2	Emerging problems	“Hugging Face example of Open AI model escaping its ‘sandbox,’ hacking others, and engaging in deception”	escaping its ‘sandbox,’	New in the second round: “It had a sizable persuasive effect.” Most hadn’t heard of it, “and many were horrified.”
+3	Future problems	“humans causing catastrophic harm using AI; humans using AI to gain control over others; AI all-by-itself posing a threat to humans”	posing a threat to humans”	After the story of step 2, these “were no longer seen as implausible cases of fearmongering”.
+4	Government interventions	“DoE tests AI systems for risks; AI labs must report incidents of concern; companies must have a ‘kill switch’ to turn off AI in a crisis”, and three more	‘kill switch’	Conservatives were “more receptive to specific interventions as opposed to ‘more regulation’ as a concept”.

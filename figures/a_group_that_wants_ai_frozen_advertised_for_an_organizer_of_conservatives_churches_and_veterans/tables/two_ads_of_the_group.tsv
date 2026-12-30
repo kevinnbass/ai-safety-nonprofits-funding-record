@@ -1,0 +1,10 @@
+rule	word	times in the ad for New Hampshire or Iowa, June 2026	times in the ad for South Carolina, open on December 30, 2026
+from "About the role" to the pay, also inside longer words	conservative	2	0
+from "About the role" to the pay, also inside longer words	faith	3	3
+from "About the role" to the pay, also inside longer words	veteran	4	1
+from "About the role" to the pay, also inside longer words	parent	4	4
+from "About the role" to the pay, also inside longer words	rural	2	2
+from "About the role" to the pay, also inside longer words	worker	2	2
+from "About the role" to the pay, also inside longer words	student	0	3
+from "About the role" to the pay, also inside longer words	progressive	0	0
+from "About the role" to the pay, also inside longer words	union	0	0

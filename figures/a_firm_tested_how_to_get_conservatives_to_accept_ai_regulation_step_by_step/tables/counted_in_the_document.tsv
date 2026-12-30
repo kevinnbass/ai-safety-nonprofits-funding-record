@@ -1,0 +1,11 @@
+what	times	rule	note
+script	4	\bscripts?\b	the firm calls it a script
+regulation or regulations	5	\bregulations?\b	
+catastrophic	5	\bcatastrophic\b	
+kill switch	1	\bkill switch\b	
+conservative or conservatives	8	\bconservatives?\b	
+liberal or liberals	7	\bliberals?\b	
+respondent or respondents	6	\brespondents?\b	control for the two rows below: the people are mentioned
+how many took part	0	\b(?:\d+|[a-z]+teen|[a-z]+ty|ten|twelve) (?:people|persons|respondents|participants|voters|adults|conservatives|liberals|men|women)\b|\bn ?= ?\d+	no number of people stands in it
+who paid	0	\b(?:paid|payer|sponsor\w*|fund(?:ed|er|ers|ing)|commissioned|on behalf of|clients?|grant\w*)\b	no payer stands in it
+campaign or campaigns	0	\bcampaigns?\b	no use in a campaign stands in it
