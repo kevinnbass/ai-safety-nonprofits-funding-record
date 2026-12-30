@@ -1,0 +1,10 @@
+rule	words	ads that have them	which
+in the text of the ad, capital letters or not	American Legion	1	Alliance for Secure AI: External Affairs & Coalitions Associate (Defense, National Security & First Responders)
+in the text of the ad, capital letters or not	VFW	1	Alliance for Secure AI: External Affairs & Coalitions Associate (Defense, National Security & First Responders)
+in the text of the ad, capital letters or not	first responder	1	Alliance for Secure AI: External Affairs & Coalitions Associate (Defense, National Security & First Responders)
+in the text of the ad, capital letters or not	police	1	Alliance for Secure AI: External Affairs & Coalitions Associate (Defense, National Security & First Responders)
+in the text of the ad, capital letters or not	firefighter	0	
+in the text of the ad, capital letters or not, without the sentences on equal chances for applicants	veterans	7	Alliance for Secure AI: External Affairs & Coalitions Associate (Defense, National Security & First Responders); Humans in Control: Digital Director; Humans in Control: People and Talent Manager; Humans in Control: Special Projects Lead; Humans in Control: State Director, South Carolina; Humans in Control: State Organizer, New Hampshire or Iowa; Irreplaceable: Campaign Manager, California
+in the text of the ad, capital letters or not	letter to the editor	1	Alliance for Secure AI: External Affairs & Coalitions Associate (Defense, National Security & First Responders)
+in the text of the ad, capital letters or not	op-ed	5	Alliance for Secure AI: External Affairs & Coalitions Associate (Defense, National Security & First Responders); Alliance for Secure AI: Press Secretary; Americans for Responsible Innovation: Communications Manager; Americans for Responsible Innovation: State Policy Director; Americans for Responsible Innovation: SA&P Policy Director/Senior Policy Director
+control, made-up words: must be 0	zebra quartz	0	

@@ -1,0 +1,14 @@
+document	address	file	day read	sha256
+Table, every quotation	tables/quotations.tsv	quotations.tsv	2026-12-30	87d84d8cffea1546907af55a4784f151fefa9bb0818649e47ae707bae9cbedc5
+Table, the two ads side by side	tables/two_ads_side_by_side.tsv	two_ads_side_by_side.tsv	2026-12-30	78c218063c1ee67f9a48b6ce7a9020a48849c4f14714117c24ae35193dedf0b7
+Table, the money	tables/the_money.tsv	the_money.tsv	2026-12-30	e6c4983d2b35fc7c8f32ad4430f528e917ce105104f301fbaf70243b4aec1f43
+Table, what was counted	tables/counted_in_the_56_ads.tsv	counted_in_the_56_ads.tsv	2026-12-30	30047c737f2b765df80c9d929b483fa220a1d6f51c2ccc3bb6e57a0b22fb95d3
+Table, all 56 ads	tables/all_56_ads.tsv	all_56_ads.tsv	2026-12-30	b3a9cb9c20e3572c7f73c6d9d51a1a1a0e92ea274fca7ebb28d9962224eb7f85
+Alliance for Secure AI, the ad for veterans, police and firefighters	https://pac.org/job/external-affairs-coalitions-associate-defense-national-security-first-responders	asa_defense.html	2026-12-30	a3b45236e883242305496de73cc0ee5d2d8e6ec0dc2141be473785d5b9d7bae4
+Alliance for Secure AI, the ad for unions	https://pac.org/job/external-affairs-coalitions-associate-labor-and-grassroots	asa_labor.html	2026-12-30	f220ca141b39da165ea129624575ece20563861a7dc972357585b4abf3f5d022
+Alliance for Secure AI, release on its lawsuit, copy of 2026-11-26	https://secureainow.org/press-release/alliance-for-secure-ai-nonprofit-coalition-sue-ai-companies-to-freeze-advanced-ai-systems-that-can-escape-human-control/	lawsuit_release.html	2026-12-30	334506b88d569128c5b2afd3c4980e547f8ea3c381c8dfa7e6fd662f5ba2a6bf
+Open Philanthropy, article of September 29, 2023, copy of 2026-11-25	https://coefficientgiving.org/research/announcing-the-winners-of-the-2023-open-philanthropy-ai-worldviews-contest/	worldviews_winners.html	2026-12-30	4b9134f4a56a1a96f0707aaa762493253992963dd3d7ad155f3e117f9facc6b7
+First tax return of the group, 2024	https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/who_set_up_the_alliance_for_secure_ai/data/future_tech_insights_990ez_2024.xml	future_tech_insights_990ez_2024.xml	2026-12-30	ee17d958312a2a48dd1afd7eb7f8f7b1ff535d93ae564c5988411b566050e127
+Tax return of the Open Philanthropy Action Fund, 2024	https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/who_set_up_the_alliance_for_secure_ai/data/open_philanthropy_action_fund_990_2024.xml	open_philanthropy_action_fund_990_2024.xml	2026-12-30	532d78e8e0749b254f1f67098f374ea3de74d0f2040f067e747c7e44fb5101ea
+Second tax return of the group, 2025	https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/who_set_up_the_alliance_for_secure_ai/data/future_tech_insights_990_2025.xml	future_tech_insights_990_2025.xml	2026-12-30	cdaed13c9c7b48db17d3a172e209fb7e9bb9771f34dea0c17f9dd31f5b5aa04b
+The 56 ads in full text, our collection	each address in tables/all_56_ads.tsv	ads_56.json	2026-12-30	647c5f6af838c465aaa4ac1fbeb438c7e21a1ea40e696c6826f23372389a1083
