@@ -1,0 +1,28 @@
+set	part	what was counted	number	rule
+pages about the film	the film's website	the name "Moskovitz"	0	visible words of the page, capital letters or not
+pages about the film	the film's website	the name "Tallinn"	0	visible words of the page, capital letters or not
+pages about the film	the film's website	the name "Open Philanthropy"	0	visible words of the page, capital letters or not
+pages about the film	the film's website	the name "Coefficient Giving"	0	visible words of the page, capital letters or not
+pages about the film	the film's website	the name "Survival and Flourishing"	0	visible words of the page, capital letters or not
+pages about the film	the makers' donation page	the name "Moskovitz"	0	visible words of the page, capital letters or not
+pages about the film	the makers' donation page	the name "Tallinn"	0	visible words of the page, capital letters or not
+pages about the film	the makers' donation page	the name "Open Philanthropy"	0	visible words of the page, capital letters or not
+pages about the film	the makers' donation page	the name "Coefficient Giving"	0	visible words of the page, capital letters or not
+pages about the film	the makers' donation page	the name "Survival and Flourishing"	0	visible words of the page, capital letters or not
+pages about the film	the British Council's page	the name "Moskovitz"	0	visible words of the page, capital letters or not
+pages about the film	the British Council's page	the name "Tallinn"	0	visible words of the page, capital letters or not
+pages about the film	the British Council's page	the name "Open Philanthropy"	0	visible words of the page, capital letters or not
+pages about the film	the British Council's page	the name "Coefficient Giving"	0	visible words of the page, capital letters or not
+pages about the film	the British Council's page	the name "Survival and Flourishing"	0	visible words of the page, capital letters or not
+pages about the film	SXSW London's page, with the cast	the name "Moskovitz"	0	visible words of the page, capital letters or not
+pages about the film	SXSW London's page, with the cast	the name "Tallinn"	1	visible words of the page, capital letters or not
+pages about the film	SXSW London's page, with the cast	the name "Open Philanthropy"	0	visible words of the page, capital letters or not
+pages about the film	SXSW London's page, with the cast	the name "Coefficient Giving"	0	visible words of the page, capital letters or not
+pages about the film	SXSW London's page, with the cast	the name "Survival and Flourishing"	0	visible words of the page, capital letters or not
+tax return for 2024	grants outside the US	all	78	every entry in Schedule F
+tax return for 2024	grants outside the US	purpose with the word "documentary"	2	every entry in Schedule F
+the nonprofit's list of grants	saved Sept. 11, 2026	all	2911	every grant on the list
+the nonprofit's list of grants	saved Sept. 11, 2026	title with "AI Documentary"	2	every grant on the list
+Tallinn's list of donations	2007 to 2025	all	1134	every line of the list
+Tallinn's list of donations	the same	purpose with "documentary"	1	every line of the list
+Tallinn's list of donations	the same	purpose with "Intelligence Rising"	1	every line of the list

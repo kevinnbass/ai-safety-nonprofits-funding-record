@@ -1,0 +1,15 @@
+document	address	file	day	sha256
+Table, payments	tables/payments.tsv	payments.tsv	2026-12-30	b3589518233784bd47120bbab168d0a7c81dcebae45ec596d6a35ca86b3354f5
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	969be006b680fb5be2f00f5e8238cb4e7df7850f473cbf91f39c0c17fd10ff4a
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	4d763bd0b79ae20e5fcfe63d4a4f79e71d4cdfe9476002876b64134e3ccc95dd
+Anthropic, Announcement of its first big round	https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems	an_124.html	2026-12-30	48841f5762768e6e9a9eedb61a7b879aeb9461b21d444e09fb3fd28a826ae89e
+British Council, UK Films Database, the film's page	https://filmsandfestivals.britishcouncil.org/projects/intelligence-rising	ir_bc.html	2026-12-30	9ca0bfee5550bcbcd2e7b2cce034780d9417c798b250074ede85245fee3ba619
+DOK.fest München, The film's page	https://www.dokfest-muenchen.de/films/intelligence-rising?lang=en	ir_dokfest_en.html	2026-12-30	046c6ccb91f6ad592271cf256f58802f965b604179e0d04cc19b556a3480a039
+The film's makers, Donation page at the Creative Visions Foundation	https://creative-visions.networkforgood.com/projects/304221-intelligence-rising-s-fundraiser	ir_fundraiser.html	2026-12-30	2639a09d31ddb145372044128481d8d974089b224166f4060da9115684efb521
+Technology Strategy Roleplay, The war game's website	https://www.intelligencerising.org/	ir_org.html	2026-12-30	9f2bfef7ccc8a02da1919073e8a35e955cf7ff0f9e7b2b59f10f2474059c0f44
+The film's makers, The film's website	https://intelligencerising.film/	ir_site.html	2026-12-30	fc0e9bed3a3aa6356486a29f22da70612bea667b9d33e7b0ebca5d538e09123d
+SXSW London, The film's page	https://sxswlondon.com/film-and-tv/intelligence-rising-7d483ef8	ir_sxsw.html	2026-12-30	f99b25b16792c9d047b0fd1f6a7bab393dadc8731e766ce59eb79024e24e901e
+TIME, "The AI War Game That Looks Uncomfortably Like Reality"	https://time.com/article/2026/03/17/intelligence-rising-ai-war-game-faculty-marc-warner/	ir_time.html	2026-12-30	7ff863e0ee5de8cd7bc271a0feeab85867ac2c7c130a982da15dec248589e794
+Open Philanthropy Action Fund, Tax return for 2024	https://projects.propublica.org/nonprofits/organizations/812644663/202513209349301211/full	irs_202513209349301211.xml	2026-12-30	532d78e8e0749b254f1f67098f374ea3de74d0f2040f067e747c7e44fb5101ea
+Open Philanthropy, now Coefficient Giving, List of grants	https://coefficientgiving.org/grants/	openphil_grants_20260911.json	2026-09-11	91a9543d4a55153e900af29eb1f5dbd618b9a13ac361f209128f5e98c4c36022
+Jaan Tallinn, List of donations	https://jaan.online/philanthropy/donations.html	tallinn_personal_ledger.csv	2026-12-30	b1badaf21ebeab643c8872a762a8604845e925cfe5bd36c295be66ce81237e1c
