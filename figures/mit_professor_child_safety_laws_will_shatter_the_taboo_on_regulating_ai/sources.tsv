@@ -1,0 +1,17 @@
+file	what it is	address	sha256
+hearing_1.txt	StrictlyVC Download, "The AI Safety Showdown: Max Tegmark on government, Anthropic, and what's next", March 4, 2026, first machine transcript, the lines used	https://podcasts.apple.com/us/podcast/the-ai-safety-showdown-max-tegmark-on-government/id1498270180?i=1000753066787	33024da78b2e51430d29277f694b6f99eeac58a53305b65f40f729e8182023ff
+hearing_2.txt	the same recording heard again by another machine on December 30, 2026, the three passages	https://podcasts.apple.com/us/podcast/the-ai-safety-showdown-max-tegmark-on-government/id1498270180?i=1000753066787	6ed4ae4a5fb1991417a7bfc45184302a84ac6076995553c51825e391fbb4964c
+episode_feed_row.tsv	title and release date of the episode as its feed gives them	https://podcasts.apple.com/us/podcast/the-ai-safety-showdown-max-tegmark-on-government/id1498270180?i=1000753066787	5156901ac5f93a3eb80cb5c7f1b921f2d57dbeb0173c20ce206d3b9271e9b33e
+tegmark_page.txt	Future of Life Institute, page on Max Tegmark, words of the page	https://futureoflife.org/person/max-tegmark/	f409c1a5399116302b69efe12dbce46786cac31a6062d80a96e3f6428111c9d4
+declaration_page.txt	"The Pro-Human AI Declaration", March 2026, words of the page with the signers, saved December 30, 2026	https://humanstatement.org/	59d5c1f78dfc89fc8521fd6e4acbaa400e5a0c04f79a4b7f9f9c475a2ce2894a
+declaration.pdf	the declaration as a PDF	https://futureoflife.org/wp-content/uploads/2026/01/pro-human-ai-declaration.pdf	d45dba73534594fc8d24bbdba9989a73de143162eb85d5fcf3fa72b199556926
+declaration.txt	words of that PDF	https://futureoflife.org/wp-content/uploads/2026/01/pro-human-ai-declaration.pdf	124cd33164aaa306908e8b5ec09281e6a896a15fcafb2f020940db5e196ce953
+child_act_page.txt	Future of Life Institute, page of the AI Child Safety Act, July 24, 2026	https://futureoflife.org/document/ai-child-safety-act/	91edc578c63a81d1dc18db952a4aef376c671e2aa335b9a655946119ac292a36
+child_act.pdf	the model law as saved on December 30, 2026	https://futureoflife.org/document/ai-child-safety-act/	3c206d1a24334a0bea57ef6a5970800ff86138eb8cb5e3806c2ccc0db52f8651
+child_act.txt	words of that PDF	https://futureoflife.org/document/ai-child-safety-act/	47211ead2f6dcbe997876248c5a6ea73d60d3c3a70f87e0349aaf29463d9f1df
+threat_act_page.txt	Future of Life Institute, page of the AI Threat Prevention Act, December 4, 2026	https://futureoflife.org/document/ai-threat-prevention-act/	9e136fc5bb779ebb7c3ea5dadcded8ad935982a01b7bb0fb735f4ee4333a2de5
+threat_act.pdf	the draft as saved on December 30, 2026	https://futureoflife.org/document/ai-threat-prevention-act/	2f1a6a46b53c2b5d54ab018a4217675d6816956bf5a1fc109264adda09f09703
+threat_act.txt	words of that PDF	https://futureoflife.org/document/ai-threat-prevention-act/	3039b9c1adc48cfdd58a9f81275321d95a2da6e8627f38f05fbc095409cad846
+what_he_said.tsv	table of this page	tables/what_he_said.tsv	c1f4d00455f7de465689be66029695c913ecfe7926cfa536f2ff4b79fcbd6934
+what_the_declaration_says.tsv	table of this page	tables/what_the_declaration_says.tsv	9c7cfd7f6c3f8bda6c0a402967a4aa9c291c402a7b5d0355e51b2574f2191ade
+what_the_two_proposals_say.tsv	table of this page	tables/what_the_two_proposals_say.tsv	7a02fc83efb51ce015ea9ff066bd639ca3f344c2b0224171b9a67d5a36b1f237
