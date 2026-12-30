@@ -1,0 +1,13 @@
+document	address	file	day read	sha256
+Table, audience scores	tables/audience_scores.tsv	audience_scores.tsv	2026-12-30	71bbe549b2432f64a58e2d4d9ebb7d1a62353cceb5e7222d2b162ab8a2cce8fa
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	0624aba1a7a07eb244b6031a625a5cee6688473d5d39a47e82a8be78604d8ebe
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	5b23d1e7d8c8ec1ed72741920bb8b38592eea756d3a692436163c158a54dd51d
+Manifund, the post	https://manifund.substack.com/p/how-cost-effective-are-ai-safety	ms_cost.html	2026-12-30	51c05998c28acb5335414b8288a1d3f5288c2158c785863eda262078a00009bc
+Manifund, picture of the table in the post	https://manifund.substack.com/p/how-cost-effective-are-ai-safety	econ_img2.png	2026-12-30	3f74e87d18ad3bc19b72cf239a8b852214254377d32fb451f4f300fa3fe428d3
+Manifund, comments on the post	https://manifund.substack.com/p/how-cost-effective-are-ai-safety/comments	ms_cost_comments.html	2026-12-30	cc2d7254310d603dd3deec8de941fdf4d531049d482296baea48752ffae047c5
+The table online today, export	https://docs.google.com/spreadsheets/d/1vEVv2Tbezrkx5yGyxdtmaxjsz5ntjptUEfiPNsZZawc/edit?usp=sharing	sheet.csv	2026-12-30	7ebd5c5121d664634f07bc644253a3614f6195ee8910a0323a739058cf73a973
+Founder of the Frame Fellowship	https://www.lesswrong.com/posts/ALBdBRas7G3kdbPSq/the-quest-to-find-the-next-big-communicators-in-ai-safety	lw_quest.html	2026-12-30	3fd388738dd9d0c787091383da501e97b2d324195134df91b6d1173f06c82e8a
+Frame Fellowship, website	https://framefellowship.com	frame_home.html	2026-12-30	8a2ab1a4ae00307d1e7faaad2614fcd74c9ac3ba942d10f43a105e87508841ee
+Frame Fellowship, answers, out of the site's program file	https://framefellowship.com/assets/index-DO4pbpwy.js	frame_faq_20261230.txt	2026-12-30	ac879dca7947eea3d8809b494883594a2973b0abbe3fb8d4148cdd9e33490be2
+Manifund, a film project	https://manifund.org/projects/creating-making-god-an-accessible-feature-documentary-on-risks-from-agi	making_god.html	2026-12-30	f6a2beee683eb4bd6c5383bf26842db9cb263cac22a8f7bdcb4a25202882c24b
+Manifund, list of the author's gifts, linked from the post	https://manifund.substack.com/p/how-cost-effective-are-ai-safety	donations_page.html	2026-12-30	de4fc863a7460c3c0953e14a31835349ee9ee7d8a9b5068a8d6e11d6954dff2b
