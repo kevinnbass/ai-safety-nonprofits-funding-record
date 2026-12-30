@@ -1,0 +1,34 @@
+number	outlet	day	address of the copy read	names the center	times FTX or Bankman-Fried	times Moskovitz, Tuna or their donor groups	times Tallinn	times "co-founder of Skype"	times "extinction"	saved file
+1	AP	2023-05-30	https://toronto.citynews.ca/2023/05/30/artificial-intelligence-threatens-extinction-experts-say-in-new-warning/	yes	0	0	0	0	3	ca-read.txt
+2	Reuters	2023-05-30	https://kfgo.com/2023/05/30/top-ai-ceos-experts-raise-risk-of-extinction-from-ai/	yes	0	0	0	0	3	kfgo-read.txt
+3	TIME	2023-05-30	https://time.com/6283386/ai-risk-openai-deepmind-letter/	yes	0	0	0	0	2	t42-read.txt
+4	Fortune	2023-05-30	https://fortune.com/2023/05/30/sam-altman-ai-risk-of-extinction-pandemics-nuclear-warfare/	yes	0	0	0	0	2	fo3-read.txt
+5	Fortune	2023-05-31	https://fortune.com/2023/05/31/godfather-of-ai-yoshua-bengio-feels-lost-regulation-calls/	no	0	0	0	0	1	fo1-read.txt
+6	PA	2023-05-30	https://www.independent.co.uk/tech/openai-chatgpt-experts-san-francisco-google-deepmind-b2348272.html	yes	0	0	0	1	3	i204-read.txt
+7	PA	2023-05-31	https://www.independent.co.uk/tech/rishi-sunak-chatgpt-xrays-google-google-deepmind-b2348844.html	yes	0	0	0	0	1	i908-read.txt
+8	PA	2023-05-31	https://www.independent.co.uk/space/rishi-sunak-san-francisco-siri-government-prime-minister-b2348994.html	yes	0	0	0	1	4	w109-read.txt
+9	PA	2023-06-01	https://www.independent.co.uk/tech/rishi-sunak-university-of-oxford-san-francisco-government-people-b2349105.html	yes	0	0	0	0	3	ipa-read.txt
+10	The Independent	2023-05-31	https://www.independent.co.uk/news/ap-scientists-london-openai-european-union-b2348252.html	yes	0	0	0	1	2	i111-read.txt
+11	The Independent	2023-05-31	https://www.independent.co.uk/tech/superintelligence-meaning-ai-apocalypse-openai-b2344275.html	no	0	0	0	0	1	i935-read.txt
+12	AP	2023-05-30	https://www.independent.co.uk/news/ap-jackson-london-chatgpt-chinese-b2348423.html	no	0	0	0	0	1	i101-read.txt
+13	Mint	2023-05-31	https://www.livemint.com/news/world/industry-leaders-warn-ai-poses-risk-of-extinction-artificial-intelligence-openai-deepmind-anthropic-11685497778305.html	yes	0	0	0	0	3	t1218-read.txt
+14	Engadget	2023-05-30	https://www.engadget.com/ai-presents-risk-of-extinction-on-par-with-nuclear-war-industry-leaders-say-114025874.html	yes	0	0	0	0	2	t45-read.txt
+15	MobileSyrup	2023-05-30	https://mobilesyrup.com/2023/05/30/ai-experts-and-industry-leaders-issue-warning-on-ai-risks/	yes	0	0	0	0	3	t43-read.txt
+16	Cointelegraph	2023-05-30	https://cointelegraph.com/news/ai-experts-sign-doc-comparing-risk-of-extinction-from-ai-to-pandemics-nuclear-war	yes	0	0	0	0	5	t1229-read.txt
+17	CIO Dive	2023-05-30	https://www.ciodive.com/news/Extinction-AI-Sam-Altman-Google-DeepMind-Microsoft-regulation/651577/	yes	0	0	0	0	2	z53-read.txt
+18	SlashGear	2023-05-30	https://www.slashgear.com/1299896/tech-experts-warn-ai-extinction-risk/	yes	0	0	0	0	2	ea-ln-r7w07-52-read.txt
+19	Fox Business	2023-06-05	https://www.foxbusiness.com/technology/coursera-co-founder-andrew-ng-argues-ai-poses-no-meaningful-risk-human-extinction?trk=article-ssr-frontend-pulse_little-text-block	as safe.ai, its website	0	0	0	0	7	ea-ln-r7w23-33-read.txt
+20	The Standard	2023-05-31	https://www.standard.co.uk/lifestyle/ai-apocalypse-life-robots-take-over-elon-musk-chatgpt-b1078423.html	yes	0	0	0	0	4	ss438-read.txt
+21	Silicon Republic	2023-06-01	https://www.siliconrepublic.com/machines/ai-safety-human-extinction-statement-openai-barry-o-sullivan	yes	0	0	0	0	2	s01x71j353-read.txt
+22	Salon	2023-05-31	https://www.salon.com/2023/05/31/is-ai-really-a-on-par-with-nuclear-war-some-experts-arent-convinced/	yes	0	0	0	0	5	s25x43j12-read.txt
+23	Gizmodo	2023-05-30	https://gizmodo.com/ai-chatgpt-extinction-warning-letter-openai-sam-altman-1850486688	yes	0	0	0	0	2	t1226-read.txt
+24	WinBuzzer	2023-05-30	https://winbuzzer.com/2023/05/30/openai-and-google-deepmind-ceos-sign-statement-warning-that-ai-poses-risk-of-extinction-xcxwbn/	yes	0	0	0	0	2	t50-read.txt
+25	AP	2023-06-06	https://www.independent.co.uk/news/ap-international-atomic-energy-agency-chatgpt-ceo-openai-b2352441.html	no	0	0	0	0	1	mi228-read.txt
+26	Bloomberg	2023-05-31	https://www.businesstimes.com.sg/international/ai-leaders-warn-risk-extinction-technology	yes	0	0	0	0	2	btsg-read.txt
+27	AFP	2023-05-30	https://www.digitaljournal.com/article/ai-poses-extinction-risk-say-experts/	yes	0	0	0	0	2	ndje1-read.txt
+28	TechJuice	2023-05-31	https://www.techjuice.pk/ai-can-wipe-out-humanityif-left-loose-risk-of-extinction-from-ai/	yes	0	0	0	0	4	tj-read.txt
+29	The Week US	2023-06-01	https://theweek.com/artificial-intelligence/1023931/ai-human-extinction	yes	0	0	0	0	2	wk-read.txt
+30	Hindustan Times	2023-05-31	https://www.hindustantimes.com/technology/top-ai-experts-ai-extinction-risk-ai-experts-open-letter-openai-chatgpt-101685497112289.html	yes	0	0	0	0	3	mh5j451-read.txt
+31	AFP	2023-05-31	https://www.digitaljournal.com/article/eu-us-ready-common-code-of-conduct-on-artificial-intelligence-2/	no	0	0	0	0	1	ndje2-read.txt
+32	AFP	2023-06-03	https://www.digitaljournal.com/article/human-extinction-threat-overblown-says-ai-sage-marcus/	no	0	0	0	0	4	ndje3-read.txt
+33	International Business Times UK	2023-05-31	https://www.ibtimes.co.uk/ai-pioneers-claim-ai-could-bring-about-extinction-humanity-1716236	yes	0	0	0	0	5	ibext-read.txt
