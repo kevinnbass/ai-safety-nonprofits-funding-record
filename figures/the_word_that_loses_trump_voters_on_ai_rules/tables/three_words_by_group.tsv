@@ -1,0 +1,13 @@
+asked	group	guardrails, % yes	regulations, % yes	a slowdown, % yes	guardrails minus slowdown, points
+US adults	All	73	71	66	7
+US adults	Democrats (incl. lean)	79	77	76	3
+US adults	Republicans (incl. lean)	73	71	59	14
+US adults	Harris 2024 voters	89	88	85	4
+US adults	Trump 2024 voters	77	69	59	18
+US adults	Did not vote in 2024	59	60	60	-1
+six battleground states	All	81	76	70	11
+six battleground states	Democrats (incl. lean)	88	80	82	6
+six battleground states	Republicans (incl. lean)	78	73	61	17
+six battleground states	Harris 2024 voters	85	87	82	3
+six battleground states	Trump 2024 voters	78	75	59	19
+six battleground states	Did not vote in 2024	76	61	69	7
