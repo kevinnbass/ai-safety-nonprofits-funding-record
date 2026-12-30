@@ -61,6 +61,12 @@ The trust pays the trustees: $400,000 a year for each, and the chair gets anothe
 
 Anthropic put out five announcements about its trustees: [the first five](https://www.anthropic.com/news/the-long-term-benefit-trust), [Fontaine](https://www.anthropic.com/news/national-security-expert-richard-fontaine-appointed-to-anthropic-s-long-term-benefit-trust), [Cuéllar](https://www.anthropic.com/news/mariano-florentino-long-term-benefit-trust), [Bernanke](https://www.anthropic.com/news/ben-bernanke) and [Stubbs](https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust). None of them names Moskovitz, Open Philanthropy, Coefficient Giving or Good Ventures. The prospectus doesn't, either.
 
+## The trustees beside four others
+
+![Who is supposed to check Anthropic? Trustees 7 of 9, critics 8 of 15, reporters 5 of 5 investors, experts 18 of 55, Congress 3 of 4. In all five there are ties to Anthropic or its investors](CARD_WHO_CHECKS_ANTHROPIC.png)
+
+Five kinds of people are supposed to keep an eye on Anthropic. The trustees are on this page. The others: the critics, [the reporters](../anthropic_named_five_investors_all_five_have_funded_media), [the experts](../europes_independent_ai_experts_and_two_early_anthropic_investors) and Congress. The critics and Congress have ties to Anthropic, the other three to its first investors. The pages on the critics and on Congress stand in the repository anthropic-political-money-and-network. All of it is legal, and no record shows that a grant or a job changed a decision.
+
 ## The tables and the sources
 
 - **The tables:** [the nine trustees](tables/nine_trustees.tsv), [every award](tables/every_award.tsv), [the board by Vox in 2023](tables/the_board_by_vox_in_2023.tsv), [what Anthropic paid](tables/what_anthropic_paid.tsv), [the ring](tables/the_ring.tsv), [20 think tanks](tables/twenty_think_tanks.tsv), [every quotation](tables/quotations.tsv).
