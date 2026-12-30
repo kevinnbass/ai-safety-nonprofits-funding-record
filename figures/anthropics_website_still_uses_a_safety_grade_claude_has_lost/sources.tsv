@@ -1,0 +1,28 @@
+file	what it is	address	sha256
+ms_20241031.txt	words of the page or report	https://web.archive.org/web/20241031055627/https://www.anthropic.com/customers/magicschool	f6b3ea3074e15eac31e978415e0ed338b296da09539ba5ce13ecc0c045dfc9e9
+ms_20251008.txt	words of the page or report	https://web.archive.org/web/20251008025514/https://claude.com/customers/magicschool	a3f52b27e29bfee78bbd346a919015acb9bbe76a99c1eab8f49b8ad1fc718066
+ms_20260312.txt	words of the page or report	https://web.archive.org/web/20260312203840/https://claude.com/customers/magicschool	5fa18484b353be93b268443c13ff4e8aac8213a096e3a23390b490cf62d1016f
+ms_20260415.txt	words of the page or report	https://web.archive.org/web/20260415100128/https://claude.com/customers/magicschool	c2423f28b05128b604d54662da976eabc49738ec885d1da697c64ebe28a7108d
+ms_20260610.txt	words of the page or report	https://web.archive.org/web/20260610192936/https://claude.com/customers/magicschool	4574ada6696a63ab6c6abcbbe37784cf3b9119919bfa801e4b14ef857e0524c7
+ms_20261007.txt	words of the page or report	https://web.archive.org/web/20261007215111/https://claude.com/customers/magicschool	8660d1f5ec29f5fa461f779a6338ea3012fa0c2289f4f58c570543cf0ae63e7c
+ms_20261230.txt	words of the page or report	https://claude.com/customers/magicschool	7ab1b128f38365f844c918d61ca9adda948deeb25d5d6e57963592ffc8451247
+press2024.txt	words of the page or report	https://about.commonsensemedia.org/press-room/press-releases/new-analysis-of-generative-ai-chatbots-shows-signs-of-improvement-and-risks-for-kids	8b6be76c69383c5999020b5369b22efc85618153083a2a7f74365beb60fe9b12
+claude.txt	words of the page or report	https://institute.commonsensemedia.org/risk-assessments/claude	a1805b3087a018bde3419d5d2a227f4d9416442022405e25b8082877a17b57a7
+teacher_assistants.txt	words of the page or report	https://institute.commonsensemedia.org/risk-assessments/ai-teacher-assistants	c05c1594a5245d9a97b6c71a785434df196e6e8a5b133199e06bdb70305be3d1
+chatgpt_teens.txt	words of the page or report	https://institute.commonsensemedia.org/risk-assessments/chatgpt-teens	43a0801464f4e53e070c1153d8dd9f90dd0769dcb6c32ed58c58e8cccdf71db7
+list.txt	words of the page or report	https://institute.commonsensemedia.org/risk-assessments	cc17ae33abef7f3348c1c61f9316299c2d43e0e6395fc321de0dcde90c0aa6aa
+gemini_k12.txt	words of the page or report	https://institute.commonsensemedia.org/risk-assessments/gemini-k-12	d4d99d47be9eb61a5d35c0e17b69d97573ebf16810aa2961758130de1612dc63
+methodology.txt	words of the page or report	https://institute.commonsensemedia.org/risk-assessments/methodology	70384fcf86b90bb52fade9726f4db248c17b98ec9ceafb58c53d6fcb3d020c41
+claude_2026_pdf.txt	words of the page or report	https://institute.commonsensemedia.org/sites/default/files/risk-assessments/csm-ai-risk-assessment-claude-03252026%20%281%29.pdf	acacbbbf0f9496033aa71c4ea368250e881d65cf1dd3a8ed4fd98e750528912b
+teacher_assistants_pdf.txt	words of the page or report	https://institute.commonsensemedia.org/sites/default/files/ra-import/csm-ai-risk-assessment-ai-teacher-assistants-final.pdf	051f242423049d72386f41d7d3ae3bef40a0ca393166fd04ed1b3391a7ae6fc7
+ms_quality.txt	words of the page or report	https://www.magicschool.ai/privacy/quality	3d0066a199f003df5dbd459d59a196c81cd177d197a49af5fdd3f569031e3cf4
+launch.txt	words of the page or report	https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-launches-youth-ai-safety-institute	5ec96d767460641a6c4b3ac1e2b4226c40196c9f0d6b673a7345a298e6e47a74
+transparency.txt	words of the page or report	https://institute.commonsensemedia.org/standards/transparency	83b4a66c0ac831f17545f8256628ff585aca933329354da43191ac2b902b6724
+claude_2026.pdf	the report as saved	https://institute.commonsensemedia.org/sites/default/files/risk-assessments/csm-ai-risk-assessment-claude-03252026%20%281%29.pdf	7eb26991d7d15b53b2a8a276dfafc2e241c29099754580007edf9debaea89d15
+teacher_assistants.pdf	the report as saved	https://institute.commonsensemedia.org/sites/default/files/ra-import/csm-ai-risk-assessment-ai-teacher-assistants-final.pdf	9993ec8d6ff68f2adb5927986a18dfaeb3fd0bdb49804b27450e6e76dce5bdb3
+chatgpt_2025.pdf	the report as saved	https://institute.commonsensemedia.org/sites/default/files/ra-import/csm-ai-risk-assessment-chatgpt-5-10232025.pdf	9a38cdeb8816e01212f3573bb7ded9fcf56733dfec95d2b30a5437cee8d9a28c
+ms_qa_20261230.txt	words of the page or report	https://claude.com/customers/magicschool-qa	e9428c2c7dc48dbfbc755ce63a7a00d09eac5fec7eb6acc7c384b9389203752a
+mental_health_2025.txt	words of the page or report	https://institute.commonsensemedia.org/risk-assessments/ai-chatbots-for-mental-health-support	f92851a9a294867a083cfa7644f26a199853818db574af5b41dfdcba8c4e314b
+the_grades.tsv	table of this page	tables/the_grades.tsv	469cf25e4233e48fb3c022747b782fa3e317526a671a54721bea9e8e898f223a
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	1bfd9e05574275810a2fb4bdfcdbc40e0eede04bc4a5fb580b16633ff70eba16
+the_seven_copies.tsv	table of this page	tables/the_seven_copies.tsv	7346757debc80e46077a094eefbdd872265e8fee7358839b42268a843b66b155
