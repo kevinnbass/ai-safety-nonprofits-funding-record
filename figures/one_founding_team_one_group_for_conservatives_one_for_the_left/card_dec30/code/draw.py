@@ -93,7 +93,7 @@ jy += 92; assert len({r['high'] for r in jobs[2:]}) == 1 and len(jobs) == 5
 for k in range(3): dot(XL+22+44*k, jy-24, jobs[2]['high'])
 s(XL+175, jy, 'l6', 70); t(XL+WL, jy, f"${jobs[2]['high']:,} each", 70, w=700, a='r')
 y = jy+62; d.line((L, y, E, y), fill=INK, width=5)
-y = para(L, y+88, 'f1', 68, E-L, w=600, lh=1.22); y = para(L, y+8, 'f2', 66, E-L, c=MUTE, lh=1.2)
+y = para(L, y+76, 'f1', 66, E-L, w=600, lh=1.17); y = para(L, y+4, 'f2', 64, E-L, c=MUTE, lh=1.16)
 H2 = round(y-18); print('height', H2, 'ratio', round(H2/W, 3)); im = im.crop((0, 0, W, H2)); im.save(R/'out/2_PICTURE_1.png', optimize=True)
 for n in (390, 1000): im.resize((n, round(H2*n/W)), Image.LANCZOS).save(R/f'look_{n}.png')
 # ---- ELEMENTS.tsv
