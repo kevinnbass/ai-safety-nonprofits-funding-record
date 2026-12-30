@@ -1,0 +1,10 @@
+move	day	who	what, as on the card	key of the passage	document	address
+1	2026-09-12	Dario Amodei, Anthropic’s CEO	“We must slow the pace” of making AI more capable	slow	Dario Amodei, "We Must Pace the Frontier", September 12, 2026	https://darioamodei.com/post/we-must-pace-the-frontier
+2	2026-09-13	Amodei on CBS News: “we need to slow down”	Will Anthropic stop releasing stronger models? “It doesn’t mean that.”	cbs	CBS News, September 13, 2026	https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-ai-risks/
+3	2026-10-26	Anthropic, to investors	The call “does not describe our own model development or release timelines”	turn	Anthropic, Form S-1, the first public version of the prospectus, October 26, 2026, pages 51 and 233	https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm
+4	2026-11-09	Anthropic	Puts out its fourth new AI model since the call	fable	Anthropic, release notes for the Claude API	https://platform.claude.com/docs/en/release-notes/overview
+5	2026-11-18	Anthropic	Sells its stock to the public. The sale raises $93.5 billion	close	Anthropic on the closing of its stock sale, November 20, 2026	https://www.anthropic.com/news/ipo-close
+6	2026-11-19	Amodei at the Nasdaq, first day of trading	Repeats the pledge to pace the training of AI	nasdaq	CNBC on the stock sale, November 19, 2026	https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html
+7	2026-11-30	Amodei	Next generation of models: training delayed at least six weeks, to January	delay	Dario Amodei, "We Must Pace the Frontier, Part 2", November 30, 2026	https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+8	2026-11-30	Amodei wants a law	Wait 60-90 days before a much stronger model helps build the next	law	Dario Amodei, "We Must Pace the Frontier, Part 2", November 30, 2026	https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+9	2026-12-21	Anthropic	Puts out two more new AI models, six since the call	two	Anthropic, release notes for the Claude API	https://platform.claude.com/docs/en/release-notes/overview
