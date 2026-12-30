@@ -2,9 +2,9 @@
  "card": {
   "foot": [
    "We found no sign that a grade was bought, and the lab says that no funder has a say.",
-   "Claude is for adults, and it got its grade in March, before the lab opened. A school tutor,",
-   "Khanmigo, has “Low risk.” The OpenAI Foundation pays, too. The grades are from the",
-   "lab’s list on December 25, 2026."
+   "Claude is for adults. Its grade is from March, before the lab opened. In 2024 the",
+   "group had graded it better, “minimal.” A school tutor, Khanmigo, has “Low risk.” The",
+   "OpenAI Foundation pays, too. The grades are from the lab’s list on Dec. 25, 2026."
   ],
   "high": 3020,
   "kind": "gradebars",
@@ -62,7 +62,7 @@
     "grade": "Unacceptable Risk",
     "name": "ChatGPT for Teens",
     "own": false,
-    "step": 4
+    "step": 5
    },
    {
     "day": "Jul 14, 2026",
@@ -70,7 +70,7 @@
     "grade": "Unacceptable Risk",
     "name": "Google Search’s AI",
     "own": false,
-    "step": 4
+    "step": 5
    },
    {
     "day": "Jan 22, 2026",
@@ -78,7 +78,7 @@
     "grade": "Unacceptable Risk",
     "name": "Grok",
     "own": false,
-    "step": 4
+    "step": 5
    },
    {
     "day": "Aug 15, 2025",
@@ -86,7 +86,7 @@
     "grade": "Unacceptable Risk",
     "name": "Meta AI",
     "own": false,
-    "step": 4
+    "step": 5
    },
    {
     "day": "Jan 9, 2026",
@@ -94,7 +94,7 @@
     "grade": "High risk",
     "name": "Gemini K-12",
     "own": false,
-    "step": 3
+    "step": 4
    },
    {
     "day": "Sep 5, 2025",
@@ -102,7 +102,7 @@
     "grade": "High risk",
     "name": "Gemini for teens",
     "own": false,
-    "step": 3
+    "step": 4
    },
    {
     "day": "Sep 5, 2025",
@@ -110,7 +110,7 @@
     "grade": "High risk",
     "name": "Gemini under 13",
     "own": false,
-    "step": 3
+    "step": 4
    },
    {
     "day": "Mar 25, 2026",
@@ -118,10 +118,11 @@
     "grade": "Moderate risk",
     "name": "Claude",
     "own": true,
-    "step": 2
+    "step": 3
    }
   ],
   "steps": [
+   "Minimal",
    "Low",
    "Moderate",
    "High",
@@ -166,36 +167,36 @@
   {
    "box": [
     130,
-    2842,
-    1124,
+    2837,
+    2646,
     2905
    ],
-   "text": "lab’s list on December 25, 2026."
+   "text": "OpenAI Foundation pays, too. The grades are from the lab’s list on Dec. 25, 2026."
   },
   {
    "box": [
     130,
-    2748,
-    2776,
-    2816
+    2744,
+    2695,
+    2811
    ],
-   "text": "Khanmigo, has “Low risk.” The OpenAI Foundation pays, too. The grades are from the"
+   "text": "group had graded it better, “minimal.” A school tutor, Khanmigo, has “Low risk.” The"
   },
   {
    "box": [
     130,
-    2654,
-    2831,
-    2722
+    2650,
+    2593,
+    2718
    ],
-   "text": "Claude is for adults, and it got its grade in March, before the lab opened. A school tutor,"
+   "text": "Claude is for adults. Its grade is from March, before the lab opened. In 2024 the"
   },
   {
    "box": [
     130,
-    2561,
+    2557,
     2767,
-    2628
+    2624
    ],
    "text": "We found no sign that a grade was bought, and the lab says that no funder has a say."
   },
@@ -210,36 +211,45 @@
   },
   {
    "box": [
-    1255,
+    1038,
     629,
-    1346,
+    1207,
+    667
+   ],
+   "text": "Minimal"
+  },
+  {
+   "box": [
+    1381,
+    629,
+    1472,
     667
    ],
    "text": "Low"
   },
   {
    "box": [
-    1536,
+    1626,
     629,
-    1744,
+    1834,
     667
    ],
    "text": "Moderate"
   },
   {
    "box": [
-    1929,
+    1983,
     629,
-    2030,
+    2084,
     676
    ],
    "text": "High"
   },
   {
    "box": [
-    2168,
+    2186,
     629,
-    2471,
+    2489,
     676
    ],
    "text": "Unacceptable"
@@ -408,9 +418,9 @@
   },
   {
    "box": [
-    1873,
+    1909,
     1186,
-    2125,
+    2161,
     1245
    ],
    "text": "High risk"
@@ -444,9 +454,9 @@
   },
   {
    "box": [
-    1873,
+    1909,
     1304,
-    2125,
+    2161,
     1363
    ],
    "text": "High risk"
@@ -480,9 +490,9 @@
   },
   {
    "box": [
-    1873,
+    1909,
     1422,
-    2125,
+    2161,
     1481
    ],
    "text": "High risk"
@@ -516,9 +526,9 @@
   },
   {
    "box": [
-    1388,
+    1460,
     1560,
-    1785,
+    1857,
     1607
    ],
    "text": "Moderate risk"
@@ -554,7 +564,7 @@
  "marks": [
   {
    "box": [
-    1130,
+    970,
     688,
     2490,
     788
@@ -564,7 +574,7 @@
   },
   {
    "box": [
-    1130,
+    970,
     806,
     2490,
     906
@@ -574,7 +584,7 @@
   },
   {
    "box": [
-    1130,
+    970,
     924,
     2490,
     1024
@@ -584,7 +594,7 @@
   },
   {
    "box": [
-    1130,
+    970,
     1042,
     2490,
     1142
@@ -594,7 +604,7 @@
   },
   {
    "box": [
-    1130,
+    970,
     1160,
     2490,
     1260
@@ -604,7 +614,7 @@
   },
   {
    "box": [
-    1130,
+    970,
     1278,
     2490,
     1378
@@ -614,7 +624,7 @@
   },
   {
    "box": [
-    1130,
+    970,
     1396,
     2490,
     1496
@@ -624,7 +634,7 @@
   },
   {
    "box": [
-    1130,
+    970,
     1534,
     2490,
     1634

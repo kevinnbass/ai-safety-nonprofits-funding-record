@@ -39,7 +39,7 @@
 "world": one sentence cut from a page, as wide as the card, two later sentences set in type, each whole and with who and when, and a passage of another page that names the same body.
 "newhouse": one square for every new member of two parties, filled by the day of the first gift, over a line cut from a filed report.
 "roll": every row of a table as a name under its state, with district and dollars, in columns, a small square in the color of the day of the first gift.
-"gradebars": a grader's own scale of four steps, a row a product with its bar up to its grade and the day of the grade, one company in its color, and under it prints across.
+"gradebars": a grader's own scale of four or five steps, a row a product with its bar up to its grade and the day of the grade, one company in its color, and under it prints across.
 "pipe": stations on one pipe with a number at each, over a cut from the page where it ends.
 Every count, date and word of a step comes from the tables."""
 from datetime import date
@@ -760,7 +760,7 @@ def spec(settings, tables, pictures):
         need(len(table) == p["many"] and p["key"][0]["words"].startswith(f"{sum(not q['late'] for x in by.values() for q in x)} ") and p["key"][1]["words"].startswith(f"{sum(q['late'] for x in by.values() for q in x)} "), "another number than the table")
         out.update(high=p["high"], title_size=p["title_size"], foot_size=c.get("foot_size", 72), said=[curl(x) for x in p["said"]], states=[dict(state=k, rows=sorted(v, key=lambda q: int(q["district"]))) for k, v in sorted(by.items())], breaks=p["breaks"], key=[dict(words=curl(q["words"]), color=q["color"]) for q in p["key"]])
     elif p["kind"] == "gradebars":
-        js = lambda x: json.loads(pictures[x["cut"] + ".json"]); steps = p["steps"]; need(len(steps) == 4 and len(p["prints"]) == 2, "four steps and two prints"); need(set(p["short"]) <= {r["ai"] for r in table}, "a short name for nobody")
+        js = lambda x: json.loads(pictures[x["cut"] + ".json"]); steps = p["steps"]; need(len(steps) in (4, 5) and len(p["prints"]) == 2, "four or five steps and two prints"); need(set(p["short"]) <= {r["ai"] for r in table}, "a short name for nobody")
         step = lambda g: 1 + [s.lower() for s in steps].index(g.lower().removesuffix(" risk")); need([step(r["grade"]) for r in table] == sorted((step(r["grade"]) for r in table), reverse=True), "the worst grade first")
         out.update(high=p["high"], title_size=p["title_size"], over=curl(p["over"]), steps=steps, rows=[dict(name=curl(p["short"].get(r["ai"], r["ai"])), firm=curl(r["company"]), grade=r["grade"], step=step(r["grade"]), day=r["updated"], own=r["company"] == p["own"]) for r in table], prints=[dict(over=curl(x["over"]), cut=x["cut"], size=x["size"], marks=js(x)["marks"], paper=js(x)["paper"], words=curl(js(x)["words"])) for x in p["prints"]])
     else:
@@ -2515,16 +2515,16 @@ def draw(card, fonts, pictures):
                 raise _DoesNotFit(f"a line is too long, {box[2]} of {most}: " + words)
             pen.text((left, base), words, font=face, fill=STYLE.get(color, color), anchor=anchor)
             lines.append(dict(text=words, box=list(box))); return box[2]
-        y, zero, one = top + 36, 1130, 340; say(card["over"], sans(62, "bold"), MARGIN, y + 50); y += 84
+        y, many = top + 36, len(card["steps"]); zero, one = {4: (1130, 340), 5: (970, 304)}[many]; say(card["over"], sans(62, "bold"), MARGIN, y + 50); y += 84
         for n, s in enumerate(card["steps"]):
             say(s, sans(50), zero + one * n + one // 2, y + 44, "body", anchor="ms")
         y += 66
         for r in card["rows"]:
-            y += 20 if r["own"] else 0; end = zero + one * r["step"]; pen.rectangle((zero, y, zero + 4 * one - 1, y + 99), fill="#efece3"); pen.rectangle((zero, y, end - 1, y + 99), fill="#c96442" if r["own"] else "#3b4a5e")
-            for n in range(r["step"] + 1, 4):
+            y += 20 if r["own"] else 0; end = zero + one * r["step"]; pen.rectangle((zero, y, zero + many * one - 1, y + 99), fill="#efece3"); pen.rectangle((zero, y, end - 1, y + 99), fill="#c96442" if r["own"] else "#3b4a5e")
+            for n in range(r["step"] + 1, many):
                 pen.rectangle((zero + one * n - 2, y, zero + one * n + 1, y + 99), fill=STYLE["paper"])
-            x = say(r["name"], sans(68, "bold"), MARGIN, y + 74); say(r["firm"], sans(54), x + 22, y + 74, "body", most=zero - 16); say(r["grade"], sans(62, "bold"), end - 26, y + 72, "#faf9f5", anchor="rs"); say(r["day"], sans(48), zero + 4 * one + 26, y + 70, "body")
-            marks.append(dict(name="the bar " + r["name"], box=[zero, y, zero + 4 * one, y + 100], under=True)); y += 118
+            x = say(r["name"], sans(68, "bold"), MARGIN, y + 74); say(r["firm"], sans(54), x + 22, y + 74, "body", most=zero - 16); say(r["grade"], sans(62, "bold"), end - 26, y + 72, "#faf9f5", anchor="rs"); say(r["day"], sans(48), zero + many * one + 26, y + 70, "body")
+            marks.append(dict(name="the bar " + r["name"], box=[zero, y, zero + many * one, y + 100], under=True)); y += 118
         y += 34
         for x in card["prints"]:
             say(x["over"], sans(56, "bold"), MARGIN, y + 48); y += 72; q = Image.open(BytesIO(pictures[x["cut"] + ".png"])).convert("RGB")

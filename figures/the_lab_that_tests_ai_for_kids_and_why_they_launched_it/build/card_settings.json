@@ -9,9 +9,9 @@
   "foot_size": 56,
   "foot": [
    "We found no sign that a grade was bought, and the lab says that no funder has a say.",
-   "Claude is for adults, and it got its grade in March, before the lab opened. A school tutor,",
-   "Khanmigo, has \"Low risk.\" The OpenAI Foundation pays, too. The grades are from the",
-   "lab's list on December 25, 2026."
+   "Claude is for adults. Its grade is from March, before the lab opened. In 2024 the",
+   "group had graded it better, \"minimal.\" A school tutor, Khanmigo, has \"Low risk.\" The",
+   "OpenAI Foundation pays, too. The grades are from the lab's list on Dec. 25, 2026."
   ]
  },
  "picture": {
@@ -24,6 +24,7 @@
   "title_size": 98,
   "own": "Anthropic",
   "steps": [
+   "Minimal",
    "Low",
    "Moderate",
    "High",
