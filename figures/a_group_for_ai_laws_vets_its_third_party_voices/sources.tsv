@@ -1,0 +1,21 @@
+document	address	file	day saved	sha256
+Table grants 2025	tables/grants_2025.tsv	grants_2025.tsv	2026-12-30	e74f91d9efecd398dfdcba34083868dc7820a74977885293716badde37d31815
+Table quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	8f65a7ca5198c479af3ed75f2c2e3e1e9940a606d96c01123a182102a748bfef
+Table seven ads of the group	tables/seven_ads_of_the_group.tsv	seven_ads_of_the_group.tsv	2026-12-30	129b9b774824c22ad6471443372cf55111600a0c8cd65e0ad4c6df688b68216e
+Table three jobs	tables/three_jobs.tsv	three_jobs.tsv	2026-12-30	32706fefcd25edf076e7ebeeadaea1a04c8ff62858d1145218794e9ff976d410
+Table words counted	tables/words_counted.tsv	words_counted.tsv	2026-12-30	d235a11fceac82564b356c27ce8e6ad7142eaf547a6d84878043b121b8d277b4
+Americans for Responsible Innovation, Job ad, Coalitions Associate, Civil Rights and Labor	https://pac.org/job/coalitions-associate-civil-rights-and-labor	pac_civil.html	2026-12-30	67112fafa72b478ca887e2b72e7471ebd4d3af109420e1a00a3eaa39e06c7db9
+The same ad, opened again at 10:23 AM Central	https://pac.org/job/coalitions-associate-civil-rights-and-labor	live/pac_civil.html	2026-12-30	c2a3eaa145985ae08498034174644aa72e26b500c06093bff48416043e2dbe25
+Americans for Responsible Innovation, Job ad, Communications Manager	https://pac.org/job/communications-manager-50	ari_comms.html	2026-12-30	870485e98faf76492e63b7d397157b207cdcd0c4de6e2cc81c31e21d38b7678e
+The same ad, opened again at 10:23 AM Central	https://pac.org/job/communications-manager-50	live/ari_comms.html	2026-12-30	4cbebf864cca4559a723c976c5efa36c3ca110054482dd2b03b68c001d86bf85
+AI safety jobs, 593 on the list	https://aisafety.com/jobs	aisafetycom.html	2026-12-30	832434317f5dd55df1fc8cfe9afb851f7369720c8da84f6a714921828aaab63c
+Anthropic, Job ad, Policy Communications Manager, DC, opened at 10:23 AM Central	https://job-boards.greenhouse.io/anthropic/jobs/5499471008	live/anthropic.html	2026-12-30	38d8b4e025d1e817a425da42e33996f6dd86a3a7decbf321151c2384f3d7237b
+Anthropic, the same ad from its job board	https://job-boards.greenhouse.io/anthropic/jobs/5499471008	anthropic_5499471008.json	2026-12-30	648a3700780cd553be5913d0ff915ededf8e462dd19d6ed1136b8bd3fef38972
+Anthropic, all 735 ads in full text	https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true	anthropic_735_ads_20261230.json	2026-12-30	16dd826bb030e690a1242b3e42dc77c417d930a988894eefc76f5330c240da09
+Americans for Responsible Innovation, Form 990 for 2025, IRS e-file number 202633179349310548	https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/brad_carson_no_money_from_the_tech_sector/data/americans_for_responsible_innovation_990_2025.xml	ari_990_2025.xml	2026-12-30	247d22b3b5d6b634ba8bd230f7aa3c9c947e6bbde60c38b08643bc46f3ddd822
+ARI, About us	https://ari.us/about-us/	ari_about.html	2026-12-24	1776369d1c540433b1fd429e9392349f9291be8a228a7caec0ab0357519c6378
+Americans for Responsible Innovation, job ad, Director of Government Affairs	https://pac.org/job/director-of-government-affairs-59	ari_dga.html	2026-12-30	50005c30dcd328ee2e0534b77523e762ae69407d87864d015fe82f7e6ba6dde0
+Americans for Responsible Innovation, job ad, Regional Director of State Government Affairs	https://pac.org/job/regional-director-of-state-government-affairs-3	ari_regional.html	2026-12-30	6025d6aeca58888139e317d2c4b1f01d91ac7de07340a35daef037cff770971b
+Americans for Responsible Innovation, job ad, SA&P Policy Director/Senior Policy Director	https://pac.org/job/sap-policy-director-senior-policy-director	ari_sap.html	2026-12-30	86d657857c3527eaa88be7540e30c90deba8b80dc4177fc311079ddca89d00a3
+Americans for Responsible Innovation, job ad, State Policy Director	https://pac.org/job/state-policy-director	ari_spd.html	2026-12-30	4fc1e387775467a4c43502e14b2a6bf4b304dde78179ad420d5ce98d744ffc6d
+Americans for Responsible Innovation, job ad, Vice President of State Government Affairs	https://pac.org/job/vice-president-of-state-government-affairs	ari_vpstate.html	2026-12-30	943928d6ef12054bfd0d3721c9570df675ec2ce2af206d6a70ec0f71ba0332c2
