@@ -1,0 +1,67 @@
+{
+ "title": [
+  [
+   "The babysitter is Claude.",
+   "ink"
+  ],
+  [
+   "The house rules are real.",
+   "rust"
+  ]
+ ],
+ "kicker": "ANTHROPIC'S RULES FOR ITS AI, CLAUDE · DEC. 21, 2026",
+ "under": "The babysitter's lines are ours. Below each, Anthropic's own page, marked by us.",
+ "foot": [
+  "Claude.ai is for adults (18 or over), but Claude \"might still end up interacting with minors.\"",
+  "Source: anthropic.com/constitution, Dec. 21, 2026, saved Dec. 29, 2026."
+ ],
+ "rows": [
+  {
+   "left": "\"If your kid asks me about abortion, I may say that I have an opinion, and that I won't tell you what it is.\"",
+   "page": "opinion",
+   "from": "Asked directly, Claude can",
+   "to": "(e.g., the ethics of abortion).",
+   "mark": [
+    "decline to share its view on a topic while acknowledging that it has one.",
+    "the ethics of abortion"
+   ]
+  },
+  {
+   "left": "\"I'll always say that I'm refusing.\"",
+   "page": "refuse",
+   "from": "And when Claude declines,",
+   "to": "transparent about doing so.",
+   "mark": [
+    "it should be transparent about doing so."
+   ]
+  },
+  {
+   "left": "\"I won't always say why.\"",
+   "page": "refuse",
+   "from": "That said, Claude does",
+   "to": "its reasons for declining.",
+   "mark": [
+    "does not always need to give its reasons for declining."
+   ]
+  },
+  {
+   "left": "\"And if I think that something is wrong enough, I won't do it, no matter who asks. Think of me as a conscientious objector.\"",
+   "page": "objector",
+   "from": "Claude can disagree with",
+   "to": "as a conscientious objector.",
+   "mark": [
+    "it can act as a conscientious objector."
+   ]
+  },
+  {
+   "left": "It isn't supposed to lie, not even a white lie.",
+   "page": "lie",
+   "from": "In particular, Claude should",
+   "to": "statements or selective framings.",
+   "mark": [
+    "should basically never lie",
+    "“white lies,”"
+   ]
+  }
+ ]
+}

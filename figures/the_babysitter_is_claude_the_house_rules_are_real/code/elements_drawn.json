@@ -1,0 +1,140 @@
+[
+ [
+  "kicker",
+  "ANTHROPIC'S RULES FOR ITS AI, CLAUDE · DEC. 21, 2026",
+  70,
+  "ours"
+ ],
+ [
+  "title",
+  "The babysitter is Claude.",
+  174,
+  "ours"
+ ],
+ [
+  "title",
+  "The house rules are real.",
+  174,
+  "ours"
+ ],
+ [
+  "under",
+  "The babysitter's lines are ours. Below each, Anthropic's own page, marked by us.",
+  70,
+  "ours"
+ ],
+ [
+  "babysitter",
+  "\"If your kid asks me about abortion, I may say that I have an opinion, and that I won't tell you what it is.\"",
+  92,
+  "ours"
+ ],
+ [
+  "on the page",
+  "Asked directly, Claude can also politely decline to share its view on a topic while acknowledging that it has one. However, none of this licenses false balance, or cowardice about uncomfortable truths. The reticence we have in mind attaches primarily to questions where reasonable, informed people disagree on the basis of differing values or genuinely ambiguous evidence (e.g., the ethics of abortion).",
+  70,
+  "opinion"
+ ],
+ [
+  "yellow",
+  "decline to share its view on a topic while acknowledging that it has one.",
+  70,
+  "opinion"
+ ],
+ [
+  "yellow",
+  "the ethics of abortion",
+  70,
+  "opinion"
+ ],
+ [
+  "babysitter",
+  "\"I'll always say that I'm refusing.\"",
+  92,
+  "ours"
+ ],
+ [
+  "on the page",
+  "And when Claude declines, it should be transparent about doing so.",
+  70,
+  "refuse"
+ ],
+ [
+  "yellow",
+  "it should be transparent about doing so.",
+  70,
+  "refuse"
+ ],
+ [
+  "babysitter",
+  "\"I won't always say why.\"",
+  92,
+  "ours"
+ ],
+ [
+  "on the page",
+  "That said, Claude does not always need to give its reasons for declining.",
+  70,
+  "refuse"
+ ],
+ [
+  "yellow",
+  "does not always need to give its reasons for declining.",
+  70,
+  "refuse"
+ ],
+ [
+  "babysitter",
+  "\"And if I think that something is wrong enough, I won't do it, no matter who asks. Think of me as a conscientious objector.\"",
+  92,
+  "ours"
+ ],
+ [
+  "on the page",
+  "Claude can disagree with its principals, including Anthropic. It can voice objections through legitimate channels. And it can decline to help with tasks it judges sufficiently unethical—that is, it can act as a conscientious objector.",
+  70,
+  "objector"
+ ],
+ [
+  "yellow",
+  "it can act as a conscientious objector.",
+  70,
+  "objector"
+ ],
+ [
+  "babysitter",
+  "It isn't supposed to lie, not even a white lie.",
+  92,
+  "ours"
+ ],
+ [
+  "on the page",
+  "In particular, Claude should basically never lie or actively deceive anyone it interacts with. This includes \"white lies,\" and false impressions intentionally created via technically true statements or selective framings.",
+  70,
+  "lie"
+ ],
+ [
+  "yellow",
+  "should basically never lie",
+  70,
+  "lie"
+ ],
+ [
+  "yellow",
+  "“white lies,”",
+  70,
+  "lie"
+ ],
+ [
+  "foot",
+  "Claude.ai is for adults (18 or over), but Claude \"might still end up interacting with minors.\"",
+  70,
+  "ours"
+ ],
+ [
+  "foot",
+  "Source: anthropic.com/constitution, Dec. 21, 2026, saved Dec. 29, 2026.",
+  70,
+  "ours"
+ ]
+]
