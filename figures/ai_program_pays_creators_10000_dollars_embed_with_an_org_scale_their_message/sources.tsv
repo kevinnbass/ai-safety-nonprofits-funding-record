@@ -1,0 +1,10 @@
+paper	address	file	day	sha256
+Table, every quotation	tables/quotations.tsv	quotations.tsv	2026-12-30	097c09606d8bea1fabc6002762396c2bf4adac88cdb2f16ae3cfca4f5687aaf1
+Table, the seven organizations	tables/the_seven_organizations.tsv	the_seven_organizations.tsv	2026-12-30	7a5709b1df6119bc945a0558be8ee97aa1cb8eab1f2aa0421e6facd800df21e5
+Table, the questions that the website answers	tables/the_questions.tsv	the_questions.tsv	2026-12-30	ca6e2042606c38178bfac96f46a9be3edee7ba3a1e808403a49ae9b00747c5ce
+Table, words counted on the website	tables/words_on_the_website.tsv	words_on_the_website.tsv	2026-12-30	ef3eb5f14ceb3fedecb70a2b717b83c4599832071e76cd0deea097f6fdb036e7
+Frame Fellowship, home page	https://framefellowship.com/	frame_home.html	2026-12-30	8a2ab1a4ae00307d1e7faaad2614fcd74c9ac3ba942d10f43a105e87508841ee
+Frame Fellowship, the file with all texts of the website	https://www.framefellowship.com/assets/index-DO4pbpwy.js	frame_app.js.txt	2026-12-30	2e0898bf006b609cdce1e65ca36ed6bedcc01f72ff7ab5b6094779bef916af2c
+Frame Fellowship, the style of the website	https://www.framefellowship.com/assets/index-BT842gVS.css	frame_style.css	2026-12-30	df9a7c7824e0d226576facbae05bdfd5452b28235a89f3553fa89f38d5a833c5
+One of the founders, "The Quest To Find The Next Big Communicators In AI Safety"	https://www.lesswrong.com/posts/ALBdBRas7G3kdbPSq/the-quest-to-find-the-next-big-communicators-in-ai-safety	lw_quest.html	2026-06-12	9f919276d187f2040ea9eab6d44ad162d2e9e8ff8df31f2fd14c06eca450135c
+The same post, its text	https://www.lesswrong.com/posts/ALBdBRas7G3kdbPSq/the-quest-to-find-the-next-big-communicators-in-ai-safety	lw_quest.txt	2026-06-12	2a5c601d7c988b46dddb185adfddb5e59ee10af91c9b216d94f35f4804921e77
