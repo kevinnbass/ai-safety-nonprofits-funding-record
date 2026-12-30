@@ -1,0 +1,641 @@
+day of the award	receiver	title	dollars	all AI awards up to here	number on the donor’s list
+2015-08-01	Future of Life Institute	Artificial Intelligence Risk Reduction	1186000	1186000	2977
+2016-06-21	George Mason University	Research into Future Artificial Intelligence Scenarios (Robin Hanson)	277435	1463435	2886
+2016-08-16	University of California, Berkeley	Center for Human-Compatible AI	5555550	7018985	2880
+2016-08-26	Machine Intelligence Research Institute	General Support	500000	7518985	2807
+2016-11-09	Electronic Frontier Foundation	Artificial Intelligence Scenarios and Social Impacts	199000	7717985	2729
+2016-12-09	AI Impacts	General Support	32000	7749985	2714
+2017-03-01	Future of Humanity Institute	General Support	1995425	9745410	2804
+2017-03-07	Stanford University	Percy Liang Planning Grant	25000	9770410	2529
+2017-03-09	Distill Prize for Clarity in Machine Learning	General Support	25000	9795410	2569
+2017-03-27	OpenAI	General Support	30000000	39795410	2657
+2017-05-24	Stanford University	Support for Percy Liang	1337600	41133010	2537
+2017-05-31	UCLA School of Law	AI Governance Work (Edward Parson, Richard Re)	1536222	42669232	2508
+2017-07-07	Montreal Institute for Learning Algorithms	AI Safety Research	2400000	45069232	2722
+2017-07-20	Yale University	Research on the Global Politics of AI (Allan Dafoe)	299320	45368552	2467
+2017-07-28	Berkeley Existential Risk Initiative	Core Support and CHAI Collaboration	403890	45772442	2484
+2017-08-30	Center for a New American Security	Technological Risks and National Security	260000	46032442	2458
+2017-10-04	University of California, Berkeley	AI Safety Research (Sergey Levine, Anca Dragan)	1450016	47482458	2414
+2017-10-06	Machine Intelligence Research Institute	General Support	3750000	51232458	2410
+2018-02-16	AI Scholarships	Scholarship Support	159000	51391458	2289
+2018-04-02	Stanford University	NIPS Workshop on Machine Learning Security	6771	51398229	2204
+2018-05-14	Ought	General Support	525000	51923229	2359
+2018-05-16	Open Phil AI Fellowship	2018 Class	1245000	53168229	2178
+2018-06-07	AI Impacts	General Support	100000	53268229	2171
+2018-06-08	Machine Intelligence Research Institute	AI Safety Retraining Program	150000	53418229	2162
+2018-07-02	University of Oxford	Research on the Global Politics of AI (Allan Dafoe)	429770	53847999	2137
+2018-07-10	The Wilson Center	AI Policy Seminar Series	400000	54247999	2129
+2018-07-12	Stanford University	Machine Learning Security Research (Dan Boneh, Florian Tramer)	100000	54347999	2177
+2018-08-21	GoalsRL	Workshop on Goal Specifications for Reinforcement Learning	7500	54355499	2084
+2018-09-25	Center for a New American Security	Outreach on Technological Risk Led by Richard Danzig	400352	54755851	2075
+2018-11-05	University of California, Berkeley	AI Safety Research (Pieter Abbeel, Aviv Tamar)	1145000	55900851	2034
+2018-11-16	Daniel Kang	Study of the Robustness of Machine Learning Models (Contract)	2351	55903202	1720
+2019-01-10	Berkeley Existential Risk Initiative	CHAI ML Engineers	250000	56153202	1988
+2019-01-25	Center for Security and Emerging Technology	Center for Security and Emerging Technology	55000000	111153202	2002
+2019-02-22	Machine Intelligence Research Institute	General Support	2652500	113805702	1958
+2019-05-09	Open Phil AI Fellowship	2019 Class	2325000	116130702	1869
+2019-11-06	Berkeley Existential Risk Initiative	CHAI Collaboration	705000	116835702	1655
+2019-11-14	University of California, Berkeley	Center for Human-Compatible AI	200000	117035702	1662
+2019-11-18	Ought	General Support	1000000	118035702	1643
+2019-12-31	University of California, Berkeley	AI Safety Research (Jacob Steinhardt)	1111000	119146702	1599
+2020-01-13	Ought	General Support	1593333	120740035	1574
+2020-01-21	Press Shop	Support for Human Compatible	17000	120757035	1556
+2020-01-23	RAND Corporation	Research on the State of AI Assurance Methods	30751	120787786	1581
+2020-01-28	Berkeley Existential Risk Initiative	General Support	150000	120937786	1558
+2020-01-29	Stanford University	AI Safety Seminar (Dorsa Sadigh)	6500	120944286	1505
+2020-02-14	Machine Intelligence Research Institute	General Support	7703750	128648036	1537
+2020-02-20	The Wilson Center	AI Policy Seminar Series	368440	129016476	1516
+2020-02-20	WestExec	Report on Assurance in Machine Learning Systems (Contract)	540000	129556476	1532
+2020-03-10	Study and Training Related to AI Policy Careers	Scholarship Support	593540	130150016	1535
+2020-03-25	Johns Hopkins University	Neural Network Training and Performance (Jared Kaplan, Brice Ménard)	55000	130205016	1479
+2020-04-30	World Economic Forum	Global AI Council Workshop	50000	130255016	1434
+2020-05-06	Open Phil AI Fellowship	2020 Class	2300000	132555016	1453
+2020-05-19	International Conference on Learning Representations	Machine Learning Paper Awards	3500	132558516	1393
+2020-05-29	Centre for the Governance of AI	General Support	450000	133008516	1381
+2020-06-11	Andrew Lohn	Paper on Machine Learning Model Robustness	15000	133023516	1364
+2020-06-26	The Wilson Center	AI Policy Seminar Series	496540	133520056	1352
+2020-09-03	Center for Strategic and International Studies	AI Accident Risk and Technology Competition	118307	133638363	1309
+2020-09-18	Rice, Hadley, Gates & Manuel LLC	AI Accident Risk and Technology Competition (Contract)	25000	133663363	1303
+2020-09-24	Center for International Security and Cooperation	AI Accident Risk and Technology Competition	67000	133730363	1307
+2020-10-01	Smitha Milli	Participatory Approaches to Machine Learning Workshop	370	133730733	1296
+2020-10-02	Center for a New American Security	AI Governance Projects	24350	133755083	1293
+2020-10-12	Center for a New American Security	AI and Security Projects	116744	133871827	1284
+2020-11-13	AI Impacts	General Support	50000	133921827	1241
+2020-11-25	Massachusetts Institute of Technology	AI Trends and Impacts Research (Neil Thompson)	550688	134472515	1248
+2020-12-18	University of Toronto	Machine Learning Research (Chris Maddison)	520000	134992515	1140
+2021-01-14	University of California, Santa Cruz	Adversarial Robustness Research (Cihang Xie)	265000	135257515	1130
+2021-01-14	Berryville Institute of Machine Learning	Machine Learning Security Research (Gary McGraw)	150000	135407515	1219
+2021-01-17	University of California, Berkeley	Center for Human-Compatible Artificial Intelligence	11955246	147362761	1210
+2021-01-19	Center for Security and Emerging Technology	General Support	8000000	155362761	1226
+2021-02-08	Massachusetts Institute of Technology	Adversarial Robustness Research (Aleksander Madry)	1430000	156792761	1156
+2021-02-22	University of Tübingen	Adversarial Robustness Research (Matthias Hein)	300000	157092761	1119
+2021-02-23	University of Tübingen	Robustness Research (Wieland Brendel)	590000	157682761	1070
+2021-02-24	University of California, Berkeley	Adversarial Robustness Research (Dawn Song)	330000	158012761	1155
+2021-02-26	University of California, Berkeley	Adversarial Robustness Research (David Wagner)	330000	158342761	1154
+2021-03-09	Berkeley Existential Risk Initiative	SERI Summer Fellowships	210000	158552761	7033
+2021-03-11	Brian Christian	The Alignment Problem Book Promotion (Contract)	60859	158613620	8442
+2021-04-01	International Conference on Learning Representations	Security and Safety in Machine Learning Systems Workshop	3000	158616620	9531
+2021-04-12	The Wilson Center	AI Policy Training Program	291214	158907834	1091
+2021-04-12	University of Cambridge	Machine Learning Research (David Krueger)	250000	159157834	1099
+2021-04-28	Open Phil AI Fellowship	2021 Class	1000000	160157834	1153
+2021-05-03	Daniel Dewey	AI Alignment Project	175000	160332834	7020
+2021-05-06	Jennifer Dodd	Machine Learning Self-Study	19200	160352034	14474
+2021-05-11	Humane Society International	Farm Animal Welfare in Southeast Asia and Latin America	650000	161002034	1075
+2021-05-19	Carnegie Mellon University	Adversarial Robustness Research (Zico Kolter)	330000	161332034	7028
+2021-07-01	Rethink Priorities	AI Governance Research (Contract)	612185	161944219	7075
+2021-07-06	Berkeley Existential Risk Initiative	MineRL BASALT Competition	70000	162014219	9503
+2021-07-15	Applied Research Laboratory for Intelligence and Security	Report on Security Clearances	70000	162084219	11865
+2021-07-20	Center for International Security and Cooperation	AI and Strategic Stability	365361	162449580	9517
+2021-07-23	Berkeley Existential Risk Initiative	AI Standards	300000	162749580	9505
+2021-07-23	University of California, Berkeley	AI Standards	25000	162774580	9511
+2021-08-01	Center for Security and Emerging Technology	General Support	38920000	201694580	7039
+2021-08-03	Stanford University	Adversarial Robustness Research (Shibani Santurkar)	161739	201856319	7051
+2021-08-09	Stanford University	Adversarial Robustness Research (Dimitris Tsipras)	330792	202187111	7055
+2021-08-09	University of Southern California	Adversarial Robustness Research (Robin Jia)	320000	202507111	8427
+2021-08-24	University of California, Berkeley	Adversarial Robustness Research (Aditi Raghunathan)	87829	202594940	9537
+2021-09-13	Center for a New American Security	Risks from Militarized AI	101187	202696127	12691
+2021-09-16	Université de Montréal	Research Project on Artificial Intelligence	210552	202906679	9495
+2021-09-30	Stanford University	AI Index	78000	202984679	12198
+2021-10-05	Bit by Bit Coding	High School Courses on Neural Networks	250275	203234954	9704
+2021-10-15	University of Washington	Adversarial Robustness Research (Ludwig Schmidt)	730000	203964954	9563
+2021-10-20	FAR AI	Language Model Misalignment	425800	204390754	9553
+2021-11-19	Montreal Institute for Learning Algorithms	Research Project on Artificial Intelligence	237931	204628685	8561
+2021-11-19	Berkeley Existential Risk Initiative	SERI MATS Program	195000	204823685	12588
+2021-11-22	Redwood Research	General Support	9420000	214243685	8214
+2021-11-22	Stanford University	AI Alignment Research (Percy Liang)	1500000	215743685	12651
+2021-12-13	Georgetown University	Policy Fellowship	246564	215990249	13072
+2021-12-31	Centre for the Governance of AI	AI Field Building	2537600	218527849	8418
+2022-01-25	The Wilson Center	AI Policy Training Program	2011251	220539100	12571
+2022-01-27	Open Philanthropy Technology Policy Fellowship	2022 Cohort	2869940	223409040	13138
+2022-02-16	National Academies of Sciences, Engineering, and Medicine	Safety-Critical Machine Learning	309441	223718481	12624
+2022-02-17	Berkeley Existential Risk Initiative	CHAI Collaboration	1126160	224844641	9507
+2022-02-25	Various Individuals	Work and Study Support	113372	224958013	9891
+2022-03-01	Alignment Research Center	General Support	265000	225223013	9509
+2022-03-04	Stiftung Neue Verantwortung	AI Policy Analysis	444000	225667013	9532
+2022-03-07	Egor Krasheninnikov	Research Collaboration with David Krueger	6526	225673539	12879
+2022-03-17	Massachusetts Institute of Technology	AI Trends and Impacts Research (Neil Thompson)	13277348	238950887	8571
+2022-03-17	Rethink Priorities	AI Governance Research	2728319	241679206	9468
+2022-03-21	Hofvarpnir Studios	Compute Cluster for AI Safety Research	1443540	243122746	8919
+2022-03-21	Usman Anwar	Research Collaboration with David Krueger	6526	243129272	13309
+2022-03-29	Carnegie Endowment for International Peace	AI Governance Research	597717	243726989	9521
+2022-04-01	Berkeley Existential Risk Initiative	David Krueger Collaboration	140050	243867039	9475
+2022-04-05	University of Illinois	Course Development Support (Ben Levinstein)	58141	243925180	13455
+2022-04-22	AI Safety Support	Research on Trends in Machine Learning (Jaime Sevilla)	42000	243967180	10487
+2022-04-25	Berkeley Existential Risk Initiative	SERI MATS Program	1008127	244975307	11552
+2022-04-25	Funding for AI Alignment Projects Working With Deep Learning Systems	Project Expenses for Deep Learning Projects	16604737	261580044	11744
+2022-04-27	Open Phil AI Fellowship	2022 Class	1840000	263420044	9837
+2022-04-27	Berkeley Existential Risk Initiative	AI Standards	210000	263630044	11119
+2022-04-27	University of California, Berkeley	AI Standards (Center for Long-Term Cybsecurity)	20000	263650044	11122
+2022-04-28	OpenMined	Research on Privacy-Enhancing Technologies and AI Safety	28320	263678364	9698
+2022-06-03	Berkeley Existential Risk Initiative	SERI Summer Fellowships	400000	264078364	10671
+2022-06-10	AI Impacts	General Support	364893	264443257	10659
+2022-06-15	Epoch	General Support	1960000	266403257	10681
+2022-06-27	Berkeley Existential Risk Initiative	Language Model Alignment Research	40000	266443257	11399
+2022-07-01	Stanford University	AI Alignment Research (Clark Barrett, Scott Viteri)	153820	266597077	11404
+2022-07-07	Center for a New American Security	Work on AI Governance	5149398	271746475	10947
+2022-07-07	Carnegie Mellon University	Research on Adversarial Examples (Aditi Raghunathan)	343235	272089710	12686
+2022-07-13	University of Washington	Philosophy of AI Course Development (Jared Moore)	15524	272105234	14826
+2022-07-20	Apollo Fellowship	Effective Altruism Debate Camp	321838	272427072	10980
+2022-08-01	Daniel Dewey	AI Alignment Projects	175000	272602072	11521
+2022-08-04	Redwood Research	General Support	10700000	283302072	11418
+2022-08-11	Arizona State University	Adversarial Robustness Research (Chaowei Xiao)	200000	283502072	18754
+2022-08-15	FAR AI	Language Model Misalignment	463693	283965765	11423
+2022-08-23	Centre for Effective Altruism	Harvard AI Safety Office	250000	284215765	11530
+2022-09-08	AI Safety Hub	Startup Costs	203959	284419724	11794
+2022-09-11	Centre for the Governance of AI	Compute Strategy Workshop	50532	284470256	12040
+2022-09-17	AI Alignment Awards	Shutdown Problem Contest	75000	284545256	15598
+2022-09-20	Centre for the Governance of AI	Research Assistant	19200	284564456	11929
+2022-10-13	Thomas Liao	Foundation Model Tracker	15000	284579456	12437
+2022-10-13	Conjecture	SERI MATS Program in London	457380	285036836	13392
+2022-10-25	Catherine Brewer	OxAI Safety Hub	11622	285048458	12567
+2022-11-04	Berkeley Existential Risk Initiative	General Support	100000	285148458	12027
+2022-11-07	Berkeley Existential Risk Initiative	Machine Learning Alignment Theory Scholars	2047268	287195726	13188
+2022-11-09	Mordechai Rorvig	Independent AI Journalism	110000	287305726	12441
+2022-11-16	Center for AI Safety	General Support	5160000	292465726	12940
+2022-11-17	Jacob Steinhardt	AI Alignment Research	100000	292565726	12666
+2022-11-18	Alignment Research Center	General Support	1250000	293815726	13983
+2022-11-22	AI Safety Support	SERI MATS Program	1538000	295353726	13355
+2022-11-28	AI Safety Hub	Safety Labs	47359	295401085	13177
+2022-11-30	Northeastern University	Large Language Model Interpretability Research (David Bau)	562128	295963213	12465
+2022-12-01	Jérémy Scheurer	Independent AI Alignment Research	110000	296073213	12902
+2022-12-01	Georgetown University	Policy Fellowship	239061	296312274	13075
+2022-12-05	FAR AI	Interpretability Research	50000	296362274	13312
+2022-12-06	FAR AI	Inverse Scaling Prize	49500	296411774	13061
+2022-12-06	Apart Research	AI Alignment Hackathons	89000	296500774	13459
+2022-12-12	FAR AI	General Support	625000	297125774	13374
+2022-12-15	Purdue University	Language Model Research (Xiangyu Zhang)	170000	297295774	13066
+2022-12-15	Simon McGregor	AI Risk Workshop	7000	297302774	13069
+2023-01-11	Lausanne AI Alignment	AI Alignment Bootcamp	21092	297323866	13306
+2023-01-12	University of British Columbia	AI Alignment Research (Jeff Clune)	100375	297424241	13409
+2023-01-17	University of California, Santa Cruz	Adversarial Robustness Research (Cihang Xie)	114000	297538241	13498
+2023-01-23	Adam Jermyn	Independent AI Alignment Research	19231	297557472	14836
+2023-01-24	University of Toronto	Alignment Research (Toryn Klassen)	80000	297637472	14235
+2023-01-25	Jeremy Rubinoff	AI Safety Retreat	16587	297654059	14725
+2023-01-28	Neel Nanda	Interpretability Research	70000	297724059	14133
+2023-01-30	Cambridge Boston Alignment Initiative	Machine Learning Bootcamps	284629	298008688	14136
+2023-02-01	Responsible AI Collaborative	AI Incident Database	100000	298108688	13563
+2023-02-01	Arb Research	Staff Support	25000	298133688	13663
+2023-02-02	Center for AI Safety	Philosophy Fellowship and NeurIPS Prizes	1433000	299566688	13593
+2023-02-02	University of Pavia	Law, Ethics, and AI Course Development (Federico Faroldi)	23245	299589933	13766
+2023-02-13	Alignment Research Engineer Accelerator	AI Safety Technical Program	18800	299608733	14719
+2023-02-16	Cambridge Boston Alignment Initiative	MIT Office Space	143751	299752484	13744
+2023-02-16	Cornell University	AI Safety Research (Lionel Levine)	342645	300095129	13763
+2023-02-16	Brian Christian	Psychology Research	37903	300133032	15652
+2023-02-22	Epoch	AI Worldview Investigations	188558	300321590	14147
+2023-02-22	University of Tuebingen	Adversarial Robustness Research (Matthias Bethge)	575000	300896590	14429
+2023-02-28	Longview Philanthropy	AI Policy Development at the OECD	770076	301666666	13696
+2023-03-03	California State University, San José	AI Research (Yan Zhang)	39000	301705666	15563
+2023-03-08	Principles of Intelligent Behavior in Biological and Social Systems	AI Safety Summer Fellowship	239000	301944666	14159
+2023-03-09	Cambridge Effective Altruism	AI Safety Labs	25239	301969905	14842
+2023-03-14	FAR AI	FAR Labs Office Space	280000	302249905	14336
+2023-03-20	Cambridge Boston Alignment Initiative	AI Safety Field-Building	387741	302637646	14860
+2023-03-21	University of Illinois	AI Alignment Research (Ben Levinstein)	80000	302717646	14992
+2023-03-30	FAR AI	AI Interpretability Research	100000	302817646	14452
+2023-04-03	AI Safety Support	Situational Awareness Research	443716	303261362	14425
+2023-04-06	RAND Corporation	Emerging Technology Fellowships and Research	5500000	308761362	14951
+2023-04-10	National Science Foundation	Safe Learning-Enabled Systems	5000000	313761362	14438
+2023-04-12	Rethink Priorities	AI Governance Workshop	302390	314063752	14449
+2023-04-13	Leap Labs	Interpretability Research	230000	314293752	14198
+2023-04-18	Center for AI Safety	General Support	4025729	318319481	15417
+2023-04-19	University of Utah	AI Alignment Research (Daniel Brown)	140000	318459481	15052
+2023-04-24	Conjecture	SERI MATS	245000	318704481	15056
+2023-04-24	Stanford University	Language Model Evaluations (Percy Liang)	250000	318954481	16689
+2023-04-26	Epoch	General Support	6922565	325877046	14470
+2023-04-26	University of Maryland	Policy Fellowship	312959	326190005	14823
+2023-04-28	Rethink Priorities	AI Governance Research	154810	326344815	14649
+2023-05-08	Conjecture	AI Safety Technical Program	223569	326568384	16826
+2023-05-12	Mila	Workshop on Human-Level AI	50000	326618384	15060
+2023-05-12	Centre for the Governance of AI	General Support	3000000	329618384	15414
+2023-05-17	University of Chicago	Research on Complementary AI (Chenhao Tan)	250000	329868384	15408
+2023-05-17	AI Safety Support	AI Safety Technical Program	146165	330014549	16829
+2023-05-31	Effective Ventures Foundation USA	AI Evaluations Research (Owain Evans)	1652076	331666625	17062
+2023-06-01	Apollo Research	Startup Funding	1535480	333202105	15565
+2023-06-06	Redwood Research	General Support	5300000	338502105	15567
+2023-06-28	Berkeley Existential Risk Initiative	SERI MATS 4.0	428942	338931047	16479
+2023-06-28	AI Safety Support	SERI MATS 4.0	1240840	340171887	16483
+2023-06-28	Foundation for American Innovation	AI Safety Policy Advocacy	552500	340724387	16796
+2023-07-09	FAR AI	General Support	460000	341184387	15554
+2023-07-19	Berkeley Existential Risk Initiative	Lab Retreat	35000	341219387	15444
+2023-07-26	Massachusetts Institute of Technology	AI Trends and Impacts Research (Neil Thompson)	2911324	344130711	18680
+2023-08-01	University of Utah	Course on Human-AI Alignment (Daniel Brown)	31773	344162484	15372
+2023-08-02	AI Impacts	Expert Survey on Progress in AI	345000	344507484	15548
+2023-08-16	AI Impacts	General Support	620000	345127484	16695
+2023-08-17	University of Maryland	Research on Neural Network Generalization (Tom Goldstein)	350000	345477484	16543
+2023-08-18	Modulo Research	AI Safety Research	408255	345885739	16072
+2023-08-18	Cambridge Boston Alignment Initiative	AI Research and Governance Workshop	38220	345923959	16798
+2023-08-22	Legal Priorities Project	Law & AI Summer Research Fellowship	75000	345998959	15966
+2023-08-23	Swiss AI Safety Summer Camp	AI Safety Bootcamp	51248	346050207	16736
+2023-08-23		AI Worldviews Contest Winners	225000	346275207	18710
+2023-08-30	Guide Labs	Open Access Interpretability Project	750000	347025207	16601
+2023-08-31	Effective Ventures Foundation	AI Safety Communications Centre	288000	347313207	16473
+2023-08-31	Angela Aristizábal	ITAM AI Futures Fellowship	348320	347661527	16504
+2023-09-01	Berkeley Existential Risk Initiative	Scalable Oversight Dataset	70000	347731527	16605
+2023-09-06	University of Pennsylvania	AI Governance Roundtables (Peter Conti-Brown)	110000	347841527	16644
+2023-09-12	Cambridge Boston Alignment Initiative	HAIST Office Space	151678	347993205	16511
+2023-09-13	Surge AI	Data Production for AI Safety Research (Contract)	126250	348119455	16077
+2023-09-21	Matthew Kenney	Language Model Capabilities Benchmarking	397350	348516805	18845
+2023-09-25	OpenMined	Software for AI Audits	6000000	354516805	16108
+2023-09-25	FAR AI	Alignment Workshop	166500	354683305	16490
+2023-09-26	Training for Good	Operating Costs and Tarbell Fellowship	999000	355682305	16424
+2023-09-28	Northeastern University	Mechanistic Interpretability Research (David Bau)	116072	355798377	16527
+2023-10-02	RAND Corporation	Emerging Technology Initiatives	10500000	366298377	16535
+2023-10-04	Center for AI Safety	General Support (Exit Grant)	1866559	368164936	23700
+2023-10-16	Berkeley Existential Risk Initiative	University Collaboration Program	70000	368234936	16791
+2023-10-27	University of California, Berkeley	AI Alignment Workshop	26000	368260936	18476
+2023-11-02	London Initiative for Safe AI	General Support	237000	368497936	18495
+2023-11-06	AI Safety Support	MATS Program	732631	369230567	18410
+2023-11-06	Berkeley Existential Risk Initiative	MATS	2641368	371871935	18424
+2023-11-09	Alignment Research Engineer Accelerator	AI Safety Technical Program	98186	371970121	18420
+2023-11-15	Eleuther AI	Interpretability Research	2642273	374612394	16130
+2023-11-19	Stanford University	AI Economic Impacts Workshop	120000	374732394	18479
+2023-11-20	Cambridge Boston Alignment Initiative	Harvard AI Safety Team	550000	375282394	18622
+2023-11-28	Dandelion Labs	Machine Learning and AI Safety Bootcamps	104803	375387197	18628
+2023-11-29	ETH Zurich Fondation (USA)	Machine Learning Research Support	25000	375412197	18353
+2023-12-15	Cambridge Boston Alignment Initiative	General Support for MIT AI Alignment	612470	376024667	18386
+2023-12-19	Safe AI Forum	Operating Expenses	1267513	377292180	19965
+2023-12-21	Cambridge Boston Alignment Initiative	AI Research and Governance Workshop	66950	377359130	18368
+2024-01-02	University of Illinois Urbana-Champaign	LLM Hacking Benchmarks (Daniel Kang)	800000	378159130	19319
+2024-01-03	AI Safety Support	Astra Fellowship	617000	378776130	19248
+2024-01-10	Institute for AI Policy and Strategy	General Support	3011895	381788025	19335
+2024-01-11	Nice Light	AI Documentary	127070	381915095	18758
+2024-01-12	Berkeley Existential Risk Initiative	CHAI Internships	1050000	382965095	19392
+2024-01-16	FAR AI	AI Alignment Research Projects	645750	383610845	18855
+2024-01-18	Harvard University	AI Interpretability, Controllability, and Safety Research (Martin Wattenberg, Fernanda Viégas)	1000000	384610845	18659
+2024-01-24	ERA	Cambridge AI Fellowship	767585	385378430	19381
+2024-01-30	Lee Foster	LLM Misuse Database	223000	385601430	19337
+2024-02-02	Berkeley Existential Risk Initiative	AI Risk Management Frameworks	713000	386314430	19282
+2024-02-02	Center for Long-Term Cybersecurity	AI Risk Management Frameworks	200000	386514430	19289
+2024-02-08	Straumli	LLM Cyberoffense Benchmark	400000	386914430	19762
+2024-02-19	Touro College & University System	AI Governance Legal Research (Gabriel Weil)	19783	386934213	19894
+2024-02-22	University of Michigan	Scalable Oversight Research (Samet Oymak)	100000	387034213	19759
+2024-02-28	Institute for Replication	Large Language Model Replication Games	174112	387208325	19909
+2024-03-06	London Initiative for Safe AI	London Coworking Space	821248	388029573	18702
+2024-03-13	LawAI	General Support	300000	388329573	35935
+2024-03-18	FutureSearch	Benchmark for Language Model Forecasting	606600	388936173	19155
+2024-03-25	Observatorio de Riesgos Catastróficos Globales	AI Policy Work	110000	389046173	22579
+2024-03-27	FutureHouse	Benchmarks for Biology Research and Development	2946250	391992423	19283
+2024-03-27	Carnegie Mellon University	Benchmark for Web-Based Tasks (Graham Neubig)	547452	392539875	19639
+2024-03-28	Berkeley Existential Risk Initiative	Latent Adversarial Training Project	45000	392584875	19326
+2024-04-01	Simon Institute for Longterm Governance	General Support	1461194	394046069	19993
+2024-04-03	LASR Labs	Fellowship Program	288732	394334801	19636
+2024-04-05	RAND Corporation	Emerging Technology Fellowships and Research	2500000	396834801	21810
+2024-04-08	Forecasting Research Institute	Red-line Evaluations	125000	396959801	19900
+2024-04-08	SeedAI	AI Policy Development and Related Events	1500000	398459801	26188
+2024-04-12	Forecasting Research Institute	Forecasting Benchmark	100000	398559801	19633
+2024-04-17	University of California, San Diego	AI Persuasiveness Evaluation (Benjamin Bergen)	470731	399030532	20840
+2024-04-18	Princeton University	Scalable Oversight Research (Jason Lee)	100000	399130532	20114
+2024-04-18	Constellation	General Support	3200000	402330532	24221
+2024-04-19	EA Netherlands	AI Safety Retreat	25000	402355532	19988
+2024-04-19	Berkeley Existential Risk Initiative	AI for Epistemics Workshop	21060	402376592	20380
+2024-04-19	FAR AI	AI Field Building	1800000	404176592	25888
+2024-04-19	FAR AI	FAR Labs Office Space	1700000	405876592	25890
+2024-04-19	FAR AI	General Support	2160000	408036592	25895
+2024-04-22	Institute for AI Policy and Strategy	General Support	828049	408864641	19986
+2024-04-23	University of Wisconsin–Madison	Scalable Oversight Research (Dimitris Papailiopoulos)	100000	408964641	20108
+2024-04-26	Rethink Priorities	Research on LLM Use	115887	409080528	20150
+2024-05-02	Apollo Research	General Support	2178700	411259228	20427
+2024-05-05	AI Standards Lab	AI Standards and Risk Management Frameworks	200000	411459228	20131
+2024-05-07	Sage	AI Explainers	550000	412009228	20215
+2024-05-08	Metaculus	Forecasting Tournaments	532400	412541628	20101
+2024-05-08	International Institute of Information Technology Hyderabad	AI Systems Course (Ponnurangam Kumaraguru)	7000	412548628	20530
+2024-05-09	Carnegie Mellon University	LLM Use Case Database (Hong Shen, Fei Fang)	266805	412815433	20125
+2024-05-10	Faculty AI	Wargame for AI Documentary	92597	412908030	20334
+2024-05-10	Stanford University	LLM-Generated Research Ideation Benchmark (Tatsunori Hashimoto)	880000	413788030	20434
+2024-05-10	Northeastern University	Large Language Model Interpretability Research (David Bau)	1095017	414883047	20449
+2024-05-17	Effective Altruism Israel	Information Security Talent Development	139228	415022275	20230
+2024-05-21	Princeton University	Software Engineering LLM Benchmark (Karthik Narasimhan)	1045620	416067895	20671
+2024-05-30	Mila	AI Safety Research	2000000	418067895	23965
+2024-05-30	AI Safety Support	MATS Program 6.0 + 7.0	2381609	420449504	24016
+2024-06-05	MATS Research	MATS Program 6.0 + 7.0	3382029	423831533	24014
+2024-06-06	University of California, Santa Barbara	LLM Use Case Database (William Wang)	133402	423964935	21083
+2024-06-13	Harmony Intelligence	LLM Moneymaking Benchmark	54270	424019205	24010
+2024-06-16	FAR AI	AI Safety Regranting	12000000	436019205	28279
+2024-06-18	Palisade Research	General Support	1680000	437699205	21464
+2024-06-19	Constellation	Programmatic Activities and Operating Expenses	16750000	454449205	24218
+2024-06-26	Yale University	LLM Persuasiveness Evaluation (Josh Kalla)	596200	455045405	21072
+2024-06-28	University of Minnesota, Twin Cities	Legal Automation Benchmark (Dongyeop Kang)	74132	455119537	21076
+2024-07-01	Centre for International Governance Innovation	Global AI Risks Initiative	300000	455419537	22236
+2024-07-01	RAND Corporation	Emerging Technology Initiatives	5000000	460419537	22933
+2024-07-03	Boston University	LLM Research Benchmark (Najoung Kim, Sebastian Schuster)	906396	461325933	21056
+2024-07-05	Stanford University	LLM Cybersecurity Benchmark (Percy Liang)	2937000	464262933	21760
+2024-07-10	New York University	LLM Cybersecurity Benchmark (Alex Leader, Dan Zhao, He He)	2077350	466340283	21920
+2024-07-10	Center for Open Science	LLM Research Benchmark	1700000	468040283	23196
+2024-07-11	Alignment Research Engineer Accelerator	AI Safety Technical Program	318272	468358555	21977
+2024-07-17	Jennifer Lin	LLM Model-Based Planning Report	70000	468428555	21738
+2024-07-22	London Initiative for Safe AI	General Support	739105	469167660	23713
+2024-07-25	FAR AI	AI Alignment Research Projects	676180	469843840	21918
+2024-07-26	Cambridge in America	Data Science Benchmark (Lorenzo Pacchiardi, José Hernández-Orallo, Lucy Cheke)	517693	470361533	21956
+2024-07-26	Ali Merali	Economics Research on AI Model Scaling Effects	54650	470416183	22117
+2024-07-26	Talos Network	General Support	662378	471078561	22220
+2024-07-29	Foundation for American Innovation	AI Safety Policy Research and Advocacy (Exit Grant)	423500	471502061	24073
+2024-07-30	Cambridge Boston Alignment Initiative	AI Research and Governance Workshop	78000	471580061	24925
+2024-08-01	RAND Corporation	Technology and Security Policy Center	6000000	477580061	23726
+2024-08-16	The Centre for Long-Term Resilience	General Support	5119246	482699307	22465
+2024-08-16	Algorithmic Research Group	Language Model Capabilities Benchmarking	1052500	483751807	23198
+2024-08-20	Americans for Responsible Innovation	General Support	3000000	486751807	23085
+2024-08-22	Supervised Program for Alignment Research	Research Mentorship Program	189350	486941157	24045
+2024-08-26	University of California, Berkeley	Software Engineering Benchmark (Koushik Sen)	739866	487681023	22328
+2024-08-30	Center for Responsible Innovation	General Support	3000000	490681023	23276
+2024-09-04	Practical AI Alignment and Interpretability Research Group	Interpretability Work	737000	491418023	22369
+2024-09-13	ETH Zürich	LLM Adversarial Attacks Benchmark (Florian Tramér)	130000	491548023	23088
+2024-09-18	University of Oxford	LLM Research Replication (Jakob Foerster)	622167	492170190	22549
+2024-09-22	Berkeley Existential Risk Initiative	Algorithmic Alignment Group	30000	492200190	22486
+2024-09-24	University of Maryland	LLM Cybersecurity Benchmark (Yizheng Chen)	1721079	493921269	22653
+2024-09-30	Princeton University	AI R&D Benchmark (Arvind Narayanan)	863143	494784412	22760
+2024-09-30	Effective Institutions Project	AI Governance Work	400000	495184412	23026
+2024-09-30	Wavefront Security	Cybersecurity Services	206464	495390876	25075
+2024-10-02	Forecasting Research Institute	AI Progress Forecasting Panel	1071000	496461876	23194
+2024-10-02	Berkeley Existential Risk Initiative	Oxford Martin AI Governance Initiative	35000	496496876	23217
+2024-10-02	Inclusive Abundance Initiative	Abundance Conference	10000	496506876	23360
+2024-10-03	Gradient Institute	Australian AI Safety Forum	20000	496526876	22608
+2024-10-03	AI Safety Support	MATS Program Extension	709567	497236443	26300
+2024-10-04	Centre for the Governance of AI	General Support	2500000	499736443	23374
+2024-10-10	Forecasting Research Institute	Tripwire Capability Evaluations	358850	500095293	23362
+2024-10-16	Langsikt	AI Safety Advocacy	660000	500755293	23150
+2024-10-16	Cambridge Boston Alignment Initiative	Student AI Safety Groups	1170000	501925293	24039
+2024-10-16	Rutgers University	AI Takeoff Speeds Paper (Cameron Domenico Kirk-Giannini)	26675	501951968	24869
+2024-10-20	The Vista Institute for AI Policy	AI Law Field Building	846265	502798233	23358
+2024-10-21	Observatorio de Riesgos Catastróficos Globales	AI Risk Explorer	212510	503010743	23110
+2024-10-21	Kairos Project	AI Safety University Group Support	886285	503897028	24037
+2024-10-28	Friedrich Schiller University Jena	Analytical Chemistry Benchmark (Kevin Jablonka)	828979	504726007	23222
+2024-10-31	Virtue AI	NeurIPS Prizes	30000	504756007	24917
+2024-11-04	AI Safety Hungary	AI Safety Capacity Building	22450	504778457	24914
+2024-11-05	RAND Corporation	AI Security Research	6000000	510778457	36976
+2024-11-08	Arb Research	Shallow Review of AI Safety Research	5000	510783457	25177
+2024-11-13	Tony Blair Institute for Global Change	AI Governance Initiatives	636000	511419457	23279
+2024-11-17	Tarbell Center for AI Journalism	General Support	816000	512235457	28264
+2024-11-17	Sage	AI 2025 Forecasting Questions (Contract)	7275	512242732	28774
+2024-11-25	University of Oxford	AI Cybersecurity Project (Brianna Rosen, Ciaran Martin)	264666	512507398	23706
+2024-11-27	Cambridge AI Safety Hub	Operating Costs	589903	513097301	23988
+2024-11-27	Centre for the Governance of AI	General Support	400000	513497301	24907
+2024-11-27	Centre for the Governance of AI	General Support	600000	514097301	24909
+2024-12-10	Cambridge Boston Alignment Initiative	Cybersecurity Bootcamp	42807	514140108	25644
+2024-12-11	University of Texas at Austin	AI Safety Research (Christian Tarsney, Brad Knox)	785000	514925108	25302
+2024-12-11	Trajectory Labs	AI Safety Coworking Space	250087	515175195	25646
+2024-12-11	Daniel Kang	Research on AI Benchmarks	725000	515900195	25648
+2024-12-13	Good Ancestors Policy	Global Catastrophic Risks Advocacy	580236	516480431	23734
+2024-12-19	MATS Research	AI Safety Research Expenses	660000	517140431	25401
+2025-01-07	Massachusetts Institute of Technology	AI Trends and Impacts Research (Neil Thompson)	3600000	520740431	24626
+2025-01-09	ERA	AI Fellowships	2505245	523245676	24844
+2025-01-10	ML4Good	AI Safety Bootcamps	140382	523386058	26023
+2025-01-16	Training for Good	Operating Costs and EU Tech Policy Fellowship	461069	523847127	24012
+2025-01-17	Timaeus Research	Operating Expenses	2049000	525896127	25406
+2025-01-17	Apart Research	AI Alignment Hackathons	161280	526057407	25664
+2025-01-23	Alignment Research Engineer Accelerator	AI Safety Technical Program	1000000	527057407	23693
+2025-01-29	Berkeley Existential Risk Initiative	InterACT Lab (Anca Dragan)	59400	527116807	24730
+2025-01-30	Oxford AI Safety Initiative	Office Access	18309	527135116	24598
+2025-01-30	University of California, Berkeley	AI Red-teaming Bootcamp (Andrew Reddie)	100000	527235116	25701
+2025-02-04	University of California, Berkeley	InterACT Lab (Anca Dragan)	775000	528010116	24719
+2025-02-05	Epoch	General Support	4132488	532142604	26088
+2025-02-13	Centre for the Governance of AI	AI Governance Field-building	441613	532584217	26103
+2025-02-14	University of Illinois Urbana-Champaign	Zero-knowledge Proofs for Secure AI Audits (Daniel Kang)	615000	533199217	26018
+2025-02-21	Global Shield	Global Catastrophic Risks Advocacy	2320000	535519217	24905
+2025-02-27	Berkeley Center for Responsible, Decentralized Intelligence	AI Safety Competition Prizes	20000	535539217	25642
+2025-02-27	Centre for the Governance of AI	General Support	2995207	538534424	26020
+2025-03-03	University of Oxford	AI Policy Work	5423018	543957442	25980
+2025-03-05	London Initiative for Safe AI	General Support	1647005	545604447	25909
+2025-03-06	Tarbell Center for AI Journalism	Operating Costs	2888000	548492447	28351
+2025-03-12	Epoch	FrontierMath Benchmark Improvements	70000	548562447	26086
+2025-03-14	MATS Research	AI Safety Research Expenses	6880000	555442447	26081
+2025-03-14	Sincxpress Education	Mechanistic Interpretability Course Development	30000	555472447	26234
+2025-03-16	Stanford University	AI Standards Report (Colin Kahl)	387500	555859947	28268
+2025-03-18	AI Safety Argentina	Research Scholarships	77000	555936947	25832
+2025-03-18	Institute for Security and Technology	Semiconductor Policy	284034	556220981	26092
+2025-03-18	SecureBio	AI Biological Capabilities Dashboard	58450	556279431	26098
+2025-03-21	Speculative Technologies	Leadership Training Program	500000	556779431	25264
+2025-03-24	SeedAI	General Support	1610178	558389609	25907
+2025-03-24	SecureBio	AI Benchmark Improvements	37000	558426609	26096
+2025-03-26	Stanford University	Transformative AI Summer Program (Philip Trammell)	165000	558591609	26232
+2025-03-28	Epistea	AI Safety Conference	200000	558791609	26192
+2025-04-13	Stanford University	AI Interpretability Research (Christopher Potts)	743500	559535109	28736
+2025-04-13	Institute for AI Policy and Strategy	General Support	11510081	571045190	28740
+2025-04-13	Talos Network	AI Governance Field-Building	1493840	572539030	28766
+2025-04-13	Arb Research	AI Governance Retreat	70000	572609030	28778
+2025-04-13	Carnegie Endowment for International Peace	AI Governance Research	443732	573052762	28780
+2025-04-13	Johns Hopkins University	Course Buyouts (Anqi Liu)	94600	573147362	28804
+2025-04-13	FAR AI	AI Field Building	6650000	579797362	28986
+2025-04-13	FAR AI	AI Communications and Outreach	2420253	582217615	29017
+2025-04-20	Daniel Kang	LLM Hacking Benchmarks	265000	582482615	28969
+2025-05-02	RAND Corporation	Technology and Security Policy Center	2000000	584482615	36981
+2025-05-02	Institute for Law & AI	General Support and Field-Building	5338265	589820880	37759
+2025-05-05	University of Texas at Austin	Research on AI Safety and Computational Complexity Theory (Scott Aaronson)	1650000	591470880	25920
+2025-05-11	Cambridge Boston Alignment Initiative	Conference on Artificial General Intelligence	117631	591588511	28365
+2025-05-11	Berkeley Existential Risk Initiative	AI Governance Workshop	31752	591620263	29005
+2025-05-13	University of California, Berkeley	Compute Resources for AI Safety Research (Jacob Steinhardt)	2587634	594207897	26199
+2025-05-18	Palisade Research	General Support	2123463	596331360	28728
+2025-05-18	Michigan State University	Robust AI Unlearning Techniques (Sijia Liu, Shiyu Chang, Mingyi Hong)	484000	596815360	28959
+2025-05-18	Principles of Intelligent Behavior in Biological and Social Systems	AI Safety Summer Fellowship	1686289	598501649	28961
+2025-05-18	Cambridge Boston Alignment Initiative	2025 Summer Fellowship	350000	598851649	28978
+2025-05-18	Centre for the Governance of AI	General Support	1000000	599851649	28982
+2025-05-18	Redwood Research	AI Safety Research Collaborations	1100000	600951649	29007
+2025-05-18	Carnegie Mellon University	Robust AI Unlearning Techniques (Virginia Smith, Steven Wu)	584108	601535757	29009
+2025-05-22	Theorem Labs	AI for Formal Software Verification (Contract)	1000000	602535757	35948
+2025-05-25	SL5 Task Force	Frontier AI Security Task Force	8413102	610948859	38614
+2025-05-31	RAND Corporation	Emerging Technology Initiatives	2500000	613448859	26422
+2025-06-02	Mila	AI Safety Projects	1872000	615320859	38612
+2025-06-06	Epoch AI	AI Development Tracking and Analysis	8500000	623820859	38271
+2025-06-06	Longview Philanthropy	RFP on Hardware-Enabled Mechanisms for AI Compliance	4000000	627820859	38281
+2025-06-13	Atlas Computing	Research Exploration	100000	627920859	28957
+2025-06-15	University of Toronto	AI Safety and Alignment Initiatives (Schwartz Reisman Institute for Technology and Society)	700000	628620859	28281
+2025-06-15	Arcadia Impact	AI Governance Research Fellowship	540344	629161203	28363
+2025-06-15	Center for a New American Security	AI Security and Stability Program	8324325	637485528	28730
+2025-06-15	University of California, Berkeley	Study on Frontier Model Behavior (Emma Pierson)	499597	637985125	28732
+2025-06-15	University of California, Berkeley	Cyberoffense Benchmark (Dawn Song)	3390000	641375125	28734
+2025-06-15	Kairos Project	General Support	195000	641570125	28776
+2025-06-15	Stanford University	Robust AI Benchmarks (Tatsunori Hashimoto)	1922145	643492270	28782
+2025-06-15	Hebrew University of Jerusalem	Governance of AI Lab (Noam Kolt)	2724999	646217269	28788
+2025-06-15	ETH Zürich	Research on Prompt Injection Attacks (Xin Chen, Florian Tramer)	20000	646237269	28792
+2025-06-15	Conjecture	Cybersecurity Bootcamp	223134	646460403	28811
+2025-06-15	Meridian	Research on Avoiding Encoded Reasoning in LLMs	244614	646705017	28813
+2025-06-15	OpenMined	Secure Enclaves for LLM Evaluation	10943400	657648417	28815
+2025-06-15	Meridian	Research on Emergent Misalignment	396000	658044417	28823
+2025-06-15	University of Maryland	Study on Encoded Reasoning in LLMs (Tom Goldstein, Ashwinee Panda)	218000	658262417	28825
+2025-06-15	Centre for the Governance of AI	General Support	2800000	661062417	28980
+2025-06-15	International Conference on Machine Learning	AI Governance Workshop	12545	661074962	28988
+2025-06-23	Soothcheck Project	Red-teaming Probed Trusted Monitoring	247979	661322941	38004
+2025-06-26	Imperial College London	Structure-Preserving Maps Between LLMs (Tom Coates)	429649	661752590	37322
+2025-06-27	BlueDot Impact	General Support	25649888	687402478	26440
+2025-07-03	Michigan State University	Research on Latent Adversarial Training (Yue Xing)	77232	687479710	37343
+2025-07-03	Ali Merali	Research on AI Productivity Impacts	297660	687777370	39199
+2025-07-06	Mila	Mechanistic Interpretability Research (Danilo Bzdok)	310000	688087370	35989
+2025-07-07	Northeastern University	Mechanistic Interpretability in Clinical Settings (Byron Wallace)	800000	688887370	35953
+2025-07-07	Hebrew University of Jerusalem	Neural Network Context Learning and Generalization (Zohar Ringel)	82000	688969370	35955
+2025-07-08	AI Security Forum	International AI Security Conferences	322056	689291426	38273
+2025-07-09	Technical University of Munich	Reachability Analysis for Jailbreak Detection (George Pappas and Hamed Hassani)	474211	689765637	37336
+2025-07-09	Stanford University	Reachability Analysis for Jailbreak Detection (Somil Bansal)	304951	690070588	37339
+2025-07-09	University of Utah	Red-Teaming LLM Backdoor Attacks (Guanhong Tao)	91000	690161588	38008
+2025-07-14	University of Wisconsin–Madison	Study on Inductive Biases of LLMs (Sharon Li)	294033	690455621	38006
+2025-07-17	Meridian	Research on Chain-of-Thought Obfuscation	210100	690665721	37064
+2025-07-18	University of Pennsylvania	Reasoning-Based Jailbreak Red Teaming (George Pappas and Hamed Hassani)	268000	690933721	37334
+2025-07-23	University of Wisconsin–Madison	Non-Linear Probes for Feature Discovery & Steering (Sharon Li)	253018	691186739	37332
+2025-07-23	Carnegie Endowment for International Peace	Frontier AI and Geopolitics Research	160000	691346739	38524
+2025-07-23	University of Southern California	Detecting Hidden Knowledge in Language Models	206600	691553339	38541
+2025-07-28	Cadenza Labs	Benchmark for Detectors of LLM Dishonesty	441449	691994788	39151
+2025-08-01	University of Virginia	Latent Adversarial Training Method (Yu Meng)	482350	692477138	35715
+2025-08-01	Ohio State University	Study on the Circuits Underlying the "Reversal Curse" (Huan Sun and Yu Su)	295770	692772908	37330
+2025-08-06	University of Wisconsin–Madison	Reasoning in LLMs (Yiqiao Zhong)	200200	692973108	35957
+2025-08-06	Berkeley Existential Risk Initiative	AI Governance	648167	693621275	38246
+2025-08-08	Stanford University	Risks in Multi-Agent LLM Systems (Diyi Yang)	531299	694152574	37888
+2025-08-11	University of Michigan	Alignment Faking Experiments (Lu Wang)	637755	694790329	35720
+2025-08-11	Rethink Priorities	Truthful AI Research Group	6116133	700906462	37054
+2025-08-11	Boston University	Mechanistic Interpretability Research (Mark Crovella)	52647	700959109	38010
+2025-08-11	ETH Zürich	Research on Malware and Surveillance Capabilities of LLMs	356950	701316059	38275
+2025-08-12	AI Verification and Evaluation Research Institute (AVERI)	Third-Party AI Auditing & Advocacy	5000000	706316059	38528
+2025-08-13	King's College London	Verifiably Robust Conformal Probes (Nicola Paoletti and Osvaldo Simeone)	439725	706755784	37884
+2025-08-14	University of Waterloo	Study on Backdoors in AI Agents (Anudeep Das, Gurjot Singh, Pract Chantasantitam)	58100	706813884	35724
+2025-08-15	University of Massachusetts Amherst	Research on Emergent Misalignment (Scott Niekum)	426371	707240255	35705
+2025-08-15	Meridian	Research on Realistic Alignment Faking	561000	707801255	35708
+2025-08-15	University of Massachusetts Amherst	Research on LLM Rare Event Estimation (Scott Niekum)	293427	708094682	35950
+2025-08-15	Niagara University	Agent Foundations Research (Steve Petersen)	48000	708142682	37056
+2025-08-15	Ohio State University	Eliciting Unintended Behaviors in Computer-Use Agents (Huan Sun and Yu Su)	354224	708496906	37328
+2025-08-17	Brown University	Research into AI "Self-Jailbreaking" (Stephen Bach)	124955	708621861	37326
+2025-08-19	Centre for the Governance of AI	General Support	10900000	719521861	38506
+2025-08-20	University of Maryland	Emergent Collusion Project (Kaiqing Zhang)	280500	719802361	35837
+2025-08-20	University of California, Berkeley	Modularized Reasoning Language Models (Alane Suhr)	310200	720112561	35963
+2025-08-20	University of Massachusetts Boston	Development of White-Box Jailbreak Technique (Shichao Pei)	165000	720277561	37324
+2025-08-25	Penn State University	Work to Mitigate AI Agent Sandbagging (Rui Zhang)	166078	720443639	35722
+2025-08-27	McGill University	Research on Latent Adversarial Training (Adam Oberman)	295000	720738639	37996
+2025-09-03	Philipp Blandfort	Analysis of Moral Preferences of AIs	334910	721073549	37881
+2025-09-08	Meridian	Improved Sleeper-Agent Techniques	272734	721346283	38012
+2025-09-08	University of California, Berkeley	AI Cybersecurity Research and Workshop (Dawn Song)	200000	721546283	38277
+2025-09-10	University of Illinois	Low-Perplexity Jailbreak Testing (Varun Chandrasekaran)	119122	721665405	37320
+2025-09-13	Mila	Off-target Effects of Fine-tuning in LLMs (Aly Kassem and Golnoosh Farnadi)	195800	721861205	36031
+2025-09-14	FAR AI	AI Safety Research and Field-building	28675000	750536205	28370
+2025-09-15	University of Maryland	Steering Vectors for Externalizing LLM Reasoning (Ashwinee Panda)	310496	750846701	37316
+2025-09-15	University of Texas at Dallas	Control Evaluations for AI Debate (Xinya Du)	218513	751065214	37318
+2025-09-16	Harvard University	LLM Discretion in Deliberative Alignment (Flavio Calmon)	303931	751369145	37314
+2025-09-17	Poseidon Research	Encoded Reasoning Project	640200	752009345	35849
+2025-09-17	zkBricks	Defenses Against LLM Backdoor Attacks (Mingyuan Wang and Sanjam Garg)	209000	752218345	37312
+2025-09-20	RAND Corporation	AI Evaluation and Testing	10000000	762218345	28276
+2025-09-21	Various Individuals and Organizations	Mid-Career Transition Grants	334133	762552478	39085
+2025-09-22	Northeastern University	Sabotage Benchmark (Weiyan Shi)	707594	763260072	38244
+2025-09-24	Decode Research	Infrastructure for Interpretability Research	707000	763967072	37052
+2025-09-25	Simon Institute for Longterm Governance	International AI Governance	93911	764060983	38261
+2025-09-26	Carnegie Mellon University	Adversarial Reasoning Training (Aviral Kumar and Aditi Raghunathan)	466183	764527166	35847
+2025-09-26	Northeastern University	Techniques to Mitigate Emergent Misalignment (Weiyan Shi)	333300	764860466	35965
+2025-09-26	Rice University	Research on Alignment Faking (Hanjie Chen)	217800	765078266	39507
+2025-09-29	University of Notre Dame	Probe-Based Interventions for Training (Meng Jiang)	281628	765359894	37310
+2025-09-30	Technical University of Munich	Research on Unlearning Methods (Leo Schwinn)	325600	765685494	35711
+2025-09-30	University of Oxford	Mitigating Collusion in LLMs for Multi-Agent Security (Christian Schroeder de Witt)	352365	766037859	35913
+2025-09-30	University of Illinois	Latent Certified Training Network (Gagandeep Singh)	532000	766569859	37308
+2025-10-01	University of Notre Dame	Robust Unlearning Research (Walter Scheirer)	471000	767040859	37060
+2025-10-06	Stanford University	Hierarchical Atlas for LLM Interpretability (Eric Darve)	485000	767525859	37062
+2025-10-08	University of Texas at Austin	Research on Chain-of-Thought Reasoning in LLMs (Liu Leqi)	214500	767740359	35967
+2025-10-13	Simplex	General Support	2045200	769785559	35973
+2025-10-13	The Alan Turing Institute	AI Cybersecurity Evals for Critical National Infrastructure	384000	770169559	39037
+2025-10-16	Ohio State University	Study on Measuring LLM Values (Andrew Perrault)	187510	770357069	37084
+2025-10-16	University of Toronto	AI Safety Research Projects (Zhijing Jin)	926200	771283269	37876
+2025-10-17	University of Southern California	Research on Steganographic Encoding (Jonathan May)	257803	771541072	35843
+2025-10-17	Harvard University	Robust Unlearning Evaluations (Roy Rinberg)	124300	771665372	35845
+2025-10-20	Stanford University	Novel Method for Concept Unlearning (Sanmi Koyejo)	420482	772085854	36552
+2025-10-20	Iliad	AI Alignment Theory	836000	772921854	37066
+2025-10-22	Arb Research	Shallow Review of AI Safety Research	15000	772936854	37797
+2025-10-22	Technion - Israel Institute of Technology	Weight Pruning to Remove Harmful Mechanisms (Yonatan Belinkov)	329404	773266258	39156
+2025-10-24	Collider	Operating Expenses	800000	774066258	35598
+2025-10-24	Harvard University	Nonlinear Structure in Language Models (Melanie Weber)	436700	774502958	35975
+2025-10-24	Technion - Israel Institute of Technology	Covert Communication in LLMs (Yonatan Belinkov)	365378	774868336	35979
+2025-10-27	Rethink Priorities	Evaluation of AI Agent Risk Attitudes	585468	775453804	37081
+2025-10-29	Concordia University	Research on Jailbreaking in LLMs (Eugene Belilovsky and Geraldine Nanfack)	200750	775654554	35969
+2025-11-05	RAND Corporation	AI Security Research	6000000	781654554	36979
+2025-11-06	Princeton University	Research on In-Context Learning (Gautam Reddy)	302693	781957247	37079
+2025-11-06	Stanford University	Research on Predicting AI Capabilities (Sanmi Koyejo)	503573	782460820	38279
+2025-11-07	Boston University	Non-Human-Like Features In LLMs (Aaron Mueller)	373219	782834039	37076
+2025-11-10	The AI & Cyber Security Institute	Phishing Benchmark (Fred Heiding)	612000	783446039	38605
+2025-11-12	Harvard University	LLM Techniques for Generating and Verifying Code (Nada Amin)	653431	784099470	35977
+2025-11-13	University of Maryland	Data Filtering for AI Alignment (Ashwinee Panda and Thomas Goldstein)	310000	784409470	38002
+2025-11-16	Arcadia Impact	Research on Diffuse Threat Models in AI Systems	32358	784441828	35985
+2025-11-17	Columbia University	New Methods for Estimating Rare Event Probabilities (Hongseok Namkoong)	451159	784892987	35987
+2025-11-17	ILINA Program	AI Governance Fellowships	234120	785127107	38252
+2025-11-18	Redwood Research	General Support	72894603	858021710	37058
+2025-11-19	Timaeus Research	General Support	1540000	859561710	36029
+2025-11-21	Centre for International Governance Innovation	Global AI Risks Initiative	135873	859697583	38267
+2025-12-01	ETH Zürich	Improving Attribution in Circuit Discovery (Ryan Cotterell)	479748	860177331	37071
+2025-12-02	Albion East	AI Safety Strategy	103000	860280331	38526
+2025-12-03	ELLIS Institute Tübingen	Research Group Support (Maksym Andriushchenko)	1000000	861280331	35839
+2025-12-04	University of Oxford	Research on LLM Steering Vectors (Philip Torr)	224780	861505111	37998
+2025-12-05	University of California, Berkeley	AI Safety Retreat (Bin Yu)	12000	861517111	35983
+2025-12-05	Georgia Institute of Technology	Training Probes from Misaligned Models (Anna Ivanova)	318120	861835231	38000
+2025-12-09	Koddermann Public Affairs	Recruiting Support for AI Safety Organizations	149282	861984513	38254
+2025-12-09	Stony Brook University	Robust Detection of Unsafe LLM Behaviors (Chao Chen and Jiawei Zhou)	331221	862315734	39498
+2025-12-15	George Washington University	Study on Model Organisms of Reward-Hacking (Shi Feng and Kianté Brantley)	3149000	865464734	35853
+2025-12-15	University of California, Berkeley	Theoretical AI Safety Projects (Lijie Chen)	527366	865992100	35981
+2025-12-17	HartreeWorks	Educational Blog on AI Use	40000	866032100	38265
+2025-12-18	Harvard University	Study on Model Organisms of Reward-Hacking (Shi Feng and Kianté Brantley)	2995000	869027100	37360
+2025-12-19	Various Individuals and Organizations	RCT to Assess Impact of Technical AI Safety Research Grantmaking	9920930	878948030	36407
+2025-12-24	Cambridge Boston Alignment Initiative	Survey-Based Research	274645	879222675	38263
+2026-01-12	University of Southern California	Miscellaneous Research Projects (John Hawthorne)	732000	879954675	37982
+2026-01-14	Carnegie Endowment for International Peace	Research and Programming Support	5975000	885929675	40978
+2026-01-16	Fewshot Corp	Reward-Hacking Research	875000	886804675	37355
+2026-01-22	Chapman University	Alignment Faking Research (Uri Maoz)	733320	887537995	37890
+2026-01-22	University of Washington	LLM Evals Projects (Melanie Sclar)	355000	887892995	39545
+2026-01-22	Talos Network	General Support	5180971	893073966	39547
+2026-01-23	University of Stuttgart	Research into Deceptive Behaviors in LLMs (Thilo Hagendorf)	186500	893260466	37073
+2026-01-28	University of California, San Diego	Study on The Universality of Embedding Spaces (Meenakshi Khosla)	490567	893751033	37345
+2026-01-30	CEGIA	AI Governance Work	680400	894431433	39542
+2026-02-04	TransformerLens	Library for MechInterp Research	132500	894563933	37353
+2026-02-06	Aether	AI Control & Monitoring Projects	756570	895320503	37351
+2026-02-09	Alec Radford	Gradient Routing and Other AI Safety Research	601057	895921560	37978
+2026-02-09	Convergent Research	Work on Software Formal Verification	5000000	900921560	37980
+2026-02-12	Center for Long-Term Cybersecurity	Operations Support	523958	901445518	39551
+2026-02-12	Centre for the Governance of AI	General Support	8320000	909765518	39553
+2026-02-13	University of Maryland	Study on Chain-of-Thought Necessity and Task Complexity (Sarah Wiegreffe)	267631	910033149	37347
+2026-02-13	Jacob Steinhardt	Compute Funds for AI Safety Research	130000	910163149	37349
+2026-02-16	P-Zero Research	General Support	250000	910413149	40125
+2026-02-17	University of Bonn	Externalizing LLM Reasoning (Florian Mai)	100000	910513149	37988
+2026-02-19	Alignment of Complex Systems Research Group	General Support	1019700	911532849	37994
+2026-02-20	Meridian	Tech Labs Program	859050	912391899	39749
+2026-02-24	Institute for Law & AI	General Support	6394789	918786688	40085
+2026-02-24	Francis Rhys Ward	AI Control Evaluations	1545394	920332082	40087
+2026-02-26	The Vista Institute for AI Policy	General Support	2143608	922475690	39723
+2026-03-02	Positive AI Labs	Technical and Community-Building Work	500000	922975690	37986
+2026-03-02	Cambridge in America	Chain-of-Thought Faithfulness	628000	923603690	37990
+2026-03-09	Inversion Research	Security Research Space	409000	924012690	39613
+2026-03-10	Carnegie Mellon University	Study on Covert Malicious Fine-Tuning (Andrew Ilyas)	1141900	925154590	39154
+2026-03-11	University of Oxford	Improved Latent Adversarial Training (Lin Li)	371009	925525599	37992
+2026-03-11	Center for Long-Term Cybersecurity	AI Standards and Risk Management	64395	925589994	39549
+2026-03-12	Epoch	Public Data Center Tracker	2740000	928329994	39615
+2026-03-12	Centre for the Governance of AI	General Support	10691663	939021657	39725
+2026-03-26	Anthony Duong	AI Evals Platform Development	182000	939203657	40670
+2026-03-27	Timaeus Research	General Support	10932000	950135657	39947
+2026-04-02	University of California, Los Angeles	Foundations of Interpretability Workshop	135000	950270657	39160
+2026-04-02	Center for Security and Emerging Technology	AI Frontiers Initiative	2500000	952770657	40083
+2026-04-03	Rethink Priorities	Development of the Holistic Agent Leaderboard	927744	953698401	39102
+2026-04-03	CORAL Research	Agent Foundations Research	420300	954118701	39162
+2026-04-06	MATS Research	Research on Exploration Hacking (Eyon Jang and Joschka Braun)	200000	954318701	39168
+2026-04-08	AI X-risk Research Podcast	Production Support	51102	954369803	38317
+2026-04-08	Harvard College	Techniques For Containing Misaligned AI (James Mickens)	666168	955035971	39164
+2026-04-08	University of California, Berkeley	Cybersecurity Benchmark Design (Andy Zhang)	451000	955486971	39540
+2026-04-13	Macquarie University	Defenses Against LLM Backdoors (Qiongkai Xu and Xuanli He)	225512	955712483	39166
+2026-04-15	Arcadia Impact	Arcadia Impact Alignment Project	1900000	957612483	39158
+2026-04-21	Georgia Institute of Technology	Control Theory Research (Glen Chou)	119825	957732308	39104
+2026-04-22	Kairos	Research on Scalable Oversight (Rishub Jain)	50000	957782308	39521
+2026-04-22	Cloud Security Alliance	Global Catastrophic Risk-Focused Security Standards	716875	958499183	39617
+2026-04-22	SeedAI	General Support	1884282	960383465	39746
+2026-04-24	University of Virginia	Operating Support for EconTAI Lab (Anton Korinek)	897373	961280838	39106
+2026-05-01	CSLib	Infrastructure for Formal Software Verification in Lean	3938000	965218838	39531
+2026-05-01	Koddermann Public Affairs	AI Summit Alliance	327259	965546097	39622
+2026-05-04	Oliver Kurilov	Evaluating Claude's Adherence to its Constitution	50000	965596097	39535
+2026-05-06	University of Oxford	Reducing Encoded Reasoning in Chains of Thought (Jakob Foerster)	279224	965875321	39523
+2026-05-06	Adele Thalia Lopez	Research on AI Persona Behavior	180000	966055321	39525
+2026-05-06	Geodesic Research	Pretraining Techniques for Al Alignment	14095046	980150367	39527
+2026-05-11	Ofir Press	VideoGameBench	189960	980340327	39620
+2026-05-12	Heron AI Security	AI Security Research Pilot	1916164	982256491	40672
+2026-05-13	MATS Research	Compute for AI Safety Research	100000	982356491	39519
+2026-05-14	Apollo Research	Staff Support	696000	983052491	39715
+2026-05-15	Tara Research	Assessing Techniques for Detecting AI Dishonesty	1817500	984869991	39946
+2026-05-18	Carnegie Mellon University	Foundations of Cooperative AI Research Center (Vincent Conitzer)	1952722	986822713	39529
+2026-05-18	Observatorio de Riesgos Catastróficos Globales	AI Risk Explorer (AIRE)	1510258	988332971	39719
+2026-05-20	University of Oxford	AI Policy Work	8705000	997037971	39711
+2026-05-27	American Enterprise Institute	AI Policy Conversations	347000	997384971	39717
+2026-05-27	Institute for AI Policy and Strategy	General Support	18857446	1016242417	39721
+2026-05-28	Albion East	AI Diplomatic Engagement Network General Support	5332259	1021574676	40676
+2026-06-01	Various Individuals	Career Transition Accelerator Program	719833	1022294509	39912
+2026-06-04	Good Ancestors New Zealand	AI Policy Research	750000	1023044509	39713
+2026-06-16	P-Zero Research	AI Safety Research	5580000	1028624509	40678
+2026-06-17	AI Standards Lab	AI Policy Standards Development	470000	1029094509	40680
+2026-06-19	Augur	AI Supply Chain Research	1356794	1030451303	40825
+2026-07-02	Simon Institute for Longterm Governance	Staffing Support	5205919	1035657222	40705
+2026-07-09	ChinaTalk	Podcast, Newsletter, and Related Content	3000000	1038657222	39767
+2026-08-11	AI Village	General Support	12600000	1051257222	40204
+2026-08-20	Epoch	General Support	68796286	1120053508	40827
+2026-11-12	Mathematical AI Safety Institute	Operating Support	50500767	1170554275	42612
