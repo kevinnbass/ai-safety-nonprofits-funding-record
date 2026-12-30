@@ -84,8 +84,8 @@ def check(args):
         for x in numbers(text):
             need(x.strip(',') in known, name+' has a number that is in no table: '+x)
     need(round(int(q['sa_sum']['its words'].replace('$', '').replace(',', ''))/1e9, 1) == 9.3, 'the $9.3 billion')
-    need(all(x in page for x in ('I found no document that says who wrote the definition', 'None of the bills named here has passed', 'The bill names no company', "The bill's definition is wider", 'my reading', 'worked under a nonprofit when it published them', 'registered as a federal lobbyist')), 'a limit is missing')
-    need(all(x in limits for x in ('It had a hearing and no vote', 'I found no document that says so', 'They are its first example', 'names nobody')), 'a limit is missing in LIMITS.md')
+    need(all(x in page for x in ("The bill doesn't say who wrote the definition", 'None of the bills named here has passed', 'The bill names no company', "The bill's definition is wider", 'my reading', 'worked under a nonprofit when it published them', 'registered as a federal lobbyist')), 'a limit is missing')
+    need(all(x in limits for x in ('It had a hearing and no vote', "The bill doesn't say. That Apollo Research drafted it is not shown", 'They are its first example', 'names nobody')), 'a limit is missing in LIMITS.md')
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:
         src = list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
     need({r['saved file'] for r in S} <= {r['file'] for r in src}, 'a document is not among the sources')

@@ -114,7 +114,7 @@ The last step of each bill, in the record up to December 23, 2026. All seven are
 
 ## What speaks against a big reading
 
-1. **Six words can travel without anybody carrying them.** Apollo Research's findings were public and, it says, "covered by TIME and MIT Technology Review". Somebody on a senator's staff may simply have read them. I found no document that says who wrote the definition.
+1. **Six words can travel without anybody carrying them.** Apollo Research's findings were public and, it says, "covered by TIME and MIT Technology Review". Somebody on a senator's staff may simply have read them. The bill doesn't say who wrote the definition.
 2. **The bill's definition is wider.** It begins with deceiving "human designers or operators" and adds the shutdown. The words "misaligned goals" aren't in it.
 3. **The bill names no company.** Its tests belong to the Department of Energy. Outside testers come in only "to the extent feasible".
 4. **None of the bills named here has passed.** Hawley's went to the Senate Commerce Committee, and the Homeland Security Committee held a hearing. It ends with the 119th Congress on January 3, 2027, unless it is filed again.

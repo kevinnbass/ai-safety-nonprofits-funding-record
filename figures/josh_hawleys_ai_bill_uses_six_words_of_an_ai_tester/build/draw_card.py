@@ -117,7 +117,7 @@ def draw():
         t(x, top+196, day, 62, 500, SEC)
         marked(x, top+348, b, 124, 1590)
     d.line((L+55, top+tall-142, RR-55, top+tall-142), fill=RULE, width=4)
-    t(L+55, top+tall-52, 'The bill’s definition is wider. No document I found says who put the six words in.', 74, 620)
+    t(L+55, top+tall-52, 'The bill’s definition is wider. The bill doesn’t say where the six words come from.', 74, 620)
     y = top+tall+120
     # 2 the same idea elsewhere
     t(L, y, '“Scheming”, before and after the bill', 88, 720)

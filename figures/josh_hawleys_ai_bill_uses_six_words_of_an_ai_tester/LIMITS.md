@@ -1,6 +1,6 @@
 # What this page does not show
 
-**Who wrote the definition in Hawley's bill.** I found no document that says so. That Apollo Research drafted it is not shown, and I don't say it.
+**Who wrote the definition in Hawley's bill.** The bill doesn't say. That Apollo Research drafted it is not shown, and I don't say it.
 
 **That Apollo Research was first with the idea.** Others worked with it on the earlier report that has nearly the same words. Nothing here proves that the exact six words were new in December 2024.
 
