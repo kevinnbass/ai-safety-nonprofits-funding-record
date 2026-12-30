@@ -12,7 +12,7 @@
 
 **That the show helps Anthropic.** Moskovitz was praised after criticizing the company. The Anthropic stake of Moskovitz and Tuna was moved into a nonprofit in early 2025, by Forbes.
 
-**What was on the screen or in other notes.** We read the transcripts, and the notes to the two episodes on Apple Podcasts. We also read NPR's page for the episode of November 20, as saved on November 24, 2026. We didn't hear the audio, watch the video, or open YouTube or NPR's page for December 16.
+**What was on the screen or in other notes.** All quotations are from the show's own transcripts, which are made by AI, and from the notes to the two episodes on Apple Podcasts. NPR's page for the episode of November 20 is used as saved on November 24, 2026.
 
 **Anything after December 18, 2026.** The 17 transcripts end there.
 
