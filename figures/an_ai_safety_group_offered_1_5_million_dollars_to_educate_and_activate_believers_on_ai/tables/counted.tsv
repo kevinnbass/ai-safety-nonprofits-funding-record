@@ -1,0 +1,9 @@
+what	number	rule
+projects with an amount	16	every entry under "Recipients" on the call's page
+dollars recommended, all projects	1560276	"Amount recommended" of every entry, added
+dollars recommended, the six in the text	607500	the six marked yes in projects_16.tsv
+dollars recommended, the other ten	952776	the ten marked no in projects_16.tsv
+the call: words that begin with educat	4	text of the call from "Request for Proposal" to the end of its questions and answers
+the call: words that begin with activat	3	the same text
+the call: grassroots	1	the same text
+the call: red lines	8	the same text
