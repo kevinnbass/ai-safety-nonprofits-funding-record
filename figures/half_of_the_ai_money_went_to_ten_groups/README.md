@@ -37,6 +37,12 @@ At least seven of the ten write on their own websites that they advise, inform o
 
 Five of these seven also call themselves independent or nonpartisan ([the sentences, with page, day and hash](tables/their_own_words.tsv)). For the other three of the ten no page was read.
 
+## One university and five others
+
+![One American university was awarded more AI money by Coefficient Giving than Berkeley, MIT, Stanford, Harvard and Carnegie Mellon together](CARD_ONE_UNIVERSITY.png)
+
+Georgetown University was awarded $104.9 million in these 640 awards, $104.4 million of it under the name of its Center for Security and Emerging Technology. Berkeley, MIT, Stanford, Harvard and Carnegie Mellon together had $80.0 million. The center works on biotechnology, too; the donor files these awards under AI. Every award: [ai_grants.tsv](tables/ai_grants.tsv).
+
 ## The share, counted in other ways
 
 | Counted | The ten largest have |
