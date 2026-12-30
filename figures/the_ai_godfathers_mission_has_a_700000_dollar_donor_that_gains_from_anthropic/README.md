@@ -22,7 +22,7 @@ From the same announcement:
 
 A professor of computer science in Toronto says there that Hinton’s "advocacy efforts have given AI risks a new level of public visibility and appreciation". The page adds that this professor "divides his time between Toronto and Silicon Valley as a member of Anthropic's alignment team".
 
-On September 14, 2026 Hinton [called](https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010) the warning of Anthropic’s chief executive "very sensible". In the same interview Hinton said: "If there's a pause in AI, that may decrease the value of [Anthropic]."
+On September 14, 2026 Hinton [called](https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010) the warning of Anthropic’s chief executive "very sensible". Critics say that the warnings are marketing. Hinton said the opposite in the same interview, that they are bad for business: "If there's a pause in AI, that may decrease the value of [Anthropic]."
 
 On September 16 Bernie Sanders had Hinton speak to members of both chambers [behind closed doors](https://www.nbcnewyork.com/news/national-international/geoffrey-hinton-congress-ai-regulation/6549094/). How long does Congress have? "Maybe a year, but not much more than a year," Hinton said.
 

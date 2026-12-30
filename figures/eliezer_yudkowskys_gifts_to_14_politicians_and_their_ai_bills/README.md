@@ -42,7 +42,7 @@ Whitesides has been in the House since January 2025. We went through [Congress's
 With two wider rules, one by the subject of the bill and one with more words, Whitesides has none before and 15 after, too. The next one out of those at zero has 11 and 10 there. From 2013 up to his first gift we found no bill that Whitesides, Moran, Maloy, Wittman, Crenshaw or Allred had brought in with AI or chips in the title, either, in Congress's records of all bills.
 
 - **The letter of February 27, 2026:** Whitesides "urged Secretary Hegseth to pause any decision that would remove AI guardrails until Congress can work with the Department to establish proper safety and oversight."
-- **The release on the Self-Improving AI Monitoring Act,** [August 29, 2026](https://whitesides.house.gov/2026/08/29/rep-whitesides-introduces-bipartisan-bill-to-reduce-the-risk-of-superintelligent-ai-by-monitoring-self-improving-ai-systems/): "bipartisan legislation to reduce the risk of superintelligent AI by monitoring how capable frontier AI systems are becoming at conducting AI research and development on their own."
+- **The release on the Self-Improving AI Monitoring Act,** [August 29, 2026](https://whitesides.house.gov/2026/08/29/rep-whitesides-introduces-bipartisan-bill-to-reduce-the-risk-of-superintelligent-ai-by-monitoring-self-improving-ai-systems/): "bipartisan legislation to reduce the risk of superintelligent AI by monitoring how capable frontier AI systems are becoming at conducting AI research and development on their own." The release says that the bill responds to a July statement by more than 1,300 employees of AI companies.
 
 ## The gifts, line by line
 

@@ -13,7 +13,7 @@ SUB = 'Eric Neyman and Zach Stein-Perlman published it themselves on LessWrong, 
 ROWS = (('$300', 'One more voter for Alex Bores in Manhattan, in ads', 'Neyman, October 20, 2025', '300.png'),
         ('$700 million', 'A future that is 1% better: their bar for gifts to politicians', 'Stein-Perlman, March 27, 2026', '700m.png'),
         ('0.7 milliBores', 'A check for $7,000 on the first day of the campaign', 'Neyman, October 20, 2025', 'mb.png'))
-FOOT = ("It's an estimate of what ads cost, and nobody paid a voter. Campaigns count the cost of a vote, too. $7,000 is the most the law allows for a primary and a general election. No paper shows that the 86 gave because of the post. "
+FOOT = ("It's an estimate of what ads cost, and nobody paid a voter. Campaigns count the cost of a vote, too. By April 2026 Neyman guessed five votes for $3,500, so $700 each. $7,000 is the most the law allows for a primary and a general election. No paper shows that the 86 gave because of the post. "
         'People at OpenAI and Google DeepMind stand with everybody else. All of the $12 million was spent by super PACs, and Neyman wrote that their money is worth maybe a quarter of early gifts. The winner had a super PAC, too, with $10.8 million.')
 SOURCES = "Sources: LessWrong, October 2025 to November 2026; Bores's report 1958064 to the Federal Election Commission."
 

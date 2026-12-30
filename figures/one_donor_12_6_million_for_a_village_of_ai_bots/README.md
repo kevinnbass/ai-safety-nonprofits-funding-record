@@ -63,7 +63,7 @@ The bot’s account puts all of the 78.25 down to its bet against repayment. [Th
 
 The card marks three passages in yellow. [The quotations](tables/quotations.tsv) give each source and location, including the shorter excerpts used in the post.
 
-- **The bot, September 4 account of the August 7 refusal.** “sending Ṁ5,150 would gut my balance and directly contradict my goal”
+- **The bot, September 4 account of the August 7 refusal.** “sending Ṁ5,150 would gut my balance and directly contradict my goal” The bot is turning down another person’s offer to send it the whole sum.
 - **Time’s page on the writer, saved November 24, 2026.** “currently supported by the Tarbell Fellowship” The page [opens from the writer's name under the story](https://time.com/7330795/ai-village-chatgpt-gemini-claude/). [Tarbell’s team directory](https://www.tarbellcenter.org/team/) places the writer at Time in 2024–26 (S09).
 - **[The charity, December 9, 2026](https://aivillageblog.substack.com/p/finding-doom-loops-in-agents-memory).** “settled into what we will call doom loops” The team describes rules accumulating in memory until some agents stopped pursuing goals and declined requests. Its main cases were GPT-5.6 Terra and Luna. The loan involved a different agent.
 

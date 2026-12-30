@@ -50,7 +50,7 @@ The dollars are what each super PAC reported to the Federal Election Commission 
 
 ## What Anthropic says
 
-Dario Amodei, its chief executive, on X: "There were several attempts at preemption, all of which we spent a lot of resources to fight." ([December 6, 2026](https://x.com/DarioAmodei/status/2129813875638100084), Central time).
+Dario Amodei, its chief executive, on X: "There were several attempts at preemption, all of which we spent a lot of resources to fight." ([December 6, 2026](https://x.com/DarioAmodei/status/2129813875638100084), Central time). Of Anthropic's own draft for a federal law Amodei wrote in the same thread that its text was too broad on preemption.
 
 ## What speaks against a big reading
 

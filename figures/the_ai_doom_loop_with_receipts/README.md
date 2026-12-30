@@ -95,7 +95,7 @@ Dario Amodei, Anthropic's chief executive, on [December 6, 2026](https://x.com/D
 
 Nine days after Amodei's post Anthropic asked for laws of another kind, with outside evaluators who work inside the companies: "We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027." ([December 15, 2026](https://www.anthropic.com/news/policy-principles-embedded-evaluators)). They'd judge the risk of the models themselves. Illinois asks for a yearly check of compliance.
 
-Anthropic also wants to build up the field of checkers. It picked Accenture, and "Anthropic will fund Accenture's work directly." [September 18, 2026](https://www.anthropic.com/news/accenture-embedded-evaluation): "Anthropic and Accenture each expect to invest at least $1 billion in building capacity in this area over the next five years." The prospectus, page 241: "The terms of this arrangement have not been finalized and are subject to change."
+Anthropic also wants to build up the field of checkers. It picked Accenture, and "Anthropic will fund Accenture's work directly." In the long run, it says there, the money should come from pooled or government sources, and neither exists today. [September 18, 2026](https://www.anthropic.com/news/accenture-embedded-evaluation): "Anthropic and Accenture each expect to invest at least $1 billion in building capacity in this area over the next five years." The prospectus, page 241: "The terms of this arrangement have not been finalized and are subject to change."
 
 ## Two other streams of money have no documented link to these awards
 

@@ -162,7 +162,7 @@ The Survival and Flourishing Fund hands out the money of several givers. On its 
 
 ## Anthropic's CEO is against a pause
 
-Dario Amodei, as quoted in [the article of December 1](https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the): "I continue to think that stopping or pausing AI development is both infeasible and undesirable" That article is an answer to Amodei, and its writer thinks that Anthropic does too little.
+Dario Amodei, as quoted in [the article of December 1](https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the): "I continue to think that stopping or pausing AI development is both infeasible and undesirable" That article is an answer to Amodei, who does want to slow down, and its writer thinks that Anthropic does too little.
 
 ## The tables and the sources
 

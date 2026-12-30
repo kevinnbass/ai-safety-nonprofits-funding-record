@@ -29,7 +29,7 @@ In March 2021 a team in London began to give 36 healthy volunteers Covid on purp
 
 > can be followed by small changes in cognition and memory that persist for at least a year. The mechanistic basis and clinical implications of these small changes remain unclear.
 
-It compares 18 who were infected with 16 who weren't. "No volunteers reported persistent subjective cognitive symptoms."
+It compares 18 who were infected with 16 who weren't. "No volunteers reported persistent subjective cognitive symptoms." The study says itself that it had no specific questions about lasting changes.
 
 ## The campaign and its funder
 
