@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make the numbers, the card and the page of this folder again and compare each with this folder's file.
+"""Make the numbers, the three cards and the page of this folder again and compare each with this folder's file.
 
     python3 -IB build/redraw.py [--out NEW_FOLDER]"""
 import argparse
@@ -12,6 +12,7 @@ sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import claim
+import draw
 
 FOLDER = HERE.parent
 
@@ -28,6 +29,7 @@ def main():
     tables = {n: (FOLDER / f"tables/{n}.tsv").read_bytes() for n in settings["page"]["tables"]}
     pictures = {p.name: p.read_bytes() for p in sorted((FOLDER / "page").glob("*"))}
     made, wrong = claim.outputs(settings, tables, pictures, HERE / "fonts"), []
+    made.update(draw.cards())
     for name, data in sorted(made.items()):
         same = (FOLDER / name).read_bytes() == data
         print("SAME " if same else "OTHER", name)

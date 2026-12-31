@@ -4,7 +4,19 @@
 
 Coefficient Giving's own list has 13 grants with "coworking" in the title, $30,619,962 together, from 2022 to 2026. $16.5 million of it is for the "Harvard Square Coworking Space".
 
-The list has the Harvard Square grant of April 26, 2023 twice, with sums that differ by one dollar. It is counted once.
+**Every grant by day: the two biggest were both for Harvard Square.**
+
+![The 13 coworking grants by date, one bar each. The two longest are both for Harvard Square: $8,875,000 in August 2022 and $7,644,020 in April 2023](CARD__v2.png)
+
+[That chart in words](ALT__v2.txt) · [its table](tables/grants.tsv). Draw it again: `python3 -IB build/draw.py OUT.png`.
+
+**$3,000,000 of it is for an office in Berkeley where some of the charity's own staff worked, too.**
+
+![A passage from the charity's own page on the grant to Constellation, with one sentence marked: Some Open Philanthropy staff also work from this office space](CARD__v3.png)
+
+[That passage in words](ALT__v3.txt). It stands on [the charity's page on the grant to Constellation, as the Internet Archive saved it on June 20, 2025](https://web.archive.org/web/20250620002921/https://www.openphilanthropy.org/grants/constellation-coworking-space/). Open Philanthropy is the charity's earlier name. Draw it again: `python3 -IB build/draw.py OUT.png CARD__v3.png`.
+
+All 14 entries of the list with "coworking" in the title are in the table below. The list has the Harvard Square grant of April 26, 2023 twice, with sums that differ by one dollar. It is counted once: the entry of $7,644,021 is the twin of the $7,644,020 right under it, though its note in the table says "above". The whole list is saved here [as read on December 21, 2026](../coefficient_giving_ai_safety_352_million_in_august/tables/grants_index.tsv) and [as copied on December 23, 2026](../coefficient_giving_10_million_to_the_think_tank_its_policy_chief_co_founded/data/list_2026-12-23.tsv), and the 14 entries are the same in both.
 
 | Date | Sum | Grantee | Title on the list | Counted |
 | --- | ---: | --- | --- | --- |
@@ -28,7 +40,10 @@ The list has the Harvard Square grant of April 26, 2023 twice, with sums that di
   - [numbers.tsv](tables/numbers.tsv): every number of this page with the rule that makes it
 - **The source** (addresses with hashes in [sources.tsv](sources.tsv)):
   - Coefficient Giving, the public list of grants, all years, read December 21, 2026: https://coefficientgiving.org/grants/
-- **What it does not show:** who sat there, or what the rent was. See [LIMITS.md](LIMITS.md).
+  - The same list, the saved copy of December 21, 2026, 3,144 grants: https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/coefficient_giving_ai_safety_352_million_in_august/tables/grants_index.tsv
+  - The same list as copied on December 23, 2026, 3,152 grants: https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/coefficient_giving_10_million_to_the_think_tank_its_policy_chief_co_founded/data/list_2026-12-23.tsv
+  - Open Philanthropy, now Coefficient Giving, "Constellation — Coworking Space", award date June 2023, as the Internet Archive saved it on June 20, 2025: https://web.archive.org/web/20250620002921/https://www.openphilanthropy.org/grants/constellation-coworking-space/
+- **What it does not show:** how many people worked there, or what was paid out. See [LIMITS.md](LIMITS.md).
 
 ## Check it
 

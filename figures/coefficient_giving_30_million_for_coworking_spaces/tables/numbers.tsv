@@ -5,3 +5,4 @@ hs	$16.5 million	16519020	sum of usd, 2 rows in tables/grants.tsv, where counted
 ot	$14.1 million	14100942	sum of usd, 11 rows in tables/grants.tsv, where counted is "yes" and harvard_square is "no"
 a	2022	2022	the first year of date in tables/grants.tsv
 b	2026	2026	the last year of date in tables/grants.tsv
+be	$3,000,000	3000000	sum of usd, 1 row in tables/grants.tsv, where counted is "yes" and record_id is "grants-15570-0"

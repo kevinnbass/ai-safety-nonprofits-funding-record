@@ -46,6 +46,15 @@
    "table": "grants",
    "last": "date",
    "show": "year"
+  },
+  "be": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "counted": "yes",
+    "record_id": "grants-15570-0"
+   }
   }
  },
  "holds": [
@@ -84,7 +93,13 @@
   "picture": "One large number, {all}, over two bars for Harvard Square and all other places",
   "text": [
    "Coefficient Giving's own list has {n} grants with \"coworking\" in the title, {all:exact} together, from {a} to {b}. {hs} of it is for the \"Harvard Square Coworking Space\".",
-   "The list has the Harvard Square grant of April 26, 2023 twice, with sums that differ by one dollar. It is counted once."
+   "**Every grant by day: the two biggest were both for Harvard Square.**",
+   "![The {n} coworking grants by date, one bar each. The two longest are both for Harvard Square: $8,875,000 in August 2022 and $7,644,020 in April 2023](CARD__v2.png)",
+   "[That chart in words](ALT__v2.txt) · [its table](tables/grants.tsv). Draw it again: `python3 -IB build/draw.py OUT.png`.",
+   "**{be} of it is for an office in Berkeley where some of the charity's own staff worked, too.**",
+   "![A passage from the charity's own page on the grant to Constellation, with one sentence marked: Some Open Philanthropy staff also work from this office space](CARD__v3.png)",
+   "[That passage in words](ALT__v3.txt). It stands on [the charity's page on the grant to Constellation, as the Internet Archive saved it on June 20, 2025](https://web.archive.org/web/20250620002921/https://www.openphilanthropy.org/grants/constellation-coworking-space/). Open Philanthropy is the charity's earlier name. Draw it again: `python3 -IB build/draw.py OUT.png CARD__v3.png`.",
+   "All 14 entries of the list with \"coworking\" in the title are in the table below. The list has the Harvard Square grant of April 26, 2023 twice, with sums that differ by one dollar. It is counted once: the entry of $7,644,021 is the twin of the $7,644,020 right under it, though its note in the table says \"above\". The whole list is saved here [as read on December 21, 2026](../coefficient_giving_ai_safety_352_million_in_august/tables/grants_index.tsv) and [as copied on December 23, 2026](../coefficient_giving_10_million_to_the_think_tank_its_policy_chief_co_founded/data/list_2026-12-23.tsv), and the 14 entries are the same in both."
   ],
   "table": {
    "from": "grants",
@@ -109,18 +124,36 @@
   "tables": {
    "grants": "every grant with coworking in the title, the twin row marked"
   },
-  "not_shown": "who sat there, or what the rent was.",
+  "not_shown": "how many people worked there, or what was paid out.",
   "limits": [
    "People who work need a room, and the charity lists these grants openly.",
    "Not all of the places are for work on AI. Some are for work on pandemics or for effective altruism in general.",
    "Grants for offices without the word coworking are not in it, nor is the manor house near Oxford.",
-   "The sums are commitments on the charity's own list. They can run over several years."
+   "The sums are commitments on the charity's own list. They can run over several years.",
+   "The marked sentence is about the {be} for the office in Berkeley, not about Harvard Square. The charity published it itself. The same passage says that people from roughly 20 different organizations use the office.",
+   "The page on the Berkeley office does not say how many of the charity's staff worked there. It is a copy of June 20, 2025 and does not show who works there now.",
+   "The passage is set in plain type, not in the look of the charity's website. Its words are the page's own."
   ],
   "sources": [
    {
     "what": "Coefficient Giving, the public list of grants, all years, read December 21, 2026",
     "address": "https://coefficientgiving.org/grants/",
     "sha256": "09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94"
+   },
+   {
+    "what": "The same list, the saved copy of December 21, 2026, 3,144 grants",
+    "address": "https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/coefficient_giving_ai_safety_352_million_in_august/tables/grants_index.tsv",
+    "sha256": "09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94"
+   },
+   {
+    "what": "The same list as copied on December 23, 2026, 3,152 grants",
+    "address": "https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/coefficient_giving_10_million_to_the_think_tank_its_policy_chief_co_founded/data/list_2026-12-23.tsv",
+    "sha256": "1c908f2d3941680657b7266060ff9af0e5b323bc1bde6b6da0bf83887ac50cbc"
+   },
+   {
+    "what": "Open Philanthropy, now Coefficient Giving, \"Constellation — Coworking Space\", award date June 2023, as the Internet Archive saved it on June 20, 2025",
+    "address": "https://web.archive.org/web/20250620002921/https://www.openphilanthropy.org/grants/constellation-coworking-space/",
+    "sha256": "91cc75e010e3118c38f6c47d4cbb899b717a44b2d9f47533086be4ce50271046"
    }
   ]
  }

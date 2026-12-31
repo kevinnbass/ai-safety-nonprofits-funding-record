@@ -1,0 +1,83 @@
+{
+ "CARD__v2.png": {
+  "top": "The two biggest coworking grants were both for Harvard Square",
+  "below": "Coefficient Giving’s {n} grants with “coworking” in the title, by date. Together {sum}",
+  "foot": "Committed sums. Some places are for work on pandemics or effective altruism in general. Source: the charity’s own list, read Dec. 21, 2026. It has the April 2023 grant twice, one dollar apart; counted once.",
+  "rows": [
+   {
+    "record_id": "grants-11582-0",
+    "label": "Aug. 11, 2022: Biosecurity and pandemics"
+   },
+   {
+    "record_id": "grants-11733-0",
+    "label": "Aug. 15, 2022: Harvard Square",
+    "red": true
+   },
+   {
+    "record_id": "grants-20563-0",
+    "label": "April 26, 2023: Harvard Square again",
+    "red": true
+   },
+   {
+    "record_id": "grants-15570-0",
+    "label": "June 6, 2023: Constellation, Berkeley"
+   },
+   {
+    "record_id": "grants-16794-0",
+    "label": "June 22, 2023: Zurich"
+   },
+   {
+    "record_id": "grants-16711-0",
+    "label": "Aug. 31, 2023: Toronto"
+   },
+   {
+    "record_id": "grants-18702-0",
+    "label": "March 6, 2024: London"
+   },
+   {
+    "record_id": "grants-25646-0",
+    "label": "Dec. 11, 2024: Trajectory Labs"
+   },
+   {
+    "record_id": "grants-25677-0",
+    "label": "Jan. 7, 2025: Berlin"
+   },
+   {
+    "record_id": "grants-37843-0",
+    "label": "July 21, 2025: SecureBio"
+   },
+   {
+    "record_id": "grants-38120-0",
+    "label": "Oct. 24, 2025: NYC"
+   },
+   {
+    "record_id": "grants-37811-0",
+    "label": "Nov. 25, 2025: Trajectory Labs again"
+   },
+   {
+    "record_id": "grants-38727-0",
+    "label": "March 6, 2026: Zurich again"
+   }
+  ]
+ },
+ "CARD__v3.png": {
+  "top": "Open Philanthropy, now Coefficient Giving, on its “Coworking Space” grant of June 2023",
+  "below": "$3 million for an office where some of the charity’s staff worked, too.",
+  "foot": "One of its 13 coworking grants. From its own page, as saved on June 20, 2025. The yellow is ours.",
+  "words": "Open Philanthropy recommended a grant of $3,000,000 to Constellation to support an office space in Berkeley that is used by professionals across roughly 20 different organizations who are working on projects aimed at improving the long-run future of humanity, such as by reducing risks from transformative technologies. (Some Open Philanthropy staff also work from this office space.)",
+  "marks": [
+   [
+    377,
+    384,
+    1602,
+    452
+   ],
+   [
+    22,
+    456,
+    494,
+    524
+   ]
+  ]
+ }
+}
