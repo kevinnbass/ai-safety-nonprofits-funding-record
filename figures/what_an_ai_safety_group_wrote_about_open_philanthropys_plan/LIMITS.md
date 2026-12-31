@@ -11,3 +11,5 @@
 - **Who pays ControlAI.** No list of its donors stands here.
 - **How long the page has been there.** It quotes an essay of March 2025, so it's younger than that. Our first copy is from November 25, 2026.
 - **That the people named agreed with each other,** or with their former employers, on what the government should do.
+- **How many people are in the "small elite", or how much power they have.** ControlAI gives no number. The six dots, the rows of dots and the lines on the card are only a drawing.
+- **That citizens are left out of every one of those plans.** The sentence "At no point are citizens informed" is about the plan of Open Philanthropy, not about most plans.

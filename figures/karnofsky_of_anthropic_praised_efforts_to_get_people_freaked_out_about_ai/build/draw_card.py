@@ -1,120 +1,88 @@
-"""Draws CARD.png and three previews: the two passages with marked words, and what he said about the effect of talk."""
+"""Draws CARD.png: Holden Karnofsky's two sentences as one drawing. His words are read from tables/. Needs Pillow: python3 -IB build/draw_card.py --write draws the card and its previews into the page, python3 -IB build/draw_card.py OUTFILE the card alone"""
 import csv
 import sys
 from functools import lru_cache
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
-ROOT = Path(__file__).resolve().parent.parent
-W, H, L, RR = 3600, 5600, 100, 3500
-PAPER, INK, SEC, MUTE, RULE, RUST, MARK = '#faf9f5', '#141413', '#4a4843', '#6a665d', '#bdb6a6', '#b23a14', '#ffe27a'
-
-
-def table(n):
-    with (ROOT/'tables'/(n+'.tsv')).open(encoding='utf-8', newline='') as f:
-        return list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
-
-
-def need(ok, what):
-    if not ok:
-        raise ValueError(what)
+HERE = Path(__file__).resolve().parent
+ROOT = HERE if (HERE/'tables').is_dir() else HERE.parent   # tables beside this file, or one folder up (build/ of the page)
+W, H, L, R, S = 3000, 3000, 130, 2870, 2   # S: drawn twice as large, then reduced, for clean edges
+PAPER, INK, SEC, MUTE, WASH, RUST = '#faf9f5', '#141413', '#4a4843', '#77736a', '#eeebe2', '#9a3e20'
+PUSH = 'the more freaked out people are about AI'
+GAIN = 'the amount of incremental stuff you can do is larger'
+GOOD = 'doing something that is good, and I hope they succeed at it.'
+DOUBT = 'It doesn’t seem to have much effect.'
 
 
 @lru_cache(None)
-def font(s, w=550, serif=False):
-    f = ImageFont.truetype(str(ROOT/'build/fonts'/('newsreader.woff2' if serif else 'inter.woff2')), s)
-    f.set_variation_by_axes([w, 48] if serif else [26, w])
+def font(n, w, serif):
+    f = ImageFont.truetype(str(HERE/'fonts'/('newsreader.woff2' if serif else 'inter.woff2')), n*S)
+    f.set_variation_by_axes([w, 48] if serif else [24, w])
     return f
 
 
+def table(name):
+    with (ROOT/'tables'/(name+'.tsv')).open(encoding='utf-8', newline='') as f:
+        return list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
+
+
 def draw():
-    im = Image.new('RGB', (W, H), PAPER)
-    d = ImageDraw.Draw(im)
+    said = {r['sentence']: r['the words'] for r in table('the_whole_answer')}
+    other = {r['key']: r['the words'] for r in table('the_sentences')}
+    if PUSH not in said['14'] or GAIN not in said['14'] or not said['7'].endswith(GOOD) or not other['effect'].endswith(DOUBT):
+        raise ValueError('a quotation on the card is not in the table')
+    im = Image.new('RGB', (W*S, H*S), PAPER)
+    g = ImageDraw.Draw(im)
 
-    def t(x, y, s, size=54, w=550, c=INK, a='l', serif=False, width=None):
-        while width and d.textlength(s, font=font(size, w, serif)) > width:
-            size -= 1
-        need(size >= 40, 'too small: '+s)
-        d.text((x, y), s, fill=c, font=font(size, w, serif), anchor=a+'s')
-        return d.textlength(s, font=font(size, w, serif))
+    def text(x, y, s, n, w=450, c=INK, serif=False, a='ls'):
+        b = [v/S for v in g.textbbox((x*S, y*S), s, font=font(n, w, serif), anchor=a)]
+        if n < 44 or b[0] < L-10 or b[2] > R+10 or b[3] > H-60:
+            raise ValueError(f'too small or out of the card: {s} {b}')
+        g.text((x*S, y*S), s, font=font(n, w, serif), fill=c, anchor=a)
 
-    def para(x, y, s, size, width, w=450, c=INK, lh=1.28, serif=False, marks=()):
-        """text in lines; the words in marks lie on yellow"""
-        f = font(size, w, serif)
-        on = set()
-        for m in marks:
-            need(s.count(m) == 1, 'marked words: '+m)
-            on |= set(range(s.index(m), s.index(m)+len(m)))
-        lines, line, at = [], [], 0
-        for z in s.split(' '):
-            if line and d.textlength(' '.join(q for q, _ in line)+' '+z, font=f) > width:
-                lines.append(line)
-                line = []
-            line.append((z, at))
-            at += len(z)+1
-        lines.append(line)
-        for ln in lines:
-            whole, start = ' '.join(q for q, _ in ln), ln[0][1]
-            hit = [i for i in range(len(whole)) if start+i in on]
-            while hit:
-                a = b = hit.pop(0)
-                while hit and hit[0] == b+1:
-                    b = hit.pop(0)
-                x0 = x+d.textlength(whole[:a], font=f)
-                x1 = x+d.textlength(whole[:b+1].rstrip(), font=f)
-                d.rectangle((x0-12, y-size*.80, x1+12, y+size*.27), fill=MARK)
-            d.text((x, y), whole, fill=c, font=f, anchor='ls')
-            y += size*lh
-        return y
+    def line(p, c, w):
+        g.line([(x*S, y*S) for x, y in p], fill=c, width=w*S)
 
-    A = {r['sentence']: r['the words'] for r in table('the_whole_answer')}
-    by = {r['what it does']: r['the words'] for r in table('the_whole_answer') if r['what it does']}
-    q = {r['key']: r['the words'] for r in table('the_sentences')}
-    need(len(A) == 15, 'the answer has 15 sentences')
+    def poly(p, c):
+        g.polygon([(x*S, y*S) for x, y in p], fill=c)
 
-    def rule(y):
-        d.line((L, y, RR, y), fill=INK, width=4)
+    text(L, 285, 'Anthropic’s Karnofsky praised efforts', 158, 640, INK, True)
+    text(L, 472, 'to get people “freaked out about AI”', 158, 640, RUST, True)
+    text(L, 596, 'He was advising the company on AI risks in 2025 and spoke for himself. His words, drawn:', 66, 420, SEC)
 
-    t(L, 214, 'Anthropic’s Karnofsky praised efforts', 212, 600, serif=True, width=RR-L)
-    t(L, 420, 'to get people “freaked out about AI”', 212, 600, RUST, serif=True, width=RR-L)
-    t(L, 558, 'Holden Karnofsky advised Anthropic on AI risks. He spoke for himself, on a podcast in 2025.', 84, 560, width=RR-L)
-    y = 652
-    rule(y-44)
+    x0, base, low, top = L+3, 2430, 2190, 1010
+    # the gain: a straight line, no numbers, because he gave none
+    poly([(x0, low), (R, top), (R, base), (x0, base)], WASH)
+    line([(x0, 800), (x0, base)], INK, 6)
+    poly([(L, low-9), (R, top-9), (R, top+9), (L, low+9)], INK)
+    one, two = GAIN[:31], GAIN[32:]
+    text(L+60, 880, '“'+one, 118, 600, INK, True)
+    text(L+60, 1015, two+'”', 118, 600, INK, True)
+    text(L+60, 1118, '“Incremental stuff”: small safety steps', 66, 420, SEC)
+    # what he says of those who raise the alarm
+    text(R-60, 1955, 'People who raise the alarm to win strict rules are', 66, 420, SEC, a='rs')
+    good, hope = GOOD[:29], GOOD[30:]
+    text(R-60, 2100, '“'+good, 124, 600, INK, True, 'rs')
+    text(R-60, 2240, hope+'”', 124, 600, INK, True, 'rs')
+    # the alarm: the axis itself is the push
+    line([(L, base), (R-90, base)], RUST, 34)
+    poly([(R, base), (R-116, base-66), (R-116, base+66)], RUST)
+    text(L, base+200, '“'+PUSH+'”', 138, 640, RUST, True)
 
-    y += 74
-    t(L, y, '1  He hopes that they succeed.', 104, 760)
-    y = para(L, y+160, '“'+by['praises the alarm']+'”', 130, RR-L, 500, INK, 1.22, True, ('trying to get people freaked out about AI', 'doing something that is good, and I hope they succeed at it.”'))
-    need(by['praises many of them'].startswith('But I think many'), 'the but')
-    y = para(L, y+4, 'His next words: “'+by['criticizes some of them']+' '+by['praises many of them']+'”', 100, RR-L, 500, SEC, 1.24, True)
-    rule(y-40)
-
-    y += 82
-    t(L, y, '2  Even without the big rules, he expects the alarm to help.', 104, 760, width=RR-L)
-    y = para(L, y+160, '“'+by['the alarm helps smaller steps'].removeprefix('Going the other direction, ')+'”', 130, RR-L, 500, INK, 1.22, True, ('the more freaked out people are about AI, even if they don’t do the big ambitious regime, that will create more pressure',))
-    y = para(L, y-6, '“Incremental stuff”: small steps in policy, AI companies and technical safety.', 90, RR-L, 560, INK, 1.22)
-    rule(y-40)
-
-    y += 82
-    t(L, y, '3  But he doubts that talk does much. Of his own warnings:', 104, 760, width=RR-L)
-    y = para(L, y+160, '“'+q['effect']+'”', 130, RR-L, 500, INK, 1.22, True)
-    doubt = 'I’m not sure the marginal impact of more public discourse is very high right now.'
-    need(doubt in q['returns'] and q['abstain'].startswith('I mostly want to abstain.') and 'evidence' in q['evidence'], 'the doubts')
-    y = para(L, y-6, 'On more public talk: “'+doubt+'”', 90, RR-L, 560, INK, 1.24)
-    y = para(L, y+22, 'For a big change in politics, he counts far more on new evidence or an incident.', 90, RR-L, 560, INK, 1.24)
-    y = para(L, y+22, 'Should Anthropic itself be louder? “I mostly want to abstain.”', 90, RR-L, 560, INK, 1.24)
-    rule(y-44)
-    y = para(L, y+48, 'He asked nobody to exaggerate. Nothing I have shows that Anthropic paid for such a campaign.', 76, RR-L, 540, SEC, 1.22)
-    y = para(L, y+4, 'Source: the podcast 80,000 Hours, no. 226, Oct. 30, 2025, published transcript. The yellow is mine.', 72, RR-L, 500, SEC, 1.22)
-    return im.crop((0, 0, W, int(y+4)))
+    text(L, 2890, 'Podcast 80,000 Hours, no. 226, 2025, transcript. He gave no numbers. Of his own warnings: “'+DOUBT+'”', 46, 420, MUTE)
+    return im.resize((W, H), Image.Resampling.LANCZOS)
 
 
 def pictures():
-    p = draw()
-    yield 'CARD.png', p
+    card = draw()
+    yield 'CARD.png', card
     for w in (390, 430, 1000):
-        yield f'preview{w}.png', p.resize((w, round(p.height*w/W)), Image.Resampling.LANCZOS)
+        yield f'preview{w}.png', card.resize((w, round(card.height*w/card.width)), Image.Resampling.LANCZOS)
 
 
-if __name__ == '__main__' and '--write' in sys.argv:
-    for n, p in pictures():
-        p.save(ROOT/n)
-    print(p.size, round(p.height/p.width, 3))
+if __name__ == '__main__':
+    if '--write' in sys.argv:   # the card and its previews into the page
+        for name, im in pictures():
+            im.save(ROOT/name)
+    else:
+        draw().save(sys.argv[1] if len(sys.argv) > 1 else ROOT/'CARD.png')

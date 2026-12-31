@@ -1,6 +1,6 @@
 # Anthropic's Karnofsky praised efforts to get people "freaked out about AI"
 
-![Two passages from the published transcript with marked words, and what he said about the effect of talk. The full text is in ALT.txt.](CARD.png)
+![A line that rises with alarm about AI, drawn from his own words, and his praise for people who raise the alarm. The full text is in ALT.txt.](CARD.png)
 
 [The answer, sentence by sentence](tables/the_whole_answer.tsv) · [The card in words](ALT.txt) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
@@ -118,4 +118,4 @@ python3 -IB build/count.py --check
 sha256sum -c MANIFEST.sha256
 ```
 
-Success ends with `count: PASS`. With the saved documents, `--papers FOLDER` finds every passage, time and grant in its document. [Addresses and file hashes](sources.tsv). The yellow on the card is mine. The second passage on the card begins after the words "Going the other direction".
+Success ends with `count: PASS`. With the saved documents, `--papers FOLDER` finds every passage, time and grant in its document. [Addresses and file hashes](sources.tsv). The line on the card is my drawing of sentence 14; he gave no numbers. The words in quotation marks are parts of his sentences 14 and 7 and of what he said about his own warnings. The rest of the card is in my words: small safety steps, and raising the alarm to win strict rules.
