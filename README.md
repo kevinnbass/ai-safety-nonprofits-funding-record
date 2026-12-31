@@ -56,11 +56,11 @@ Grants to organizations that work on AI safety and AI policy, taken from the gra
 
 ## Coefficient Giving, formerly Open Philanthropy
 
-### An AI lobby's main funder put $46 million into criminal justice politics
+### One fund pays an AI lobby and a group in Democratic politics
 
 ![Two bars. Gifts of one fund from 2020 to 2025: $46 million to a group that helps elect prosecutors, $12.7 million to a group that lobbies for AI rules](figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_criminal_justice_group/CARD.png)
 
-One fund, the action fund of Coefficient Giving (once Open Philanthropy), gave $12,729,600 to a group that lobbies Congress for AI rules and $46,150,000 to a criminal justice group whose tax returns list gifts for prosecutor elections. What speaks against a big reading: in 2024 and 2025 the AI group got more than the other one, 26 percent of the criminal justice group's own gifts name prosecutor elections, the donor spun that program off in 2021, its largest receiver is a climate group, and it is legal and public.
+One fund, the action fund of Coefficient Giving (once Open Philanthropy), gave $12,729,600 to a group that lobbies Congress for AI rules and $46,150,000 to a criminal justice group whose tax returns list gifts for prosecutor elections. That group gave $4,605,000 to the PAC of the Working Families Party, whose federal ads for the elections of 2024 and 2026 back only Democrats. What speaks against a big reading: in 2024 and 2025 the AI group got more than the other one, 26 percent of the criminal justice group's own gifts name prosecutor elections, the donor spun that program off in 2021, its largest receiver is a climate group, and it is legal and public.
 
 Folder: [figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_criminal_justice_group/](figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_criminal_justice_group/) · [LIMITS](figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_criminal_justice_group/LIMITS.md)
 

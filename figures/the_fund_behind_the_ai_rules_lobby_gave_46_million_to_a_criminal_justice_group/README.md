@@ -1,4 +1,4 @@
-# An AI lobby's main funder put $46 million into criminal justice politics
+# One fund pays an AI lobby and a group in Democratic politics
 
 ![Two bars. Gifts of one fund from 2020 to 2025: $46 million to a group that helps elect prosecutors, $12.7 million to a group that lobbies for AI rules](CARD.png)
 
@@ -30,6 +30,7 @@ On [its website](https://www.accountablejusticeaction.org/) it says that it supp
 
 - **Prosecutor elections.** Its tax returns list [33 gifts, $9,061,017](tables/gifts_for_prosecutor_elections.tsv), whose purpose names elections of prosecutors. All of them are from September 2018 to August 2022. Later returns, to August 2025, use broader words, such as "POLITICAL ACTIVITY RELATED TO CRIMINAL JUSTICE REFORM". 22 of them name the place, 13 states in all. Two have the line "SUPPORT WORK TO ELECT REFORM-ORIENTED PROSECUTORS".
 - **The Working Families Party.** From June 2022 to July 2026 it gave the party's PAC [$4,605,000 in ten gifts](tables/gifts_to_the_party_pac.tsv), by the PAC's reports to the Federal Election Commission. [The Baltimore Banner](https://www.thebanner.com/politics-power/local-government/working-families-pac-baltimore-county-states-attorney-scott-shellenberger-P2GR2JZ5VJHW7ID3PW4SC3CDHM/) calls the party "the Brooklyn-based progressive group that helped get Zohran Mamdani elected mayor of New York", and writes: "The party has backed left-leaning candidates across the country, either by endorsing Democrats or running candidates on its own party line."
+- **Whom that PAC's ads back.** In its reports on ads for federal candidates, for the elections of 2024 and 2026, the PAC lists [$12,309,809 for Democrats and $0 for Republicans](tables/the_party_pacs_ads.tsv). Lines that stand there twice are counted once; with them it is $12,768,090. It also paid $1,249,024 for ads against Democrats and $1,443,560 for ads against Republicans.
 
 ## What the fund says about elections
 
@@ -60,10 +61,11 @@ The donor group's own [list of grants](https://coefficientgiving.org/wp-content/
 2. **The fund's largest receiver is neither of the two.** It is a climate group with $49,983,346, nearly all of it in 2021.
 3. **Most of the criminal justice group's gifts name no election.** The 33 gifts are 26 percent of the $34,927,552 that its seven returns list, and six of the 33, $5,620,000, mix elections with other work.
 4. **The donor group spun its criminal justice program off in 2021.** [On November 16, 2021](https://web.archive.org/web/20251218233416/https://coefficientgiving.org/research/our-criminal-justice-reform-program-is-now-an-independent-organization-just-impact/) it became a body of its own, Just Impact, with "approximately $50 million in seed funding spread over 3.5 years". The criminal justice group's returns since the year to August 2022 give the website of Just Impact Advisors as its own. $26,150,000 of the $46,150,000 came in the years 2022 to 2025. The returns don't say whether that is part of the seed money.
-5. **No return follows a dollar** from the fund through the criminal justice group to the party's PAC or to a race. The group has other givers, and its gifts are its decision.
-6. **The AI group works with both parties and calls itself independent.** [Its PAC](tables/the_ai_groups_pac_by_party.tsv) gave $204,500 to the Republican side and $199,000 to the Democratic side in 2025 and 2026. Its return for 2023 names its aim: "TO ADVANCE BIPARTISAN RESPONSIBLE AI POLICY." [On its website](https://ari.us/about-us/) it says: "our organization is run fully independently of our donors".
-7. **The AI group names the donor itself.** Its page [About Us](https://ari.us/about-us/) says: "ARI is supported by organizations including Inclusive Abundance Action, Omidyar Network, and Coefficient Giving". It gives no sums there.
-8. **It is legal and public.** All of this is in tax returns and reports that anybody can read.
+5. **Four lines of the PAC look Republican and aren't.** In one regular report, no. 1883651, three lines for Kamala Harris and one for Adam Gray, a Democrat, together $63,807, carry the candidate number of Eric Hovde, a Republican. The names on the lines are Harris and Gray.
+6. **No return follows a dollar** from the fund through the criminal justice group to the party's PAC or to a race. The group has other givers, and its gifts are its decision.
+7. **The AI group works with both parties and calls itself independent.** [Its PAC](tables/the_ai_groups_pac_by_party.tsv) gave $204,500 to the Republican side and $199,000 to the Democratic side in 2025 and 2026. Its return for 2023 names its aim: "TO ADVANCE BIPARTISAN RESPONSIBLE AI POLICY." [On its website](https://ari.us/about-us/) it says: "our organization is run fully independently of our donors".
+8. **The AI group names the donor itself.** Its page [About Us](https://ari.us/about-us/) says: "ARI is supported by organizations including Inclusive Abundance Action, Omidyar Network, and Coefficient Giving". It gives no sums there.
+9. **It is legal and public.** All of this is in tax returns and reports that anybody can read.
 
 ## How to check it
 

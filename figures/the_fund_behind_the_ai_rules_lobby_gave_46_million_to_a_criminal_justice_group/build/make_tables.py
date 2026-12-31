@@ -81,6 +81,13 @@ def tables(P):
     T['gifts_for_prosecutor_elections'] = da
     wfp = [{'day': f'{r[19][:4]}-{r[19][4:6]}-{r[19][6:]}', 'from': 'Accountable Justice Action Fund', 'to': 'Working Families Party PAC', 'dollars': int(float(r[20])), 'address': f'https://docquery.fec.gov/dcdev/posted/{p.stem}.fec'} for p, r in reports(P, WFP) if r[0].startswith('SA') and r[6].lower().startswith('accountable justice')]
     T['gifts_to_the_party_pac'] = sorted(wfp, key=lambda r: r['day'])
+    seen, ads = set(), []
+    with (P/'wfp_pac_lines_of_the_fec_ad_files.tsv').open(encoding='utf-8', newline='') as f:
+        for r in csv.DictReader(f, delimiter='\t'):
+            k = tuple(r[c] for c in ('fec_election_yr', 'cand_name', 'sup_opp', 'exp_amo', 'exp_date', 'pay'))
+            ads.append({'election_year': r['fec_election_yr'], 'candidate': r['cand_name'], 'party_as_printed': r['cand_pty_aff'], 'office': r['can_office'], 'state': r['can_office_state'], 'for_or_against': {'S': 'for', 'O': 'against'}[r['sup_opp']], 'usd': r['exp_amo'], 'day_as_printed': r['exp_date'], 'same_line_again': 'yes' if k in seen else '', 'report': r['file_num'], 'line': r['tran_id']})
+            seen.add(k)
+    T['the_party_pacs_ads'] = ads
     return T
 
 

@@ -3,7 +3,9 @@
 - **That the fund runs the AI group or writes its positions.** It pays for most of it. The returns say "GENERAL SUPPORT" for all but $446,500, and "POLICY ADVOCACY WORK ON THE INTERSECTION OF AI AND BIO RISKS" for that part.
 - **That Dustin Moskovitz made these gifts or decided on them.** The fund made them. Moskovitz is one of its directors. The public copy of a return leaves out the names of the fund's givers.
 - **That the fund chose the Working Families Party,** or paid it. The criminal justice group gave to the party's PAC.
-- **That the $46 million went into elections.** It went to a group that pays for election work among other things. "Politics" in the title means both, the work for changes in the law and the elections.
+- **That the $46 million went into elections.** It went to a group that pays for election work among other things.
+- **That criminal justice reform is Democratic politics.** The title means the group's $4,605,000 for the PAC of the Working Families Party, whose federal ads back only Democrats, and its gifts for the election of prosecutors. 26 percent of what the group gives away names such an election.
+- **The PAC's races in states and cities.** The table of its ads has candidates for federal office only.
 - **That the gifts to one group have to do with the other.** They have the payer in common.
 - **That the AI group keeps the donor quiet.** Its website names Coefficient Giving among its supporters.
 - **What the AI group got from others.** $2,617,483 of its gifts of 2024 and 2025 has no giver's name in its public returns.

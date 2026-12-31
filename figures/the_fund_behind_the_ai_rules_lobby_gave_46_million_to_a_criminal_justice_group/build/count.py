@@ -77,6 +77,12 @@ def check(args):
     after = total(r for r in A if r['year'] in ('2022', '2023', '2024', '2025'))
     need(after == 26150000 and [r['president_on_the_return'] for r in ai] == ['BRAD CARSON']*2, 'after the spin-off, the president')
     need(len(party) == 10 and (party[0]['day'], party[-1]['day']) == ('2022-06-29', '2026-07-02'), 'the PAC')
+    ads, two_sides = rows(T/'the_party_pacs_ads.tsv'), Counter()
+    for r in ads:
+        two_sides[r['for_or_against'], 'R' if r['party_as_printed'].startswith('REP') else 'D', r['same_line_again']] += float(r['usd'])
+    need({r['party_as_printed'] for r in ads} == {'', 'DEMOCRATIC PARTY', 'DEMOCRATIC-FARMER-LABOR', 'REPUBLICAN PARTY'} and {r['candidate'] for r in ads if not r['party_as_printed']} == {'Harris, Kamala'}, 'parties of the ads')
+    need(not two_sides['for', 'R', ''] and not two_sides['for', 'R', 'yes'], 'no ad for a Republican')
+    use += [m(round(x)) for x in (two_sides['for', 'D', ''], two_sides['for', 'D', '']+two_sides['for', 'D', 'yes'], two_sides['against', 'D', ''], two_sides['against', 'R', ''])]
     side = Counter()
     for r in own:
         side[r['side']] += int(float(r['dollars']))
@@ -100,6 +106,8 @@ def check(args):
         need(early == {2017: 6300000, 2018: 0, 2019: 7000000} and m(sum(early.values())+total(A)) in limits, 'the years before')
         lines = sum(float(r[20]) for _, r in make_tables.reports(P, 'C00893883') if r[0] == 'SB23')
         need(lines == 403500, f'the reports of the PAC {lines}')
+        slip = rows(P/'wfp_pac_four_lines_with_the_wrong_number.tsv')
+        need((len(slip), round(sum(float(r['expenditure_amount']) for r in slip)), {r['candidate_name'] for r in slip}, {r['file_number'] for r in slip}) == (4, 63807, {'HARRIS, KAMALA', 'GRAY, ADAM C.'}, {'1883651'}), 'the four lines')
         for r in quotes:
             need(plain(r['words']) in plain((P/r['file']).read_text(encoding='utf-8', errors='replace')), 'not in its document: '+r['id'])
         for r in rows(ROOT/'sources.tsv'):
