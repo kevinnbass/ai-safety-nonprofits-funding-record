@@ -47,7 +47,7 @@ def check(args):
     for words in ('speaking for himself', 'exaggerate', 'paid for', 'Neither entry names the podcast', 'can differ from the recording', 'overrated'):
         need(words in limits, 'missing in the limits: '+words)
     need(all(w in page for w in ('I’m not sure the marginal impact of more public discourse is very high right now.', 'It doesn’t seem to have much effect.')), 'his doubt about talk is missing on the page')
-    need('He gave no numbers' in alt and 'spoke for himself' in alt, 'the limits in the ALT')
+    need('nothing I have shows that Anthropic paid' in alt, 'the foot in the ALT')
     need('[What this page does not show](LIMITS.md)' in page and '## Check it\n' in page, 'the links of the page')
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:
         for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE):

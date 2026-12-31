@@ -7,4 +7,3 @@
 - **That medicine would stand still without AI.** Amodei compares 50 to 100 years of work by people with 5 to 10 years with AI.
 - **That the century of medicine will come.** It's a prediction.
 - **How big the danger is.** The two men disagree on that, and this page doesn't decide it.
-- **How fast AI gets better, or that it goes on after 50 years as it was before.** The line on the card is our drawing. It has no measure upward, and he gave no numbers but the 50 years.
