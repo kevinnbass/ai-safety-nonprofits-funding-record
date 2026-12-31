@@ -110,6 +110,14 @@ Folder: [figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_crimina
 
 ## Donors of the AI safety movement
 
+### The survey on AI doom missed a math contest by 24 years.
+
+![A line of time from 2016 to 2050 with the years that AI researchers named for the Putnam math contest and the day it happened](figures/the_survey_on_ai_doom_missed_a_math_contest_by_24_years/CARD.png)
+
+The survey behind the 5 percent for "extremely bad outcomes, such as human extinction" also named years for single tasks. In 2016 it put AI matching the best students in the Putnam math contest at about 2050, and it happened in December 2025. With it the 28 of its dates that a first reader could judge, of which 26 missed by more than a year, a second reader's count beside it, the math olympiad, who paid for the survey of 2023, and the five press releases for California's AI bill that quote it. Against it: most of its misses went one way, AI came sooner, a date for a contest says nothing about the odds of a catastrophe, and ordinary people guess worse.
+
+Folder: [figures/the_survey_on_ai_doom_missed_a_math_contest_by_24_years/](figures/the_survey_on_ai_doom_missed_a_math_contest_by_24_years/) · [LIMITS](figures/the_survey_on_ai_doom_missed_a_math_contest_by_24_years/LIMITS.md)
+
 ### Of 16 people from Anthropic or places one AI safety donor had funded, 9 warned Congress of an AI catastrophe in 2023. Of 100 others, 6 did.
 
 ![AI catastrophe warnings: 9 of 16 donor-tied witnesses, 6 of 100 others. Everyone from outside government at Congress's 37 AI hearings of 2023. One square is one person. Two blocks of squares. Left: from Anthropic, or from a place that one AI safety donor had funded, 16 squares. 6 are dark red for a clear warning, 3 light red for a warning that could be read as milder, 7 gray for no such warning. Right: everyone without that tie, 100 squares. None is dark red, 6 are light red, 94 gray. Two quotations under the left block: "loss of control of superhuman AIs", Yoshua Bengio, Mila. "bioweapons for which we don't have reliable defenses", Jason Matheny, RAND. At the foot: The donor is Open Philanthropy, now Coefficient Giving, launched by an early investor in Anthropic. The money went to the employers, and nothing here shows that it changed what anyone said. Two AI readers who hadn't been told about the money each marked half of the words. With every doubtful line counted, it's 11 of 16 and 10 of 100. Left out: Sam Altman of OpenAI and one more person, whose ties are unclear, and government officials.](figures/who_warned_congress_of_an_ai_catastrophe_in_2023_and_who_had_funded_them/CARD.png)

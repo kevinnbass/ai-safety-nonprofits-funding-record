@@ -1,0 +1,10 @@
+The survey on AI doom missed a math contest by 24 years.
+A line of time from 2016 to 2050. A hollow dot is the year that AI researchers named, a full dot the day it happened.
+Putnam contest, survey of 2016: about 2050. It happened in December 2025, 24 years sooner.
+Putnam contest, survey of 2022: about 2034, 8 years off.
+Putnam contest, survey of 2023: about 2031, 5 years off.
+Olympiad gold, other experts, 2022: 2030. It happened in July 2025, 5 years sooner.
+Below: 28 of its dates are judged here. 26 missed by more than a year. AI came sooner: 20. Not there yet: 6. On time: 2.
+Named year: when AI researchers saw an even chance. 45 answered on the Putnam in 2016. Olympiad: a tournament, six experts.
+The 28 are 15 tasks. "Not there yet": by the ruling of judges in June 2023. A second reader also counts 26 misses, out of 29.
+Sources: arXiv 1705.08807, Table S5; arXiv 2401.02843, Figure 2; MathArena; Forecasting Research Institute; Asterisk.
