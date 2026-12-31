@@ -64,7 +64,7 @@ $5,000 is the most a person may give to a PAC in a year. We leave the names out,
 
 ## Year by year
 
-| Year | Straight from people | Names | From Iowa | From Berkeley | Best seven days | Out of the joint fund | Iowans in it |
+| Year | Straight from people | Names | From Iowa | From Berkeley | Best seven days | Out of the joint fund | Iowans in it whom the PAC names |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2013 | $38,525 | 62 | 15 | 0 | $5,000 | $0 | 0 |
 | 2014 | $24,125 | 21 | 9 | 0 | $9,000 | $0 | 0 |
@@ -81,7 +81,7 @@ $5,000 is the most a person may give to a PAC in a year. We leave the names out,
 | 2025 | $66,000 | 36 | 0 | 5 | $30,000 | $0 | 0 |
 | 2026 (to November 23) | $8,500 | 10 | 0 | 0 | $2,000 | $44,999 | 0 |
 
-"Best seven days" is the most that people gave straight to the PAC within seven days in a row. From 2013 to 2024 it was never more than $18,000. What came out of the joint fund is from people and from PACs together, after costs, and it was handed over in a few big sums. With the people of the joint fund there are 52 from Iowa in the twelve years before 2025, and still none from Berkeley.
+"Best seven days" is the most that people gave straight to the PAC within seven days in a row. From 2013 to 2024 it was never more than $18,000. What came out of the joint fund is from people and from PACs together, after costs, and it was handed over in a few big sums. With the joint fund's people whom the PAC's reports name there are 52 from Iowa in the twelve years before 2025. The joint fund's own lists, on FEC.gov under C00577940 and C00752253, hold more: 29 people from Iowa with over $200 in 2016, 2 in 2021, 19 in 2022 and 15 in 2023. They have none in 2024 or 2025, and nobody from Berkeley.
 
 ## The bill
 
