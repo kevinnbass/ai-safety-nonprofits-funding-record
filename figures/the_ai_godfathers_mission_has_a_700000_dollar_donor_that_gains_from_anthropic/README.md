@@ -2,6 +2,12 @@
 
 ![At the top a band of $700,000 from Good Ventures, the foundation of Dustin Moskovitz and Cari Tuna, to the University of Toronto, for three years. Under it what Moskovitz wrote about Anthropic, and two marked passages of the university’s page: the gift supports Hinton’s work as a high-profile global ambassador for AI safety, and Hinton’s sentence on a counter pressure on our politicians. Below: 20 news reports from August to November 2026 that quote Hinton’s warnings, none with a word on the gift.](CARD.png)
 
+**A second card, one point only:**
+
+![The AI godfather's mission has a $700,000 donor that gains from Anthropic](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
 Geoffrey Hinton is called the "Godfather of AI" and shared the Nobel Prize in Physics in 2024. On January 16, 2026 the University of Toronto [announced a gift of $700,000](https://www.utoronto.ca/news/what-happens-when-ai-smarter-us-gift-supports-geoffrey-hinton-s-global-ai-safety-mission) from the Good Ventures foundation:

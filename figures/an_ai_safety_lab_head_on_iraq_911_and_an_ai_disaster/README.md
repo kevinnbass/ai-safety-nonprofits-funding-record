@@ -2,6 +2,12 @@
 
 ![The title says, After 9/11 came the Iraq War. After an AI disaster, those who fear an AI takeover might get their way like that, the head of an AI safety lab wrote. He's one of them himself. Two columns follow, Iraq and AI, in the words of Buck Shlegeris, CEO of Redwood Research, in his essay of July 10, 2025. Before, the people who had already wanted to invade Iraq, and people who are mostly worried about an intelligence explosion and AI takeover. The shock, Then 9/11 happened, and some non-existential AI catastrophe, even on the scale of 9/11. After, The response was incompetently executed and had awful consequences, and Those factions might make bad policy decisions or execute terribly on them. Below it a bar of five grants, a big funder of his lab, Coefficient Giving, has committed $99.4 million. A print says, Luke Muehlhauser of that funder, on a podcast of October 2026, on the next AI scares, just prepare to make maximal use of those warning shots. The small print says that Shlegeris names nobody in AI and says might and maybe, that he thinks that the danger is real and wants to slow AI down today, that the podcast wasn't about his lab or his essay, that the talk there was of steering toward good answers, and that the money is what was committed and nothing says that it had to do with the essay](CARD.png)
 
+**A second card, one point only:**
+
+![An AI 9/11 could empower people who fear an AI takeover](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 It's Buck Shlegeris, the CEO of [Redwood Research](https://www.redwoodresearch.org/team), a nonprofit for AI safety. On July 10, 2025 he published [an essay](https://www.lesswrong.com/posts/PLZh4dcZxXmaNnkYE/lessons-from-the-iraq-war-for-ai-policy) with the title "Lessons from the Iraq War for AI policy". He's one of the people who fear an AI takeover himself.
 
 |  | Iraq, in his words | AI, in his words |

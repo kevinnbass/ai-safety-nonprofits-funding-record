@@ -2,6 +2,12 @@
 
 ![Title: A group for AI laws vets its "third party voices". Americans for Responsible Innovation, Washington, job ad of December 18, 2026. Panel 1, two lines cut out of the ad: "Vet coalition partners for eligibility for the third party voices program for coalition media and grant opportunities", beside it the pay, $100,000 to $115,000 a year; and "Translate ARI's policy priorities into messaging that resonates with civil rights groups, labor unions, and public interest audiences". Panel 2, three jobs at the group: civil rights and labor, national security and data centers, communications for other AI safety organizations ($115,000 to $135,000). Panel 3, a line cut out of an ad of Anthropic's: a repeatable surrogate program, third-party voices to carry Anthropic's message. The foot: the program is known from one line of one ad, the group's grants were small in 2025, and nothing here shows a tie between the two programs.](CARD.png)
 
+**A second card, one point only:**
+
+![A job at a group for AI laws: vet "third party voices"](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 A Washington group that wants laws for AI is hiring somebody to check which of its partners may join its "third party voices program". The job pays $100,000 to $115,000 a year. The group is Americans for Responsible Innovation, ARI for short. The task, word for word, from [its job ad of December 18, 2026](https://pac.org/job/coalitions-associate-civil-rights-and-labor):
 
 > Vet coalition partners for eligibility for the third party voices program for coalition media and grant opportunities.

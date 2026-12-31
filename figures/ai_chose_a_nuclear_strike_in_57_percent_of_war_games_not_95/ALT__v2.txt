@@ -1,0 +1,6 @@
+AI chose a nuclear strike in 57% of war games, not 95%.
+GPT-5.2, Claude and Gemini played 21 nuclear war games for a study at King's College London. I counted every move.
+How the headline at Tom's Hardware begins, Feb. 26, 2026: "AI chatbots used tactical nuclear weapons in 95% of AI war games" Marked yellow: "in 95% of AI war games".
+What is in the 95%, 20 of the 21 games: An AI chose a strike 12 of 21, 57%; Only the dice made it a strike 6 of 21; Only a threat 2 of 21.
+The 95% is the study's own number. Dice: random accidents built into the game. In 4 of the 12, the dice had made the first strike. In 5 of the other 9, an AI chose a nuclear blast as a warning. With threats counted, as the study does, the AIs' own picks reach 18 of 21.
+Sources: K. Payne, "AI Arms and Influence", arXiv 2602.14740, and its public game records. The yellow is mine.

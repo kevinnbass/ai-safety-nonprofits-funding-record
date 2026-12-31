@@ -2,6 +2,12 @@
 
 ![Card. The headline begins: "AI chatbots used tactical nuclear weapons in 95% of AI war games". Below it a row of 21 squares, one for each war game. 20 are bracketed as counted in the 95%. In 12 an AI chose a nuclear strike, 57%. In 6 the AI picked less and the dice made it a strike. In 2 there was only a threat. In 1 neither. Then the six moves that the dice changed into strikes.](CARD.png)
 
+**A second card, one point only:**
+
+![AI chose a nuclear strike in 57% of war games, not 95%](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 In February 2026 Kenneth Payne, professor of strategy at King's College London, published ["AI Arms and Influence"](https://arxiv.org/pdf/2602.14740). GPT-5.2, Claude Sonnet 4 and Gemini 3 Flash played 21 simulated nuclear crises. The headline number was 95%. I read the study to its last page and counted all moves in its [public records](https://github.com/kennethpayne01/project_kahn_public).

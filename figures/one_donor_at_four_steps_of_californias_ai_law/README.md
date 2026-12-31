@@ -2,6 +2,12 @@
 
 ![The title says, the same donor stands at four steps of California's AI laws. On top an orange block: it bought Anthropic stock in 2024, for $1.5 million, with Omidyar Network's own sentence on the shares. Below it a staircase of four: the law, SB 53, with a letter and two lobbying firms in 2025; the lawmakers' staff, it helps to pay for their class on AI; the emergency office, it helps to pay for its two AI experts; the inspectors, with letters for both bills. On every step stands a print of the paper with the name Omidyar Network in yellow](CARD.png)
 
+**A second card, one point only:**
+
+![eBay founder's group bought Anthropic stock, then lobbied for California AI law](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 The donor is **Omidyar Network,** the philanthropy of Pierre Omidyar, who founded eBay. This page puts its letters, its lobbying reports and the thank-you lines of a nonprofit next to each other.
 
 ## The four steps
@@ -27,7 +33,6 @@ The experts "are formally employed by CCST and placed in their respective agenci
 - **April 1, 2024:** "Omidyar Network, alongside Ford Foundation and Nathan Cummings Foundation, recently purchased just under 50,000 shares of Anthropic stock that were made available for sale as part of FTX's bankruptcy proceedings." ([Omidyar Network](https://omidyar.com/update/omidyar-network-purchases-shares-of-anthropic/))
 - **The price:** [FTX's list of the buyers](https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.10241.1.pdf), filed with the bankruptcy court on March 22, 2024, has "Omidyar Network Fund LLC" with **49,992 shares for $1,499,985.** It belongs to a [notice of a sale to come](https://gwern.net/doc/ai/nn/transformer/gpt/claude/2024-03-22-ftx-noticeofproposedsaleofanthropicshares.pdf). That the shares were bought says Omidyar Network's own release. On page 2 a short line runs through the name, as if it were crossed out. It's the line for the footnotes of the page before: the 24 buyers add up to the printed total of 29,465,891 shares only with these 49,992. The whole notice has them a second time, at $30.0045 a share.
 - **December 17, 2024:** "This spring, Omidyar Network also led a consortium of philanthropies that invested in Anthropic, a leading generative AI company recognized for its commitment to transparency, accountability, and safety." The next sentence says that together they're "helping Anthropic adhere to its social and mission commitments" ([Omidyar Network](https://omidyar.com/update/three-important-lessons-were-applying-to-our-new-tech-focused-strategy/))
-- **Since then:** we don't know if it has sold any.
 
 ## Its former head on the stock and the lobbying
 

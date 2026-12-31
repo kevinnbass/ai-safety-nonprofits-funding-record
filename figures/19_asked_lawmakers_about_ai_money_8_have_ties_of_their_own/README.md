@@ -2,6 +2,12 @@
 
 ![Above, the demand of a letter of April 27, 2026 with the words disclose any financial ties marked. In the middle, its eight signers with a tie to AI-safety money, by group, with the sum and its day, and three cut-outs: a grant page that names Sam Hiner, the signatures of Max Tegmark and Anthony Aguirre, and Tegmark’s title at the Future of Life Institute. Below, the other eleven signers, for whom no tie is shown here.](CARD.png)
 
+**A second card, one point only:**
+
+![19 told lawmakers: disclose financial ties. 8 have ties to AI-safety money](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 On April 27, 2026, 19 people signed [a letter](https://humansfirst.com/policies/florida-ai-bill-of-rights) to three leaders of the Florida House. One chapter is called "The Money Trail: Who Funded These Companies and Who Endorsed You". It demands: "Publicly renounce the endorsement and disclose any financial ties to Leading the Future, Andreessen Horowitz, or affiliated networks." The reason given: "Florida’s families have a right to know whether the people writing AI policy for this state are financially beholden to the industry they are being asked to hold accountable."

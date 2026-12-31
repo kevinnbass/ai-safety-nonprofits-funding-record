@@ -2,6 +2,12 @@
 
 ![One dot for each of the first 17 episodes of Machine Gods, NPR's AI podcast: 16 thank the Tarbell Center, 2 name Dustin Moskovitz or Coefficient Giving, 0 say who funds Tarbell, by the show's own transcripts. Below, the praise of November 20, 2026 and the question of December 16, what the hosts disclosed on both days, and a note by NPR's newsroom that names the donor. At the bottom, a bar: $22.1 million of the $24.7 million on public record for Tarbell was awarded by Coefficient Giving.](CARD.png)
 
+**A second card, one point only:**
+
+![NPR's AI podcast praised a billionaire who backs one of its funders](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 Machine Gods is a podcast on AI by Kevin Roose and Casey Newton, made in partnership with NPR. Roose says it on the air: "Machine Gods is an NPR show, which means we're a part of public media" ([December 16, 2026](https://machinegods.fm/transcripts/16/)) On October 5, 2026 the Tarbell Center for AI Journalism [announced](https://www.tarbellcenter.org/blog/tarbell-launches-10-million-institutional-grants-program-to-expand-ai-journalism) a grant of **$480,000** for its launch and one of **$250,000** for NPR's Power and Influence team, together **$730,000** on one day. "The first two grantees under this program are NPR’s Power and Influence team and Machine Gods". Its page on grants says: "Tarbell is proud to support their launch with a grant of $480,000." And of the team: "Tarbell has awarded the team a grant of $250,000 to support its coverage." ([Institutional Grants](https://www.tarbellcenter.org/institutional-grants)) The largest donor on record of the Tarbell Center is Coefficient Giving, with **$22,101,930** awarded since 2024. Coefficient Giving is a grant-maker, "a philanthropic funder and advisor" ([About](https://coefficientgiving.org/about/)) that works with other donors, too. Its main funders are Dustin Moskovitz, a co-founder of Facebook, and Cari Tuna. Coefficient Giving's page on Moskovitz says: "he and Cari are Coefficient Giving’s main funders." ([page](https://coefficientgiving.org/team/dustin-moskovitz/))

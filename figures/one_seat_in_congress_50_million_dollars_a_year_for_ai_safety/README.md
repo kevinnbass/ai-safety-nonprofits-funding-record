@@ -2,6 +2,12 @@
 
 ![Three sums drawn to one scale: $85,000 more on the first day raises the candidate’s chance to win by one point, $1.5 million is what named givers gave Bores that day, $50 million is what Eric Neyman expected for AI safety research each year if Bores won. Below, four marked passages of the blog post: $85,000 for one point, $1 billion in the budget, a big AI law when people become more scared of AI, $50 million a year. At the foot the chance to win, 5 percent before the effort and 30 percent after it. Bores lost in June 2026.](CARD.png)
 
+**A second card, one point only:**
+
+![Researcher's guess: One House seat brings AI safety $50 million a year](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
 On October 20, 2025 New York Assemblymember Alex Bores announced a run for Congress in Manhattan. The same day Eric Neyman, an AI alignment researcher, [asked the readers of a blog to give](https://ericneyman.blog/2025/10/20/consider-donating-to-alex-bores-author-of-the-raise-act/). The post is "Written in my personal capacity". It works out what a gift does, and what the seat could bring.

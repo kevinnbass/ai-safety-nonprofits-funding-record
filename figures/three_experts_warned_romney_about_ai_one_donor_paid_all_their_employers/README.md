@@ -2,6 +2,12 @@
 
 ![A line of time from 2019 to 2024 with the hearing of September 19, 2023 as a dashed line. Before it, dots for what Good Ventures paid: $84.9 million for CSET, where Dewey Murdick worked, $26.7 million to RAND, where Jeff Alstott worked, $45,000 to CSIS, where Gregory Allen worked. After it, the senators’ letter of April 16, 2024 and the bill of December 19, 2024 with up to 10 years in prison. Below, two marked passages: Mitt Romney on the fright in the soul, and the bill’s prison clause.](CARD.png)
 
+**A second card, one point only:**
+
+![Three experts warned Romney about AI. One donor paid all their employers.](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
 On September 19, 2023 a Senate subcommittee on emerging threats, chaired by Maggie Hassan, [heard three experts](https://www.govinfo.gov/content/pkg/CHRG-118shrg53708/html/CHRG-118shrg53708.htm) on AI: Jeff Alstott of RAND, Dewey Murdick of CSET at Georgetown University, and Gregory Allen of CSIS. Alstott warned of "the point in which a lone actor can cause a pandemic killing millions". Mitt Romney answered the three:

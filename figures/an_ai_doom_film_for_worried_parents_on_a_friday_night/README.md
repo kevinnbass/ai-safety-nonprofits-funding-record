@@ -2,6 +2,12 @@
 
 ![A card with two sentences cut out of the makers' pitches to donors. The first wants films in the living rooms of parents who are worried about their kids' future. The second hopes that at most the audience might one day protest, get in touch with their legislator or join a movement. Beside them the money: $1.8 million, of it $205,094 from 47 donors on Manifund. Below, six short quotations on what else the donors got to read.](CARD.png)
 
+**A second card, one point only:**
+
+![AI doom film's makers want into the living rooms of worried parents](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 The makers of "Making God", a $1.8 million film about the dangers of AI, told donors whom films like theirs can reach: "parents worried about their kids' future, not happy with big tech, who'll sit down on a Friday night for a documentary if it's entertaining". In their first pitch, in 2025, they wrote what the film might do at most: "one day they might protest/get in touch with their legislator/join a movement". The same page promises "an objective and truth-seeking approach".
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

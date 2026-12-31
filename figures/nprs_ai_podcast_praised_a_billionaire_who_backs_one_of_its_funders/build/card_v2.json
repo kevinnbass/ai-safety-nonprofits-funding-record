@@ -1,0 +1,17 @@
+{
+ "title": "NPR's AI podcast praised a billionaire *who backs one of its funders*",
+ "sub": "Dustin Moskovitz is a main funder of Coefficient Giving, the largest donor on record of the Tarbell Center. Tarbell awarded the show $480,000.",
+ "passage": [
+  {
+   "label": "Host Casey Newton, November 20, 2026",
+   "text": "Look, Dustin is ==a really smart and thoughtful guy,== and I think people should read the statement. He is ==a very farsighted individual.=="
+  },
+  {
+   "label": "Who funds Tarbell: not in the show's first 17 transcripts, but in NPR's note on one of its reporters, Sept. 26, 2026",
+   "text": "supported by the Tarbell Center for AI Journalism, which is ==a grantee of Coefficient Giving.=="
+  }
+ ],
+ "foot": [
+  "The show thanks Tarbell in 16 of the 17. Tarbell says its donors have \"no editorial control\", and no dollar is traced from Moskovitz to the show. Moskovitz had just criticized Anthropic, and Newton had disclosed a personal tie to it. The hosts own the show, NPR licenses it. From the show's own transcripts, which AI makes. Set in our type. The yellow is ours."
+ ]
+}

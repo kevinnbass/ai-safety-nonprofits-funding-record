@@ -2,6 +2,12 @@
 
 ![One donor on top, Coefficient Giving, with two bands of money. $160 million goes to Resolution, a new AI safety group that Geoffrey Irving leads. $22.1 million goes to the Tarbell Center, whose list of past fellows has NBC’s writer and one of TIME’s three. Below, what readers got: Irving’s old jobs and the 50 percent. A table shows that none of five reports with Irving in them names the money.](CARD.png)
 
+**A second card, one point only:**
+
+![NBC and TIME ran the 50% doom warning, not the $160 million](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
 On September 10, 2026 Geoffrey Irving [wrote on X](https://x.com/geoffreyirving/status/2097933949200978397): "I think we have a ~50% chance of all dying as a result of superintelligence, mostly due to actions in the next few to 10 years." NBC News quoted it the same day. TIME had the 50% on September 15. Both told their readers which jobs Irving used to have. **Neither said that Irving now leads a group with a $160 million grant, or who gives the money.**

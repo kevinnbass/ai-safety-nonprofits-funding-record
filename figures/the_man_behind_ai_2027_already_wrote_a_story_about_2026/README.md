@@ -2,6 +2,12 @@
 
 ![A table by year. Left, eight lines from the story of 2021 and one on 2027 from his comment of December 2022; right, what came. Chatbots, startup money, the chip fight with China, AI that runs longer before it answers and AI assistants came. "Harris’ election" and an internet divided into territories did not. In the chapter on 2026 people say it’s a miracle that the US isn’t in a civil war already. The chapter on 2027, "AI takeover happens", was never finished. Below, one reader’s grades for 35 predictions, why the story stopped, and a bet of $800 against $100 on whether “AI 2027” will be as accurate.](CARD.png)
 
+**A second card, one point only:**
+
+![An AI takeover forecaster's 2021 story had "Harris' election" in 2024](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 On September 30, 2026 Daniel Kokotajlo, who once forecast AI for OpenAI, asked senators to slow the AI race. In a podcast posted on December 1, 2026 he put the odds of AI taking over above 70% if the race goes on. "AI 2027" is a story of April 2025 about how AI could take over. In one of its two endings that happens in 2030. Kokotajlo wrote it with four others and leads their group. He had written such a story before. On August 6, 2021 he put a story online called ["What 2026 looks like"](https://www.lesswrong.com/posts/6Xgy6CAf2jqHhynHL/what-2026-looks-like), with one chapter for each year from 2022 to 2026. Much of what it says about AI came true. "Harris’ election" and an internet divided into left and right territories did not. In his 2026 "People say it’s a miracle that the US isn’t in a civil war already." He had also begun a chapter on 2027. He never finished it, and in it "AI takeover happens".

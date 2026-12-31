@@ -8,6 +8,8 @@ Luke Muehlhauser runs one of the AI policy teams at Coefficient Giving, one of t
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What it does not show:** [LIMITS.md](LIMITS.md).
 
+**A new card with one point only:** [AI safety funder's plan: "make maximal use" of the next AI scare](CARD__v2.png). [That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 ## Who is speaking
 
 "Luke is the managing director of Coefficient Giving's AI Governance and International Policy team."

@@ -2,6 +2,12 @@
 
 ![Two large numbers side by side, $70 million from Coefficient Giving and $10 million from the Gates Foundation](CARD.png)
 
+**A second card, one point only:**
+
+![Coefficient Giving and the Gates charities committed millions to each other](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 On February 7, 2023 Coefficient Giving, then called Open Philanthropy, committed $70,050,000 in three grants to Gates Philanthropy Partners: $40,050,000 for a tuberculosis vaccine candidate, $25,000,000 for the production of cholera vaccine and $5,000,000 for education.
 
 In July 2024 the Gates Foundation committed $10,000,000 to Coefficient Giving Advisors, Inc. "To support the Lead Exposure Action Fund (LEAF) and its key objectives of accelerating progress towards a world free of lead exposure for women and children".

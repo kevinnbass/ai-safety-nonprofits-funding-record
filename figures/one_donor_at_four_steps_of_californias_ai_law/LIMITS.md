@@ -2,7 +2,7 @@
 
 - **That Omidyar Network bought the law, the class or the experts.** It's one donor among several, and nothing here says that a rule was broken.
 - **That it did any of this for Anthropic,** or that Anthropic asked for it. Nothing here says so.
-- **That it still has the shares,** and what they're worth today. The papers on this page are of 2024, and its former head spoke of the purchase in November 2026.
+- **That it still has the shares,** and what they're worth today. The papers on the purchase are of 2024, and its former head spoke of it in November 2026.
 - **How much it gave for the class and for the experts.** The nonprofit doesn't say.
 - **How much of the lobbying was for SB 53.** The reports have one sum for all the bills of a quarter.
 - **What the lobbyists said.** The reports have the bills and the offices and not the words.

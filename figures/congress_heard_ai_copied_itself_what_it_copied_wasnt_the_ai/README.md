@@ -8,6 +8,8 @@ Rep. Scott Perry warned the House Oversight Committee on June 5, 2025, and put t
 
 **The models chose to copy a file to another server. They had no access to their real weights.** Weights are the numbers a model learns in training. In Apollo Research’s experiment, a file stood in for those numbers. Both servers were isolated for the test.
 
+**A new card with one point only:** [Congress heard AI copied itself. What it copied wasn't the AI.](CARD__v2.png). [That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 ## 1. What Congress heard
 
 On printed page 35 of the [House transcript](https://docs.house.gov/meetings/GO/GO00/20250605/118339/HHRG-119-GO00-Transcript-20250605.pdf), Perry said AI “went as far as to rewrite itself and preserve itself on a different server to avoid the commands of the humans in charge of it”.

@@ -2,6 +2,12 @@
 
 ![All 153 pages of the filing as a grid. Nine are marked, 5, 7, 8, 35, 75, 76, 77, 78 and 106: they have Anthropic on them. No page has Eric Ries on it. Pages 73 to 144 print the proposal a second time. Below, four marked passages: page 7 of the filing with Anthropic’s Long-Term Benefit Trust as the example; Eric Ries in April 2026, I helped Anthropic set up a Long Term Benefit Trust; a group that gave input, Congratulations to Eric Ries for writing the proposal; the page of Juniper Ventures, a fund with a board seat at Apollo Research, with Eric Ries among the people who back it.](CARD.png)
 
+**A second card, one point only:**
+
+![Eric Ries advised Anthropic. Then he wrote a stock exchange's AI rule.](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
 Eric Ries founded the Long-Term Stock Exchange. On November 19, 2026 the exchange [filed a proposed rule](https://www.federalregister.gov/documents/full_text/text/2026/12/07/2026-24702.txt) with the SEC, Rule 14.430, for "the first stock exchange listing standards for AI safety", as [its release](https://ltse.com/news/long-term-stock-exchange-files-proposed-ai-safety-standards-with-sec) says. Joining would be voluntary. A company that joins would publish its safety policies, and an independent evaluator would examine it each fiscal year.

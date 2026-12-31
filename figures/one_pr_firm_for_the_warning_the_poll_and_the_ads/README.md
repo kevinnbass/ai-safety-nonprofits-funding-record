@@ -2,6 +2,12 @@
 
 ![The title says The warning on TV, the poll that says you're scared, the campaign ads. One PR firm worked on all three. A box on the left says Bryson Gillette, a PR firm led by Obama's former campaign spokesperson. Beside it three jobs. The warning on TV, with Tristan Harris on Fox & Friends, in a print of the firm's own list. The poll, with a print of the firm's headline Voters Fear Extinction More Than Layoffs and its tip on a control-and-safety frame. The campaign ads, with a bar, most of it for Alex Bores. Under them two groups that paid the firm, the Future of Life Institute and the Center for Humane Technology](CARD.png)
 
+**A second card, one point only:**
+
+![One PR firm worked on the AI warning, the poll, the ads](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 The firm is Bryson Gillette. "Bryson Gillette is led by Bill Burton, spokesperson for Barack Obama's first presidential campaign and first term in the White House." So writes [Public First Action](https://publicfirstaction.us/news/public-first-action-and-defending-our-values-pac-launch-first-ads-supporting-responsible-ai-regulation), a group that has the firm on its team. This page puts the firm's own newsletters next to tax returns and election filings.
 
 **Hiring a PR firm is legal, and the warnings are Harris's own.** Most of this stands on the firm's own website. No paper shows that the three jobs were one plan.

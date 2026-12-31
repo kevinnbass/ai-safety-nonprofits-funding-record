@@ -1,0 +1,50 @@
+{
+ "title": "People in Berkeley gave Grassley's PAC $25,000. *Nobody from Iowa is listed.*",
+ "sub": "The five from Berkeley gave in one week in July 2025. Two list Anthropic as their employer.",
+ "bars": {
+  "head": "What people gave to the Hawkeye PAC of Iowa's senator Chuck Grassley in 2025, by town",
+  "rows": [
+   {
+    "name": "Berkeley, California",
+    "value": 25000,
+    "label": "$25,000",
+    "red": true
+   },
+   {
+    "name": "Arlington, Virginia",
+    "value": 10000,
+    "label": "$10,000"
+   },
+   {
+    "name": "Washington, D.C.",
+    "value": 7250,
+    "label": "$7,250"
+   },
+   {
+    "name": "Alexandria, Virginia",
+    "value": 5600,
+    "label": "$5,600"
+   },
+   {
+    "name": "New York",
+    "value": 5000,
+    "label": "$5,000"
+   },
+   {
+    "name": "Nashua, New Hampshire",
+    "value": 3500,
+    "label": "$3,500"
+   },
+   {
+    "name": "Iowa, the whole state",
+    "value": 0,
+    "label": "$0",
+    "red": true
+   }
+  ]
+ },
+ "foot": [
+  "It's one fund and not Grassley's campaign, where people from Iowa do give. In four of the twelve years before, it lists nobody from Iowa either. PACs and campaigns gave it $210,000, among them that of Iowa's other senator, $5,000. The people gave their own money, legally. No paper says why.",
+  "Eleven more towns: $1,500 or less each. Not named: $150. Source: the PAC's reports to the FEC."
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "title": "Coefficient Giving and the Gates charities *committed millions to each other*",
+ "sub": "Coefficient Giving is the charity that pays for AI safety. Its $70 million is for Gates Philanthropy Partners, a body of its own, set up by the Gates Foundation.",
+ "bars": {
+  "head": "What each side committed to the other, by its own list of grants",
+  "rows": [
+   {
+    "name": "From Coefficient Giving, 2023",
+    "value": 70.05,
+    "label": "$70 million",
+    "red": true
+   },
+   {
+    "name": "From the Gates Foundation, 2024",
+    "value": 10,
+    "label": "$10 million"
+   }
+  ]
+ },
+ "foot": [
+  "The $70 million is for vaccines against tuberculosis and cholera and for education, the $10 million against lead poisoning. Nothing shows that one grant was made because of the other. Sources: both lists of grants, December 2026."
+ ]
+}

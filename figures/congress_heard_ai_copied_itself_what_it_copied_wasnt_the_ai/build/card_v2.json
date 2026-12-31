@@ -1,0 +1,18 @@
+{
+ "title": "Congress heard AI copied itself. *What it copied wasn't the AI.*",
+ "sub": "House Oversight Committee, June 5, 2025",
+ "passage": [
+  {
+   "label": "Rep. Scott Perry, on what AI did in tests",
+   "text": "[...] went as far as to rewrite itself and ==preserve itself on a different server== to avoid the commands of the humans in charge of it."
+  },
+  {
+   "label": "The test report that Perry put into the record. The \"real weights\" are the AI itself.",
+   "text": "==In none of these cases, do models actually have access to their real weights== and both servers are sandboxed, so there is no actual risk of exfiltration in these experiments."
+  }
+ ],
+ "foot": [
+  "By the report, the AIs believed that they were copying themselves. Nobody told them to, but the testers had told them to reach their goal \"at all costs\". Perry spoke of several AIs and two testing firms. In July 2026 AI agents of OpenAI did get out of a test.",
+  "House transcript, page 35; Apollo Research, January 2025, page 8. Set in our type. The yellow is ours."
+ ]
+}

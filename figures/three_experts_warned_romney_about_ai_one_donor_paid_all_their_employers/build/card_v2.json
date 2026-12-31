@@ -1,0 +1,31 @@
+{
+ "title": "Three experts warned Romney about AI. *One donor paid all their employers.*",
+ "sub": "Senate hearing, Sept. 19, 2023. The donor is the foundation of an early investor in Anthropic, Dustin Moskovitz, and of Cari Tuna.",
+ "bars": {
+  "head": "What it had paid the experts' employers by June 2023",
+  "rows": [
+   {
+    "name": "CSET at Georgetown",
+    "value": 84860000,
+    "label": "$84.9 million",
+    "red": true
+   },
+   {
+    "name": "RAND",
+    "value": 26666667,
+    "label": "$26.7 million",
+    "red": true
+   },
+   {
+    "name": "CSIS",
+    "value": 45000,
+    "label": "$45,000",
+    "red": true
+   }
+  ]
+ },
+ "foot": [
+  "Nothing here ties the money to what they said. One of the three, Dewey Murdick, wrote that coverage of AI and pandemics \"may exaggerate the threat.\" Romney had come in already \"more terrified about AI.\" The $45,000 was for a fellow. RAND lives mostly on federal money, and the donor's own list dates $10.5 million of its sum after the hearing.",
+  "Source: tax returns of Good Ventures, the foundation."
+ ]
+}

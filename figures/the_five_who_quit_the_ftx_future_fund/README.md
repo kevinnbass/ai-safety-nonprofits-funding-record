@@ -8,6 +8,8 @@ In March 2022 William MacAskill, an adviser to the FTX Future Fund, offered Elon
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What it does not show:** [LIMITS.md](LIMITS.md).
 
+**A new card with one point only:** [An adviser to Bankman-Fried's charity vouched for him to Elon Musk](CARD__v2.png). [That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 ## The texts
 
 From [Exhibits H and J](https://s3.documentcloud.org/documents/23112929/elon-musk-text-exhibits-twitter-v-musk.pdf). In the file Musk is called "Self". The times are those of the file, in Central time.

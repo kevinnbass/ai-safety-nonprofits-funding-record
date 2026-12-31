@@ -2,6 +2,12 @@
 
 ![Title: ”Kinda pretending to be” conservative: AI safety's problem with Republicans. Panel 1, a sentence cut out of a post by AE Studio's people on LessWrong, November 15, 2024: ”This suggests we need more genuine conservatives (not just people who are kinda pretending to be) explaining these realities to lawmakers”. Panel 2, its survey: 6 of about 375 people called themselves conservative. One dot a person for the 329 published answers: 134 moderately progressive, 96 strongly progressive, 39 centrist, 30 something else, 24 libertarian, 4 moderately and 2 strongly conservative. Panel 3, two more passages: substantial government funding for ”neglected approaches”, and the footnote, ”it happens to be exactly what we are doing at AE Studio”. Foot: the post warns against ”feigning allegiance”, its authors call themselves ”conservative-leaning”, and people volunteered for the survey.](CARD.png)
 
+**A second card, one point only:**
+
+![AI firm: send Republicans real conservatives, not just "kinda pretending" ones](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 An AI company told the AI safety movement whom to send to Republican lawmakers: "genuine conservatives (not just people who are kinda pretending to be)". It had asked about 375 people for their politics. Six called themselves conservative.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [1000 px](preview1000.png) · [430 px](preview430.png) · [390 px](preview390.png)
