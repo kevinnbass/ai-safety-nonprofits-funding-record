@@ -8,7 +8,7 @@ def rd(n):
 def ok(x, w):
     if not x: raise SystemExit('count: FAIL ' + w)
 S, V, F, Q, Z = (rd(n) for n in ('tables/the_shares.tsv', 'tables/the_policy.tsv', 'tables/the_search.tsv', 'tables/quotations.tsv', 'sources.tsv')); R, L = ((P / n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md')); A = R + L; W = {z['source_id']: z['address'] for z in Z}; K = {x['id']: x for x in Q}; usd = lambda v: '${:,}'.format(v)
-ok('PICTURE LINE' not in R and R.splitlines()[2].startswith('![') and R.splitlines()[2].endswith('](CARD.png)'), 'the picture line')
+ok('PICTURE LINE' not in R and R.splitlines()[2].startswith('![') and R.splitlines()[2].endswith('](CARD__v2.png)'), 'the picture line')
 pic = R.splitlines()[2]; ok('${:.1f} billion at the IPO price'.format(int(S[-1]['dollars']) / 1e9) in pic and 'the ${:.1f} billion that the same shares make at the price of June 2025'.format(int(S[0]['dollars']) / 1e9) in pic and 'in 2023 "We commit' in pic and 'in 2026 "we would' in pic and 'in July 2025, on people' in pic and 'of February 2026, "I take' in pic, 'the numbers of the picture line')
 n = {x['shares'] for x in S}; ok(len(n) == 1, 'one number of shares'); n = int(n.pop()); ok('{:,} shares of Class A common stock held of record by Ms. Amodei'.format(n) in K['Q15']['words'], 'the shares against the prospectus')
 for x in S:

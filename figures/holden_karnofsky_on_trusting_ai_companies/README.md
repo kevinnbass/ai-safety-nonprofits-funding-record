@@ -1,6 +1,8 @@
 # Holden Karnofsky of Anthropic on people who talk for AI companies: "You shouldn't trust them." His wife's shares of Anthropic were worth $19.8 billion at the offering price
 
-![Holden Karnofsky of Anthropic in July 2025, on people who talk for AI companies: "You shouldn't trust them." Under it what Anthropic's safety policy says on a pause, cut from its pages, in 2023 "We commit to pause training" and in 2026 "we would strongly consider pausing", and between them Karnofsky's own sentence of February 2026, "I take significant responsibility for this change." Below, one bar for the Anthropic shares of Karnofsky's wife, Daniela Amodei, $19.8 billion at the IPO price, and in it the $1.3 billion that the same shares make at the price of June 2025](CARD.png)
+![Holden Karnofsky of Anthropic in July 2025, on people who talk for AI companies: "You shouldn't trust them." Under it what Anthropic's safety policy says on a pause, cut from its pages, in 2023 "We commit to pause training" and in 2026 "we would strongly consider pausing", and between them Karnofsky's own sentence of February 2026, "I take significant responsibility for this change." Below, one bar for the Anthropic shares of Karnofsky's wife, Daniela Amodei, $19.8 billion at the IPO price, and in it the $1.3 billion that the same shares make at the price of June 2025](CARD__v2.png)
+
+The older card stands beside it ([CARD.png](CARD.png)): the words now say Dec. 23, and the numbers are the same.
 
 Holden Karnofsky co-founded and led Open Philanthropy, today Coefficient Giving. Its own list has $1,170.6 million in grants for AI ([counted on December 21, 2026](../half_of_the_ai_money_went_to_ten_groups/)), $653.4 million of it from 2025 and 2026, when he was at Anthropic already. He is married to Daniela Amodei, who co-founded Anthropic, is its president and sits on its board. He has worked at Anthropic since January 2025. In July 2025 a podcast asked him what so much money does to people's judgment. In February 2026 Anthropic dropped the promise to pause from its safety policy, and he wrote that he had led the way.
 
@@ -88,7 +90,7 @@ It multiplies the shares again and holds this page against the tables. The last 
 
 ```sh
 python3 -m pip install -r build/requirements.txt
-python3 -IB build/draw_card.py
+python3 -IB build/draw_card__v2.py
 ```
 
 It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. `page/CUT_2023.png` and `page/CUT_today.png` are a whole sentence each, cut from page 4 of version 1.0 and page 17 of version 3.4 of Anthropic's Responsible Scaling Policy, rendered from the PDFs; address, hash and place are in the `.json` beside each. On the card each line of a sentence, or half of a line, has its own frame, so that the letters can be larger. The color under the words is ours. Both sums are the same number of shares times a price, from `tables/the_shares.tsv`.
