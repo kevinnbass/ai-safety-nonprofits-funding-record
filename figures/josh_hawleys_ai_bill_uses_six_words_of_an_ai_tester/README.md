@@ -1,8 +1,10 @@
-# Josh Hawley's AI bill uses six words of an AI tester.
+# Josh Hawley's 2025 AI bill uses six words of an AI tester.
 
-![Two passages side by side. Apollo Research, December 2024, and the bill of Senators Hawley and Blumenthal, September 2025, share the words hiding its true capabilities and objectives. Below, five later and earlier passages on scheming, what the bill would do, and the number that decides which AI it covers.](CARD.png)
+![Two passages side by side. Apollo Research, December 2024, and the bill of Senators Hawley and Blumenthal, September 2025, share the words hiding its true capabilities and objectives. Below, five later and earlier passages on scheming, what the bill would do, and the number that decides which AI it covers.](CARD__v2.png)
 
-[The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
+The [older card](CARD.png) stands beside this one. The words now say 2025; the numbers are the same.
+
+[The card in words](ALT__v2.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390__v2.png) · [430 px](preview430__v2.png) · [1000 px](preview1000__v2.png)
 
 The six words are "hiding its true capabilities and objectives". They stand in a report of Apollo Research, which tests AI models for scheming, and nine months later in Hawley's bill, as one example of scheming. The bill's whole definition is wider.
 
@@ -38,9 +40,9 @@ Each as the people who use it use it, and beside it what the word does when it s
 
 | The word | Where it stands | How they use it | What it means for you |
 | --- | --- | --- | --- |
-| Scheming | in a bill in Congress | "hiding its true capabilities and objectives" ([Apollo Research](https://arxiv.org/pdf/2412.04984v1)) | Hawley's bill: the government has to test the biggest AI models for scheming. |
-| Eval | in a bill in Congress | "statement about the capabilities or propensities of an AI system" ([Apollo Research](https://www.apolloresearch.ai/blog/a-starter-guide-for-evals)) | Hawley's bill: skip the test program and pay at least $1 million a day. |
-| Pause | in a bill in Congress | "immediately pause for at least 6 months" ([Future of Life Institute](https://futureoflife.org/open-letter/pause-giant-ai-experiments/)) | Bernie Sanders's bill: no end before a new federal department is "fully staffed". |
+| Scheming | in a bill of the 119th Congress | "hiding its true capabilities and objectives" ([Apollo Research](https://arxiv.org/pdf/2412.04984v1)) | Hawley's bill: the government has to test the biggest AI models for scheming. |
+| Eval | in a bill of the 119th Congress | "statement about the capabilities or propensities of an AI system" ([Apollo Research](https://www.apolloresearch.ai/blog/a-starter-guide-for-evals)) | Hawley's bill: skip the test program and pay at least $1 million a day. |
+| Pause | in a bill of the 119th Congress | "immediately pause for at least 6 months" ([Future of Life Institute](https://futureoflife.org/open-letter/pause-giant-ai-experiments/)) | Bernie Sanders's bill: no end before a new federal department is "fully staffed". |
 | P(doom) | as a number in two bills | "the probability of very bad outcomes (e.g. human extinction)" ([PauseAI](https://pauseai.info/pdoom)) | A guess with a percent sign. Sanders put one, "10 to 20 percent", into two bills. |
 | Alignment | as "misalignment" in a bill | "generally aligned with human values" ([Anthropic](https://www.anthropic.com/news/core-views-on-ai-safety)) | Whose values? A defense bill lists "misalignment" and doesn't define it. |
 | Existential risk | in a law | "threatens the premature extinction of Earth-originating intelligent life …" ([Nick Bostrom, Oxford](https://existential-risk.com/concept.pdf)) | U.S. law says "human extinction" and orders a report on it every ten years. |
@@ -98,7 +100,7 @@ I searched 797 texts of 648 bills of the 119th Congress that touch on AI, all th
 
 "To scheme" stands in S. 5493 and in one House bill, H.R. 10538. Situational awareness stands near AI in one bill, H.R. 5300. It means the ordinary kind there, knowing what others are doing, not the essay's.
 
-## Where the bills stand
+## Where the bills stood on December 23, 2026
 
 The last step of each bill, in the record up to December 23, 2026. All seven are bills of the 119th Congress. A bill that has not become law when that Congress ends, on January 3, 2027, has to be filed again.
 
@@ -117,7 +119,7 @@ The last step of each bill, in the record up to December 23, 2026. All seven are
 1. **Six words can travel without anybody carrying them.** Apollo Research's findings were public and, it says, "covered by TIME and MIT Technology Review". Somebody on a senator's staff may simply have read them. The bill doesn't say who wrote the definition.
 2. **The bill's definition is wider.** It begins with deceiving "human designers or operators" and adds the shutdown. The words "misaligned goals" aren't in it.
 3. **The bill names no company.** Its tests belong to the Department of Energy. Outside testers come in only "to the extent feasible".
-4. **None of the bills named here has passed.** Hawley's went to the Senate Commerce Committee, and the Homeland Security Committee held a hearing. It ends with the 119th Congress on January 3, 2027, unless it is filed again.
+4. **None of the bills named here had passed by December 23, 2026.** Hawley's went to the Senate Commerce Committee, and the Homeland Security Committee held a hearing. It was a bill of the 119th Congress, and a bill ends with its Congress.
 5. **A definition is no scandal.** A law on AI needs words for what AI does, and the people who study it have them.
 6. **The line in California and New York isn't one rule for all.** Some duties are only for companies with more than $500 million a year.
 7. **The law on existential risk isn't only about AI.** It names "severe global pandemics, nuclear war, asteroid and comet impacts, supervolcanoes, sudden and severe changes to the climate, and intentional or accidental threats arising from the use and development of emerging technologies".

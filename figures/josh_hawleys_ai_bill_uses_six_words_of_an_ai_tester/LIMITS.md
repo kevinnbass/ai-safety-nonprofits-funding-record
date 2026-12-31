@@ -6,7 +6,7 @@
 
 **That Apollo Research would get work from the bill.** The bill names no company. Its tests are the Energy Department's.
 
-**That Hawley's bill is about to pass.** It had a hearing and no vote.
+**That Hawley's bill was about to pass.** It had a hearing and no vote.
 
 **That the six words are the bill's whole definition.** They are its first example. The definition covers any behavior of an AI to deceive the people who design or run it.
 
@@ -16,7 +16,7 @@
 
 **That a word is in no bill at all.** The count is over 648 AI bills of the 119th Congress, as of December 30, 2026. State bills are not in it.
 
-**That a word stands in a law as a word.** Compute threshold and responsible scaling don't stand there under these names. The number and the duty do. New York's law starts on January 1, 2027.
+**That a word stands in a law as a word.** Compute threshold and responsible scaling don't stand there under these names. The number and the duty do. New York's law applies from January 1, 2027.
 
 **What everybody in AI safety means.** Each definition is one group's or one author's. Others define the same word in other ways.
 

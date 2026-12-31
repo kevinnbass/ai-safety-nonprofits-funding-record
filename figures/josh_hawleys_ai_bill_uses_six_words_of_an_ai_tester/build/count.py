@@ -11,8 +11,9 @@ from PIL import Image, ImageChops
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import draw_card
+import draw_card__v2
 ROOT = Path(__file__).resolve().parent.parent
-TITLE = "Josh Hawley's AI bill uses six words of an AI tester."
+TITLE = "Josh Hawley's 2025 AI bill uses six words of an AI tester."
 SAME = 'hiding its true capabilities and objectives'
 OWN = {'scheming', 'misalignment', 'To scheme'}  # words named, not passages
 
@@ -37,7 +38,7 @@ def numbers(t):
 
 def check(args):
     W, S, B, Z = [draw_card.table(n) for n in ('the_words', 'the_passages', 'the_bill_search', 'the_bill_steps')]
-    page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
+    page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT__v2.txt')]
     need((len(W), len(S), len(B)) == (12, 66, 12), 'a row is missing')
     need([sum(r['where it stands'] == s for r in W) for s in ('law', 'bill', 'neither')] == [3, 5, 4], 'where the words stand')
     q = {r['key']: r for r in S}
@@ -84,7 +85,7 @@ def check(args):
         for x in numbers(text):
             need(x.strip(',') in known, name+' has a number that is in no table: '+x)
     need(round(int(q['sa_sum']['its words'].replace('$', '').replace(',', ''))/1e9, 1) == 9.3, 'the $9.3 billion')
-    need(all(x in page for x in ("The bill doesn't say who wrote the definition", 'None of the bills named here has passed', 'The bill names no company', "The bill's definition is wider", 'my reading', 'worked under a nonprofit when it published them', 'registered as a federal lobbyist')), 'a limit is missing')
+    need(all(x in page for x in ("The bill doesn't say who wrote the definition", 'None of the bills named here had passed by December 23, 2026', 'The bill names no company', "The bill's definition is wider", 'my reading', 'worked under a nonprofit when it published them', 'registered as a federal lobbyist')), 'a limit is missing')
     need(all(x in limits for x in ('It had a hearing and no vote', "The bill doesn't say. That Apollo Research drafted it is not shown", 'They are its first example', 'names nobody')), 'a limit is missing in LIMITS.md')
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:
         src = list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
@@ -116,13 +117,13 @@ def check(args):
         print(len(S), 'passages found in their documents.')
     for link in re.findall(r'\]\((?!https?:)([^)#]+)[^)]*\)', page+limits):
         need((ROOT/link).is_file(), 'local link '+link)
-    for n, im in draw_card.pictures():
+    for n, im in [*draw_card.pictures(), *draw_card__v2.pictures()]:
         with Image.open(ROOT/n) as saved:
             need(saved.size == im.size and ImageChops.difference(saved.convert('RGB'), im).getbbox() is None, 'Image differs: '+n)
     for line in (ROOT/'MANIFEST.sha256').read_text().splitlines():
         a, n = line.split('  ', 1)
         need(digest(ROOT/n) == a, n)
-    print('Card, previews and manifest match.')
+    print('Cards, previews and manifest match.')
     print('count: PASS')
 
 
