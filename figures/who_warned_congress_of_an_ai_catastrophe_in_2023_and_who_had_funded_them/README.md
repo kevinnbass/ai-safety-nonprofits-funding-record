@@ -1,18 +1,18 @@
-# Of 16 people from Anthropic or places one AI safety donor had funded, 9 warned Congress of an AI catastrophe in 2023. Of 100 others, 6 did.
+# Of 16 people from Anthropic or places one AI safety donor had funded, 9 warned Congress of an AI catastrophe in 2023. Of 102 others, 6 did.
 
-![AI catastrophe warnings: 9 of 16 donor-tied witnesses, 6 of 100 others. Everyone from outside government at Congress's 37 AI hearings of 2023. One square is one person. Two blocks of squares. Left: from Anthropic, or from a place that one AI safety donor had funded, 16 squares. 6 are dark red for a clear warning, 3 light red for a warning that could be read as milder, 7 gray for no such warning. Right: everyone without that tie, 100 squares. None is dark red, 6 are light red, 94 gray. Two quotations under the left block: "loss of control of superhuman AIs", Yoshua Bengio, Mila. "bioweapons for which we don't have reliable defenses", Jason Matheny, RAND. At the foot: The donor is Open Philanthropy, now Coefficient Giving, launched by an early investor in Anthropic. The money went to the employers, and nothing here shows that it changed what anyone said. Two AI readers who hadn't been told about the money each marked half of the words. With every doubtful line counted, it's 11 of 16 and 10 of 100. Left out: Sam Altman of OpenAI and one more person, whose ties are unclear, and government officials.](CARD.png)
+![AI catastrophe warnings: 9 of 16 donor-tied witnesses, 6 of 102 others. Everyone from outside government at Congress's 37 AI hearings of 2023. One square is one person. Two blocks of squares. Left: from Anthropic, or from a place that one AI safety donor had funded, 16 squares. 6 are dark red for a clear warning, 3 light red for a warning that could be read as milder, 7 gray for no such warning. Right: everyone without that tie, 102 squares. None is dark red, 6 are light red, 96 gray. Two quotations under the left block: "loss of control of superhuman AIs", Yoshua Bengio, Mila. "bioweapons for which we don't have reliable defenses", Jason Matheny, RAND. At the foot: The donor is Open Philanthropy, now Coefficient Giving, launched by an early investor in Anthropic. The money went to the employers, and nothing here shows that it changed what anyone said. Two AI readers who hadn't been told about the money marked 141 of the 144 appearances. With every doubtful line counted, it's 11 of 16 and 10 of 102. Left out: Sam Altman of OpenAI and one more person, whose ties are unclear, and government officials.](CARD.png)
 
-[The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [All 141 rows as a table](tables/WHOLE.tsv) · [The awards](tables/awards.tsv)
+[The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [All 144 rows as a table](tables/WHOLE.tsv) · [The awards](tables/awards.tsv)
 
-In 2023 Congress held 37 hearings with AI in their title. 118 people from outside government spoke there, some of them more than once.
+In 2023 Congress held 37 hearings with AI in their title. 120 people from outside government spoke there, some of them more than once.
 
 | People from outside government | People | Warned of a catastrophe | Of these, a clear warning |
 |---|---:|---:|---:|
 | **From Anthropic, or from a place that Open Philanthropy had funded** | **16** | **9** | **6** |
-| **Without that tie** | **100** | **6** | **0** |
+| **Without that tie** | **102** | **6** | **0** |
 | The tie is unclear | 2 | 1 | 0 |
 
-By appearances it is 11 of 22 with the tie, 6 of 103 without, 1 of 2 unclear. The 14 appearances of government officials are in the table and not in the count; 5 of the 14 warned.
+By appearances it is 11 of 22 with the tie, 6 of 105 without, 1 of 2 unclear. The 15 appearances of government officials are in the table and not in the count; 5 of the 15 warned.
 
 **The donor** is Open Philanthropy, now Coefficient Giving, launched by Facebook co-founder Dustin Moskovitz and Cari Tuna. ([Semafor](https://www.semafor.com/article/09/03/2026/coefficient-givings-ceo-on-silicon-valley-40-billion-philanthropy-boom), as quoted on [our page about the field](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/one_donor_almost_the_entire_field_and_the_anthropic_shares)) Good Ventures is their foundation. Moskovitz [took part](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems) in Anthropic's first round of investors in May 2021. On September 9, 2026 Moskovitz [wrote](https://bsky.app/profile/moskov.goodventures.org/post/3mv3y55klo22s): "Generally, we support almost the entire field, so if you hear someone on a podcast who isn't from industry or govt, they are probably related to one of these nonprofits." The whole exchange is [on this page](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/one_donor_almost_the_entire_field_and_the_anthropic_shares).
 
@@ -74,7 +74,7 @@ Eric Schmidt is counted without a tie, because Schmidt's employer had none. Anth
 
 **The hearings.** All hearings of 2023 on Congress.gov's list with artificial intelligence, AI or deepfake in the title, 37 that were held. Business meetings and postponed hearings are out.
 
-**The marks.** Two AI readers got the names, days and texts, one 69 appearances, the other 72. They weren't told about donors, employers' money or what the count was for. A: warns that AI could bring mass death, weapons of mass destruction made easier or loss of human control, or uses the words "catastrophic" or "existential" for AI's danger. B: grave harm to society, such as elections, jobs or war by mistake. C: ordinary harms or none. D: says that the great danger is exaggerated. A passing remark counts. The second mark is what a strict reader could give instead. **A clear warning** is an A without a second mark. The readers read some people whole and searched the words of others; the table says which.
+**The marks.** Two AI readers got the names, days and texts, one 69 appearances, the other 72. They weren't told about donors, employers' money or what the count was for. Three more appearances, two on September 27 and one on December 12, were added on December 31, 2026, when the witnesses of all 37 hearings were counted again from the printed lists. A third AI reader, who knew the count, read those three whole and marked them. A: warns that AI could bring mass death, weapons of mass destruction made easier or loss of human control, or uses the words "catastrophic" or "existential" for AI's danger. B: grave harm to society, such as elections, jobs or war by mistake. C: ordinary harms or none. D: says that the great danger is exaggerated. A passing remark counts. The second mark is what a strict reader could give instead. **A clear warning** is an A without a second mark. The readers read some people whole and searched the words of others; the table says which.
 
 **The tie.** The place where the person worked had an award from Open Philanthropy, or money from Good Ventures, dated before the hearing, or it was Anthropic. At a university only the person's own center or lab counts. Small sums count, too. A person counts once, and has the tie if it was there at one of the appearances. Then the marks were joined with the money.
 
@@ -82,15 +82,15 @@ Eric Schmidt is counted without a tie, because Schmidt's employer had none. Anth
 
 | Count by people | With the tie | Without |
 |---|---:|---:|
-| As marked | 9 of 16 | 6 of 100 |
-| Only clear warnings | 6 of 16 | 0 of 100 |
-| Also those where A is only the second mark | 11 of 16 | 10 of 100 |
-| Sam Altman and Jeffrey Ding moved to the tie | 10 of 18 | 6 of 100 |
-| Altman and Ding moved to no tie | 9 of 16 | 7 of 102 |
+| As marked | 9 of 16 | 6 of 102 |
+| Only clear warnings | 6 of 16 | 0 of 102 |
+| Also those where A is only the second mark | 11 of 16 | 10 of 102 |
+| Sam Altman and Jeffrey Ding moved to the tie | 10 of 18 | 6 of 102 |
+| Altman and Ding moved to no tie | 9 of 16 | 7 of 104 |
 
 ## After 2023
 
-2023 was picked after a first look at the years to 2026. The later years look different. By one reading, not checked by a second, 24 people from outside government warned Congress of an AI catastrophe from 2024 to 2026. 10 had such a tie, 14 didn't. That reading took all hearings, not only those with AI in the title. Four of the 14:
+2023 was picked after a first look at the years to 2026. The later years look different. By one AI reader's count, 24 people from outside government warned Congress of an AI catastrophe from 2024 to 2026. 10 had such a tie, 14 didn't. That reading took all hearings, not only those with AI in the title. Four of the 14:
 
 | Day | Who | Place | Words |
 |---|---|---|---|
@@ -99,7 +99,7 @@ Eric Schmidt is counted without a tie, because Schmidt's employer had none. Anth
 | [2025-06-25](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118428) | Mark Beall | AI Policy Network | "potential catastrophic issues with very advanced AI systems that human beings may lose control of" |
 | [2026-12-10](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119635) | Neil Chilson | Abundance Institute | "the irreversible loss of human control over a system" |
 
-## All 141 appearances
+## All 144 appearances
 
 | Day | Who | Place | Tie | Mark | Words that decided it |
 |---|---|---|---|---|---|
@@ -178,6 +178,8 @@ Eric Schmidt is counted without a tie, because Schmidt's employer had none. Anth
 | [2023-09-20](https://www.govinfo.gov/content/pkg/CHRG-118shrg57363/html/CHRG-118shrg57363.htm) | Melissa Koide | Director and CEO, FinRegLab, and Former Deputy Assistant Secretary for Consumer Policy, Department of the Treasury | no tie | C | "provide inaccurate information, discriminatory or otherwise harmful outputs, and expose sensitive information" |
 | [2023-09-20](https://www.govinfo.gov/content/pkg/CHRG-118shrg57363/html/CHRG-118shrg57363.htm) | Daniel Gorfine | Founder and CEO, Gattaca Horizons, LLC; Adjunct Professor of Law, Georgetown University; and Former Chief Innovation Off | no tie | C | "the potential for perpetuating bias, infringing on data privacy and IP, failing to operate as expected, and advancing frauds and scams" |
 | [2023-09-20](https://www.govinfo.gov/content/pkg/CHRG-118shrg57363/html/CHRG-118shrg57363.htm) | Michael Wellman | Professor, Computer Science and Engineering, University of Michigan | no tie | C | "The danger, of course, is that when an AI can make a mistake, it can be deployed at large scale, systematically." |
+| [2023-09-27](https://www.govinfo.gov/content/pkg/CHRG-118shrg53678/html/CHRG-118shrg53678.htm) | Steve Simon | Secretary of State, State of Minnesota | government | C or B | "Artificial intelligence is not a threat to American democracy in and of itself, but it is an emerging and powerful amplifier of existing threats." |
+| [2023-09-27](https://www.govinfo.gov/content/pkg/CHRG-118shrg53678/html/CHRG-118shrg53678.htm) | Trevor Potter | Founder and President, Campaign Legal Center; Former Commissioner and Chairman of the Federal Election Commission | no tie | B or C | "Unchecked, the deceptive use of AI could make it virtually impossible to determine who is truly speaking in a political communication" / "at stake is the very fabric of our democracy" |
 | [2023-09-27](https://www.govinfo.gov/content/pkg/CHRG-118shrg53678/html/CHRG-118shrg53678.htm) | Maya Wiley | President and CEO, the Leadership Conference on Civil and Human Rights, Washington, DC | no tie | B or C | "The proliferation of AI-generated content could accelerate the loss of trust in the integrity and security of our overall election system and dramatically interfere with the right to vote." |
 | [2023-09-27](https://www.govinfo.gov/content/pkg/CHRG-118shrg53678/html/CHRG-118shrg53678.htm) | Neil Chilson | Senior Research Fellow, Center for Growth and Opportunity, Utah State University, Logan, Utah | no tie | C or D | "AI will facilitate more political speech, but there is no reason to think that it will shift the ratio of truth to deception." / "The threat from generative AI tools to elections may be small relative to other threats" |
 | [2023-09-27](https://www.govinfo.gov/content/pkg/CHRG-118shrg53678/html/CHRG-118shrg53678.htm) | Ari Cohn | Free Speech Counsel, Techfreedom, Washington, DC | no tie | D or C | "There is simply no evidence that AI poses a unique threat to our political discussion and conversation." / "Reflexive legislation, prompted by fear of the next technological boogeyman, will not safeguard us." |
@@ -238,6 +240,7 @@ Eric Schmidt is counted without a tie, because Schmidt's employer had none. Anth
 | [2023-12-06](https://www.govinfo.gov/content/pkg/CHRG-118hhrg54392/html/CHRG-118hhrg54392.htm) | Kate Goodloe | Managing Director, BSA, The Software Alliance | no tie | C | "There are also significant risks if AI is not developed and deployed responsibly." |
 | [2023-12-06](https://www.govinfo.gov/content/pkg/CHRG-118hhrg54392/html/CHRG-118hhrg54392.htm) | Ross Nodurft | Executive Director, Alliance for Digital Innovation | no tie | C | "I am very concerned that it is going to lead to risk-averse views of AI" |
 | [2023-12-06](https://www.govinfo.gov/content/pkg/CHRG-118hhrg54392/html/CHRG-118hhrg54392.htm) | Rumman Chowdhury | Responsible AI Fellow, Berkman Klein Center for Internet & Society, Harvard University | no tie | C | "We already have significant evidence of AI systems in use today that infringe upon basic civil and human rights." |
+| [2023-12-12](https://www.govinfo.gov/content/pkg/CHRG-118hhrg56783/html/CHRG-118hhrg56783.htm) | Ian Swanson | Chief Executive Officer and Founder, Protect AI | no tie | C or B | "This situation potentially sets the stage for a major security vulnerability akin to the solar winds incident, posing a substantial threat to national security and interest." / "My intention today is not to alarm" |
 | [2023-12-12](https://www.govinfo.gov/content/pkg/CHRG-118hhrg56783/html/CHRG-118hhrg56783.htm) | Debbie Taylor Moore | Senior Partner and Vice President, Global Cybersecurity, IBM Consulting: | no tie | C or D | "rationalize the threat to minimize hype and disinformation." / "preparation for potential disaster, you know, catastrophe, if you will, really is rooted in exercises." |
 | [2023-12-12](https://www.govinfo.gov/content/pkg/CHRG-118hhrg56783/html/CHRG-118hhrg56783.htm) | Timothy O'Neill | Chief Information Security Officer, Product Security Vice President, Hitachi Vantara: | no tie | C | "In OT, risk assessment often focuses on the physical safety of workers and the environment. AI deployment in industrial settings can pose risks if not managed properly, such as machinery malfunctions or accidents." |
 | [2023-12-12](https://www.govinfo.gov/content/pkg/CHRG-118hhrg56783/html/CHRG-118hhrg56783.htm) | Alex Stamos | Chief Trust Officer, SentinelOne: | no tie | B or A | "it will be able to intelligently figure out, Oh, this bug here, this bug here, and take down the power grid, even if you have an air gap." / "That's what really scares me is that you'll have groups that used to not have the ability to run large professional troll farms to create all this content" |

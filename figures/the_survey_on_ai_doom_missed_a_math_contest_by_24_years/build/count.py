@@ -8,7 +8,8 @@ sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT/'build'))
 SECOND = (19, 7, 3)                                                  # the second reader: sooner, not yet, on time
-SOONER, NOT_YET, ON_TIME, TASKS = 20, 6, 2, 15                       # the one place where the count stands
+SOONER, NOT_YET, ON_TIME, UNDECIDED, TASKS = 19, 3, 3, 3, 15           # the one place where the count stands
+RULING = 2023.46                                                     # the judges in Asterisk, June 2023
 
 
 def need(ok, what):
@@ -38,38 +39,40 @@ def check(papers):
             off = named-float(r['year_done'])
             need(abs(off-float(r['off_by'])) < 0.051, 'off by: '+r['task'])
             res = 'sooner' if off > 1 else 'on time' if off >= -1 else 'later'
+            last = min(float(r['year_done'])+1, RULING) if '.' not in r['year_done'] else float(r['year_done'])
+            need(res != 'sooner' or named-last > 1, 'not sooner by the last day of the year: '+r['task'])
         else:
-            res = 'not yet' if named <= 2025.95 else 'open'
+            res = 'not yet' if named+1 < RULING else 'not decided'
         need(res == r['result'], f"result: {r['survey']} {r['task']}")
         need(f"| {r['survey']} | {r['task']} | {named:.1f} |" in page, 'not on the page: '+r['task'])
     n = Counter(r['result'] for r in T)
-    need((n['sooner'], n['not yet'], n['on time'], len({r['task'] for r in T})) == (SOONER, NOT_YET, ON_TIME, TASKS), f'the count: {dict(n)}')
-    N, miss = len(T), SOONER+NOT_YET
+    need((n['sooner'], n['not yet'], n['on time'], n['not decided'], len({r['task'] for r in T})) == (SOONER, NOT_YET, ON_TIME, UNDECIDED, TASKS), f'the count: {dict(n)}')
+    N = len(T)
     W = rows('tables/two_readers.tsv')
     second = Counter(r['second_reader'] for r in W if r['counted_by_the_second'] == 'yes')
-    need((second['sooner'], second['not yet'], second['on time']) == SECOND and sum(SECOND[:2]) == miss, f'the second reader: {dict(second)}')
+    need((second['sooner'], second['not yet'], second['on time']) == SECOND and SECOND[0] == SOONER, f'the second reader: {dict(second)}')
     need({(r['survey'], r['task'], r['result']) for r in T} == {(r['survey'], r['task'], r['first_reader']) for r in W if r['first_reader'] != 'left out'}, 'the first reader in the table of two')
     B = [r for r in rows('tables/second_reader_all_103_dates.tsv') if r['as_asked'] == 'yes' and r['result'] in ('sooner', 'not yet', 'on time')]
     tally = lambda q: tuple(sum(r['result'] == k for r in q) for k in ('sooner', 'not yet', 'on time'))
-    need(tally([r for r in B if r['done_before_the_question'] != 'yes']) == (25, 7, 3) and '| 35 | 25 | 7 | 3 | 32 |' in page, 'the second reader, 35 dates')
+    need(tally([r for r in B if r['done_before_the_question'] != 'yes']) == (25, 7, 3) and '| 35 | 25 | 7 | 3 |' in page, 'the second reader, 35 dates')
     need(tally([r for r in B if r['done_before_the_question'] == 'no']) == SECOND, 'the second reader, 29 dates')
-    need(tally([r for r in B if float(r['year_named']) < 2026]) == (10, 7, 3) and '| 20 | 10 | 7 | 3 | 17 |' in page, 'the second reader, 20 dates')
-    agree = sum(r['first_reader'] in ('sooner', 'not yet') and r['first_reader'] == r['second_reader'] for r in W)
+    need(tally([r for r in B if float(r['year_named']) < 2026]) == (10, 7, 3) and '| 20 | 10 | 7 | 3 |' in page, 'the second reader, 20 dates')
+    agree = sum(r['first_reader'] == r['second_reader'] == 'sooner' and r['counted_by_the_second'] == 'yes' for r in W)
     both = {(r['survey'], r['task']) for r in W if r['first_reader'] == 'on time' or (r['second_reader'] == 'on time' and r['counted_by_the_second'] == 'yes')}
-    need(len(both) == 4 and {s for s, _ in both} == {'2016'} and 'together name four' in page, f'on time in either list: {both}')
-    need(f'{agree} misses are the same in both' in page and f'only {agree} of them' in limits, 'the misses that both have')
-    need(f'Of the {N} dates in the three surveys that the first reader could judge, {miss} missed' in page and f'{N} of its dates are judged here. {miss} missed' in alt, 'the count in words')
-    need({(r['survey'], r['task']) for r in A if r['group'] == 'counted'} == {(r['survey'], r['task']) for r in T}, 'the 28 among all')
+    need(len(both) == 5 and {s for s, _ in both} == {'2016'} and 'together name five' in page, f'on time in either list: {both}')
+    need(f'{agree} of them are the same' in page and f'only {agree} of them' in limits, 'the dates that both have')
+    need(f"Of the {N} dates of the three surveys in the first reader's list, {SOONER} were more than a year too late" in page and f'Of {N} of its dates, {SOONER} were more than a year too late' in alt and f'undecided: {N-SOONER}.' in alt and f'| First reader | {N} | {SOONER} | {NOT_YET} | {ON_TIME} | {UNDECIDED} |' in page, 'the count in words')
+    need({(r['survey'], r['task'], r['result']) for r in A if r['group'] == 'counted'} == {(r['survey'], r['task'], r['result']) for r in T}, 'the 28 among all')
     need(Counter(r['survey'] for r in A) == {'2016': 32, '2022': 32, '2023': 39}, 'tasks a survey')
     g = Counter(r['group'].split(' ')[0]+(' ahead' if r['group'].endswith('ahead') else '') for r in A)
     need((g['a'], g['met'], g['the ahead'], g['the']) == (12, 10, 40, 13), f'the other dates: {g}')
     need(all(r['result'] == 'sooner' for r in A if r['group'].split(' ')[0] in ('a', 'met')), 'the 22 left out are all too late')
     for r in C:
         gap = float(r['named_year'])-float(r['happened_year'])
-        need(r['gap_label'] == f'{round(gap)} years' or (r['task'] == 'Olympiad gold' and int(r['named_year'])-int(float(r['happened_year'])) == int(r['gap_label'].split()[0])), 'gap: '+r['task']+' '+r['asked'])
+        need(r['gap_label'] == f'{round(gap)} years' or (r['task'] == 'Olympiad gold level' and int(r['named_year'])-int(float(r['happened_year'])) == int(r['gap_label'].split()[0])), 'gap: '+r['task']+' '+r['asked'])
         need(r['task'] != 'Putnam contest' or any(t['survey'] == r['asked'][-4:] and t['task'].startswith('Putnam') and t['year_named'] == r['named_year'] and t['year_done'] == r['happened_year'] for t in T), 'card against table')
         need(r['named_label'] in alt and r['gap_label'] in alt, 'card in words')
-    need(f'of {N} would have missed' in limits and f'{miss-3} of {N}' in limits and f'{miss-1} of {N}' in limits, 'LIMITS')
+    need(f'{SOONER-1} of {N-1}' in limits and f'{SOONER+2} of {N}' in limits and f'{SOONER+1} of {N}' in limits, 'LIMITS')
     if papers:
         P = {}
         for i, r in S.items():
@@ -95,7 +98,7 @@ def check(papers):
     for l in (ROOT/'MANIFEST.sha256').read_text().splitlines():
         h, name = l.split('  ', 1)
         need(digest(ROOT/name) == h, 'manifest: '+name)
-    print(f'{N} dates, {TASKS} tasks: {SOONER} sooner, {NOT_YET} not yet, {ON_TIME} on time, {miss} missed.')
+    print(f'{N} dates, {TASKS} tasks: {SOONER} sooner, {NOT_YET} not yet, {ON_TIME} on time, {UNDECIDED} not decided.')
     print('count: PASS')
 
 

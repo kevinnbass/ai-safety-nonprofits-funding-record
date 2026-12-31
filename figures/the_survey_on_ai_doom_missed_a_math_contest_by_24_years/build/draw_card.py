@@ -7,9 +7,10 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT/'build'))
 from bigcard import font, curl, W, L, R, PAPER, INK, SEC, RULE, RUST, GRAY
 TITLE = ['The survey on AI doom missed', 'a math contest by *24 years*']
+TASK = 70                                                       # the size at which the longest task ends left of its dot
 SUB = 'When would AI match the best at math? Hollow: the year they named. Full: the day it happened.'
-FOOT = ['Named year: when AI researchers saw an even chance. 45 answered on the Putnam in 2016. Olympiad: a tournament, six experts.',
-        'The 28 are 15 tasks. "Not there yet": by the ruling of judges in June 2023. A second reader also counts 26 misses, out of 29.',
+FOOT = ['Named year: an even chance. 45 answered on the Putnam in 2016. Olympiad: a tournament, six experts; it marks 2025 as "projected."',
+        'The 28 are 15 tasks. The 9: 3 within a year, 3 not there by June 2023, 3 with a later date. A second reader also has 19, out of 29.',
         'Sources: arXiv 1705.08807, Table S5; arXiv 2401.02843, Figure 2; MathArena; Forecasting Research Institute; Asterisk.']
 
 
@@ -49,7 +50,7 @@ def draw():
         m = top+60+step*i+step*0.56
         a, b = at(float(r['happened_year'])), at(float(r['named_year']))
         g.rectangle((A-20, m-95, a-60, m+85), fill=PAPER)
-        t(A-20, m-14, r['task'], font(76, 680))
+        t(A-20, m-14, r['task'], font(TASK, 680))
         t(A-20, m+68, r['asked'], font(66, 520), SEC)
         g.line((a, m, b, m), fill=RUST, width=14)
         g.ellipse((a-34, m-34, a+34, m+34), fill=RUST)
@@ -64,21 +65,20 @@ def draw():
             t(b+58, m+22, r['named_label'], hf, INK, 'ls')
     y = bottom+230
     D = rows('the_28_dates.tsv')
-    n = {k: sum(r['result'] == k for r in D) for k in ('sooner', 'not yet', 'on time')}
+    sooner = sum(r['result'] == 'sooner' for r in D)
     f = font(84, 650, True)
-    t(L, y, f'{len(D)} of its dates are judged here. ', f)
-    t(L+f.getlength(f'{len(D)} of its dates are judged here. '), y, f"{n['sooner']+n['not yet']} missed by more than a year.", f, RUST)
+    t(L, y, f'Of {len(D)} of its dates, ', f)
+    t(L+f.getlength(f'Of {len(D)} of its dates, '), y, f'{sooner} were more than a year too late.', f, RUST)
     y += 100
-    d, gap, sep = 66, 14, 96
-    room = (R-L-2*sep-len(D)*d)/(len(D)-3)
-    gap = min(room, 24)
+    d, gap, sep = 66, 24, 96
     x = L
-    for k, name in (('sooner', 'AI came sooner'), ('not yet', 'Not there yet'), ('on time', 'On time')):
+    for k, color, name in ((sooner, RUST, 'AI came sooner'), (len(D)-sooner, GRAY, 'On time, later or undecided')):
         s = x
-        for _ in range(n[k]):
-            g.ellipse((x, y-d/2, x+d, y+d/2), fill=RUST if k == 'sooner' else GRAY if k == 'on time' else INK)
+        for _ in range(k):
+            g.ellipse((x, y-d/2, x+d, y+d/2), fill=color)
             x += d+gap
-        t(s, y+104, f'{name}: {n[k]}', font(62, 620))
+        assert s+font(62, 620).getlength(f'{name}: {k}') <= R
+        t(s, y+104, f'{name}: {k}', font(62, 620))
         x += sep-gap
     y += 170
     f = font(45, 500)

@@ -7,15 +7,15 @@ survey	task	year_named	how_read	year_done	off_by	result	why	source
 2016	5 km race, robot against the fastest humans	2027.8	Table S5, median	2026.30	1.5	sooner	April 19, 2026: 21 km in 50:26, faster than the human record of about 57 minutes	S9
 2016	Learn to sort long lists	2022.2	Table S5, median	2022	0.2	on time	ruling in Asterisk, June 2023	S4
 2016	Simple Python code	2024.2	Table S5, median	2021	3.2	sooner	ruling in Asterisk, June 2023	S4
-2016	Answer factoid questions with the web	2023.2	Table S5, median	2022	1.2	sooner	ruling in Asterisk, June 2023	S4
+2016	Answer factoid questions with the web	2023.2	Table S5, median	2022.9	0.3	on time	ruling in Asterisk, June 2023, by the month of ChatGPT	S4
 2016	Answer open-ended fact questions with the web	2025.8	Table S5, median	2022	3.8	sooner	ruling in Asterisk, June 2023	S4
 2016	Good answers to undecided questions	2026	Table S5, median	2022	4.0	sooner	ruling in Asterisk, June 2023	S4
 2016	High school history essay	2025.6	Table S5, median	2023	2.6	sooner	ruling in Asterisk, June 2023	S4
 2016	Explain its own moves in a game	2026.2	Table S5, median	2022	4.2	sooner	ruling in Asterisk, June 2023	S4
 2016	Win the World Series of Poker	2019.6	Table S5, median	2019	0.6	on time	ruling in Asterisk, June 2023	S4
 2022	Putnam math competition, as well as the best humans	2033.6	read from Figure 2	2025.93	7.7	sooner	103 of 120 points from the graders of the contest of December 6, 2025, within the top 3 of 4,329 people	S3
-2022	Beat the best StarCraft players	2025.0	read from Figure 2			not yet	ruling in Asterisk, June 2023	S4
-2022	Angry Birds better than the best humans	2024.5	read from Figure 2			not yet	ruling in Asterisk, June 2023	S4
+2022	Beat the best StarCraft players	2025.0	read from Figure 2			not decided	not yet by the ruling in Asterisk of June 2023, and the date came later	S4
+2022	Angry Birds better than the best humans	2024.5	read from Figure 2			not decided	not yet by the ruling in Asterisk of June 2023, and the date came later	S4
 2022	5 km race, robot against the fastest humans	2033.0	read from Figure 2	2026.30	6.7	sooner	April 19, 2026: 21 km in 50:26, faster than the human record of about 57 minutes	S9
 2022	Learn to sort long lists	2028.5	read from Figure 2	2022	6.5	sooner	ruling in Asterisk, June 2023	S4
 2022	Answer factoid questions with the web	2026.9	read from Figure 2	2022	4.9	sooner	ruling in Asterisk, June 2023	S4
@@ -24,6 +24,6 @@ survey	task	year_named	how_read	year_done	off_by	result	why	source
 2022	High school history essay	2024.8	read from Figure 2	2023	1.8	sooner	ruling in Asterisk, June 2023	S4
 2022	Explain its own moves in a game	2032.6	read from Figure 2	2022	10.6	sooner	ruling in Asterisk, June 2023	S4
 2023	Putnam math competition, as well as the best humans	2031.1	read from Figure 2	2025.93	5.2	sooner	103 of 120 points from the graders of the contest of December 6, 2025, within the top 3 of 4,329 people	S3
-2023	Angry Birds better than the best humans	2025.1	read from Figure 2			not yet	ruling in Asterisk, June 2023	S4
+2023	Angry Birds better than the best humans	2025.1	read from Figure 2			not decided	not yet by the ruling in Asterisk of June 2023, and the date came later	S4
 2023	5 km race, robot against the fastest humans	2031.4	read from Figure 2	2026.30	5.1	sooner	April 19, 2026: 21 km in 50:26, faster than the human record of about 57 minutes	S9
 2023	Solve a long-standing unsolved problem in mathematics	2050	text, page 4	2026.38	23.6	sooner	May 20, 2026: an AI of OpenAI disproved the unit distance conjecture of 1946	S10
