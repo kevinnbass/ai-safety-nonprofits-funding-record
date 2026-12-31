@@ -1,0 +1,51 @@
+source_id	what	address	file	sha256_of_the_saved_file
+S1	Coefficient Giving, once Open Philanthropy, the list of its awards, copy of Dec. 23, 2026	https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv	funder_list_2026-12-23.tsv	1c908f2d3941680657b7266060ff9af0e5b323bc1bde6b6da0bf83887ac50cbc
+S2	Good Ventures, tax returns (Form 990-PF), the lines of its grants; the address is the year to June 30, 2023	https://raw.githubusercontent.com/kevinnbass/nvidia-doj-letter-network/main/sources/irs/202441369349105564_public.xml	good_ventures_returns_lines.tsv	e8748059e571ed709a05f9b8c55a584f46ca4873952c03169b61cac261687cc2
+S3	Anthropic on its first round of investors, May 28, 2021	https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems	anthropic_20210528.html	46194fa76cfc60e6ca24dff2f936f3da7b0a933940a42e58f32c79aca607bccd
+S4	CSET on its funding, August 25, 2021	https://cset.georgetown.edu/article/new-grant-agreement-boosts-cset-funding-to-more-than-100-million-over-five-years/	cset_20210825.html	0a6fdcccdf1e20ad464f85249980b684c3be6ff6f513a33223bb17829aaaeddd
+S5	The House's form for witnesses, filled in for December 6, 2023	https://docs.house.gov/meetings/GO/GO12/20231206/116650/HHRG-118-GO12-TTF-HammondS-20231206.pdf	house_form_hammond_20231206.pdf	9c33efb2caef4780091434eaf0a506cf8e1a1c838bca1cc8627472ba08051fa8
+S6	Stanford on the AI Index, an initiative at its Institute for Human-Centered AI	https://hai.stanford.edu/ai-index	hai_ai_index.html	d4c468ad73c5dbb309b4089c24aa33f809ca4a27293c05ddaf31bd0311a8a61d
+S7	William Hannas, written statement, October 19, 2023	https://docs.house.gov/meetings/JU/JU03/20231019/116383/HHRG-118-JU03-Wstate-HannasW-20231019.pdf	statement_hannas_20231019.pdf	bb9d47f1ac96f9021cf72edbd161ee3a2a6660b8dcb620a9c7dfb9ea0c848fb9
+S8	Samuel Hammond, written statement, December 6, 2023	https://docs.house.gov/meetings/GO/GO12/20231206/116650/HHRG-118-GO12-Wstate-HammondS-20231206.pdf	statement_hammond_20231206.pdf	dd3d6e2d89370c1515dfbcda85b561a62c4e88ec33425732f1a8e54a42fd5484
+S9	Yoshua Bengio, written statement, July 25, 2023	https://www.judiciary.senate.gov/imo/media/doc/2023-07-26_-_testimony_-_bengio.pdf	statement_bengio_20230725.pdf	26708c0cf80da06581103619ad303c765f61490b4cf72b668a58091ed369a344
+S10	Stuart Russell, written statement, July 25, 2023	https://www.judiciary.senate.gov/imo/media/doc/2023-07-26_-_testimony_-_russell.pdf	statement_russell_20230725.pdf	4aec8bd2f74f21f0b63e21faea26b78e6217f2d7a6a1f4a8f7b1ef96da5c91e1
+S11	Hearing of September 7, 2023, print; page 109 has the answers of Anna Puglisi	https://www.govinfo.gov/content/pkg/CHRG-118shrg55571/pdf/CHRG-118shrg55571.pdf	hearing_20230907.pdf	16bff4c80de3730e5221b058c8ac80d7474f63f4ee88c574d571e4a4f9d4e24c
+S12	Merve Hickok, written statement, March 8, 2023	https://docs.house.gov/meetings/GO/GO12/20230308/115432/HHRG-118-GO12-Wstate-HickokM-20230308.pdf	statement_hickok_20230308.pdf	e4b812bdf38a5531953cfb3c0bc44d73b61f705c297f0468b988adfb3866b50f
+S13	Dustin Moskovitz on Bluesky, September 9, 2026; the post whole on our page on it	https://bsky.app/profile/moskov.goodventures.org/post/3mv3y55klo22s	-	-
+H1	Hearing of 2023-03-08: ADVANCES IN AI: ARE WE READY FOR A TECH REVOLUTION?	https://www.govinfo.gov/content/pkg/CHRG-118hhrg51473/html/CHRG-118hhrg51473.htm	-	-
+H2	Hearing of 2023-03-08: ARTIFICIAL INTELLIGENCE: RISKS AND OPPORTUNITIES	https://www.govinfo.gov/content/pkg/CHRG-118shrg52483/html/CHRG-118shrg52483.htm	-	-
+H3	Hearing of 2023-03-09: DEFENSE IN A DIGITAL ERA: ARTIFICIAL INTELLIGENCE, INFORMATION TECHNOLOGY, AND SECURING THE DEPARTMENT OF DEFENSE	https://www.govinfo.gov/content/pkg/CHRG-118hhrg52381/html/CHRG-118hhrg52381.htm	-	-
+H4	Hearing of 2023-04-19: THE STATE OF ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING APPLICATIONS TO IMPROVE DEPARTMENT OF DEFENSE OPERATIONS	https://www.govinfo.gov/content/pkg/CHRG-118shrg60389/html/CHRG-118shrg60389.htm	-	-
+H5	Hearing of 2023-05-16: ARTIFICIAL INTELLIGENCE IN GOVERNMENT	https://www.govinfo.gov/content/pkg/CHRG-118shrg52785/html/CHRG-118shrg52785.htm	-	-
+H6	Hearing of 2023-05-16: OVERSIGHT OF A.I.: RULES FOR ARTIFICIAL INTELLIGENCE	https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/html/CHRG-118shrg52706.htm	-	-
+H7	Hearing of 2023-05-17: ARTIFICIAL INTELLIGENCE AND INTELLECTUAL PROPERTY: PART I - INTEROPERABILITY OF AI AND COPYRIGHT LAW	https://www.govinfo.gov/content/pkg/CHRG-118hhrg52318/html/CHRG-118hhrg52318.htm	-	-
+H8	Hearing of 2023-06-07: ARTIFICIAL INTELLIGENCE AND INTELLECTUAL PROPERTY--PART I: PATENTS, INNOVATION, AND COMPETITION	https://www.govinfo.gov/content/pkg/CHRG-118shrg53115/html/CHRG-118shrg53115.htm	-	-
+H9	Hearing of 2023-06-13: ARTIFICIAL INTELLIGENCE AND HUMAN RIGHTS	https://www.govinfo.gov/content/pkg/CHRG-118shrg52709/html/CHRG-118shrg52709.htm	-	-
+H10	Hearing of 2023-06-22: ARTIFICIAL INTELLIGENCE: ADVANCING INNOVATION TOWARDS THE NATIONAL INTEREST	https://www.govinfo.gov/content/pkg/CHRG-118hhrg52499/html/CHRG-118hhrg52499.htm	-	-
+H11	Hearing of 2023-07-12: ARTIFICIAL INTELLIGENCE AND INTELLECTUAL PROPERTY--PART II: COPYRIGHT	https://www.govinfo.gov/content/pkg/CHRG-118shrg53116/html/CHRG-118shrg53116.htm	-	-
+H12	Hearing of 2023-07-18: MAN AND MACHINE: ARTIFICIAL INTELLIGENCE ON THE BATTLEFIELD	https://www.govinfo.gov/content/pkg/CHRG-118hhrg53627/html/CHRG-118hhrg53627.htm	-	-
+H13	Hearing of 2023-07-25: OVERSIGHT OF A.I.: PRINCIPLES FOR REGULATION	https://www.govinfo.gov/content/pkg/CHRG-118shrg53503/html/CHRG-118shrg53503.htm	-	-
+H14	Hearing of 2023-09-07: RECENT ADVANCES IN ARTIFICIAL INTELLIGENCE AND THE DEPARTMENT OF ENERGY'S ROLE IN ENSURING U.S. COMPETITIVENESS AND SECURITY IN EMERGING TECHNOLOGIES	https://www.govinfo.gov/content/pkg/CHRG-118shrg55571/html/CHRG-118shrg55571.htm	-	-
+H15	Hearing of 2023-09-12: OVERSIGHT OF A.I.: LEGISLATING ON ARTIFICIAL INTELLIGENCE	https://www.govinfo.gov/content/pkg/CHRG-118shrg53879/html/CHRG-118shrg53879.htm	-	-
+H16	Hearing of 2023-09-12: THE NEED FOR TRANSPARENCY IN ARTIFICIAL INTELLIGENCE	https://www.govinfo.gov/content/pkg/CHRG-118shrg59704/html/CHRG-118shrg59704.htm	-	-
+H17	Hearing of 2023-09-14: GOVERNING AI THROUGH ACQUISITION AND PROCUREMENT	https://www.govinfo.gov/content/pkg/CHRG-118shrg53707/html/CHRG-118shrg53707.htm	-	-
+H18	Hearing of 2023-09-14: HOW ARE FEDERAL AGENCIES HARNESSING ARTIFICIAL INTELLIGENCE?	https://www.govinfo.gov/content/pkg/CHRG-118hhrg53382/html/CHRG-118hhrg53382.htm	-	-
+H19	Hearing of 2023-09-19: OPEN HEARING: ADVANCING INTELLIGENCE IN THE ERA OF ARTIFICIAL INTELLIGENCE: ADDRESSING THE NATIONAL SECURITY IMPLICATIONS OF AI	https://www.govinfo.gov/content/pkg/CHRG-118shrg53570/html/CHRG-118shrg53570.htm	-	-
+H20	Hearing of 2023-09-20: ARTIFICIAL INTELLIGENCE IN FINANCIAL SERVICES	https://www.govinfo.gov/content/pkg/CHRG-118shrg57363/html/CHRG-118shrg57363.htm	-	-
+H21	Hearing of 2023-09-27: AI AND THE FUTURE OF OUR ELECTIONS	https://www.govinfo.gov/content/pkg/CHRG-118shrg53678/html/CHRG-118shrg53678.htm	-	-
+H22	Hearing of 2023-10-18: BALANCING KNOWLEDGE AND GOVERNANCE: FOUNDATIONS FOR EFFECTIVE RISK MANAGEMENT OF ARTIFICIAL INTELLIGENCE	https://www.govinfo.gov/content/pkg/CHRG-118hhrg53782/html/CHRG-118hhrg53782.htm	-	-
+H23	Hearing of 2023-10-18: Safeguarding Data and Innovation: Building the Foundation for the Use of Artificial Intelligence	https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116481	-	-
+H24	Hearing of 2023-10-19: IP AND STRATEGIC COMPETITION WITH CHINA: PART III--IP THEFT, CYBERSECURITY, AND AI	https://www.govinfo.gov/content/pkg/CHRG-118hhrg53827/html/CHRG-118hhrg53827.htm	-	-
+H25	Hearing of 2023-10-19: “The Role of Artificial Intelligence in Powering America’s Energy Future”	https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116494	-	-
+H26	Hearing of 2023-10-31: AI AND THE FUTURE OF WORK: MOVING FORWARD TOGETHER	https://www.govinfo.gov/content/pkg/CHRG-118shrg54521/html/CHRG-118shrg54521.htm	-	-
+H27	Hearing of 2023-11-08: ADVANCES IN DEEPFAKE TECHNOLOGY	https://www.govinfo.gov/content/pkg/CHRG-118hhrg54071/html/CHRG-118hhrg54071.htm	-	-
+H28	Hearing of 2023-11-08: AVOIDING A CAUTIONARY TALE: POLICY CONSIDERATIONS FOR ARTIFICIAL INTELLIGENCE IN HEALTH CARE	https://www.govinfo.gov/content/pkg/CHRG-118shrg54522/html/CHRG-118shrg54522.htm	-	-
+H29	Hearing of 2023-11-08: THE PHILOSOPHY OF AI: LEARNING FROM HISTORY, SHAPING OUR FUTURE	https://www.govinfo.gov/content/pkg/CHRG-118shrg53996/html/CHRG-118shrg53996.htm	-	-
+H30	Hearing of 2023-11-14: INNOVATION IN AMERICAN AGRICULTURE: LEVERAGING TECHNOLOGY AND ARTIFICIAL INTELLIGENCE	https://www.govinfo.gov/content/pkg/CHRG-118shrg56338/html/CHRG-118shrg56338.htm	-	-
+H31	Hearing of 2023-11-14: Leveraging AI to Enhance American Communications	https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116588	-	-
+H32	Hearing of 2023-11-15: U.S. LEADERSHIP ON ARTIFICIAL INTELLIGENCE IN AN ERA OF STRATEGIC COMPETITION	https://www.govinfo.gov/content/pkg/CHRG-118shrg55804/html/CHRG-118shrg55804.htm	-	-
+H33	Hearing of 2023-11-16: MODERN SCAMS: HOW SCAMMERS ARE USING ARTIFICIAL INTELLIGENCE AND HOW WE CAN FIGHT BACK	https://www.govinfo.gov/content/pkg/CHRG-118shrg54250/html/CHRG-118shrg54250.htm	-	-
+H34	Hearing of 2023-11-29: Understanding How AI is Changing Health Care	https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116628	-	-
+H35	Hearing of 2023-12-06: WHITE HOUSE POLICY ON AI	https://www.govinfo.gov/content/pkg/CHRG-118hhrg54392/html/CHRG-118hhrg54392.htm	-	-
+H36	Hearing of 2023-12-12: CONSIDERING DHS'S AND CISA'S ROLE IN SECURING ARTIFICIAL INTELLIGENCE	https://www.govinfo.gov/content/pkg/CHRG-118hhrg56783/html/CHRG-118hhrg56783.htm	-	-
+H37	Hearing of 2023-12-13: Leveraging Agency Expertise to Foster American AI Leadership and Innovation	https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116683	-	-
