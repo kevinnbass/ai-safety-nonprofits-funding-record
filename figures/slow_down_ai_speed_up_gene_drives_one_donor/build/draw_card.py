@@ -125,7 +125,7 @@ def draw():
         D.rectangle((x0, y + 8, x0 + w, y + 138), fill=ACC if hot else GREY)
         D.text((x0 + w + 30, y + 2), f'${v / 1000000:.1f} million' if v == 17500000 else f'${v / 1000000:.2f} million', font=serif(112), fill=ACCT if hot else INK)
         y += 186
-    y = para(mx, y + 4, 'All twelve awards around gene drives: $46.1 million.', sans(60, 700), full, ACCT, 78) + 10
+    y = para(mx, y + 4, 'Twelve listed awards around gene drives: $46.1 million.', sans(60, 700), full, ACCT, 78) + 10
     y = para(mx, y, "The couple's own foundation paid the agency $500,000 a year, five years in a row, for \u201cGENE DRIVE TECHNOLOGY EDUCATION IN AFRICA\u201d. Together that's as much as the award of April 2020.", sans(54, 500), full, INK, 70) + 52
 
     # panel 3: the agency's own words
