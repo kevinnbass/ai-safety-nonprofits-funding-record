@@ -110,6 +110,14 @@ Folder: [figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_crimina
 
 ## Donors of the AI safety movement
 
+### At least 33 of 82 AI policy papers ask for more AI safety. None clearly asks to end or cut a rule, a test or an office.
+
+![The words of the card stand in ALT.txt](figures/82_ai_policy_papers_33_want_more_ai_safety_none_clearly_wants_cuts/CARD.png)
+
+Up to ten of the newest policy papers of each of nine groups that work on the risks of AI, 82 in all, marked by two readers: at least 33 ask for more outside checks, money, staff or offices, and not one clearly asks to end or cut an AI safety rule, test or office. With it one report on California's AI laws, what it asks for, and where three of its 13 writers now work. Against it: nine papers are unclear on cuts, the report prints the three jobs itself and says that its work came first, and think tanks on the other side don't ask for less of their own subject either.
+
+Folder: [figures/82_ai_policy_papers_33_want_more_ai_safety_none_clearly_wants_cuts/](figures/82_ai_policy_papers_33_want_more_ai_safety_none_clearly_wants_cuts/) · [LIMITS](figures/82_ai_policy_papers_33_want_more_ai_safety_none_clearly_wants_cuts/LIMITS.md)
+
 ### The survey on AI doom missed a math contest by 24 years.
 
 ![A line of time from 2016 to 2050 with the years that AI researchers named for the Putnam math contest and the day it happened](figures/the_survey_on_ai_doom_missed_a_math_contest_by_24_years/CARD.png)

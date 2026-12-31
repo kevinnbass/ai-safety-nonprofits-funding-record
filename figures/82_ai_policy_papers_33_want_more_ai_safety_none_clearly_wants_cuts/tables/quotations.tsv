@@ -1,0 +1,16 @@
+source	page	exact_words
+S1	89	Because implementation of SB 53, AB 1405, and SB 813 may require significant technical talent, California can also consider increasing funding for OES and GovOps, as well as changing compensation structures and hiring flexibility to increase competitiveness for frontier AI talent, a field where private sector compensation is high even relative to other technology companies, though such reforms may take time to implement in practice.
+S1	92	Creating new funding sources for third-party evaluations will be critical for growing the third-party evaluation ecosystem. Current evaluations rely on funding from individual AI companies or from philanthropic institutions. Creating robust demand for third-party safety evaluations may require more investment from governments, funders, and developers, as well as government mandates for third-party evaluation.
+S1	92	One important requirement is that funding for third-party evaluators should enable evaluator independence.
+S1	12	OES carries the heaviest operational load.
+S1	list of writers	Work completed at University of Oxford, now at California Office of Emergency Services
+S1	list of writers	Work completed while independent, now at Coefficient Giving
+S1	list of writers	Work completed at Carnegie Endowment for International Peace, now at Coefficient Giving
+S2	web page	This report was originally published on the Carnegie Endowment website.
+S3	web page	The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype. The round included participation from James McClave, Dustin Moskovitz
+S5	2	The report therefore concludes that the $100 billion scenario is poorly suited to triggering costly, scenario-specific mitigations.
+S5	78	This conclusion is limited to the threat model analyzed here
+S5	79	lower-cost mitigations such as monitoring for AI-enabled OT attacks, refusal training, and output filtering are likely worthwhile
+S5	79	More costly mitigations – such as delaying model deployment or implementing stringent security measures to prevent theft of model weights – are unlikely to be justified on the basis of this threat model alone, absent much stronger evidence that AI is lowering relevant bottlenecks.
+S5	before page 1	This work represents the views of its author rather than the views of the organization
+S6	web page	are formally employed by CCST and placed in their respective agencies
