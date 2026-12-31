@@ -1,0 +1,44 @@
+{
+ "title": "Schumer: dark money corrupts. *The push for AI rules runs on it.*",
+ "sub": "Senator Chuck Schumer's words of March 4, 2026, and who funds the biggest super PACs for AI rules",
+ "passage": [
+  {
+   "label": "Schumer, March 4, 2026. We must shine a light on",
+   "crop": "crops/schumer_march_4_2026.png",
+   "yellow": [
+    [
+     1134,
+     187,
+     4605,
+     348
+    ]
+   ],
+   "says": "the groups that are currently thriving in the shadows, ==corrupting our elections with dark money=="
+  }
+ ],
+ "bars": {
+  "head": "Share of dark money: it came from a nonprofit that doesn't have to name its donors",
+  "rows": [
+   {
+    "name": "The biggest super PACs for AI rules",
+    "value": 84.6,
+    "label": "85%",
+    "red": true
+   },
+   {
+    "name": "The typical big super PAC in America",
+    "value": 7.3,
+    "label": "7%"
+   },
+   {
+    "name": "The AI industry's own super PAC",
+    "value": 5.0,
+    "label": "5%"
+   }
+  ]
+ },
+ "foot": [
+  "The 85% came through Public First Action. Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money can't be used to influence elections. None of this is money to Schumer. He backs a bill to name such donors.",
+  "January 2025 to Nov. 23, 2026. Typical: the middle one of 155. Sources: FEC reports; Senate; Anthropic."
+ ]
+}

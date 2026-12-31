@@ -110,6 +110,14 @@ Folder: [figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_crimina
 
 ## Donors of the AI safety movement
 
+### Schumer said that dark money corrupts our elections. 85 percent of the money in the biggest super PACs for AI rules is dark money
+
+![Chuck Schumer's words on dark money with "corrupting our elections with dark money" marked, and three bars: 85 percent, 7 percent, 5 percent.](figures/schumer_says_dark_money_corrupts_the_push_for_ai_rules_runs_on_it/CARD.png)
+
+Senator Chuck Schumer's words of March 2026 against dark money and of December 2026 for AI rules, beside the share of dark money in Public First's three super PACs (84.6 percent, all of it through Public First Action), in the middle one of 155 big super PAC networks (7.3 percent) and in the AI industry's own (5.0 percent). Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money can't be used to influence elections. What speaks against a big reading: none of it is money to Schumer, he backs a bill that would name such donors, both parties use such money, and no report says whose money it was.
+
+Folder: [figures/schumer_says_dark_money_corrupts_the_push_for_ai_rules_runs_on_it/](figures/schumer_says_dark_money_corrupts_the_push_for_ai_rules_runs_on_it/) · [LIMITS](figures/schumer_says_dark_money_corrupts_the_push_for_ai_rules_runs_on_it/LIMITS.md)
+
 ### At least 33 of 82 AI policy papers ask for more AI safety. None clearly asks to end or cut a rule, a test or an office.
 
 ![The words of the card stand in ALT.txt](figures/82_ai_policy_papers_33_want_more_ai_safety_none_clearly_wants_cuts/CARD.png)
