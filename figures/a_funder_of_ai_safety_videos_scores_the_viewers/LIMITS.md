@@ -1,6 +1,6 @@
 # What this page does not show
 
-**That Manifund decides its grants with the formula.** No document we have says so. The post ran in Manifund's newsletter, and one of the two people behind it wrote there of wanting "better estimates of the impact of work we fund".
+**That Manifund decides its grants with the formula.** The post doesn't say so. It ran in Manifund's newsletter, and one of the two people behind it wrote there of wanting "better estimates of the impact of work we fund".
 
 **What a human being is worth.** The score is for how much a viewer's attention counts for the message, by influence, resources and effect on the world.
 

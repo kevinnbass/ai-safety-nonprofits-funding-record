@@ -88,7 +88,7 @@ def draw():
     y += 392
     d.line((L, y, RR, y), fill=INK, width=4)
     for k, line in enumerate(('One person’s guesses, written “in my personal capacity”. In December 2026 he put the effect of one member lower and stood by the post.',
-                              'No paper found says that he or an employer would get any of the money, or that Bores promised that sum.')):
+                              'Nothing here says that he or an employer would get any of the money, or that Bores promised that sum.')):
         t(L, y+66+k*62, line, 50, 500, SEC, width=RR-L)
     t(L, y+204, 'Sources   Eric Neyman’s blog, Oct. 20, 2025, the marks are ours; his comment on LessWrong, June 26, 2026; report of Alex Bores for NY to the FEC, no. 1958064.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+250)))

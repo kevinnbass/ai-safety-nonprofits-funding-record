@@ -10,7 +10,7 @@ SeedAI signed as one of 14 and one of 13 groups. The letters don't say who at Se
 
 ## The seat
 
-The tax returns print the name Jack Clark. That it is Anthropic's co-founder comes from SeedAI's own page of June 2025. The oldest copy of that page that we read is from that day. The returns for 2021 and 2022 leave the box for a director blank for everybody. When and why Clark left isn't in the papers we read. SeedAI was organized in September 2021, so the first return covers a few months.
+The tax returns print the name Jack Clark. That it is Anthropic's co-founder comes from SeedAI's own page of June 2025. The oldest copy of that page used here is from that day. The returns for 2021 and 2022 leave the box for a director blank for everybody. When and why Clark left isn't on record here. SeedAI was organized in September 2021, so the first return covers a few months.
 
 ## The money
 
@@ -20,4 +20,4 @@ Moskovitz wrote in March 2026 that the Anthropic shares "are entirely in our fou
 
 ## Known before
 
-Clark's seat was public and has been mentioned in the press. We don't call it new. We haven't found the form, the seat and the two letters put side by side, and not finding it proves nothing.
+Clark's seat was public and has been mentioned in the press. We don't call it new. If somebody has put the form, the seat and the two letters side by side before, that isn't on record here.

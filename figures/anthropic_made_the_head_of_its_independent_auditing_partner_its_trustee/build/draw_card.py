@@ -120,7 +120,7 @@ def draw():
     d.line((L, y, RR, y), fill=INK, width=4)
     for k, s in enumerate(('It was no secret: Vox had the five names in an article dated July 17, and Amodei explained the trust on a podcast on August 8. Trustees get no',
                            'shares. The center is one example, for one kind of test. Its testers became METR, where an official says that the money of 2022',
-                           'wasn’t used for METR. No Senate rule that we read asks a witness for such ties. The papers found don’t say on which day a trustee took office.')):
+                           'wasn’t used for METR. The Senate committee’s rules for 2023 don’t ask a witness for such ties. Nothing here says on which day a trustee took office.')):
         t(L, y+68+k*62, s, 50, 500, SEC, width=RR-L)
     t(L, y+266, 'Sources   Anthropic, June 2023; its trust agreement; Vox; Senate hearing 118-shrg53503, pages 42 and 44; tax returns of Good Ventures. The marks are ours.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+312)))

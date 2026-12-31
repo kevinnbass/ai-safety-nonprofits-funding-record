@@ -42,7 +42,7 @@ The proposed rule asks every company that joins for an "Embedded Evaluator", an 
 - [Juniper Ventures](https://juniperventures.xyz/) lists Apollo among its investments: "pre-seed + series A lead & board". It also lists Gray Swan, Haize Labs (sold since) and an insurer that certifies AI agents, and it has Anthropic among "previous angel investments".
 - The same page says: "We’re backed by people like Reid Hoffman, Woj Zaremba, Eric Ries, Geoff Ralston, Jan Leike, and Elizabeth Yin." [A guide for donors](https://foundation-layer.ai/getting-started) names Ries as a backer, too.
 
-Two months before the filing Dario Amodei, the head of Anthropic, had [asked for the same kind of examiner](https://darioamodei.com/post/we-must-pace-the-frontier): "Each frontier AI company commits to giving ongoing, employee-like access to a team of embedded third-party evaluators (such as METR)". The filing says that "embedded" "reflects the Evaluator’s continued access to the Segment Company’s personnel, systems, and information". It also asks for a "Pacing Policy". It doesn’t name the essay or Amodei, and no paper found says that the one comes from the other.
+Two months before the filing Dario Amodei, the head of Anthropic, had [asked for the same kind of examiner](https://darioamodei.com/post/we-must-pace-the-frontier): "Each frontier AI company commits to giving ongoing, employee-like access to a team of embedded third-party evaluators (such as METR)". The filing says that "embedded" "reflects the Evaluator’s continued access to the Segment Company’s personnel, systems, and information". It also asks for a "Pacing Policy". It doesn’t name the essay or Amodei, and nothing here says that the one comes from the other.
 
 ## One more tie
 
@@ -53,7 +53,7 @@ On August 26, 2021 [Asana and Twilio](https://www.ltse.com/blog/welcoming-asana-
 1. **Ries says it in public.** The post, the interviews and the book are there for anybody to read.
 2. **Joining is voluntary,** and Anthropic would be bound by the rule, too, if it joined.
 3. **Anthropic isn’t the only one in the filing.** OpenAI’s break-in at Hugging Face stands in it as an incident.
-4. **We found no rule that asks an exchange to name the author of a proposal** or the author’s ties.
+4. **Nothing here says that a rule asks an exchange to name the author of a proposal** or the author’s ties.
 5. **Ries doesn’t run the exchange today.** In July: "I don’t run it day-to-day anymore".
 6. **The exchange has named Ries in public,** as its founder and as the one who developed the standards with experts, and in June it said that Ries had advised Anthropic.
 7. **Nobody has been picked as an evaluator.** The proposal names no candidate, and Apollo isn’t in it.

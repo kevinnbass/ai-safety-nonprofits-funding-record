@@ -131,7 +131,7 @@ def check(args):
     # Pin the reviewed tables independently of the distribution manifest.
     pins={     'sources.tsv': '59129d7e4e20b7db80638e0b6a2ec1f49405323bb484f2be73ae3fae92f1fb18',
       'tables/awards_and_payments.tsv': 'e0cec0e03f9b841f3c92bd629a655320edd9cf9b7b7fe967cc94ca8570050a18',
-      'tables/card.tsv': '1f711a7e7118a8c1cdaaebf553a55f8b6d6d443195b970547c6d4ff16f77f72f',
+      'tables/card.tsv': '495ece77dc0fc7eb829747f86698b2ec28c80938213dcb65f33d0f85e9b0f333',
       'tables/quotations.tsv': 'cf672682fb83892315452f1dcf96c2b1a9264fda6913a60554dfee7e5c65b362',
       'tables/runs.tsv': 'd92d8f58f780f8144b96f1f6cbf5e24f5327a7aaec8f93a78214e20b6f438eaa'}
     for path,h in pins.items():

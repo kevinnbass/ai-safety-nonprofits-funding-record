@@ -23,8 +23,8 @@
   "empty": {
    "label": "And why is there a nonprofit?",
    "words": [
-    "In thirteen talks of the two founders",
-    "we found no host who asks."
+    "Thirteen talks of the two founders",
+    "show no host who asks."
    ]
   },
   "foot": [
@@ -215,19 +215,19 @@
    "box": [
     1570,
     2538,
-    2429,
+    2388,
     2580
    ],
-   "text": "In thirteen talks of the two founders"
+   "text": "Thirteen talks of the two founders"
   },
   {
    "box": [
     1570,
     2612,
-    2245,
+    2149,
     2654
    ],
-   "text": "we found no host who asks."
+   "text": "show no host who asks."
   }
  ],
  "marks": [
@@ -290,8 +290,8 @@
     2790
    ],
    "holds": [
-    "In thirteen talks of the two founders",
-    "we found no host who asks."
+    "Thirteen talks of the two founders",
+    "show no host who asks."
    ],
    "name": "the empty field"
   }

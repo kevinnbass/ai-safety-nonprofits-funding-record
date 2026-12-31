@@ -6,7 +6,7 @@
 
 On September 10, 2026 Geoffrey Irving [wrote on X](https://x.com/geoffreyirving/status/2097933949200978397): "I think we have a ~50% chance of all dying as a result of superintelligence, mostly due to actions in the next few to 10 years." NBC News quoted it the same day. TIME had the 50% on September 15. Both told their readers which jobs Irving used to have. **Neither said that Irving now leads a group with a $160 million grant, or who gives the money.**
 
-**No paper found says that a donor asked for these stories, or that their writers knew of the grant.** The grant was public. Irving had announced it in July.
+**Nothing here says that a donor asked for these stories, or that their writers knew of the grant.** The grant was public. Irving had announced it in July.
 
 ## What the two stories say about Irving
 
@@ -45,7 +45,7 @@ The podcast [80,000 Hours](https://80000hours.org/podcast/episodes/max-nadeau-pr
 2. **The number is older than the grant.** [Brit Brief](https://britbrief.co.uk/tech/ai/ex-uk-ai-chief-scientist-warns-of-50-extinction-risk.html) quotes Irving: "a few years ago converged on '10-90%, but I don’t feel calibrated within that range'", and "the honest move was just to take the mean".
 3. **NBC’s story is about two other researchers.** Irving has one paragraph in it.
 4. **TIME hired its writer in February 2025,** a year and a half before the story.
-5. **Brit Brief left the money out, too,** and we know of no tie there.
+5. **Brit Brief left the money out, too,** and this page shows no tie there.
 6. **$52 million of the $160 million has conditions.**
 
 ## How to check it

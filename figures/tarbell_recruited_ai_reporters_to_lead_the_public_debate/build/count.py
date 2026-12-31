@@ -80,7 +80,7 @@ def check(args):
         for x in re.findall(r'\$(\d[\d,]*\d)', words):
             need(x in known, name+' has a sum that is in no table: $'+x)
         need(not re.search(r'\b(hid|hidden|scrubbed|lied|secretly|quietly|paid Tarbell|propaganda)\b', words, re.I), name+' says too much')
-    need(all(x in page for x in ('No document I have says why', 'An award isn\'t a payment', 'isn\'t the same as support', 'complete control over everything they publish', 'mission statement', 'not older versions of the page', 'by the group that ran the program then', 'not a page of Tarbell\'s')), 'a limit is missing')
+    need(all(x in page for x in ('The new page doesn\'t say why', 'An award isn\'t a payment', 'isn\'t the same as support', 'complete control over everything they publish', 'mission statement', 'not older versions of the page', 'by the group that ran the program then', 'not a page of Tarbell\'s')), 'a limit is missing')
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:
         for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE):
             if r['address'].startswith('tables/'):

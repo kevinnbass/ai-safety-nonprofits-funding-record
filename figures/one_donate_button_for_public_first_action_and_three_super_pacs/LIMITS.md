@@ -2,7 +2,7 @@
 
 - **"Did not establish" can be literally true.** The first statement names Brad Carson and Chris Stewart as the ones who announced the super PACs, not the group. The group itself was only planned on that day.
 - **"Independent" has its own meaning in election law.** There it is about candidates and their campaigns, not about sister groups. The group used the word before: on February 12, 2026 it called Defending Our Values PAC "an independent effort led by Rep. Stewart".
-- **It is usual in both parties.** In all four party pairs that we read, one person heads the nonprofit and the super PAC, and the nonprofit gives the super PAC millions. We read six other nonprofits' home pages, not all there are, and we read their code, not a picture of them.
+- **It is usual in both parties.** In all four party pairs on this page, one person heads the nonprofit and the super PAC, and the nonprofit gives the super PAC millions. We read six other nonprofits' home pages, not all there are, and we read their code, not a picture of them.
 - **The payments and the ties are on public papers.** Every payment on this page comes from the super PACs' own reports to the Federal Election Commission. The three super PACs name each other as affiliated on their registrations since January 30 and 31, 2026. Their first registrations had the word "NONE" there.
 - **The Intercept had it in the same story.** It wrote "aligned", it wrote of "a network of affiliated super PACs", and it wrote that the group had given to all three.
 - **We do not know whether the menu stood there in May 2026.** Our oldest copy is of November 24, 2026.

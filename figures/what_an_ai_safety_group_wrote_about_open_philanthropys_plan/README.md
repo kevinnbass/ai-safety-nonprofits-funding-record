@@ -126,7 +126,7 @@ ControlAI isn't neutral. It's a rival with a plan of its own, and that plan is a
 
 It looks for donors for that, too.
 
-We looked for ControlAI's own donors on 50 saved pages of its websites and in the lists of the Survival and Flourishing Fund from 2019 to 2026, and found no name. In [the lobby register of the German parliament](https://www.lobbyregister.bundestag.de/suche/R007795/84893) its American arm names one giver, and that's "Secure Future Research". That's [its own British company](https://find-and-update.company-information.service.gov.uk/company/15088415) under an older name.
+50 saved pages of ControlAI's websites and the lists of the Survival and Flourishing Fund from 2019 to 2026 name no donor of ControlAI. In [the lobby register of the German parliament](https://www.lobbyregister.bundestag.de/suche/R007795/84893) its American arm names one giver, and that's "Secure Future Research". That's [its own British company](https://find-and-update.company-information.service.gov.uk/company/15088415) under an older name.
 
 ## What speaks for Open Philanthropy
 
@@ -137,7 +137,7 @@ We looked for ControlAI's own donors on 50 saved pages of its websites and in th
 
 > I'm picturing a world in which many companies, and even governments, can see the huge power and profit they might reap from deploying powerful AI systems before others - but we're hoping that they instead move with caution (but not too much caution!), take the kinds of actions described above, and that ultimately cautious actors "win the race" against less cautious ones.
 
-- **No answer found.** We looked for an answer of Open Philanthropy or Karnofsky to ControlAI's page and found none. That doesn't mean that there isn't one.
+- **No answer is quoted here.** If Open Philanthropy or Karnofsky answered ControlAI's page, that isn't on record here.
 
 ## What is in this folder
 

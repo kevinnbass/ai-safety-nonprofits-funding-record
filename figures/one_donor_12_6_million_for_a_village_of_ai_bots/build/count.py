@@ -102,7 +102,7 @@ def check(args):
     require(im.size==(3000,3744) and art.H<=art.W*1.25,'shape')
     require(page.startswith('# '+art.C['title']+'\n') and words.startswith(art.C['title']),'title')
     require('PLAY MONEY' in words and all('“'+norm(q[k]['words'])+'”' in words for k in ('refusal','profile','loops')),'marked passages')
-    require(alt.split('No paper found')[-1] in words,'foot')
+    require(alt.split('Nothing here')[-1] in words,'foot')
     require(len(art.bars)==len(awards) and {z[0] for z in art.bars}=={a['record'] for a in awards},'every row drawn')
     for key,x,y0,y1 in art.bars:
         row=events[key]

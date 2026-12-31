@@ -81,7 +81,7 @@ Dustin Moskovitz, [April 27, 2026](https://bsky.app/profile/moskov.goodventures.
 - **It wasn't secret.** "a livestream of the event was available to everyone", and the page itself named the funder.
 - **It wasn't the first.** "Similar to the Center’s 3 previous exercises" are the center's own words, and the page names them: Clade X, Dark Winter and Atlantic Storm.
 - **The advice is one of seven.** The other six are about supplies, stockpiles, travel and trade, vaccines, business and money.
-- **Facebook gave another reason.** It named health organizations, among them the World Health Organization. No paper that we have joins the advice to Facebook's rule.
+- **Facebook gave another reason.** It named health organizations, among them the World Health Organization. What Facebook said doesn't join the advice to its rule.
 - **Moskovitz ran another company.** By [the donor's page](https://coefficientgiving.org/team/dustin-moskovitz/) Moskovitz co-founded Asana and "led the company as CEO until he stepped down in 2025". The page doesn't say since when.
 - **"Man-made" and a laboratory accident are two things.** Facebook's rule was about the first, and the President spoke of the second.
 - **Haines had the career before the exercise.** Deputy director of the CIA came first.

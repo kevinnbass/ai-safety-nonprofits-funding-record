@@ -9,7 +9,7 @@ W, H = 3600, 5400
 mx = 110
 KICK = "AUGUST 27 TO SEPTEMBER 30, 2026: THE CAMPAIGN AND TURQUOISE, THE SENATOR'S PAC"
 HEAD = ("Luján's two funds: Only 11 gave to both,", 'all AI safety donors.')
-FOOT = ("It's legal, and it's their own money. People are the small part of this PAC: from January 2025 to November 2026 other PACs gave it $547,000 and Native American tribes $105,000. Over these two years three more people gave to both funds. No paper that we found says who told the eleven about the PAC. Luján was up for election in November 2026. "
+FOOT = ("It's legal, and it's their own money. People are the small part of this PAC: from January 2025 to November 2026 other PACs gave it $547,000 and Native American tribes $105,000. Over these two years three more people gave to both funds. The reports don't say who told the eleven about the PAC. Luján was up for election in November 2026. "
         "Seven of the eleven work at Anthropic, one had listed it before; the others had listed the Center for Effective Altruism or given to a PAC for AI rules.")
 SOURCES = "Sources: reports of the two committees, of ActBlue and of the group's PAC to the Federal Election Commission; release of Senator Luján, May 7, 2025."
 BEFORE = "That group's PAC gave $5,500 to a joint fund of Luján's, from September 2025 to March 2026."

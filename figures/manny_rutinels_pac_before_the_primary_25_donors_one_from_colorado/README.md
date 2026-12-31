@@ -1,6 +1,6 @@
 # Manny Rutinel's PAC before the primary: 25 donors, one from Colorado.
 
-![Three panels under the title: Manny Rutinel's PAC before the primary: 25 donors, one from Colorado. Above it: American Dream for All, the PAC of Manny Rutinel, Democrat, elected to Congress in November 2026. Panel 1, one dot for each person who gave $500 or more, by the half month of the first gift, sorted by color inside each half month, April to November 2026, in three colors: AI safety donors, none of whom lives in Colorado; people who live in Colorado; people who live elsewhere; a red line stands at June 30, 2026, the primary; before it stand 25 dots, 15 of them AI safety donors and one from Colorado; after it 49, 20 of them from Colorado and 5 AI safety donors, most of them in August and September. Panel 2, before the primary, and by late November: 15 of 25 were AI safety donors, with $5,000 each, nine list Anthropic as their employer; 22 of 25 had already given Rutinel's campaign $3,500, the most for a primary, all 15 AI safety donors among them; 21 of 74 live in Colorado by Nov. 23, with $62,250, and the AI safety donors were 20, with $93,000. Panel 3, a photograph of a press release, Rutinel on Dec. 15, 2026, in a call for a special committee on AI in Congress, with the words We've heard constituent concerns about AI marked. At the foot: it's legal, and it's the donors' own money; the PAC also reports $2,625 in small gifts to June 30 without names; the campaign had donors in Colorado before the PAC opened, 349 with $203,647, against 422 in California with $572,548; Rutinel had sponsored Colorado's AI law of 2024; no paper that we found says why they gave.](CARD.png)
+![Three panels under the title: Manny Rutinel's PAC before the primary: 25 donors, one from Colorado. Above it: American Dream for All, the PAC of Manny Rutinel, Democrat, elected to Congress in November 2026. Panel 1, one dot for each person who gave $500 or more, by the half month of the first gift, sorted by color inside each half month, April to November 2026, in three colors: AI safety donors, none of whom lives in Colorado; people who live in Colorado; people who live elsewhere; a red line stands at June 30, 2026, the primary; before it stand 25 dots, 15 of them AI safety donors and one from Colorado; after it 49, 20 of them from Colorado and 5 AI safety donors, most of them in August and September. Panel 2, before the primary, and by late November: 15 of 25 were AI safety donors, with $5,000 each, nine list Anthropic as their employer; 22 of 25 had already given Rutinel's campaign $3,500, the most for a primary, all 15 AI safety donors among them; 21 of 74 live in Colorado by Nov. 23, with $62,250, and the AI safety donors were 20, with $93,000. Panel 3, a photograph of a press release, Rutinel on Dec. 15, 2026, in a call for a special committee on AI in Congress, with the words We've heard constituent concerns about AI marked. At the foot: it's legal, and it's the donors' own money; the PAC also reports $2,625 in small gifts to June 30 without names; the campaign had donors in Colorado before the PAC opened, 349 with $203,647, against 422 in California with $572,548; Rutinel had sponsored Colorado's AI law of 2024; the reports don't say why they gave.](CARD.png)
 
 [American Dream for All](https://docquery.fec.gov/dcdev/posted/1958273.fec) is the leadership PAC of Manny Rutinel, a Democrat who ran for Congress in Colorado's 8th district. A PAC like this stands next to the campaign and may take $5,000 a year from one person. It opened on April 6, 2026. By the primary on [June 30](https://docquery.fec.gov/dcdev/posted/1985081.fec) 25 people had given it $500 or more, $118,000 together. One of them lives in Colorado, and that gift was $500. Fifteen are AI safety donors, with $5,000 each, and nine of those list Anthropic as their employer.
 
@@ -19,7 +19,7 @@ Rutinel won the primary, and is on [the Clerk's list of the new House](https://c
 - **Small gifts have no names.** To June 30 the PAC reports $2,625.38 in gifts without a name. Nobody can say how many people that is, or where they live.
 - **Rutinel had an AI record long before this PAC.** Rutinel was one of three prime sponsors of [Colorado's AI law of 2024](https://leg.colorado.gov/bills/sb24-205).
 - **"AI safety donor" is our word.** The table says for each of the twenty why we count them. We count only what a report of the same day or before shows, so it's at least fifteen of the 25.
-- **No paper that we found says why they gave,** or that anybody asked them to.
+- **The reports don't say why they gave,** or that anybody asked them to.
 
 ## The twenty AI safety donors
 
@@ -127,7 +127,7 @@ The gifts are out of the reports of the PAC, [1978041](https://docquery.fec.gov/
 | 2026-10-26 | $5,000 | joint fund | AI safety donor | NH | no |
 | 2026-10-26 | $5,000 | joint fund | other | NY | no |
 
-A no means that we found no such gift under the same name and State, or the same name and employer. Four of the no's share a name, or nearly, with another donor of the campaign, and would be a yes if the two are one person.
+A no means no such gift in the reports under the same name and State, or the same name and employer. Four of the no's share a name, or nearly, with another donor of the campaign, and would be a yes if the two are one person.
 
 There are two ways into the PAC: straight, or through a joint fund, the Manny Rutinel Victory Fund. The small gifts without a name:
 
@@ -202,7 +202,7 @@ Three of these went to Rutinel's own campaign, $8,500 together. The first, $3,50
 
 > Incoming Reps. Scott Wiener and Manny Rutinel announced federal legislation to limit compute used for advanced AI R&D and training.
 
-It's announced, not introduced. We have no text of it.
+It's announced, not introduced. Its text isn't on this page.
 
 On December 15, 2026 Rutinel joined [a call of House Democrats](https://deluzio.house.gov/media/press-releases/deluzio-houlahan-rutinel-urge-creation-ai-select-committee) for a special committee on AI in Congress:
 

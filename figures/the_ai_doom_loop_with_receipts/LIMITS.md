@@ -1,7 +1,7 @@
 # What this page does not show
 
-- **That such laws lift Anthropic's stock.** No paper that we opened says so, and we didn't test it. That's the dashed arrow.
-- **That the money changed a story, a test or a law.** No paper that we opened says so.
+- **That such laws lift Anthropic's stock.** Nothing here says so, and nothing here tests it. That's the dashed arrow.
+- **That the money changed a story, a test or a law.** Nothing here says so.
 - **That an award was paid with Anthropic stock.** Moskovitz names Anthropic "and a number of other investments", and says in the next sentence that a diversified portfolio makes them more liquid than newer funders. The shares weren't traded on an exchange before November 2026. The arrow represents his account. No sale is traced to a particular award.
 - **That the awards grew because the stock did.** They stand side by side by the year. They grew by 75 percent in 2024, too, before the value of March 2025 was printed.
 - **Independent verification of the holder, size or value of the stake.** In [his March statement](tables/context.tsv), Moskovitz says all the shares were in the foundation and disclaims personal benefit. The $1.1 trillion is the whole company, not the investor's part.

@@ -40,9 +40,9 @@
   },
   "foot": [
    "Omidyar Network is the philanthropy of Pierre Omidyar, who founded eBay. All of this is",
-   "public, and it isn’t the only donor. Nobody says that it picked the teachers or the",
-   "experts, and we found nothing that says that it did any of this for Anthropic. We don’t",
-   "know if it has sold any of the stock since. AI companies can hire these inspectors if they",
+   "public, and it isn’t the only donor. Nothing here says that it picked the teachers or the",
+   "experts, or that it did any of this for Anthropic. We don’t know if it has sold",
+   "any of the stock since. AI companies can hire these inspectors if they",
    "want, AB 1405 and SB 813 were signed in September 2026. Sources: Omidyar",
    "Network, California Council on Science and Technology, California’s lobbying reports,",
    "FTX’s list of buyers (price)."
@@ -254,28 +254,28 @@
    "box": [
     130,
     3283,
-    2850,
+    2277,
     3350
    ],
-   "text": "know if it has sold any of the stock since. AI companies can hire these inspectors if they"
+   "text": "any of the stock since. AI companies can hire these inspectors if they"
   },
   {
    "box": [
     130,
     3190,
-    2753,
+    2413,
     3257
    ],
-   "text": "experts, and we found nothing that says that it did any of this for Anthropic. We don’t"
+   "text": "experts, or that it did any of this for Anthropic. We don’t know if it has sold"
   },
   {
    "box": [
     130,
     3097,
-    2597,
+    2753,
     3164
    ],
-   "text": "public, and it isn’t the only donor. Nobody says that it picked the teachers or the"
+   "text": "public, and it isn’t the only donor. Nothing here says that it picked the teachers or the"
   },
   {
    "box": [

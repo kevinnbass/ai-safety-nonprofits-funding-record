@@ -10,7 +10,7 @@ Eric Neyman and Zach Stein-Perlman run a [working group](https://www.lesswrong.c
 - **It's an estimate, and Neyman says so.** "Note: low confidence; I wouldn't be surprised if this is off by a factor of 2 in either direction." By April 2026, with more money in the race, the guess was five votes for a check of $3,500, so $700 a vote. The number for other primaries is $100, and "you shouldn't trust my numbers very much".
 - **Campaigns count the cost of a vote, too.** Stein-Perlman writes that election efforts by now try to minimize "cost per net vote".
 - **They published it, and it's legal.** The gifts are the people's own money and stand in a public report.
-- **Not every donor uses these numbers.** We only know that the two do. The people below who gave on the first day may have had other reasons, and we found no paper that says who of them read the post.
+- **Not every donor uses these numbers.** We only know that the two do. The people below who gave on the first day may have had other reasons, and the campaign's report doesn't say who of them read the post.
 - **Neyman still thinks it was right.** After the loss: "this was a really good bet for us to have made, even if it didn't pan out", at a chance of 20% by the first post
 
 ## The price list

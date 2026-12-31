@@ -1,6 +1,6 @@
 # What this page does not show
 
-- **Why they gave.** No paper that we found says it.
+- **Why they gave.** The reports don't say.
 - **That anybody asked them, or sent them to the PAC.** Nothing here says so.
 - **That the PAC was opened to get around a limit.** A PAC has a limit of its own, and the law knows both.
 - **That the money is about the plan for a limit on computing power,** or about any bill. The plan came five months after the primary.

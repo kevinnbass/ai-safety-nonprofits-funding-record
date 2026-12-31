@@ -201,7 +201,7 @@ def draw():
             m=row['highlight']
             text(1520,y+84+i*73,t,65,510,limit=R-1520,highlight=m if m in t else '')
     rule(3410)
-    foot=['No paper found says that anybody asked for the story. '+C['center'].split()[0]+' stands on '+C['magazine']+"'s page on the writer, not in the story.",
+    foot=['Nothing here says that anybody asked for the story. '+C['center'].split()[0]+' stands on '+C['magazine']+"'s page on the writer, not in the story.",
           "Awards aren't payments. The "+A+' came '+C['months']+' months after the '+usd(cash)+" and wasn't for raising money.",
           'A fresh copy of the bot later wrote that it was sorry.']
     for i,v in enumerate(foot):text(L,3490+i*68,v,56,670 if i==0 else 505,INK,limit=R-L)

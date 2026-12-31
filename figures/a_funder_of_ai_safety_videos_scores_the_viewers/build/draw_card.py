@@ -91,7 +91,7 @@ def draw():
     t(L, y+264, 'to have their internet shut down and the video not load”', 78, 520, RUST, serif=True, width=RR-L)
     y += 300
     d.line((L, y, RR, y), fill=INK, width=4)
-    for s, col in (('The author calls it a first attempt. No document I have shows that a grant was decided by it. Two creators wrote that their numbers were wrong.', SEC),
+    for s, col in (('The author calls it a first attempt. The post doesn’t say that a grant was decided by it. Two creators wrote that their numbers were wrong.', SEC),
                    ('In the table that’s online today every audience stands at 1. The score is for influence, not for the worth of a person.', SEC),
                    ('Frame, the fellowship for video creators that followed, says that its funders have no influence on the videos.', SEC),
                    ('Source: Manifund, “How cost-effective are AI safety YouTubers?”, Sept. 12, 2025. Scores from the table in the post. The marks are ours.', MUTE)):

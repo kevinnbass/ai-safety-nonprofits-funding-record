@@ -8,5 +8,5 @@
 - **That the $520,000 is part of the $5.3 million.** The fund's list is for 2025, but the return doesn't say who gave what.
 - **What the lobbying in 2025 was for,** bill by bill. The return has one sum.
 - **That anything is wrong with the return.** We say only what's in it.
-- **That a rule was broken.** We know of none.
+- **That a rule was broken.** Nothing here says so.
 - **Every word of the talk.** The podcast's own printed text is smoothed.

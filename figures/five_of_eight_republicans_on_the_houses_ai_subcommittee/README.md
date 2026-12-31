@@ -1,6 +1,6 @@
 # The House's AI subcommittee: Anthropic staff gave to 5 of 8 Republicans.
 
-![Three panels under the title: The House's AI subcommittee: Anthropic staff gave to 5 of 8 Republicans. Above it: gifts of people who list Anthropic as their employer, August 31 to September 30, 2026. Panel 1, all eight Republicans on it, one dot for each giver on the day of the gift, the same letter for the same person: Russell Fry, 5 people, $35,000; Scott Fitzgerald, 5 people, $35,281; Ben Cline, 5 people, $37,500; Laurel Lee, 2 people, $35,000; Lance Gooden, 2 people, $17,000; Darrell Issa, the chair, Thomas Massie and Michael Baumgartner, nothing in this month. Under it: eight people, $159,781; D gave to all five, and to the Democrat Deborah Ross, who sits there, too: seven people at Anthropic gave Ross's PAC $5,000 each on Sept. 28 and 29; in the 20 months before, one person had given to one of the five. Panel 2, Republicans with two or more givers from Anthropic, January 2025 to November 2026: 5 of 8 on this subcommittee, 34 of 213 other Republicans in the House. Panel 3, December 10, 2026, the subcommittee holds a hearing on AI policy: a photograph from Legis1 with Hank Johnson's words, the last part marked, it's a nice platform for us to begin to deal with this issue next year. At the foot: it's legal, and it's their own money; by the members' reports $141,500 of it went to their campaigns and PACs, for the rest we found no entry there; on the Democratic side three of seven have two or more such givers, Ted Lieu, Zoe Lofgren and Deborah Ross, against 63 of the 209 other House Democrats; money given to a fund of many members counts where it landed; no paper that we found says who picked the five, or why they gave.](CARD.png)
+![Three panels under the title: The House's AI subcommittee: Anthropic staff gave to 5 of 8 Republicans. Above it: gifts of people who list Anthropic as their employer, August 31 to September 30, 2026. Panel 1, all eight Republicans on it, one dot for each giver on the day of the gift, the same letter for the same person: Russell Fry, 5 people, $35,000; Scott Fitzgerald, 5 people, $35,281; Ben Cline, 5 people, $37,500; Laurel Lee, 2 people, $35,000; Lance Gooden, 2 people, $17,000; Darrell Issa, the chair, Thomas Massie and Michael Baumgartner, nothing in this month. Under it: eight people, $159,781; D gave to all five, and to the Democrat Deborah Ross, who sits there, too: seven people at Anthropic gave Ross's PAC $5,000 each on Sept. 28 and 29; in the 20 months before, one person had given to one of the five. Panel 2, Republicans with two or more givers from Anthropic, January 2025 to November 2026: 5 of 8 on this subcommittee, 34 of 213 other Republicans in the House. Panel 3, December 10, 2026, the subcommittee holds a hearing on AI policy: a photograph from Legis1 with Hank Johnson's words, the last part marked, it's a nice platform for us to begin to deal with this issue next year. At the foot: it's legal, and it's their own money; by the members' reports $141,500 of it went to their campaigns and PACs, the rest has no matching entry there; on the Democratic side three of seven have two or more such givers, Ted Lieu, Zoe Lofgren and Deborah Ross, against 63 of the 209 other House Democrats; money given to a fund of many members counts where it landed; the reports don't say who picked the five, or why they gave.](CARD.png)
 
 One subcommittee of the House Judiciary Committee has artificial intelligence in its name: Courts, Intellectual Property, Artificial Intelligence, and the Internet. Eight Republicans sit on it, by [the Clerk's list of members of December 3, 2026](https://clerk.house.gov/xml/lists/MemberData.xml). From August 31 to September 30, 2026 two or more people who list Anthropic as their employer gave to each of five of them: Russell Fry, Scott Fitzgerald, Ben Cline, Laurel Lee and Lance Gooden. It's $159,780.99 from eight people. One of the eight gave to all five.
 
@@ -29,7 +29,7 @@ In the 20 months before, one person at Anthropic had given to one of the five, t
 - **They gave to others in the same month.** In the whole House 25 Republicans and 36 Democrats got money from at least one person at Anthropic in these weeks, the five and Ross among them.
 - **Some funds have many members on their form.** A gift to such a fund counts only for the member whose own campaign or PAC prints the giver, not for everybody on the form.
 - **It was the last stretch before an election.**
-- **No paper that we found says who picked the five,** or why the eight gave.
+- **The reports don't say who picked the five,** or why the eight gave.
 
 ## The Democrats on the subcommittee
 
@@ -72,7 +72,7 @@ The reports: [Fry](https://docquery.fec.gov/dcdev/posted/2023512.fec), [Fitzgera
 
 ## Where the money went
 
-All but one of the gifts to the five went to a joint fund, which passes the money on. The campaigns and the PACs print whose money came to them that way. By [their reports](tables/the_reports_read.tsv) $65,500 went to the campaigns and $76,000 to the members' PACs. For the other $18,280.99 we found no entry there, $18,000 of it at Lee. All five joint funds also name the party's House committee as a partner.
+All but one of the gifts to the five went to a joint fund, which passes the money on. The campaigns and the PACs print whose money came to them that way. By [their reports](tables/the_reports_read.tsv) $65,500 went to the campaigns and $76,000 to the members' PACs. The other $18,280.99 has no matching entry there, $18,000 of it at Lee. All five joint funds also name the party's House committee as a partner.
 
 | Member | Person | Gave in the month | At the campaign | At the member's PAC |
 | --- | --- | ---: | ---: | ---: |
@@ -121,7 +121,7 @@ By the same report Hank Johnson also warned against
 
 > poorly designed legislation that raises barriers to entry
 
-and against rules that help the largest AI companies. We found no gift from anybody at Anthropic to Hank Johnson. We have the words only from Legis1, not from the committee's own page.
+and against rules that help the largest AI companies. The count has no gift from anybody at Anthropic to Hank Johnson. We have the words only from Legis1, not from the committee's own page.
 
 ## Who was counted
 

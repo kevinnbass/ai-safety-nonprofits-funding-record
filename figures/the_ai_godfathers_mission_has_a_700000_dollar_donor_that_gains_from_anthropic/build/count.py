@@ -38,7 +38,7 @@ def check(args):
     equal([r['dollars'] for r in G], ['700000']*3+['936000']*2, 'the gifts')
     page, limits, alt = [(ROOT/x).read_text(encoding='utf-8') for x in ('README.md', 'LIMITS.md', 'ALT.txt')]
     equal(page.splitlines()[0], '# The AI godfather’s mission has a $700,000 donor that gains from Anthropic.', 'headline')
-    equal((all(r['address'] in page for r in R), limits.startswith('# What this page does not show\n'), len(alt) < 1000, 'No paper found says that Hinton gets any of it.' in page), (True,)*4, 'page, limits, alt')
+    equal((all(r['address'] in page for r in R), limits.startswith('# What this page does not show\n'), len(alt) < 1000, 'Nothing here says that Hinton gets any of it.' in page), (True,)*4, 'page, limits, alt')
     if args.papers:
         stories = {r['address']: r['file'] for r in rows_of(ROOT/'sources.tsv')}
         for r in R:

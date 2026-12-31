@@ -1,12 +1,12 @@
 # What this page does not show
 
-**That a donor asked for the sentence, wrote it or paid for it.** No paper found says so.
+**That a donor asked for the sentence, wrote it or paid for it.** Nothing here says so.
 
 **That the center’s account is wrong.** It says that no input came from the AI industry. That is a statement on input, not on money.
 
 **What FTX sent in all.** "At least $6.5 million" is what FTX’s lawyers understood from their own work. It isn’t a finding of the court.
 
-**That the money of Good Ventures replaced FTX’s.** The first award has the date November 16, 2022. No paper found joins the two.
+**That the money of Good Ventures replaced FTX’s.** The first award has the date November 16, 2022. Nothing here joins the two.
 
 **On which days Good Ventures paid.** Its return gives the year to June 30, 2023. The second of the two awards has the date April 18, 2023. Next to FTX’s money the center’s return for 2022 has room for no more than $158,500, so the money of Good Ventures came between January and June 2023, before or after the warning.
 

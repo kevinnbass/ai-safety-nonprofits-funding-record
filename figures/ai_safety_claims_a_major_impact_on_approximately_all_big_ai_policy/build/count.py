@@ -33,7 +33,7 @@ def check(args):
     R, A, Q, M = [draw_card.table(n) for n in ('who_claims_a_part_in_14_acts', 'ai_awards_added_up_day_by_day', 'the_donor_on_its_own_impact', 'what_the_donor_had_paid')]
     acts = {r['act'] for r in R}
     need((len(R), len(acts), len({r['who claims a part'] for r in R})) == (26, 14, 11), '14 acts, 11 claimants, 26 rows')
-    need(collections.Counter(r['had this donor paid it before'] for r in R) == {'yes': 6, 'its sister charity': 2, 'none found': 16, 'works at this donor': 1, 'not counted': 1}, 'the marks')
+    need(collections.Counter(r['had this donor paid it before'] for r in R) == {'yes': 6, 'its sister charity': 2, 'none shown': 16, 'works at this donor': 1, 'not counted': 1}, 'the marks')
     need(len({r['act'] for r in R if r['had this donor paid it before'] == 'yes'}) == 6, 'six acts')
     need({r['act'] for r in R if r['on the list before the search'] == 'no'} == {'CHIPS Act', 'AI Action Plan', 'Trump’s AI security order'}, 'the list before the search')
     for r in R:

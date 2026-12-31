@@ -18,7 +18,7 @@ The quiz got money [from Open Philanthropy and the Future Fund](https://www.prom
 - **It named its givers itself,** and all its questions are [on its own page](https://www.prometheus.science/packets).
 - **It holds no tournaments now,** says [its home page](https://www.prometheus.science/). One of the summer camps below got an "exit grant" in 2024.
 - **The donor gave other reasons for the camp, too:** first of all its opinion of the teachers.
-- **What the pupils did afterwards** no paper that we found says.
+- **What the pupils did afterwards** isn't on this page.
 
 ## The questions
 
@@ -84,7 +84,7 @@ From the donor's page of 2016 on [the award for SPARC](https://web.archive.org/w
 
 > could lead to increased interest in effective altruism, and therefore in causes we are likely to support, among some of the most mathematically talented young people in the US.
 
-The sentence begins: we think it is reasonable to expect that helping SPARC grow into a stronger program. On [the camp's page of sponsors](https://www.sparc.camp/podcast) stands a picture file named "Anthropic_logo.png", beside others. We couldn't load the picture, and how much Anthropic gave isn't printed.
+The sentence begins: we think it is reasonable to expect that helping SPARC grow into a stronger program. On [the camp's page of sponsors](https://www.sparc.camp/podcast) stands a picture file named "Anthropic_logo.png", beside others. What stands here is the name of the file, not the picture, and how much Anthropic gave isn't printed.
 
 ## The tables and the sources
 

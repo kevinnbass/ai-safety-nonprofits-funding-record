@@ -10,7 +10,7 @@ mx = 110
 KICK = 'AMERICAN DREAM FOR ALL, THE PAC OF MANNY RUTINEL, DEMOCRAT, ELECTED TO CONGRESS IN NOVEMBER 2026'
 HEAD = ("Manny Rutinel's PAC before the primary:", '25 donors, one from Colorado.')
 FOOT = ("It's legal, and it's the donors' own money. Panel 1 is sorted by color inside each half month. Counted: everybody who gave $500 or more; the PAC also reports $2,625 in small gifts to June 30 without names. The campaign had donors in Colorado before the PAC opened: 349 with $203,647, against 422 in California with $572,548. "
-        "Rutinel had sponsored Colorado's AI law of 2024. The AI safety donors list Anthropic, Open Philanthropy, the AI Futures Project, AVERI or 80,000 Hours, or have an earlier paper of that world. No paper that we found says why they gave.")
+        "Rutinel had sponsored Colorado's AI law of 2024. The AI safety donors list Anthropic, Open Philanthropy, the AI Futures Project, AVERI or 80,000 Hours, or have an earlier paper of that world. The reports don't say why they gave.")
 SOURCES = "Sources: reports of American Dream for All PAC, of Manny Rutinel for Congress and of four other committees to the Federal Election Commission; press release of Rep. Deluzio, Dec. 15, 2026."
 
 

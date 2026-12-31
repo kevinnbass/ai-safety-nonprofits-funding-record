@@ -121,7 +121,7 @@ def draw():
     y += 6
     t(L, y+100, '3  Anthropic advertised for voices, too, two weeks before the ad on top', 72, 780, width=RR-L)
     y = crop('anthropic.png', L, y+140, RR)
-    t(L, y+74, f'Anthropic, Policy Communications Manager in Washington, posted {day(anthropic["day"])}. No document we have shows a tie between the two programs.', 52, 550, SEC, width=RR-L)
+    t(L, y+74, f'Anthropic, Policy Communications Manager in Washington, posted {day(anthropic["day"])}. Nothing here shows a tie between the two programs.', 52, 550, SEC, width=RR-L)
     y += 114
     d.line((L, y, RR, y), fill=INK, width=4)
     total, coalition = G[-1]['dollars'], next(r for r in G if r['for'] == 'AI COALITION SPONSORSHIP')['dollars']

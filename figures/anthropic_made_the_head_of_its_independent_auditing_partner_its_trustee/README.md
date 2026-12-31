@@ -31,16 +31,16 @@ By June 30, 2023 Good Ventures, the foundation of Dustin Moskovitz and Cari Tuna
 
 ## What speaks against a big reading
 
-1. **The order.** The June paper came 16 days before the trust took effect. No paper found shows on which day a trustee took office, or when in the year-long search Christiano was asked.
+1. **The order.** The June paper came 16 days before the trust took effect. Nothing here says on which day a trustee took office, or when in the year-long search Christiano was asked.
 2. **It was no secret.** Vox had the five names in an article dated July 17, 2023. The version that opens today was changed on September 25, 2023, but [a review of July 25](https://thezvi.substack.com/p/anthropic-observations) quotes the same list. On August 8 Amodei [explained the trust on a podcast](https://www.dwarkesh.com/p/dario-amodei).
 3. **Matheny spoke in March 2023,** for himself, before there was a trust.
 4. **The center is one example,** for one kind of test: whether an AI can escape control. The statement asks for no contract for it.
 5. **Trustees get no shares** and "modest" pay. The point of the trust is that they don’t profit from the company.
 6. **Christiano didn’t run the tests alone.** The center had hired Beth Barnes for them. Christiano "remained focused on theory, but spent a significant minority of his time overseeing and advising on evaluations work". The testers became a group of their own, later called METR. One of its officials told the New York Post in September 2026 that the money of 2022 was "firewalled and not used for METR’s operations".
-7. **No rule found asks for it.** The Judiciary Committee’s rules for 2023 don’t ask a witness for such ties.
+7. **Nothing here says that a rule asks for it.** The Judiciary Committee’s rules for 2023 don’t ask a witness for such ties.
 8. **Anthropic raised the question itself.** Its June paper says that auditors rely on people of the labs, and that this brings "conflicts of interest that must be addressed". It doesn’t mention the trust.
 9. **The House got a list** of the trustees in March 2024, after a member asked about them.
-10. **The trust’s right came in steps.** By Vox it was to elect "a fifth member of the board this fall" first, and two more directors later. Whether Christiano had a part in choosing a director isn’t in the papers found.
+10. **The trust’s right came in steps.** By Vox it was to elect "a fifth member of the board this fall" first, and two more directors later. Whether Christiano had a part in choosing a director isn’t on record here.
 
 ## How to check it
 

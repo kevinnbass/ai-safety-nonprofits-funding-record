@@ -114,7 +114,7 @@ On the money, from [Good Ventures](https://goodventures.org/our-story/) and [Ant
 
 ## What speaks against a big reading
 
-1. **Nobody has started it yet.** It's a plan that is looking for a founder. No document we have shows a founder or a grant for it.
+1. **Nobody has started it yet.** It's a plan that is looking for a founder. The page doesn't name a founder or a grant for it.
 2. **The page wants to inform people better.** The mission is to "effectively better inform US public opinion on biodefense", and one of the five questions is "What information are people most lacking?"
 3. **Being ready for a bioweapon is a good idea.** The page calls biodefense a matter of national security and praises "the most successful rapid medical countermeasure campaign in history: Operation Warp Speed", led by the Trump administration.
 4. **It doesn't ask for votes for vaccines.** The page speaks of voting against biodefense and names vaccines as one part of it. It names no party.

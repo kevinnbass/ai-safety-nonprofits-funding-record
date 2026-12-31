@@ -123,7 +123,7 @@ def draw():
 
     rule(y-24)
     y -= 8
-    for s, col, z in (('Tarbell says that newsrooms have “complete control over everything they publish”, and that it picks people “based on merit and understanding, not ideological alignment.” The page was also updated for new applicants. No document I have says why the section was taken out.', INK, 68),
+    for s, col, z in (('Tarbell says that newsrooms have “complete control over everything they publish”, and that it picks people “based on merit and understanding, not ideological alignment.” The page was also updated for new applicants. The new page doesn\'t say why the section is gone.', INK, 68),
                       ('1, 2 and 3: posts on the Effective Altruism Forum, a website of the effective altruism movement; 1 is by the group that ran the program then. 4: the last sentence of a section titled “Why?” on tarbellcenter.org. The call of September 2026: Talking Biz News. The yellow is mine.', SEC, 60)):
         y = para(L, y+z*1.1, s, z, RR-L, 520 if col == INK else 470, col, lh=1.24, serif=False)-z*1.24+22
     need('based on merit and understanding, not ideological alignment.' in q['merit'] and 'complete control over everything they publish' in q['control'], 'Tarbell in its words')

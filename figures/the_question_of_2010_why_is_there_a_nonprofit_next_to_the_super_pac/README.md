@@ -1,6 +1,6 @@
-# In 2010 a reporter asked why there was a nonprofit next to a super PAC. The answer: "some donors didn't want to be disclosed, and therefore, a (c)(4) was created". In 2026 Public First Action has the same two parts, and we found nobody who asks
+# In 2010 a reporter asked why there was a nonprofit next to a super PAC. The answer: "some donors didn't want to be disclosed, and therefore, a (c)(4) was created". In 2026 Public First Action has the same two parts, and nothing here shows that anybody asks
 
-![The title asks why a super PAC needs a nonprofit and says that a group said it in one sentence in 2010. Upper half, 2010, American Crossroads, a super PAC with a nonprofit beside it. A reporter asks, And I'm wondering what changed that precipitated formation of a (c)(4) doing many of the same types of things without disclosure. Carl Forti, its political director, answers, Well, the answer to the second question is that, you know, disclosure was very important for us, which is why the 527 was created. But some donors didn't want to be disclosed, and therefore, a (c)(4) was created. Lower half, 2026, three super PACs with Public First Action on top of them. Its spokesperson told ABC News on April 2 that the group doesn't disclose its donors. Beside it is an empty field for the question why there is a nonprofit. In thirteen talks of the two founders we found no host who asks](CARD.png)
+![The title asks why a super PAC needs a nonprofit and says that a group said it in one sentence in 2010. Upper half, 2010, American Crossroads, a super PAC with a nonprofit beside it. A reporter asks, And I'm wondering what changed that precipitated formation of a (c)(4) doing many of the same types of things without disclosure. Carl Forti, its political director, answers, Well, the answer to the second question is that, you know, disclosure was very important for us, which is why the 527 was created. But some donors didn't want to be disclosed, and therefore, a (c)(4) was created. Lower half, 2026, three super PACs with Public First Action on top of them. Its spokesperson told ABC News on April 2 that the group doesn't disclose its donors. Beside it is an empty field for the question why there is a nonprofit. Thirteen talks of the two founders show no host who asks](CARD.png)
 
 A super PAC has to name who gave to it. A nonprofit of the kind 501(c)(4) mostly doesn't. Some political groups have both. Why?
 
@@ -104,7 +104,7 @@ Again that's why there are super PACs. The nonprofit isn't in this answer, and S
 | The group's tax return for 2025, every explanation in it | 1 return | what the group does, no reason for the form |
 | The reports of its three super PACs to the election commission | 19 reports | they have no room for a reason |
 | The order of the days from August 2025 to July 2026 | 10 days | no moment at which names went away |
-| The thirteen talks of the two founders since the launch | 13 talks | in six the super PACs come up, we found no host who asks |
+| The thirteen talks of the two founders since the launch | 13 talks | in six the super PACs come up, no host is shown asking |
 
 **The thirteen talks.** Brad Carson and Chris Stewart founded the group. Since it was announced on November 25, 2025 we have thirteen talks with one of them. A machine wrote the texts, and we searched them by words. In six of them the super PACs come up. We read those six places whole.
 

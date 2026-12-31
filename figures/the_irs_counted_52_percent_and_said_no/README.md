@@ -4,7 +4,7 @@
 
 Freedom Path is a conservative nonprofit. In 2011 it asked the IRS to recognize it as a 501(c)(4), the kind of nonprofit that may do some politics as long as that isn't its primary activity, and that doesn't have to name its donors. In 2020 the IRS said no, and the case is still in court. Public First Action is a nonprofit of the same kind. In August 2026 its spokesman told Reuters what part of its funds goes toward elections. This page puts the court papers of the one beside the public papers of the other.
 
-**Nothing here says that Public First Action broke a rule, or that the IRS is looking into it.** We found no paper in which the IRS asks it anything, and that doesn't mean that there is none. And the no to Freedom Path isn't settled: a judge found the rules too vague in 2025, and the case is open.
+**Nothing here says that Public First Action broke a rule, or that the IRS is looking into it.** We don't know if the IRS asked it anything. And the no to Freedom Path isn't settled: a judge found the rules too vague in 2025, and the case is open.
 
 - **The tables:** [the two ads](tables/the_two_ads.tsv), [the four counts](tables/the_counts.tsv), [the days](tables/the_days.tsv), [every quotation with its page](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
@@ -25,7 +25,7 @@ Freedom Path is a conservative nonprofit. In 2011 it asked the IRS to recognize 
 | cost, as reported to the election commission | $156,400 | $104,964.75 | [S4](https://storage.courtlistener.com/recap/gov.uscourts.dcd.218275/gov.uscourts.dcd.218275.55.2.pdf), [S10](https://docquery.fec.gov/dcdev/posted/1952561.fec) |
 | what the IRS called it | political campaign intervention | nobody has ruled on it | [S3](https://storage.courtlistener.com/recap/gov.uscourts.dcd.218275/gov.uscourts.dcd.218275.54.2.pdf) |
 
-The IRS on the first one, in Freedom Path's words: "The IRS determined that the two remaining television advertisements, "Repeal It" and "Three Men," were "political campaign intervention" in support of Senator Hatch's candidacy under the 11-part Facts and Circumstances Test." (Freedom Path calls the ad "Three Men", the government "Three Men Again".) On the second one nobody has ruled. Its words are from [the film](https://www.youtube.com/watch?v=FltEIR1mV9k), heard twice by an AI model with the same result, and the closing card says "CALL CONGRESSWOMAN BUDZINSKI'S OFFICE". The day and the cost are from the notice on the ad with almost the same title, and that one we haven't seen.
+The IRS on the first one, in Freedom Path's words: "The IRS determined that the two remaining television advertisements, "Repeal It" and "Three Men," were "political campaign intervention" in support of Senator Hatch's candidacy under the 11-part Facts and Circumstances Test." (Freedom Path calls the ad "Three Men", the government "Three Men Again".) On the second one nobody has ruled. Its words are from [the film](https://www.youtube.com/watch?v=FltEIR1mV9k), heard twice by an AI model with the same result, and the closing card says "CALL CONGRESSWOMAN BUDZINSKI'S OFFICE". The day and the cost are from the notice on the ad with almost the same title, and the words of that one aren't known here.
 
 ## Four counts of the same year
 
@@ -94,7 +94,7 @@ Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and an
 - It did tell the IRS then: "In its June 3rd letter, Freedom Path informed the IRS that it had started engaging in "political intervention" and that its "[p]olitical campaign intervention" began on January 30, 2012."
 - The drug lobby, PhRMA, "gave $750,000 in 2011 to Freedom Path, a nonprofit group that spent big to help Hatch win another term." ([Center for Public Integrity, November 29, 2012](https://publicintegrity.org/politics/drug-lobby-gave-750000-to-pro-hatch-nonprofit-in-utahs-u-s-senate-race/))
 
-Corrected on Dec. 25, 2026: under the picture of the film the card said "On TV from 8 days before her primary." The film is from YouTube, and what ran on TV was an ad with almost the same title that we haven't seen. The card says it like that now, and it also has Anthropic's word that its money can't be used to influence elections.
+Corrected on Dec. 25, 2026: under the picture of the film the card said "On TV from 8 days before her primary." The film is from YouTube, and what ran on TV was an ad with almost the same title, whose words aren't known here. The card says it like that now, and it also has Anthropic's word that its money can't be used to influence elections.
 
 ## Check it
 

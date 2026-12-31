@@ -12,4 +12,4 @@
 - **Jason Schukraft does not stand on the team page of Coefficient Giving** as we saw it on December 23, 2026. Since when is not known to us.
 - **The group's website shows its staff and its advisory board.** The board of directors stands on the tax return. That is common, and the return is public.
 - **The podcasts** are machine transcripts, each passage heard by two machines. Commas and capital letters are ours, "um" is left out.
-- **We have not searched everywhere** for others who have written about the first return.
+- **There may be others** who have written about the first return.

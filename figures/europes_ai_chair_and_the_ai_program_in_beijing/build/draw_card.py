@@ -19,7 +19,7 @@ POSTS = (('3lbdxdasjic2e', 'November 20, 2024, from Wuzhen', "\"China isn't 'rac
          ('3lbgfgkbp3c2h', 'The next day', '"The actors presently racing towards AGI are all US-based companies."'),
          ('3lby3ytus3225', 'A week later', '"With the possible exception of DeepSeek"'))
 FOOT = ("58 groups: the report's own list, without the two leads and the writing group; the 40 are the ones that sit in China by their names, two universities in Hong Kong and Nokia's Shanghai company among them. They gave content or comments. "
-        "Other people from Europe are in the program, too, and Tom David of the EU's panel is in the report. The EU printed the Beijing role in his biography, and then it made him chair. We found no word on pay. AGI: artificial general intelligence.")
+        "Other people from Europe are in the program, too, and Tom David of the EU's panel is in the report. The EU printed the Beijing role in his biography, and then it made him chair. Nothing here says that the role in Beijing is paid. AGI: artificial general intelligence.")
 SOURCES = "Sources: World Internet Conference, Frontier AI Safety and Governance 2026, November 3, 2026, and its page on the program; European Commission, biographies, October 9 and November 25, 2026; Regulation 2025/454, Article 5; Cyberspace Administration of China, November 3, 2026; Bluesky."
 
 

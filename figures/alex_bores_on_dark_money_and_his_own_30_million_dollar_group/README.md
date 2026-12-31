@@ -115,7 +115,7 @@ Others have written it, too. [Transformer](https://2028.transformernews.ai/democ
 
 ## What speaks for him
 
-- **A candidate can't steer a super PAC,** not for himself and not against himself. We found no paper that says that he knew of the gift of June 10.
+- **A candidate can't steer a super PAC,** not for himself and not against himself. That there was a gift on June 10 doesn't show that he knew of it.
 - **The other side began, and it had promised more.** Its first ad ran in December 2025, the first one for him in February 2026. And in the email he says that they still had more than $80 million.
 - **The sums could be looked up.** A TV station had both on May 20, and he spoke about the groups on his side to the Associated Press on June 17. The papers are on [our page on these ads](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/alex_bores_ads_for_and_against).
 - **In February he said that super PACs shouldn't exist.** That's on the same page.
@@ -127,9 +127,9 @@ Others have written it, too. [Transformer](https://2028.transformernews.ai/democ
 
 > have been unlawfully concealing who is actually being paid the vast sums of money they are spending to influence the midterm elections.
 
-- That's an accusation. We found no ruling on it.
+- That's an accusation, not a ruling.
 - **Who Decides promises to take nothing** from companies or from top people of the biggest AI companies.
-- **Nonprofits don't have to name their donors,** and this one is three months old. We didn't ask it.
+- **Nonprofits don't have to name their donors,** and this one is three months old.
 
 ## What is in this folder
 

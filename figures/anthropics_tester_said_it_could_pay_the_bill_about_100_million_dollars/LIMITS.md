@@ -1,6 +1,6 @@
 # What this page does not show
 
-**That free AI changed a finding.** No paper found says so.
+**That free AI changed a finding.** Nothing here says so.
 
 **That METR’s sentence of October was false, or that METR broke its own policy.** METR doesn’t say at which price it could pay, or for how long, and it doesn’t say what it would do without the free computing.
 

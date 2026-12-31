@@ -58,7 +58,7 @@ The card shows the last of these paragraphs in large type and leaves out the fir
 
 ## After
 
-The section is in none of the later copies I have, and not on the page that I opened on December 30, 2026. The change came between August 12 and October 19, 2026.
+The section is in none of the later copies listed here, and not on the page as of December 30, 2026. The change came between August 12 and October 19, 2026.
 
 | Day | Page | Sentences of the section | A heading "Why?" | The words "lead the public debate" |
 | --- | --- | ---: | --- | --- |
@@ -96,7 +96,7 @@ The days and sums are from Coefficient Giving's public list as read on December 
 
 1. The newsrooms decide. Tarbell writes: "The journalists and newsrooms we fund have complete control over everything they publish. Tarbell does not tell fellows what to write, nor do we see grant-funded stories before publication." ([editorial independence](https://www.tarbellcenter.org/editorial-independence))
 2. The donors have no say, Tarbell writes: "donors do not have any involvement in selecting which fellows we fund, and do not review or influence the content, conclusions, or framing of any of the fellows’ stories." ([fellowship page](https://www.tarbellcenter.org/fellowship))
-3. The page was also updated for a new round of applicants, and much else on it changed, such as the pay and the dates. No document I have says why the section was taken out.
+3. The page was also updated for a new round of applicants, and much else on it changed, such as the pay and the dates. The new page doesn't say why the section is gone.
 4. Most of the section's thoughts are still on Tarbell's website, and what is there is more alarming than what went. The mission statement has the sentence on terrorists: "As models grow more sophisticated, many experts fear they could aid terrorists in unleashing new pandemics, empower malicious actors to carry out devastating cyberattacks, or further enable authoritarian regimes to tighten their grip on society." It also says: "many experts, top AI company executives and scientists building advanced AI systems — including Nobel laureate Geoffrey Hinton — fear that uncontrollable human-level AI could result in human extinction or disempowerment." Its aims are to "hold powerful entities accountable, and foster informed public discourse." On whom it funds: "we select what, and who, to fund based on merit and understanding, not ideological alignment." ([mission statement](https://www.tarbellcenter.org/mission-statement)) About says: "Tarbell is committed to supporting independent journalism that demystifies the debates around this technology, holds the companies and people building it to account, and fosters the discourse necessary to chart a path that benefits society." ([About](https://www.tarbellcenter.org/about)) The August page linked to the mission statement.
 5. The fellowship page still gives a reason in its questions and answers: "We need our generation’s Ida Tarbells to help society understand and navigate the most transformative technology of our time." ([fellowship page](https://www.tarbellcenter.org/fellowship))
 6. "Lead the public debate" can mean to inform it. "Drive engagement with" a proposal isn't the same as support for it.

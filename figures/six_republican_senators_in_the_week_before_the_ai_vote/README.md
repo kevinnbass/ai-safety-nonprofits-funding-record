@@ -7,7 +7,7 @@ From June 24 to 29, 2025, 14 people paid $191,500 to committees of Bill Hagerty,
 **What speaks against reading too much into it:**
 
 - **Five of the six were in print against the ban before the money.** Hawley and Blackburn since May, Rick Scott and Ron Johnson on June 10, Cramer on June 26, one day before the gifts to Cramer. On Scott the same paper was softer on June 26 and wrote only of "reservations".
-- **Only for Hagerty, who got the most, we found no word** on the ban, for it or against it.
+- **Only for Hagerty, who got the most, there's no word here** on the ban, for it or against it.
 - **The vote was 99 to 1.** Six senators didn't decide it. Most of the Republican governors had written against the ban, too.
 - **June 30 closes the quarter,** and every campaign asks for money then. So we counted six other quarter ends and all the other Republican senators (below, under "Is it just the end of the quarter?"). The vote and the end of the quarter fell in one week, and nobody can say which of the two set the day.
 - **In other weeks people on our list paid other Republican senators, too,** some who were for the ban among them. Ted Cruz, who led the fight for it, had got more than $65,000 from them by June 6, 2025.
@@ -147,7 +147,7 @@ So of the seven who had come out against the ban, five got money from people on 
 | Rick Scott | June 26 | "Sen. Rick Scott (R-Fla.) has expressed reservations about restricting states' ability to regulate AI." | [Punchbowl News](https://punchbowl.news/article/tech/gop-ai-resistance/) | June 28, later |
 | Ron Johnson | June 10 | "GOP Sens. Rick Scott (Fla.) and Ron Johnson (Wis.) said Tuesday they oppose putting limits on states' AI policies." | [Punchbowl News](https://punchbowl.news/article/tech/senate-gop-cruz-artificial-intelligence/) | June 24, later |
 | Kevin Cramer | June 26 | "Sen. Kevin Cramer (R-N.D.) told us he's also against Sen. Ted Cruz's (R-Texas) proposal" | [Punchbowl News](https://punchbowl.news/article/tech/gop-ai-resistance/) | June 27, later |
-| Bill Hagerty |  | we found no word |  | June 24 |
+| Bill Hagerty |  | no word here |  | June 24 |
 
 ## What was in the bill and how it fell
 

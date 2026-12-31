@@ -166,7 +166,7 @@ And what the group [asks of AI companies](https://publicfirstaction.us/issues):
 ## What speaks against it
 
 - **Carson may have talked loosely.** $83 million was the number of what the whole network had raised, in September and October. The word election may be a loose one for it, and then not all of it went there. "This big super PAC" may be the nonprofit and its three super PACs together.
-- **More money may have come in since.** But Carson's 43 million is from December, too, and we found no later total.
+- **More money may have come in since.** But Carson's 43 million is from December, too, and no later total is on record here.
 - **Carson says that nobody else runs the group.** To [Inside Political Money](https://insidepoliticalmoney.com/news/the-death-star-is-overrated-inside-public-firsts-ai-counteroffensive/): "No one has any say in the governance," And: "We run what we want to run."
 - **Carson answered.** Sirota asked, and Carson named the company.
 - **It's legal** to run super PACs for both parties, and a nonprofit of this kind may keep its donors' names to itself. Leading the Future has a nonprofit that does the same.

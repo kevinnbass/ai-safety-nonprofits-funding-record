@@ -59,7 +59,7 @@ Most of what the three super PACs got from outside came from Public First Action
 
 ## Is it usual?
 
-Mostly yes. In four pairs of a nonprofit and a super PAC, two Republican and two Democratic, one person heads both, money goes from the nonprofit to the super PAC, and they share or have shared staff. A donate button for the super PAC on the nonprofit's home page is what we did not find on the home pages of six other nonprofits. [The table](tables/is_it_usual.tsv) has each answer with its paper.
+Mostly yes. In four pairs of a nonprofit and a super PAC, two Republican and two Democratic, one person heads both, money goes from the nonprofit to the super PAC, and they share or have shared staff. A donate button for the super PAC on the nonprofit's home page is something that does not stand on the home pages of six other nonprofits. [The table](tables/is_it_usual.tsv) has each answer with its paper.
 
 ## Check it
 

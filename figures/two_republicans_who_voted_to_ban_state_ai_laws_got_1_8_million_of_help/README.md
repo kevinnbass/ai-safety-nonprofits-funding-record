@@ -54,12 +54,12 @@ Dario Amodei, its chief executive, on X: "There were several attempts at preempt
 
 ## What speaks against a big reading
 
-- **It was one section of a very long bill.** Whoever voted yes voted for the whole bill. Nothing that we found shows what the two thought of the ban that day.
+- **It was one section of a very long bill.** Whoever voted yes voted for the whole bill. Nothing here shows what the two thought of the ban that day.
 - **Almost every Republican voted yes,** 215 of 220. A super PAC that wants to help a Republican in the House hardly finds one who didn't.
 - **Maloy spoke up for the states later.** In a debate in June 2026, when the ads were running, Maloy said: "I've worked to make sure that the states can keep regulating and experimenting and learning, but that we are not going to lose the AI race." ([Deseret News, June 16, 2026](https://www.deseret.com/politics/2026/06/16/utah-republicans-celeste-maloy-and-phil-lyman-debate-artificial-intelligence-regulations-after-trump-administration-blocked-anthropic/)). The paper also wrote: "This stance earned her the support of Stewart's Public First PAC" ([June 23, 2026](https://www.deseret.com/politics/2026/06/23/utah-3rd-congressional-district-race-called-for-celeste-maloy-against-phil-lyman/)).
 - **The group asks before it helps.** By the paper's account Chris Stewart, its other founder, said that Maloy "was interviewed like any other candidate about her stance on AI legislation before the PAC endorsed her" ([KSL, June 11, 2026](https://www.ksl.com/article/news/politics/the-national-ai-policy-showdown-is-being-decided-in-utahs-backyard/51509497)).
 - **State laws aren't the only thing it looks at.** Its other test is the control of AI chips.
-- **We know one film against Evans.** Google shows one. TV and mail were not seen.
+- **We know one film against Evans.** Google shows one. TV and mail aren't covered here.
 - **Super PACs make their ads on their own.** Nothing here says that a candidate asked for one or knew of it.
 
 ## The tables and the sources

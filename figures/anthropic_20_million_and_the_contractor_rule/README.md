@@ -80,7 +80,7 @@ What the limit still allows:
 
 - The day on which the limit was agreed, and its words. Anthropic and Public First Action have the paper.
 - The day on which the money was paid.
-- Whether the FEC would count Anthropic as a contractor on that day. No ruling was found.
+- Whether the FEC would count Anthropic as a contractor on that day. No ruling on that is on record here.
 
 ## Check it
 

@@ -214,7 +214,7 @@ def extract(raw):
         journal=get('Journal of Artificial Intelligence Research',journal),group=action,area_total=str(int(total)),list_date=index['S13']['date'],
         first='What the survey found, and what the press releases took',
         middle='The same sentence, five times',last='Where the funder stands',
-        foot=f"The press releases link to the paper, and the paper names its funder. The version of {index['S03']['date']}, on this survey and an older one, names a second funder, the {other}. No paper found says that the senator's office knew who had paid. Nobody was asked about a law. The governor vetoed the bill. Awarded isn't paid.")
+        foot=f"The press releases link to the paper, and the paper names its funder. The version of {index['S03']['date']}, on this survey and an older one, names a second funder, the {other}. Nothing here says that the senator's office knew who had paid. Nobody was asked about a law. The governor vetoed the bill. Awarded isn't paid.")
     out['card.tsv']=tsv('item text',labels.items())
     return out
 

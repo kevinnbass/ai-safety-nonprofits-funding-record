@@ -10,7 +10,7 @@ The [bar](tables/split.tsv) shows the share of each revenue dollar from Anthropi
 
 ## Only one of 16 testers prints the number
 
-The [list](tables/field.tsv) gives each tester one row. Gray “no number found” means we found no figure for the share from lab employees on that page. The [table below](#only-transluce-gives-a-percentage) links each page. The last two panels show Transluce’s [own words](tables/quotations.tsv) highlighted in yellow and [five findings](tables/tests.tsv) in order of publication.
+The [list](tables/field.tsv) gives each tester one row. Gray “no number found” means that the page has no figure for the share from lab employees. The [table below](#only-transluce-gives-a-percentage) links each page. The last two panels show Transluce’s [own words](tables/quotations.tsv) highlighted in yellow and [five findings](tables/tests.tsv) in order of publication.
 
 ## In its own words
 
@@ -22,7 +22,7 @@ The same words stood there when the [Internet Archive saved the page](https://we
 
 The policy doesn't explain the word. In a [report of August 31, 2026](https://behaviors.transluce.org/mental-health?detail=page:app_I_aef_1) Transluce uses a different phrase, "a non-trivial fraction of Transluce's funding has come from the personal fortunes of current and former employees of OpenAI, Anthropic, Google DeepMind, and Thinking Machines".
 
-Most contributions were cash. The [tax return for 2025](https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202633209349308983_public.xml) shows one noncash gift of $120,000 in publicly traded securities. The return does not link it to any particular employer. Where the givers' own money came from is on no page that we read.
+Most contributions were cash. The [tax return for 2025](https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202633209349308983_public.xml) shows one noncash gift of $120,000 in publicly traded securities. The return does not link it to any particular employer. The return and the policy don't say where the givers' own money came from.
 
 ## Anthropic employees gave about $3.42 million
 
@@ -46,7 +46,7 @@ Transluce cites the AI Evaluator Forum standard [AEF-1](https://aievaluatorforum
 
 Transluce answered "Yes" to that in its August report (Appendix I, 2.4.2), and it also wrote, "Close to the conclusion of this project, one of Transluce's board members joined Anthropic as an employee." That person "was recused from this evaluation" and was to be replaced on the board. On December 29, 2026 [its website](https://transluce.org/about) had three board members, and one of them wasn't on the page as saved on November 27. It doesn't say whose seat that is.
 
-METR's [policy](https://metr.org/coi-policy.pdf) goes further. It declines donations from employees of frontier AI companies, and it says, "we have declined grants offered by the founders of multiple AI companies". One way stays open. The rule "does not prohibit funding from a public grantmaking organization that itself has received funding from frontier AI company employee(s), so long as such employee(s) are uninvolved in grantmaking decisions" (note 16). Whether METR got such money isn't on the pages that we read.
+METR's [policy](https://metr.org/coi-policy.pdf) goes further. It declines donations from employees of frontier AI companies, and it says, "we have declined grants offered by the founders of multiple AI companies". One way stays open. The rule "does not prohibit funding from a public grantmaking organization that itself has received funding from frontier AI company employee(s), so long as such employee(s) are uninvolved in grantmaking decisions" (note 16). Whether METR got such money isn't on record here.
 
 ## Only Transluce gives a percentage
 
@@ -71,7 +71,7 @@ METR's [policy](https://metr.org/coi-policy.pdf) goes further. It declines donat
 
 AVERI rules out cash donations or compensation from frontier AI companies and their executives. It names "several non-executive employees and alumni of frontier AI companies" among its funders. Common Sense Media's institute lists Anthropic and the OpenAI Foundation and says, "Some of our funders make AI products that we test."
 
-The comparison is limited to the pages linked here, read on December 28, 2026. FAR.AI’s cap covers revenue from for-profit developers and charities acting on their behalf. Epoch AI lists donations at or above a threshold and names lab collaborations. Neither disclosure states the percentage from lab employees. The Common Sense Media row refers to the Youth AI Safety Institute’s industry-related funders. Its page also asserts editorial independence. For Redwood Research, Meridian Labs, STABL, Active Site and Gray Swan it's the front page. RAND, SecureBio and Haize Labs couldn't be read.
+The comparison is limited to the pages linked here, read on December 28, 2026. FAR.AI’s cap covers revenue from for-profit developers and charities acting on their behalf. Epoch AI lists donations at or above a threshold and names lab collaborations. Neither disclosure states the percentage from lab employees. The Common Sense Media row refers to the Youth AI Safety Institute’s industry-related funders. Its page also asserts editorial independence. For Redwood Research, Meridian Labs, STABL, Active Site and Gray Swan it's the front page. RAND, SecureBio and Haize Labs aren't in the comparison.
 
 ## What it found in Claude
 

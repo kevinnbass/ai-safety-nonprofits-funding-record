@@ -8,7 +8,7 @@ Schiff's campaign books the gifts of all twelve for the primary of 2030.
 
 ## One order, four names
 
-ActBlue handles these donations and puts a running number on every gift that goes through it. In [its report for September 2026](https://docquery.fec.gov/dcdev/posted/2033365.fec) each of the twelve has the four gifts side by side, and always in the same order: Flanagan, Jackson, Schiff, Turek. So each of them gave to all four at once. That looks like one donation page with four names on it. We haven't seen the page itself. Two more things speak for it. ActBlue doesn't sort the names by the alphabet: in 3,874 other orders of that month Turek stands before Jackson. And none of the twelve has a fifth campaign with the same sum through ActBlue that day. One of them gave the same sum to seven more campaigns that day, but through another platform.
+ActBlue handles these donations and puts a running number on every gift that goes through it. In [its report for September 2026](https://docquery.fec.gov/dcdev/posted/2033365.fec) each of the twelve has the four gifts side by side, and always in the same order: Flanagan, Jackson, Schiff, Turek. So each of them gave to all four at once. That looks like one donation page with four names on it. That's a conclusion from the order of the names, not a look at the page itself. Two more things speak for it. ActBlue doesn't sort the names by the alphabet: in 3,874 other orders of that month Turek stands before Jackson. And none of the twelve has a fifth campaign with the same sum through ActBlue that day. One of them gave the same sum to seven more campaigns that day, but through another platform.
 
 | Day | First number | Last number | In this order | Each |
 | --- | ---: | ---: | --- | ---: |
@@ -39,12 +39,12 @@ An order here is what one person gave on one day under neighboring numbers, at m
 
 On September 22, 2026 [the Republicans' Senate committee](https://www.nrsc.org/press-releases/silicon-valley-ai-network-opens-its-wallets-for-josh-turek-2026-09-22/) put out a passage from Politico. By it Schiff "invited Maine Senate candidate Troy Jackson and Minnesota Senate candidate Peggy Flanagan for a roundtable with AI safety researchers and experts in San Francisco this weekend." And: "The event raised over $200,000 for those candidates, one of multiple fundraisers in Los Angeles and San Francisco that hauled in more than $750,000 over the weekend for Flanagan, Jackson, Turek and the DSCC." DSCC is the Democrats' Senate committee. So the three other names on this list were raising money in California that weekend, two of them on Schiff's invitation and with AI safety researchers in the room.
 
-Two limits. We haven't read Politico's article, only the passage that the Republicans print, and they were running against Josh Turek. And ten of the 11 orders are of September 1 to 14, before that weekend, one is of September 22. No paper ties the orders to it.
+Two limits. What stands here from Politico's article is the passage that the Republicans print, and they were running against Josh Turek. And ten of the 11 orders are of September 1 to 14, before that weekend, one is of September 22. No paper ties the orders to it.
 
 **What speaks against a big reading:**
 
 - **Lists of candidates are normal.** Parties and groups send them out, and ActBlue, which carried all of these gifts, has pages for several candidates at once. In the commission's file of larger gifts 679 people outside the AI safety world gave to Josh Turek, Sherrod Brown, James Talarico and Mary Peltola in a single day.
-- **No paper shows who put these four names together,** or who made the donation page, or that anybody told the eleven to give. The team that we quote says that it recommends politicians. It doesn't name these four, and we found no page of Neyman's newer group that does.
+- **No paper shows who put these four names together,** or who made the donation page, or that anybody told the eleven to give. The team that we quote says that it recommends politicians. It doesn't name these four, and what this page quotes of Neyman's newer group doesn't, either.
 - **It's their own money, and it's legal.** $3,500 is the most a person may give to a campaign for one election.
 - **"The AI safety world" is our word.** All eleven are donors with a paper that ties them to it. Eight of them work at Anthropic, at Coefficient Giving or at a group in the field. Two had given to a PAC for AI rules, and one had listed the Center for Effective Altruism in 2022.
 - **Many people gave to all four that month.** 472 did, the twelve among them, most of them in small sums and in separate orders.

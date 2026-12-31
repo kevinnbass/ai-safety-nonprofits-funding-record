@@ -150,7 +150,7 @@ def draw():
     d.line((x2-40, y+40, x2-40, y+540), fill=RULE, width=4)
     y += 590
     d.line((L, y, RR, y), fill=INK, width=4)
-    for k, s in enumerate(('No paper found says why the three cases aren’t in the warning. Its title names only OpenAI’s, by far the largest, and the whole panel agrees',
+    for k, s in enumerate(('Nothing here says why the three cases aren’t in the warning. Its title names only OpenAI’s, by far the largest, and the whole panel agrees',
                            'on a brief. The panel’s report of July 1, 2026 names Anthropic. NVIDIA, the Gates Foundation, Canada and Germany back LawZero, too. Panel',
                            'members must disclose their interests to the UN. The warning says that it isn’t the view of the United Nations. Counted without web addresses.')):
         t(L, y+68+k*62, s, 50, 500, SEC, width=RR-L)

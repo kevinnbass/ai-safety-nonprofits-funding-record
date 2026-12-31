@@ -1,8 +1,8 @@
 # What this page does not show
 
 - **That the chair hid the job.** The chair names it in a paper, and the company on its website.
-- **What the chair's form says.** It isn't in the EU's file, and we haven't seen it.
-- **That Tallinn or the company asked for the opinion.** No paper that we have says so.
+- **What the chair's form says.** It isn't in the EU's file, and that says nothing on what is in it.
+- **That Tallinn or the company asked for the opinion.** Nothing here says so.
 - **That Tallinn or one of these groups asked for the panel** or put anybody on it.
 - **That the chair asked for a pause.** What stands on this page is Tallinn's wish, the priority of the fund, the opinion of the panel and a letter of 2023.
 - **That the chair wrote the passage on pausing.** The opinion names no author, and it was adopted by a majority.
@@ -10,11 +10,11 @@
 - **That Tallinn paid for the six papers.** The payments went to the groups behind them.
 - **How many of the 55 voted.** Brussels has the number, and the opinion doesn't give it.
 - **When the job began, and what it pays.**
-- **That a donor told the panel what to say.** No paper that we have says so.
+- **That a donor told the panel what to say.** Nothing here says so.
 - **That Anthropic pays the experts.** The lines are from two investors and the funds that hand out their money. Apollo Research has worked for Anthropic and five other companies, by its head's own form.
 - **That an expert didn't fill in a form.** We only see that the EU's file has six of them, five for the 55 on the list, on October 8 and on December 27, 2026.
 - **That a contract of Apollo Research with an AI company runs today.** The form is from September 2025.
-- **That a job like this is a conflict of interest.** No paper that we have says so, and we found none that says if Brussels has checked.
+- **That a job like this is a conflict of interest.** The EU's file doesn't say so, and it doesn't say if Brussels has checked.
 - **That anybody broke the AI Act.** Its rule is about AI companies, and no paper here has a ruling on it.
 - **Who recommended whom.** The fund prints the names of nine of the twelve people who advised it in 2025. It prints the sums for each track, and not for each person.
 - **What was paid.** Both lists show recommended money. Some of it runs over several years, and part of it depends on gifts from others.

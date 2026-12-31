@@ -2,7 +2,7 @@
 
 **That the film is false.** It isn't out.
 
-**That viewers won't be told** who paid for the film or what its makers hope for. We found nothing on that in the two pitches, either way.
+**That viewers won't be told** who paid for the film or what its makers hope for. Nothing here says that they won't be, or that they will.
 
 **That anybody protested,** wrote to a legislator or joined a movement because of the film.
 

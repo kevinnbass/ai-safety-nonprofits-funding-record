@@ -7,6 +7,6 @@
 - **That Daniel Kokotajlo said yes in so many words.** He answered with a comparison and a question.
 - **That everybody on the forum thinks so.** Other people there put it more carefully, and one made a joke of it.
 - **That AI 2040 asks for airstrikes on America.** It's a plan for a deal between governments. In it the new data centers of both sides are built where they can be destroyed if the deal breaks down.
-- **That they still think the same today.** We found nothing in which Yudkowsky takes his answer back. We didn't ask him.
-- **Where he'd wished for sabotage "out loud" before.** We didn't find that earlier text.
+- **That they still think the same today.** A search of 416 of his posts and comments for three words shows nothing in which Yudkowsky takes his answer back. It doesn't cover all that he has said, and he wasn't asked.
+- **Where he'd wished for sabotage "out loud" before.** That earlier text isn't on this page.
 - **Who the American reader is.** The page doesn't name that person. The link goes to the comment.

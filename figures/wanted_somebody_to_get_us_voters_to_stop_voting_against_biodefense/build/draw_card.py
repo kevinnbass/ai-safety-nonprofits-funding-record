@@ -116,7 +116,7 @@ def draw():
         t(x, yy, r['project'], 52, 750 if on else 450, RUST if on else INK, width=w1-20)
     y += 4*74+52
     d.line((L, y, RR, y), fill=INK, width=4)
-    for s, c in (('Against us: it’s a plan that is looking for a founder, and no document I have shows that anybody has started it. Being ready for a bioweapon is a good idea.', SEC),
+    for s, c in (('Against us: it’s a plan that is looking for a founder, and the page doesn\'t say that anybody has started it. Being ready for a bioweapon is a good idea.', SEC),
                  ('The page wants to “better inform” people and praises Operation Warp Speed under Trump. The awards are general support, not money for this project.', SEC),
                  ('Sources: BlueDot Impact, read on Dec. 30, 2026; Coefficient Giving’s list of awards, as of Sept. 11, 2026; Good Ventures; Anthropic. The marks are ours.', MUTE)):
         y += 68

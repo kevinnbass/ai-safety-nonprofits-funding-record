@@ -64,7 +64,7 @@ He also says how the state hires: "People apply on the website, they get intervi
 - **By its own words:** "Our work is funded by individual donors and nonprofit institutions who believe in our mission. We do not accept corporate funding or funds from foreign governments."
 - **$520,000** came by the list of the [Survival and Flourishing Fund](https://survivalandflourishing.fund/2025/recommendations) for 2025, out of the money of Jaan Tallinn. The list has $383,000 and ($520,000) for it, and only the larger one counts: "If the Speculation Grant amount was higher than the S-Process recommendation, it subsumed the S-Process recommendation, so only the Speculation Grant amount is meant to be granted."
 - **Tallinn led Anthropic's first big funding round.** In May 2021 Anthropic wrote: "The Series A round was led by Jaan Tallinn, technology investor and co-founder of Skype." ([Anthropic](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems))
-- **We found no money from Anthropic itself,** its founders or its people for this group, and no page that says where Tallinn's money for it came from.
+- **Nothing here shows money from Anthropic itself,** its founders or its people for this group, or says where Tallinn's money for it came from.
 
 ## What speaks for the group
 
@@ -72,10 +72,10 @@ He also says how the state hires: "People apply on the website, they get intervi
 - **It doesn't hire anybody.** The board says: "Secure AI Project is not affiliated with hiring for any of these jobs, but we're happy to provide any information that we can."
 - **There's a practical reason to write first,** and the board names it, the automated system.
 - **The ad isn't signed by the group.** We don't know who wrote it. The two postings of California's Attorney General ([technologist](https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=504604), [lawyer](https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=508547)) don't mention SB 53.
-- **New York's job went to a lawyer from a software company.** The new deputy director "previously served as General Counsel and VP of Compliance at Theta Lake, Inc." ([Governor, September 21, 2026](https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new)). We found no tie to the group.
+- **New York's job went to a lawyer from a software company.** The new deputy director "previously served as General Counsel and VP of Compliance at Theta Lake, Inc." ([Governor, September 21, 2026](https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new)). Nothing here ties the new deputy director to the group.
 - **Google came first in New York.** In March and April 2026 it reported talks with the same department: "Regulatory discussion with the DFS team regarding draft rules and requirements under the RAISE Act." ([report 799313](https://data.ny.gov/resource/t9kf-dqbc.json?form_submission_id=799313))
 - **Others have done it, too.** New York's cannabis office got "the lead drafter of the Marijuana Regulation and Taxation Act, New York's marijuana legalization bill." as its head ([2021](https://www.governor.ny.gov/news/governor-hochul-announces-confirmations-tremaine-wright-and-christopher-alexander-lead)). On the board of California's privacy agency sits the man who "authored and sponsored the California Privacy Rights Act" ([its board](https://cppa.ca.gov/about_us/)). And the Horizon Institute is "recruiting and placing professionals with experience in emerging technology policy in think tanks, congressional offices, and federal agencies" ([its programs](https://horizonpublicservice.org/programs/)).
-- **We found no rule that makes any of this something to report,** and none that was broken.
+- **Nothing here says that any of this had to be reported,** or that a rule was broken.
 
 - **The tables:** [the four steps of the picture](tables/the_four_steps.tsv), [the three jobs](tables/jobs.tsv), [the lobbying](tables/lobbying.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.

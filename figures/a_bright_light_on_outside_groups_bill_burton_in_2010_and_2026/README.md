@@ -90,7 +90,7 @@ Two more payments to the firm stand in the papers of the others. [Public First P
 
 - **His super PAC named its donors,** and he said that the work was there and not in the nonprofit.
 - **In 2010 he spoke for the President.** It was his job to say that.
-- **It was fifteen and sixteen years ago,** and Public First Action isn't his group. Nothing that we found says that he had a hand in how it's set up. The plans for the nonprofit and two super PACs were announced on [November 25, 2025](https://publicfirstaction.us/news/chris-stewart-brad-carson-announce-new-organization-and-bipartisan-super-pacs-to-support-ai-safeguards), 79 days before the group named his firm and 71 days before the first payment to it that we found. The two super PACs registered that day, the nonprofit was incorporated a day later.
+- **It was fifteen and sixteen years ago,** and Public First Action isn't his group. Nothing here says that he had a hand in how it's set up. The plans for the nonprofit and two super PACs were announced on [November 25, 2025](https://publicfirstaction.us/news/chris-stewart-brad-carson-announce-new-organization-and-bipartisan-super-pacs-to-support-ai-safeguards), 79 days before the group named his firm and 71 days before the first payment to it that we found. The two super PACs registered that day, the nonprofit was incorporated a day later.
 - **Both parties do it,** and it's legal.
 
 ## What was told before

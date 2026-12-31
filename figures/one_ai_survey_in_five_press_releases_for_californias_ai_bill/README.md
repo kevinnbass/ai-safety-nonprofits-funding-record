@@ -8,7 +8,7 @@ $345,000 from Coefficient Giving, then called Open Philanthropy, for a survey of
 
 Each of the [five releases from California state Senator Scott Wiener’s office](tables/press_releases.tsv) links to the same [January 2024 paper](https://aiimpacts.org/wp-content/uploads/2023/04/Thousands_of_AI_authors_on_the_future_of_AI.pdf). **None names the survey funder. The paper does.** Section 8 on page 25 says “This research project was funded by Open Philanthropy”.
 
-The [award list](tables/awards.tsv) also shows $12,485,288 for the Center for AI Safety. The [first sponsor listed](https://sd11.senate.ca.gov/news/bipartisan-vote-senate-passes-senator-wieners-landmark-ai-safety-and-innovation-bill) is a separate group, the Center for AI Safety Action Fund. The Center [says it launched the Action Fund in 2024](https://newsletter.safe.ai/p/aisn-45-center-for-ai-safety-2024). Its own [tax return](https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202443209349315214_public.xml) has 2023 as the year it was formed. We found no award from this donor to the Action Fund.
+The [award list](tables/awards.tsv) also shows $12,485,288 for the Center for AI Safety. The [first sponsor listed](https://sd11.senate.ca.gov/news/bipartisan-vote-senate-passes-senator-wieners-landmark-ai-safety-and-innovation-bill) is a separate group, the Center for AI Safety Action Fund. The Center [says it launched the Action Fund in 2024](https://newsletter.safe.ai/p/aisn-45-center-for-ai-safety-2024). Its own [tax return](https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202443209349315214_public.xml) has 2023 as the year it was formed. The donor’s list has no award to the Action Fund.
 
 ## 1. What the survey found, and what the press releases took
 
@@ -71,7 +71,7 @@ The [Center’s 2024 return](https://gt990datalake-rawdata.s3.amazonaws.com/Efil
 
 The authors describe the survey as the largest of AI researchers to date. Both percentages in the releases have a basis in the research. Respondents could expect a good outcome overall and still see serious risks. The releases also omit the paper’s finding about the share who assigned at least a one-in-ten chance to an outcome as bad as human extinction.
 
-**No paper found establishes what the senator’s office knew about funding.** The documents give no evidence of donor involvement in choosing the questions, writing the releases or shaping the bill. Three of the charity’s four awards came before the Action Fund’s first tax year began on July 4, 2023. The exit grant came three months later. The governor vetoed SB 1047.
+**Nothing here says what the senator’s office knew about funding.** Nothing here says that a donor was involved in choosing the questions, writing the releases or shaping the bill. Three of the charity’s four awards came before the Action Fund’s first tax year began on July 4, 2023. The exit grant came three months later. The governor vetoed SB 1047.
 
 ## How to check it
 

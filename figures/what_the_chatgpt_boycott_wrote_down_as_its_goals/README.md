@@ -41,7 +41,7 @@ The group's page for [jobs](https://firewallaction.org/jobs), as of December 24,
 
 ## Who pays
 
-We found nobody. We looked at these places on December 24, 2026:
+These places name nobody, as of December 24, 2026:
 
 - the group's own pages: the page with the goals, the front page, about, jobs. No giver is named.
 - the IRS's list of tax-exempt organizations of December 7, 2026, all 1,990,063 lines: neither Firewall Action nor Firewall Commons is on it. Both are young.
@@ -60,7 +60,7 @@ At a party of its chapter in Berkeley a student wore this sticker: "Save Democra
 
 - **The donation is real.** "Greg Brockman and his wife each donated $12.5 million to MAGA Inc." ([MIT Technology Review](https://www.technologyreview.com/2026/02/10/1132577/a-quitgpt-campaign-is-urging-people-to-cancel-chatgpt-subscriptions/), February 10, 2026) That's the $25 million. Anybody may stop using a product because of it.
 - **It's older than Anthropic's fight with the Pentagon in public.** That article is of February 10. Anthropic refused the Pentagon on February 27, by the website's own words above.
-- **We found no paper that says that Anthropic had anything to do with it.** And Firewall says: "Now we are fighting back against all the AI companies before it's too late." ([about](https://firewallaction.org/about))
+- **Nothing here says that Anthropic had anything to do with it.** And Firewall says: "Now we are fighting back against all the AI companies before it's too late." ([about](https://firewallaction.org/about))
 - **They wrote their goals on a public page** and say themselves that a small team runs it.
 
 - **The tables:** [every quotation](tables/quotations.tsv), [the words on the front page](tables/the_words.tsv), [the jobs](tables/the_jobs.tsv).

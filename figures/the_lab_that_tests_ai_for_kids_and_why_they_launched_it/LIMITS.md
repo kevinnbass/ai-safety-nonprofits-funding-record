@@ -1,8 +1,8 @@
 # What this page does not show
 
-- **That a grade was bought or softened.** We found nothing that says so, and the lab says that no funder has a say.
+- **That a grade was bought or softened.** Nothing here says so, and the lab says that no funder has a say.
 - **That Anthropic asked for the statement,** wrote it or knew of it before.
-- **How much Anthropic gave, and since when.** The pages name it as a funder and give no sum. It's named for the first time in the release of May 5, 2026, as far as we've seen.
+- **How much Anthropic gave, and since when.** The pages name it as a funder and give no sum. The first page here that names it is the release of May 5, 2026.
 - **That the lab itself campaigns for slowing AI down.** Its own pages speak of kids. The sentence is from the head of the group that runs it.
 - **That Reed broke a promise.** He spoke about the lab, and said in the same answer that the group goes on pushing for rules on AI companions.
 - **That the grades can be compared one to one.** They're from different months, and some of these AIs are made for kids and Claude isn't.

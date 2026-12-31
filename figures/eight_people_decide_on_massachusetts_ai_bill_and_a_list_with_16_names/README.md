@@ -61,7 +61,7 @@ One of the givers gave $642.86 ten times, $642.85 four times and $500.00 twice. 
 | $10,000.00 | 5 | two of them the first eleven, three all 16 |
 | $15,000.00 | 5 | all 16 |
 
-No document that we have says who wrote the list, or if it was one page on the internet. That it's one list is our reading of the sums.
+The state's files don't say who wrote the list, or if it was one page on the internet. That it's one list is our reading of the sums.
 
 For James O'Day the state's file doesn't have the employer. It's empty there, or "Sent L", "Letter Sent" and "Self Employed". The names, cities and sums are those of nine people who list Anthropic with the other 15 names.
 

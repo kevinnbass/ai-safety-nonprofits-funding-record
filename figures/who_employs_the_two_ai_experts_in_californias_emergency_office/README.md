@@ -89,7 +89,7 @@ It says so itself: "CCST's work is funded by philanthropy, individual donors, th
 | [2023-24](https://www.dgs.ca.gov/-/media/Divisions/OSP/Publications/Final-Budget-Summary-2023-24-ADA.pdf) | $10,000,000 | policy fellows | 2023: $10,296,574 |
 |  |  |  | 2024: $273,454 |
 
-The words on what it's for, in the budget of 2022: "to sustain the California Science and Technology Policy Fellowships program. This funding may be used as an endowment." That's the program of the policy fellows and not that of the two AI experts, which began in 2026. **For those two we found nothing that says the state pays a part.** But the agreement between the council and the office isn't public.
+The words on what it's for, in the budget of 2022: "to sustain the California Science and Technology Policy Fellowships program. This funding may be used as an endowment." That's the program of the policy fellows and not that of the two AI experts, which began in 2026. **For those two the council's pages don't say that the state pays a part.** But the agreement between the council and the office isn't public.
 
 ## One of the two on programs like this
 

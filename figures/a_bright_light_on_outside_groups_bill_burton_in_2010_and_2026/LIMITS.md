@@ -1,6 +1,6 @@
 # What this page does not show
 
-- **That Burton had a hand in how Public First Action is set up.** We found nothing that says so. The group named his firm in February 2026, and the first payment to it that we found is of February 4, 2026. The group was announced in November 2025.
+- **That Burton had a hand in how Public First Action is set up.** Nothing here says so. The group named his firm in February 2026, and the first payment to it that we found is of February 4, 2026. The group was announced in November 2025.
 - **That his reason of 2011 is the group's reason today.** Nobody of the group has said why there's a nonprofit on top of the super PACs. [We looked for it](../the_question_of_2010_why_is_there_a_nonprofit_next_to_the_super_pac/).
 - **That he said in 2012 that it was for donors without a name.** He said that he had set it up like Rove, so that the other side has no advantage. Which advantage he meant he didn't say.
 - **What the firm earns.** Most of the money goes on to TV stations and websites.

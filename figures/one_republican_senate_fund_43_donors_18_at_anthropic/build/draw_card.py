@@ -9,8 +9,8 @@ W, H = 3600, 5600
 mx = 110
 KICK = "ONE TEAM SENATE MAJORITY, THE REPUBLICANS' JOINT FUND, JULY TO SEPTEMBER 2026"
 HEAD = ('One Republican Senate fund, 43 donors:', '18 work at Anthropic.')
-FOOT = ("It's legal, and it's their own money. No paper that we found says who picked the five, or that the money was about chips. All five were on the ballot in November 2026. 17 of the 53 Republican senators had their names on a chip control bill by July 13. Nine of the 18 also gave to Tim Scott, Tom Cotton or Roger Wicker by August 6. "
-        "$194,893 of the $487,393 went to the party's own committee, and $20,500 we didn't find. One of the 15 others gave to the five alone, too.")
+FOOT = ("It's legal, and it's their own money. The reports don't say who picked the five, or that the money was about chips. All five were on the ballot in November 2026. 17 of the 53 Republican senators had their names on a chip control bill by July 13. Nine of the 18 also gave to Tim Scott, Tom Cotton or Roger Wicker by August 6. "
+        "$194,893 of the $487,393 went to the party's own committee, and $20,500 isn't matched. One of the 15 others gave to the five alone, too.")
 SOURCES = "Sources: reports of the fund and of its members to the Federal Election Commission for July to September 2026; the fund's form of February 2026; the files of Congress on the bills; Americans for Responsible Innovation, July 14, 2026."
 RULE = "By the fund's own form, a check that names nobody is split equally over 22 campaigns and the party."
 FIVE = ('Moody', 'Rounds', 'Husted', 'Sullivan', 'Ricketts')

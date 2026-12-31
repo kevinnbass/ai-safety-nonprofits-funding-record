@@ -41,7 +41,7 @@ On January 20, 2026 Apollo told why [it was turning from a nonprofit into a comp
 
 > We're standing up a separate product team to build AGI safety products starting with AI agent monitoring.
 
-The same page has a new kind of director, who is to put the mission first: "Our first mission director is Daniel Kokotajlo." Kokotajlo was a witness at the same hearing, for a group of his own. [His testimony](https://www.hsgac.senate.gov/subcommittees/dmdcc/hearings/rogue-ai-securing-the-homeland-against-ai-agent-attacks/daniel-kokotajlo-testimony/) names that group. We have nothing newer than January on that post at Apollo.
+The same page has a new kind of director, who is to put the mission first: "Our first mission director is Daniel Kokotajlo." Kokotajlo was a witness at the same hearing, for a group of his own. [His testimony](https://www.hsgac.senate.gov/subcommittees/dmdcc/hearings/rogue-ai-securing-the-homeland-against-ai-agent-attacks/daniel-kokotajlo-testimony/) names that group. The newest page here on that post at Apollo is of January.
 
 ## The testers
 

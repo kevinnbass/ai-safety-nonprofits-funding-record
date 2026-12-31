@@ -126,7 +126,7 @@ GovAI is the center where Trager is "International Governance Lead". At Mila, Kr
 - **Stuart Russell** led a project with $342,727 in [the program of 2015](https://futureoflife.org/grant-program/2015-grant-program/), the institute's first, which began with money from Musk.
 - **Russell's center:** [in 2023](https://futureoflife.org/grant-program/2023-grants/) the Berkeley Existential Risk Initiative got $481,000, "Support for the Berkeley Existential Risk Initiative's (BERI) collaboration with The Center for Human-Compatible Artificial Intelligence (CHAI)."
 
-For Sharon Li and Yi Zeng we found nothing of this kind.
+Nothing here says that Sharon Li or Yi Zeng got money from the institute.
 
 ## What it asks the AI companies
 

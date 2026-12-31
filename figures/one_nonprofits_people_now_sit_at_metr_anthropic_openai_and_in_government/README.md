@@ -13,7 +13,7 @@ The Alignment Research Center, ARC, is a nonprofit that Paul Christiano founded.
 | AI bills | 1 | a policy director at the [Secure AI Project](https://secureaiproject.org/about), whose [bill list](https://secureaiproject.org/bills-we-support) covers ten states. By [ARC's own page](https://www.alignment.org/team/) the same person is still ARC's treasurer, too |
 | Donors | 1 | Eric Neyman, who writes: "I advise donors on political and 501(c)(4) giving" ([Dec. 24, 2026](https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations)) |
 | Elsewhere | 10 | Buck Shlegeris, who runs Redwood Research and is on ARC's board, two at 80,000 Hours, one at an AI safety nonprofit, one adviser to an AI safety group, five in other work |
-| Not found | 7 | no current employer on a paper that we could open |
+| Not found | 7 | their current employers aren't known here |
 
 The count takes everybody on the pages: staff, advisers and board members. People are named only if they have a public role. OpenAI is in the title for the founder: Christiano sits on the board of the [OpenAI Foundation](https://openaifoundation.org/news/paul-christiano-joins-openai-foundation-board), which controls OpenAI, and is a non-voting observer on the company's own board. Everybody is counted once, by the job. Christiano is counted at ARC, and the treasurer at the Secure AI Project. The day a week for the government isn't in the two.
 

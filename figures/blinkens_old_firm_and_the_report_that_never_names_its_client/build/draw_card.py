@@ -13,7 +13,7 @@ KICK = "WHO WAS THE CLIENT FOR THE REPORT ON THE PENTAGON'S AI?"
 HEAD = ("$540,000 for Blinken's firm.", 'The report never names its client.')
 SUB = "The donor: Open Philanthropy, today Coefficient Giving, the group of Dustin Moskovitz and Cari Tuna. The firm: WestExec Advisors, co-founded by Antony Blinken in 2017."
 EVENTS = (('2020-10-06', 'Oct. 6, 2020: the report comes out'), ('2021-01-26', 'Jan. 26, 2021: Antony Blinken is Secretary of State'), ('2021-01-21', 'Jan. 21, 2021: Avril Haines, a co-author, is Director of National Intelligence'))
-FOOT = ("The contract was for writing the report and for getting it out. The donor had it on its own website before the report was out. No paper that we have says why the price went up, that Blinken worked on the report, or that the contract had to do with a job in the government. "
+FOOT = ("The contract was for writing the report and for getting it out. The donor had it on its own website before the report was out. Its page doesn't say why the price went up. Nothing here says that Blinken worked on the report, or that the contract had to do with a job in the government. "
         "Haines told the Senate of working less than a day a month for the firm, for $68,706 in three years. The donor hired the firm of Condoleezza Rice, Stephen Hadley and Robert Gates in 2020, too, for $25,000. "
         "In 2020 there was no Anthropic yet.")
 SOURCES = "Sources: the donor's page on Sept. 24 and Nov. 27, 2020 and March 4, 2021 (Internet Archive) and its list today; WestExec, Building Trust through Testing; Senate Intelligence Committee."

@@ -204,7 +204,7 @@ def extract(raw):
                   first='What Congress heard',second='What the report says',
                   chart='How often each AI copied the file',money='Who funds the two firms',
                   tax_year=year,donor=donor,
-                  foot=f"Perry said that these things happened in tests. Nobody had told the AIs to copy themselves. The sample email showed how to copy a file. The report hides none of this and says that its tests might underestimate, too. In {month} AI agents of {agent} did get out of a test and into the systems of {host}. No paper found ties the money to the speech. Awarded isn't paid.")
+                  foot=f"Perry said that these things happened in tests. Nobody had told the AIs to copy themselves. The sample email showed how to copy a file. The report hides none of this and says that its tests might underestimate, too. In {month} AI agents of {agent} did get out of a test and into the systems of {host}. Nothing here ties the money to the speech. Awarded isn't paid.")
     out['card.tsv'] = tsv('item text',labels.items())
     return out
 

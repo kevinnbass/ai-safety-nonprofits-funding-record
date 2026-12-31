@@ -114,7 +114,7 @@ def draw():
     need('human extinction caused by a novel biological weapon' in A[1]['its words'], 'op-ed')
     need(I[7]['its words'].startswith('Tim Friedlander, President') and 'Copyright Counsel' in I[10]['its words'], 'speakers')
     for s, col, n in (('Steinhauser says it in the open, and collecting contacts is what organizers do. The list of speakers for the call also had a voice actors’ association and a copyright lawyer.', INK, 62),
-                      ('“Them” is everybody who cares about AI “in some way”, not only actors. I found no paper that says what became of the sign-ups. X risk, or existential risk: that AI ends mankind. An op-ed by Steinhauser, out by Sept. 1, says that Americans fear “even human extinction caused by a novel biological weapon”.', SEC, 54),
+                      ('“Them” is everybody who cares about AI “in some way”, not only actors. The podcast doesn’t say what became of the sign-ups. X risk, or existential risk: that AI ends mankind. An op-ed by Steinhauser, out by Sept. 1, says that Americans fear “even human extinction caused by a novel biological weapon”.', SEC, 54),
                       ('Sources: Luma event page; Doom Debates, Nov. 3, 2026; op-ed in a reprint by CNAV. All addresses are on the page.', MUTE, 46)):
         y = para(L, y+n*1.14, s, n, RR-L, 600 if col == INK else 480, col, lh=1.2, serif=False)-n*1.2+16
     return im.crop((0, 0, W, int(y+50)))

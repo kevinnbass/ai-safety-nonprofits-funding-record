@@ -1,8 +1,8 @@
 # What this page does not show
 
-**What the new group is called today.** Its ads have no name. We found no open paper that joins a name to it, so none stands here.
+**What the new group is called today.** Its ads have no name, so none stands here.
 
-**That the two groups work together now.** The four ads, dated two weeks after the split, still send applications to a mailbox at humansfirst.com. That may be a leftover from the start. No paper we read shows a shared budget or shared staff today.
+**That the two groups work together now.** The four ads, dated two weeks after the split, still send applications to a mailbox at humansfirst.com. That may be a leftover from the start. It doesn’t show a shared budget or shared staff today.
 
 **That the director’s ad is from the same new group.** Neither that ad nor the four has a name. We join them by their words: the ad for the director says that the group was "spun out of Humans First", calls Humans First "the conservative arm" and has demands on the same three subjects.
 
@@ -10,9 +10,9 @@
 
 **Whether it was a plan or a takeover.** The ads say that Humans First "concluded" that two organizations are the fastest path. Humans First itself has told it in two ways: as a practical split in April and August, as a takeover on its site in December 2026.
 
-**How big the loan was, or whether it has been paid back since August 2026.** We found no sum. Kremer said in August that it would be. The tax return of the lender for 2025 may show it.
+**How big the loan was, or whether it has been paid back since August 2026.** This page has no sum. Kremer said in August that it would be. The tax return of the lender for 2025 may show it.
 
-**Who the "serious backers" are.** None of the five ads that we read names one. That doesn’t mean that nobody knows.
+**Who the "serious backers" are.** None of the five ads names one. That doesn’t mean that nobody knows.
 
 **A count of all demands.** Only the three that the ads call "core demands" were compared. Humans First’s policy page has many more, and the passages beside the three were picked by us.
 

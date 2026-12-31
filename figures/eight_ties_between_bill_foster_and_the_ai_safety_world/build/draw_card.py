@@ -10,7 +10,7 @@ COL = {'money': '#2f6b4a', 'other': '#9a3e20'}
 W, H = 3600, 3860
 HEAD = ('Eight ties between Bill Foster', 'and the AI safety world')
 WHO = ('Rep. Bill Foster', 'Democrat, Illinois')
-FOOT = 'Gifts are from people and one PAC, not from Anthropic. The campaign took $1.6 million from individuals in 2025 and 2026. No paper ties a gift to a vote.'
+FOOT = 'Gifts are from people and one PAC, not from Anthropic. The campaign took $1.6 million from individuals in 2025 and 2026. Nothing here ties a gift to a vote.'
 SOURCES = 'Sources: FEC and lobbying reports, House travel form, CHAI, FAR.AI, Anthropic, GovInfo.'
 
 

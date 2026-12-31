@@ -125,8 +125,8 @@ def draw():
     t(L, ends[0]+142, 'Sam Altman and many others signed it, too.', 50, 620, SEC, width=mid-L-60)
     y = max(ends)+190
     d.line((L, y, RR, y), fill=INK, width=4)
-    for k, line in enumerate(('Dots by size: what Good Ventures paid in the year to June 30, by its tax returns. Strokes: a day. Bengio’s dots are awards, we found no payment of them. Amodei’s have no sum.',
-                              'The donor published its awards. Bengio and Russell were famous long before. No paper found says that money changed what a witness said.',
+    for k, line in enumerate(('Dots by size: what Good Ventures paid in the year to June 30, by its tax returns. Strokes: a day. Bengio’s dots are awards; if they were paid isn’t shown. Amodei’s have no sum.',
+                              'The donor published its awards. Bengio and Russell were famous long before. Nothing here says that money changed what a witness said.',
                               'After the hearing, by June 2025, Good Ventures paid Bengio’s institute $2.9 million.')):
         t(L, y+66+k*60, line, 48, 500, SEC, width=RR-L)
     t(L, y+256, 'Sources   Senate hearing 118–, July 25, 2023; Open Philanthropy’s and GiveWell’s pages of 2014 to 2023; tax returns of Good Ventures; Anthropic, May 28, 2021; Center for AI Safety.'.replace(' 118–,', ' of'), 44, 450, MUTE, width=RR-L)

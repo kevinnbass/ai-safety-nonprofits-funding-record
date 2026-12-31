@@ -8,6 +8,6 @@
 - **That the house or the engagement was the reason for the grant.** Open Philanthropy gives other reasons, and it told its readers about the house itself.
 - **That anybody broke a rule.**
 - **That Horizon belongs to one donor.** It says that nobody provides a majority of its money.
-- **Who pays ControlAI.** We found no list.
+- **Who pays ControlAI.** No list of its donors stands here.
 - **How long the page has been there.** It quotes an essay of March 2025, so it's younger than that. Our first copy is from November 25, 2026.
 - **That the people named agreed with each other,** or with their former employers, on what the government should do.

@@ -1,6 +1,6 @@
 # What this page does not show
 
-**What became of the sign-ups from this call.** Steinhauser describes how the group works in general. No paper I found says that anybody from this call went on a list, was called later, or was asked to call Congress.
+**What became of the sign-ups from this call.** Steinhauser describes how the group works in general, not that anybody from this call went on a list, was called later, or was asked to call Congress.
 
 **What the zip code was for.** The form required it. No paper says why.
 

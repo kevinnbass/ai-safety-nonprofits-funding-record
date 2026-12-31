@@ -12,7 +12,7 @@
 
 **The first time that the sentence for investors was written.** October 26 is the first public version of the prospectus. A draft of September 30 that went to the SEC in confidence already had it.
 
-**That the stock sale is the biggest on record.** CNBC calls it that. I didn't check it against every other sale.
+**That the stock sale is the biggest on record.** CNBC calls it that. This page doesn't compare it with every other sale.
 
 **That Anthropic got all of the $93.5 billion.** The company got approximately $91.6 billion. The seven founders, Amodei among them, sold about 24 million of the shares.
 

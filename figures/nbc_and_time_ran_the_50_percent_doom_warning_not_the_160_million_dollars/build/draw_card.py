@@ -105,7 +105,7 @@ def draw():
         w = t(x, y, name, 84, 700, serif=True)
         t(x+w+30, y, when, 50, 560, SEC)
         lines(x, y+84, rows, 66, size=54, w=560)
-    t(L+40, low-56, 'No paper found says that a donor asked for a story, or that a writer knew of the grant.', 54, 640, INK, width=RR-L-80)
+    t(L+40, low-56, 'Nothing here says that a donor asked for the stories, or that a writer knew of the grant.', 54, 640, INK, width=RR-L-80)
     d.line((L, low, RR, low), fill=INK, width=4)
     # who named it
     y = low+92
@@ -142,7 +142,7 @@ def draw():
     y = max(yy, z)-10
     d.line((L, y, RR, y), fill=INK, width=4)
     for i, s in enumerate(('A full dot means yes. Irving calls 50% the mean of a range of 10 to 90%, settled on a few years ago. Tarbell says that its donors have “no editorial control”.',
-                           'NBC’s story is on two other researchers and was read in AOL’s copy. Reports by the Irish Examiner, the BBC and others couldn’t be opened.')):
+                           'NBC’s story is on two other researchers and was read in AOL’s copy. Reports by the Irish Examiner, the BBC and others aren’t in here.')):
         t(L, y+64+i*58, s, 46, 500, SEC, width=RR-L)
     t(L, y+182, 'Sources   the five reports; Irving on X and Bluesky; Resolution; Coefficient Giving, its post of Sept. 9 and its list of awards; Tarbell Center, fellows and past fellows.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+222)))

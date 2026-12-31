@@ -11,4 +11,4 @@
 - **Where Tallinn's money comes from.** Tallinn is a co-founder of Skype. Nothing here says that these gifts came out of shares of Anthropic, or how many Tallinn has today.
 - **"First round"** is the one that Anthropic announced on May 28, 2021, its Series A.
 - **METR's policy.** Claude read version 1.1, as it stood on December 23, 2026. "Doesn't mention" is meant for the part on gifts. The rule for the board does speak of people with a substantial part of their wealth in an AI company.
-- **The other two that the website names,** Guidelight and Midas, are not part of this page, Claude did not look into them.
+- **The other two that the website names,** Guidelight and Midas, are not part of this page.

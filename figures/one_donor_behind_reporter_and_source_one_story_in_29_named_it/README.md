@@ -14,7 +14,7 @@ The [story table](tables/stories.tsv) runs from September 18, 2025 to November 1
 
 The donor comparison links Coefficient Giving’s award list with grants reported by Good Ventures Foundation and Coefficient Giving Action Fund. [The records](LIMITS.md) identify separate organizations. An award alone cannot establish that money changed hands.
 
-The table has 37 rows, one for each story and group. The card has one row per story. An ellipsis marks a shortened headline. The filled circle marks the story that named the shared funder. The 28 empty circles mean we found no such disclosure in the saved texts. A credit for Tarbell alone answers a different question.
+The table has 37 rows, one for each story and group. The card has one row per story. An ellipsis marks a shortened headline. The filled circle marks the story that named the shared funder. The 28 empty circles mean that the saved texts have no such disclosure. A credit for Tarbell alone answers a different question.
 
 The bars start at zero on one dollar scale. Solid green shows payments. Hatching shows the [five awards to the Machine Intelligence Research Institute](tables/institute_awards.tsv). Each bar adds the amounts for distinct groups once. The longest, for TIME on December 29, 2025, adds $56,250,000 and $11,052,288 to give **$67,302,288**. The same grants recur across stories, so adding the bars would count money more than once.
 
@@ -60,7 +60,7 @@ Chance alone can give a gap at least as wide as 15 to 7 about **one time in nine
 
 ## What speaks against it
 
-**All 29 stories have a page about the fellow that names Tarbell.** Eleven also mention Tarbell on the story page. [Tarbell lists its supporters](https://www.tarbellcenter.org/about). Its [ethics policy](https://www.tarbellcenter.org/ethics-and-standards) asks fellows to name Tarbell on the author page and gives journalists and newsrooms “complete control over everything they publish”. **We found no paper saying that a donor asked for a story.** The Standard itself is critical of the ties between safety groups and the labs under scrutiny.
+**All 29 stories have a page about the fellow that names Tarbell.** Eleven also mention Tarbell on the story page. [Tarbell lists its supporters](https://www.tarbellcenter.org/about). Its [ethics policy](https://www.tarbellcenter.org/ethics-and-standards) asks fellows to name Tarbell on the author page and gives journalists and newsrooms “complete control over everything they publish”. **The count shows what the stories leave out, not that a donor asked for a story.** The Standard itself is critical of the ties between safety groups and the labs under scrutiny.
 
 The institute’s awards date from 2016 to 2020, before the fellowship began. The first fellowship award in [these records](tables/awards.tsv) is dated 2023. Palisade’s payment came from the donor’s action fund in 2025. The records cannot trace a particular award to a fellowship or a source choice.
 

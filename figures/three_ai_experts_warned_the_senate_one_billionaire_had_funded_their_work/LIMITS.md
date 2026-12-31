@@ -1,6 +1,6 @@
 # What this page does not show
 
-**That money changed a word of what a witness said.** No paper found says that.
+**That money changed a word of what a witness said.** Nothing here says that.
 
 **That somebody hid something.** The donor published its awards. Nobody asked the witnesses for private donors, and the Senate rules we read don’t ask for them.
 

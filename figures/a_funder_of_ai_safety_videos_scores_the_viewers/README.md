@@ -78,7 +78,7 @@ And on why it exists:
 
 ## What speaks against a big reading
 
-1. **The author calls it a first attempt, and no document we have shows that a grant was decided by it.** The post itself says: "I don't think that this post should cause large-scale shifts in what gets funded or what people do, but I do think cost-effectiveness is one of the things people should be looking at for the projects they pursue".
+1. **The author calls it a first attempt, and the post doesn't say that a grant was decided by it.** The post itself says: "I don't think that this post should cause large-scale shifts in what gets funded or what people do, but I do think cost-effectiveness is one of the things people should be looking at for the projects they pursue".
 2. **Two creators called their numbers wrong, and every audience in today's table stands at 1.** One wrote of "your data errors", mostly about minutes and cost, and also found the gap between two audience scores too large. The other wrote: "The numbers for our funding are literally made up from thin air."
 3. **Every charity counts its effect, and the number is for influence, not for the worth of a person.** The post points to groups for global health and animal welfare that measure theirs. Its words are "average quality/importance of the audience".
 4. **Frame says that its funders have no influence on the videos.** Its words: "Our funders have no role in selecting fellows and no influence over the content, conclusions, or framing of fellows' work."

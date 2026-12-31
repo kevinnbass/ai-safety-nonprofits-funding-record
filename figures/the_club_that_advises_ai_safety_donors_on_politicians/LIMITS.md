@@ -1,6 +1,6 @@
 # Limits
 
-- **No finding.** Nothing here says that anybody broke a rule. No paper that we found says who asked the 13 people to give, or why each of them did.
+- **No finding.** Nothing here says that anybody broke a rule. Nothing here says who asked the 13 people to give, or why each of them did.
 - **"Club" is our word.** Neyman calls it an organization with members, the San Francisco Standard "a donor advisory", its own page "an advocacy organization".
 - **The joke isn't the club's.** The Standard has it from a person in AI safety politics whom it doesn't name, as a joke with friends outside the industry, about money on both sides.
 - **The Bay Area** is counted by zip code, 940, 941 and 943 to 951. The state's file has 2,840 lines of gifts to Jennings since 2021, through October 26, 2026. A gift that stands there twice with the same day, name, sum and zip code is counted once, that leaves 2,825.

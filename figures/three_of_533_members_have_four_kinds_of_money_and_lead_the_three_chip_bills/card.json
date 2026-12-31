@@ -23,8 +23,8 @@
    "Money since January 2025, gifts from workers count from $1,000 on. Cotton’s fourth",
    "kind is $1,500 to a joint fund. The essay links to the House versions, two of them",
    "were led by Bill Huizenga (three kinds) and Michael Baumgartner (one). OpenAI",
-   "supports the three bills, too, and Elizabeth Warren’s name is on the package. We",
-   "found no paper that says anybody planned it together. Anthropic announced $20",
+   "supports the three bills, too, and Elizabeth Warren’s name is on the package.",
+   "Nothing here says that anybody planned it together. Anthropic announced $20",
    "million for Public First Action on Feb. 12, 2026, and another $20 million on July",
    "21. It says that its money can’t be used to influence elections. No filing says",
    "whose money paid for the ads. Sources: FEC, govinfo.gov."
@@ -181,19 +181,19 @@
    "box": [
     130,
     3271,
-    2648,
+    2576,
     3346
    ],
-   "text": "found no paper that says anybody planned it together. Anthropic announced $20"
+   "text": "Nothing here says that anybody planned it together. Anthropic announced $20"
   },
   {
    "box": [
     130,
     3178,
-    2611,
+    2490,
     3245
    ],
-   "text": "supports the three bills, too, and Elizabeth Warren’s name is on the package. We"
+   "text": "supports the three bills, too, and Elizabeth Warren’s name is on the package."
   },
   {
    "box": [

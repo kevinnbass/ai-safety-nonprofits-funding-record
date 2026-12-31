@@ -2,7 +2,7 @@
 
 **That anybody was paid to speak.** The ad speaks of "grant opportunities". It names no grant, no sum and no person.
 
-**That an article was written at the group for somebody else.** One ad offers "op-ed drafting" for AI safety organizations. We have no published article that came out of it.
+**That an article was written at the group for somebody else.** One ad offers "op-ed drafting" for AI safety organizations. The ad is an offer, and it names no article that came out of it.
 
 **That a partner has to say what the group wants.** The ad has no such rule.
 

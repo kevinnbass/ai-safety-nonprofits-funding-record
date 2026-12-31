@@ -1,6 +1,6 @@
 # What this page does not show
 
-- **Why the eleven gave.** No paper that we found says it.
+- **Why the eleven gave.** The reports don't say.
 - **That anybody asked them, or sent them to the PAC.** Nothing here says so.
 - **That the money is about the AI Kill Switch Act,** or about any other bill. The page puts the days side by side.
 - **That Moran did anything for the money, or knew what the eleven have in common.** The seven bills came before the eleven gave to the PAC, and after the first gifts to the joint fund in 2025.

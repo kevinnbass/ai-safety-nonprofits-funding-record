@@ -3,9 +3,9 @@
   "foot": [
    "All of it is public. The ad isn’t signed by the group, its author wanted to stay anonymous.",
    "The group says that it’s “not affiliated with hiring for any of these jobs”, and its head",
-   "says that the state picks the best ones itself. We found nobody who got a job through it.",
-   "The law is SB 53, the Attorney General enforces it, and it’s the office that the group",
-   "lobbied. The next bill is AB 1. Sources: California Legislature, LessWrong,",
+   "says that the state picks the best ones itself. Nothing here says that anybody got a job",
+   "through it. The law is SB 53, the Attorney General enforces it, and it’s the office that",
+   "the group lobbied. The next bill is AB 1. Sources: California Legislature, LessWrong,",
    "stateaisafetyjobs.org, lobbying report 3228468."
   ],
   "high": 3190,
@@ -115,28 +115,28 @@
    "box": [
     130,
     2913,
-    2375,
+    2694,
     2981
    ],
-   "text": "lobbied. The next bill is AB 1. Sources: California Legislature, LessWrong,"
+   "text": "the group lobbied. The next bill is AB 1. Sources: California Legislature, LessWrong,"
   },
   {
    "box": [
     130,
     2819,
-    2693,
+    2707,
     2887
    ],
-   "text": "The law is SB 53, the Attorney General enforces it, and it’s the office that the group"
+   "text": "through it. The law is SB 53, the Attorney General enforces it, and it’s the office that"
   },
   {
    "box": [
     130,
     2726,
-    2851,
+    2800,
     2793
    ],
-   "text": "says that the state picks the best ones itself. We found nobody who got a job through it."
+   "text": "says that the state picks the best ones itself. Nothing here says that anybody got a job"
   },
   {
    "box": [

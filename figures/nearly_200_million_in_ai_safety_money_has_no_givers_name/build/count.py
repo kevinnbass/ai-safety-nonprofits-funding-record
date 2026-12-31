@@ -14,7 +14,7 @@ FIXED = {
     'ALT.txt': '433079e1c96041c5c47c19c6239ed02aa8432abad231a420763ba90633ce4b4e',
     'CARD.png': '423597737c1ad29d3486cc79236be9de55f3e437f7f5d361ce2c14a13d028ca0',
     'LIMITS.md': '985f33b3344b6c642e3b74eff8613de088320e372f4770d84e4ed2eaef4f3db4',
-    'README.md': 'e48ec730eea04bb578c8b3e14b0599563ee0d565c965e4f7afbeef703a42ceb1',
+    'README.md': 'd1426bc91a9d1a584c422f828c074229dbf9085daf2a19ce43ec2995abfecaad',
     'build/compute.py': 'cf79567be83ad409ba1fadf80add7c1127f257e088266b0813b73ce182a39b11',
     'build/draw_card.py': '7e3cda9b92aa75a85a3c44a8b068c7ddf6a7368be33906450ec37524d8e40be3',
     'build/evidence.py': 'b615bfe07276a758b4b5d7d0dd9f92d3b49285ebc1ef62a53c93cd6d560b1db4',

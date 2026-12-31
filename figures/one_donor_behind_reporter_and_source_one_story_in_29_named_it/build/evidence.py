@@ -275,7 +275,7 @@ def extract(raw):
         legend=f'Hatched: awarded, {period}. All else: paid, by tax returns.',
         key1=glossary('CSET','CAIS','MIRI'),key2=glossary('CHAI','GovAI','IAPS'),
         comparison=f'Other writers use these groups, too: {oc} of {n_pairs} stories beside {fc} of {n_pairs} by fellows in the same newsrooms, {so} beside {sf} of {same} on the same day.',
-        foot=f"All {n} have Tarbell on a page about the writer, {n_bio} of them on the page of the story. {n_read} stories by fellows could be read whole. Tarbell lists its donors and says that newsrooms have {control}. No paper found says that a donor asked for a story. Paid: by the donor's foundation and action fund, tax returns to {last}.")
+        foot=f"All {n} have Tarbell on a page about the writer, {n_bio} of them on the page of the story. {n_read} stories by fellows could be read whole. Tarbell lists its donors and says that newsrooms have {control}. Nothing here says a donor asked for a story. Paid: by the donor's foundation and action fund, tax returns to {last}.")
     out['card.tsv'] = tsv('item text',label.items())
     return out
 

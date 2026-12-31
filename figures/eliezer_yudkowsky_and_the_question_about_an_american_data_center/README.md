@@ -47,7 +47,7 @@ A reader told him that China would see any treaty as an attempt to hold it back,
 
 > I have not entirely written off the chance that, especially as the evidence gets more obvious, people on Earth will figure out this true fact and maybe even do something about it and survive.
 
-We hold 416 of his posts and comments on this forum, from December 2018 to December 2026. We searched them for "bomb", "airstrike" and "sabotage" and found nothing in which he takes the answer back.
+We hold 416 of his posts and comments on this forum, from December 2018 to December 2026. A search of them for "bomb", "airstrike" and "sabotage" shows nothing in which he takes the answer back.
 
 ## What he'd written in TIME
 

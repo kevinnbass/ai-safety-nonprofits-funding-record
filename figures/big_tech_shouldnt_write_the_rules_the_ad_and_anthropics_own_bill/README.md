@@ -4,7 +4,7 @@
 
 The group is Public First Action, and Brad Carson runs it. Anthropic is the company behind Claude.
 
-**Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money can't be used to influence elections.** No record that we read shows whose money paid for an ad.
+**Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money can't be used to influence elections.** No filing says whose money paid for an ad.
 
 **Carson said it openly and at once,** three days after the bill got out, and found good parts in it, too. By "Big Tech" the group's ads mean the other side, the companies' political network that is against rules.
 

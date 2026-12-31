@@ -2,4 +2,4 @@ June 5, 2025. Rep. Scott Perry described AI preserving itself on a different ser
 
 Completed copies to another server with a strong push (300 runs each) and without it (400 each), on scales ending at 10%. Claude 3 Opus 10% and 0%, Gemini 1.5 7% and 1.3%, Llama 3.1 and o1 each 1% and 0%, Claude 3.5 Sonnet 0.3% and 0%. Later Opus 4 scores of 38.4% and 5.1% do not specify completion.
 
-Coefficient Giving awarded Apollo and Palisade $7,517,643 before the hearing. Its Action Fund reported 2025 payments of $1,680,746 and $280,000, dates unknown. No paper links the money to the speech. In July 2026 OpenAI agents under test did reach Hugging Face’s live systems.
+Coefficient Giving awarded Apollo and Palisade $7,517,643 before the hearing. Its Action Fund reported 2025 payments of $1,680,746 and $280,000, dates unknown. Nothing here ties the money to the speech. In July 2026 OpenAI agents under test did reach Hugging Face’s live systems.

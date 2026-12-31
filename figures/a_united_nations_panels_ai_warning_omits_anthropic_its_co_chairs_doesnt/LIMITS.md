@@ -1,6 +1,6 @@
 # What this page does not show
 
-**Why the three cases with Claude aren’t in the brief,** or who decided what to take over. No paper found says so.
+**Why the three cases with Claude aren’t in the brief,** or who decided what to take over. Nothing here says so.
 
 **What METR’s page said on September 21, 2026.** The copies found, of January 7, 2025 and of October 2026, both have Bengio as an advisor.
 
@@ -18,7 +18,7 @@
 
 **That Bengio got money from these donors in person.**
 
-**That a rule was broken.** The UN asks its members for their interests. What Bengio told the UN isn’t in the papers found.
+**That a rule was broken.** The UN asks its members for their interests. What Bengio told the UN isn’t on record here.
 
 **How much the donors gave to LawZero.** The release names no sums. It says "including", so there may be more donors.
 

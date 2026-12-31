@@ -12,7 +12,7 @@ KICK = 'ONE THINK TANK, ONE DONOR, ONE AI COMPANY'
 HEAD = ('$5,975,000 for Carnegie.', 'Its old president works for Anthropic now.')
 SUB = "The donor is Coefficient Giving, once Open Philanthropy, funded mainly by Dustin Moskovitz and Cari Tuna. Moskovitz was in Anthropic's first big round in 2021."
 MONTH = {'01': 'Jan.', '08': 'Aug.', '09': 'Sept.', '11': 'Nov.'}
-FOOT = ("The donor awarded the money, and no paper that we have shows the payment or ties it to the study or to any of these jobs. The donor has awarded money to Carnegie since 2015. Carnegie had said on Jan. 15 that its president would leave, for Stanford. "
+FOOT = ("The donor awarded the money, and its list doesn't show the payment, and nothing here ties it to the study or to any of these jobs. The donor has awarded money to Carnegie since 2015. Carnegie had said on Jan. 15 that its president would leave, for Stanford. "
         "The trust's members choose new ones, \"in consultation with Anthropic\". Haines worked for that firm, WestExec, on average less than a day a month. Moskovitz: \"Our Anthropic shares are entirely in our foundation - no personal benefit.\"")
 SOURCES = "Sources: Coefficient Giving's list of grants, Dec. 23, 2026; Carnegie Endowment, releases, pages on its people and Trust but Verify, Nov. 10, 2026, annual report for 2025; California Government Operations Agency, Nov. 16, 2026; Haines's answers to the Senate, Jan. 2021; Anthropic; Bluesky, March 30, 2026."
 

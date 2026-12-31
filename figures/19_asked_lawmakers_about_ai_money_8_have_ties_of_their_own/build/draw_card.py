@@ -132,7 +132,7 @@ def draw():
     # 3 the other eleven
     d.line((L, y, RR, y), fill=INK, width=4)
     y += 92
-    t(L, y, f'3  For the other {len(rest)} we found none. That is not proof.', 72, 780)
+    t(L, y, f'3  For the other {len(rest)} no tie is shown here. They may have none.', 72, 780)
     y += 24
     half = (len(rest)+1)//2
     for k, r in enumerate(rest):

@@ -1,6 +1,6 @@
 # What this page does not show
 
-**That a letter came out of it.** We know of none.
+**That a letter came out of it.** Nothing here says so.
 
 **That anybody writes the letters for the veterans,** or that they don't mean what they say. The ad says that campaigns with their letters are coordinated.
 

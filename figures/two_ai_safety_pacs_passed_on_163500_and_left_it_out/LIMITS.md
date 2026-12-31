@@ -1,8 +1,8 @@
 # What this page does not show
 
-- **Why the donations are missing.** The two PACs' reports don't say it, and we found no letter about it and no corrected report on the FEC's lists of December 27 and 28, 2026.
+- **Why the donations are missing.** The two PACs' reports don't say it, and the FEC's lists of December 27 and 28, 2026 have no letter about it and no corrected report.
 - **That anybody broke a law.** No body with the power to say so has said it.
-- **How the money got to the campaigns.** The campaigns paid fees to a card processor, Democracy Engine. If it sent the money straight to them, the PACs may not have been the go-between that the rule means. No paper that we have shows which it was.
+- **How the money got to the campaigns.** The campaigns paid fees to a card processor, Democracy Engine. If it sent the money straight to them, the PACs may not have been the go-between that the rule means. The reports don't show which it was.
 - **That the PACs hid anything.** Whoever opens the campaigns' reports finds every donation.
 - **That a donation was for a bill.** No paper says it.
 - **That a candidate knew what the PACs left out.** Nothing here says it.

@@ -6,7 +6,7 @@
 
 **That Anthropic sells a Claude made for schools.** The page is a customer story about Claude for companies that build on it. Anthropic also has a [free Claude for teachers](https://claude.com/solutions/teachers). That page shows no grade from Common Sense Media.
 
-**That the grade of 2024 was wrong.** It was a real grade. The review itself is on a website that I couldn't open; the grade is in the grader's press release.
+**That the grade of 2024 was wrong.** It was a real grade. It stands here by the grader's press release, not by the review itself.
 
 **That Claude got more dangerous.** The product changed, and the way of testing may have changed. Perplexity has a worse grade now than in August 2024, too, and so have all three versions of Gemini on the grader's list, compared with Gemini in 2024.
 

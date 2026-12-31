@@ -4,7 +4,7 @@
 
 On December 23, 2026 Eric Neyman wrote on [LessWrong](https://www.lesswrong.com/posts/5Z5TeCBkaxeAa2p3v/for-most-us-ai-safety-donors-i-recommend-political-giving), a forum of the AI safety movement: "My new organization, Citizens for Safe AI, advises its members on political giving. If you think you'll donate over $10,000 in 2027, you can express interest in membership here." The club was started by Neyman and Jay Shooster. This page has the club's form, a trace of how the movement gives in Delaware, check by check, and what speaks against a big reading.
 
-**No paper that we found says who asked the 13 to give, or that the club had a hand in it.** It started months later. Everybody may give their own money, and every check here is public.
+**Nothing on this page says who asked the 13 to give, or that the club had a hand in it.** It started months later. Everybody may give their own money, and every check here is public.
 
 - **The tables:** [the 14 checks](tables/checks_to_jennings.tsv), [every check of $1,200 from the Bay Area since 2021](tables/bay_area_checks_of_1200.tsv), [the same by month](tables/bay_area_checks_by_month.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.

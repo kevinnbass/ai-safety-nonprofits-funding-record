@@ -1,6 +1,6 @@
 # What this page does not show
 
-- **That a rule was broken,** or that what he does is allowed. We know neither his pay in the government nor whom he has talked to.
+- **That a rule was broken,** or that what he does is allowed. His pay in the government and whom he has talked to aren't on this page.
 - **That he lobbied his old office,** or that he lobbied for it to grow.
 - **That he's for or against a bill.** The forms give subjects and no side.
 - **The day he left, the day he was hired, why, or what he earns.**

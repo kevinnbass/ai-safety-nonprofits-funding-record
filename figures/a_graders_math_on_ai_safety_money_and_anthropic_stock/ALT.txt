@@ -5,5 +5,5 @@ The grades for safety at AI Lab Watch, September 2025: Anthropic 28%, DeepMind 2
 The footnote on the $100 billion begins “Quick guesses, don’t defer”. It’s about 7
 percent of what the company was worth in July 2026. New givers would come on top,
 the post has no number for them. The reasons it gives for selling are about
-returns. No page we found says that a grade was changed for money. Sources:
+returns. Nothing here says that a grade was changed for money. Sources:
 LessWrong, July 6, 2026, and ailabwatch.org.

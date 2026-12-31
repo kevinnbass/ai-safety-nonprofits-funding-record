@@ -45,11 +45,11 @@ Tax returns of Good Ventures (Form 990-PF), the last one [here](https://raw.gith
 
 1. **Bengio and Russell were famous scientists long before this money,** and Russell had warned before it. In [May 2014](https://www.independent.co.uk/news/science/stephen-hawking-transcendence-looks-implications-artificial-intelligence-are-we-taking-ai-seriously-enough-9313474.html) Russell, Stephen Hawking and two others wrote: "Success in creating AI would be the biggest event in human history. Unfortunately, it might also be the last, unless we learn how to avoid the risks." The award to Russell’s center is of 2016.
 2. **The money went to a center and an institute.** The award for Bengio was six years old and left the choice of projects to Bengio. No payment for it stands in the returns we read. The $50,000 was for a workshop.
-3. **What Amodei was paid for in 2014 had nothing to do with AI.** The page names no sum. No paper we read says that the later advice on AI was paid.
+3. **What Amodei was paid for in 2014 had nothing to do with AI.** The page names no sum. Nothing here says that the later advice on AI was paid.
 4. **The donor published its awards,** and Russell’s center [names it as a sponsor](https://humancompatible.ai/about/).
 5. **Russell told the senators in writing** that "most AI safety research is funded by foundations and private individuals".
 6. **Nobody asked them for private donors.** Hawley’s question was on control of the technology.
-7. **No paper found says that money changed what a witness said.** All three had other funders, too.
+7. **Nothing here says that money changed what a witness said.** All three had other funders, too.
 
 ## How to check it
 

@@ -2,7 +2,7 @@
 
 ![A bar at true size: of what Brad Carson's AI lobbying group was given in 2024 and 2025, $12,729,600 came from Coefficient Giving's action fund and $2,617,483 from all others. Under it 42 small forms, one for each lobbying paper on the group, all with an empty place for a backer who helps to steer. Ten are from before the fund's first listed grant, 32 from after it. At the bottom line 13 of the newest registration, March 11, 2026, with the ticked No.](CARD.png)
 
-The group is Americans for Responsible Innovation. Brad Carson is its president, and it lobbies Congress on artificial intelligence (AI). The fund is the Coefficient Giving Action Fund, until November 2025 the Open Philanthropy Action Fund. **That can be perfectly legal.** The law asks for the name of a giver only if two things come together: the giver pays more than $5,000 a quarter for the lobbying, and it helps to plan, supervise or control that lobbying. No paper we found shows that the fund did the second. The 42 papers run from April 17, 2024 to November 12, 2026.
+The group is Americans for Responsible Innovation. Brad Carson is its president, and it lobbies Congress on artificial intelligence (AI). The fund is the Coefficient Giving Action Fund, until November 2025 the Open Philanthropy Action Fund. **That can be perfectly legal.** The law asks for the name of a giver only if two things come together: the giver pays more than $5,000 a quarter for the lobbying, and it helps to plan, supervise or control that lobbying. Nothing here shows that the fund did the second. The 42 papers run from April 17, 2024 to November 12, 2026.
 
 | Quarter | The group itself | Kountoupes Denham Carr & Reid | Navigators Global | Mindset Advocacy | Neil Hill Global Strategies | Papers that name anybody behind the group | In the same quarter |
 |---|---|---|---|---|---|---:|---|
@@ -28,7 +28,7 @@ A paper stands in the quarter it is about, as the register has it. A report is f
 
 ## The other side, in short
 
-- **If the fund only gives, naming nobody is right.** No paper we found shows that the fund does more than give.
+- **If the fund only gives, naming nobody is right.** Nothing here shows that the fund does more than give.
 - **Four of the six answers are older than the first award** on Coefficient Giving's list. Five are older than the grant of $446,500.
 - **The White House order came 22 days before that grant** and deals with the same subject. It can explain the new subject by itself.
 - **The new subject is gone** from the group's newest report.
@@ -37,7 +37,7 @@ A paper stands in the quarter it is about, as the register has it. A report is f
 
 ## What is not new here
 
-The group itself names Coefficient Giving as a supporter. [InfluenceWatch](https://www.influencewatch.org/non-profit/americans-for-responsible-innovation/) already had the fund's $2.9 million of 2024. New here, as far as we know, is the count across the 42 papers. We have not searched everywhere.
+The group itself names Coefficient Giving as a supporter. [InfluenceWatch](https://www.influencewatch.org/non-profit/americans-for-responsible-innovation/) already had the fund's $2.9 million of 2024. What this page adds is the count across the 42 papers.
 
 ## 1. The question on the registration, and six answers
 
@@ -98,7 +98,7 @@ No report for a quarter before that has a subject of biology, and neither has an
 
 On May 5, 2025 the White House had put out an order, "[Improving the Safety and Security of Biological Research](https://www.federalregister.gov/documents/full_text/text/2025/05/08/2025-08266.txt)". Section 4(b) is on gene synthesis. It wants "synthetic nucleic acid procurement screening mechanisms to minimize the risk of misuse". Nucleic acid is the scientific name for DNA and RNA.
 
-Did the fund want the new subject, did the group want it anyway, or did it come with the order? The papers here don't say. The proposal for the grant and the grant agreement might, and we found neither in public.
+Did the fund want the new subject, did the group want it anyway, or did it come with the order? The papers here don't say. The proposal for the grant and the grant agreement might, and neither is part of this page.
 
 ## 5. The law
 
@@ -115,7 +115,7 @@ The form has a place for that address. None of the 42 papers gives one. If the f
 
 **What taking part means.** The [official guidance](https://lobbyingdisclosure.house.gov/ldaguidance.pdf), page 2, has examples. Active is "participating in decisions about selecting or retaining lobbyists, formulating priorities among legislative issues, designing lobbying strategies". Passive is "merely donating or paying dues to the client or registrant, receiving information or reports on legislative matters". For a major part, page 3 speaks of "20 percent control or supervision". By its own words, "This combined guidance document does not have the force of law".
 
-**What the courts say.** We found one decision of an appeals court on this rule, [National Association of Manufacturers v. Taylor](https://media.cadc.uscourts.gov/opinions/docs/2009/09/08-5085-1204885.pdf), of September 8, 2009. The court let the rule stand: "We find nothing unconstitutional in the way Congress has gone about that task." It read the rule narrowly. NAM is short for the National Association of Manufacturers: "NAM need only identify those entities that actively participate in planning, supervising, or controlling NAM's own lobbying." We found no decision on when a grant turns into taking part.
+**What the courts say.** We found one decision of an appeals court on this rule, [National Association of Manufacturers v. Taylor](https://media.cadc.uscourts.gov/opinions/docs/2009/09/08-5085-1204885.pdf), of September 8, 2009. The court let the rule stand: "We find nothing unconstitutional in the way Congress has gone about that task." It read the rule narrowly. NAM is short for the National Association of Manufacturers: "NAM need only identify those entities that actively participate in planning, supervising, or controlling NAM's own lobbying." When a grant turns into taking part is an open point here.
 
 ## Check it
 

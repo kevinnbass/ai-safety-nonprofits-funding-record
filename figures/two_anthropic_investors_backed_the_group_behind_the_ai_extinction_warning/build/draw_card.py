@@ -156,7 +156,7 @@ def draw():
             t(x+(cw-gx)/2, yy+ch/2+16-(len(lines)-1)*27+j*54, s, 46, 600, SEC, a='m', width=cw-gx-20)
     y += 130+3*(ch+gx)+30
     d.line((L, y, RR, y), fill=INK, width=4)
-    for k, line in enumerate(('No paper found says that a donor asked for the sentence. The center credits a Cambridge academic with the idea and says that it “was created',
+    for k, line in enumerate(('Nothing here says that a donor asked for the sentence. The center credits a Cambridge academic with the idea and says that it “was created',
                               'independent of any input from the AI industry”. The BBC, CNN and the New York Times aren’t among the 33, nor VentureBeat, which asked about the donors.',
                               'In November 2026 the center joined a statement against Anthropic. Good Ventures: awards of Nov. 16, 2022 and April 18, 2023, paid by June 30, 2023.')):
         t(L, y+68+k*62, line, 50, 500, SEC, width=RR-L)

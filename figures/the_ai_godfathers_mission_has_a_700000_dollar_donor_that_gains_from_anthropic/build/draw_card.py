@@ -102,7 +102,7 @@ def draw():
         t(x+1650, yy, 'no word on the gift', 44, 660, RUST, 'r')
     y = y0+10*74-20
     d.line((L, y, RR, y), fill=INK, width=4)
-    t(L, y+62, 'Hinton has warned since 2023, the award is of June 2025. The money goes to the university, which announced it. No paper found says that Hinton gets any of it.', 46, 500, SEC, width=RR-L)
+    t(L, y+62, 'Hinton has warned since 2023, the award is of June 2025. The money goes to the university, which announced it. Nothing here says that Hinton gets any of it.', 46, 500, SEC, width=RR-L)
     t(L, y+120, 'The 20 are saved reports with Hinton’s own warning, not the whole press. Five of them have only a line or two on Hinton.', 46, 500, SEC, width=RR-L)
     t(L, y+178, 'Sources   University of Toronto, Jan. 16, 2026; Open Philanthropy, June 2025; Moskovitz on Bluesky; ABC Australia; NBC News; the 20 reports are listed on the page.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+218)))

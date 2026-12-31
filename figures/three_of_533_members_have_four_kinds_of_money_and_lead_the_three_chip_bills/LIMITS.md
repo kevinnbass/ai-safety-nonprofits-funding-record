@@ -1,6 +1,6 @@
 # What this page does not show
 
-- **That anybody planned it together.** We found no paper that says so.
+- **That anybody planned it together.** Nothing here says so.
 - **That money moved a bill or a vote,** or that a bill brought the money. The table has days and no reasons.
 - **Whose money paid for the ads.** No filing says it, and Anthropic says that its gifts can't be used to influence elections.
 - **That the members asked for the gifts or the ads,** or knew about each of them.

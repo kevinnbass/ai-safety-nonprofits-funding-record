@@ -54,8 +54,8 @@
   "asks": "What the newest registration asks, March 11, 2026:",
   "cents": 83,
   "foot": [
-   "That’s legal as long as the fund doesn’t help to steer. We found no paper that",
-   "shows that it does. The group names Coefficient Giving on its own website.",
+   "That’s legal as long as the fund doesn’t help to steer. The forms don’t",
+   "show that it does. The group names Coefficient Giving on its own website.",
    "Forms: lda.gov, April 2024 to November 2026. Money: tax returns of group and fund."
   ],
   "forms": [
@@ -190,19 +190,19 @@
    "box": [
     130,
     3473,
-    2468,
+    2434,
     3541
    ],
-   "text": "shows that it does. The group names Coefficient Giving on its own website."
+   "text": "show that it does. The group names Coefficient Giving on its own website."
   },
   {
    "box": [
     130,
     3380,
-    2507,
+    2261,
     3447
    ],
-   "text": "That’s legal as long as the fund doesn’t help to steer. We found no paper that"
+   "text": "That’s legal as long as the fund doesn’t help to steer. The forms don’t"
   },
   {
    "box": [

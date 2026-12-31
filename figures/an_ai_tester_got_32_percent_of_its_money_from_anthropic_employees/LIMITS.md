@@ -5,9 +5,9 @@
 - **That anybody gave Anthropic shares.** The policy says "personal holdings" and doesn't explain the word.
 - **Who gave.** Transluce prints no names, and in the public copy of its return the givers are withheld.
 - **That the policy or return gives the dollar estimates or the 52% share of donations.** They're our math out of the policy and the tax return.
-- **That the other testers take such gifts.** For most of them we only found no word on it, on the pages that we read. A blog post or a report may say more. For five of them, Redwood Research, Meridian Labs, STABL, Active Site and Gray Swan, the source is the front page.
-- **What RAND, SecureBio and Haize Labs say.** Their pages couldn't be read.
-- **That METR took money that came from such employees through a grantmaker.** Its rule allows that, and we didn't look into who funds the grantmakers.
+- **That the other testers take such gifts.** For most of them the pages listed here have no word on it. A blog post or a report may say more. For five of them, Redwood Research, Meridian Labs, STABL, Active Site and Gray Swan, the source is the front page.
+- **What RAND, SecureBio and Haize Labs say.** Their pages aren't part of this page.
+- **That METR took money that came from such employees through a grantmaker.** Its rule allows that, which doesn't show that it happened.
 - **Other years.** The policy gives 2025 only.
 
 ## How much the employees gave in dollars

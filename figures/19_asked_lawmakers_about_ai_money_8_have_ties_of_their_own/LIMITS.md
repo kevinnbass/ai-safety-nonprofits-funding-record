@@ -4,7 +4,7 @@
 
 **That "none found" means "none".** Searched were tax returns by the name of the receiver, 2020 to 2025, and the published grant lists of the Future of Life Institute, the Survival and Flourishing Fund and Coefficient Giving. Gifts from persons and companies don’t stand there, funds that pass money on often name no giver, and returns for 2026 aren’t out. For two signers with no group behind them, the school board candidate and the county commissioner, the search says little, because it went by the names of groups. For three groups, the Alliance for a Better Future, Americans for Energy Dominance and the Florida Republican Assembly, no grant of any kind is on file, so "none found" says little there.
 
-**That the Alliance for a Better Future has none.** No money was found. The institute’s chief lobbyist sits on the policy council of its charity. Its CEO, who signed the letter, denied in March 2026 that the institute funds it and named no donor in the words quoted. That denial was read in a republished copy of The Verge’s article.
+**That the Alliance for a Better Future has none.** No such money is shown here. The institute’s chief lobbyist sits on the policy council of its charity. Its CEO, who signed the letter, denied in March 2026 that the institute funds it and named no donor in the words quoted. That denial was read in a republished copy of The Verge’s article.
 
 **The day of the grants.** For the Institute for Family Studies the year is sure, 2025. For the youth fund the institute prints only the day of its page.
 
@@ -18,4 +18,4 @@
 
 **That nobody told the lawmakers.** The page is about the letter. What was said in calls or meetings isn’t known.
 
-**The page of the letter in April.** It was read on November 24 and December 29, 2026, with the same words. An older copy wasn’t found.
+**The page of the letter in April.** It was read on November 24 and December 29, 2026, with the same words. An older copy isn’t on record here.

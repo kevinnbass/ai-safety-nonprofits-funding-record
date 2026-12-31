@@ -138,7 +138,7 @@ Here are both polls against the same wealth and the same new scale of individual
 
 ## The money
 
-The Center for AI Safety, which published the sentence on extinction, had been given $10,618,729 by Open Philanthropy by then, which is called Coefficient Giving today: $5,160,000 on November 16, 2022, $1,433,000 on February 2, 2023, and $4,025,729 on April 18, 2023 ([table](tables/grants.tsv)). Two of the three were general support. No page that we found says that the money was for the sentence.
+The Center for AI Safety, which published the sentence on extinction, had been given $10,618,729 by Open Philanthropy by then, which is called Coefficient Giving today: $5,160,000 on November 16, 2022, $1,433,000 on February 2, 2023, and $4,025,729 on April 18, 2023 ([table](tables/grants.tsv)). Two of the three were general support. The list of awards doesn't say that the money was for the sentence.
 
 **The fear doesn't follow that money.** In Italy it went up twice as much as in America. Under the head for AI on the giver's list stand 211 grants up to June 9, 2023, and we find one for Italy among them, $23,245 for a course on law, ethics and AI at the University of Pavia. Italy has another reason, too: its data protection authority had blocked ChatGPT from [March 31](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9870847) to [April 28, 2023](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9881490). For France (19 points by Ipsos's own figure, 20 by the rounded ones above) we can't say it. Under another head of the same list, "Global Catastrophic Risks Opportunities", stand grants that can be for France, among them $50,000 for videos by Gaëtan Selle, $9,600 for Effisciences, and $1,758,135 for translations.
 

@@ -1,6 +1,6 @@
 # What this page does not show
 
-- **That the donor wants to abolish the police.** We found no text in which it says so.
+- **That the donor wants to abolish the police.** The donor's pages don't say so.
 - **That the donor paid for these calls.** No award page says it.
 - **That the groups said it before they got the money.** The words shown for at least four of the eight are later than their last award, and the pages of three more have no day.
 - **That everybody in these groups thinks so.** We quote the groups' own pages, the head of one, and the person whose work the awards to Project NIA were for. Project NIA's own aim was to end the imprisonment of young people, and the National Council speaks of women and girls.

@@ -73,7 +73,7 @@ if (O/'SHA256SUMS').exists():
         if sha(O/f)!=SUM[f]: bad('SHA256SUMS: '+f)
 for p in O.rglob('*'):
     if p.is_file() and p.suffix not in ('.png','.pdf','.mp4') and re.search('/(home|mnt|tmp)/',p.read_text(errors='ignore')): bad('a path of a computer in '+p.relative_to(O).as_posix())
-for z in 'sources.tsv=d9f3f18fe764 tables/quotations.tsv=3b23bf7dd4c8 tables/gifts.tsv=aa6feb8ea33f tables/ads.tsv=d0e7ee8bcfc6 tables/entries_of_the_five_stations.tsv=0d0429928d04 tables/markets.tsv=38e6ccc14c1a tables/the_irs_list.tsv=c07334b12d6a tables/what_it_would_take.tsv=deb6208475dd data/irs_rr_2004_6.pdf=334bf1ea8a43 data/irs_letter_5228.pdf=a9a5c6dda09c'.split():
+for z in 'sources.tsv=d9f3f18fe764 tables/quotations.tsv=3b23bf7dd4c8 tables/gifts.tsv=aa6feb8ea33f tables/ads.tsv=d0e7ee8bcfc6 tables/entries_of_the_five_stations.tsv=0d0429928d04 tables/markets.tsv=38e6ccc14c1a tables/the_irs_list.tsv=b3a505b94d00 tables/what_it_would_take.tsv=deb6208475dd data/irs_rr_2004_6.pdf=334bf1ea8a43 data/irs_letter_5228.pdf=a9a5c6dda09c'.split():
     f,h=z.split('=')
     if sha(O/f)[:12]!=h: bad('another content than when this page was made: '+f)
 for z in Q:

@@ -162,7 +162,7 @@ def draw():
             if hot:text(b+22,y,'Survey',48,705,RUST)
             if 'Exit Grant' in r['title']:text(b+22,y,'Exit grant',48,655,SEC)
         y+=74
-    sponsor='The bill’s first listed sponsor is the '+C['group']+'. Its president in 2024 was also the charity’s executive director. We found no award to the Action Fund.'
+    sponsor='The bill’s first listed sponsor is the '+C['group']+'. Its president in 2024 was also the charity’s executive director. The donor’s list has no award to the Action Fund.'
     for i,t in enumerate(wrap(sponsor,48,515,R-right)):
         text(right,y-10+i*54,t,48,515)
 

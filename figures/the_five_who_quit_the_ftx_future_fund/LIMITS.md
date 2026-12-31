@@ -9,5 +9,5 @@
 - **The thumbs down was for one message, and it was about the blockchain.** Minutes later Musk wrote that he would talk.
 - **The table has eleven messages.** They are those of MacAskill and Musk on Bankman-Fried and one of a banker's. The rest of the talk is in the court file. Every sheet of it has the stamp "HIGHLY CONFIDENTIAL" from the lawsuit. The exhibits have been public since September 2022. On the card the prints are cut below the stamp and before the column of names, enlarged, and turned straight by less than half a degree.
 - **What the hedge fund holds in Anthropic today** is not shown here. There were reports in July 2026 about talks to sell.
-- **The one direct report** is what Dario Amodei said in June 2026. We found nothing newer.
+- **The one direct report** is what Dario Amodei said in June 2026. Nothing newer is on record here.
 - **Helping with a bill is not writing it.** The Secure AI Project says that it supported lawmakers in nine states. Lawmakers wrote and passed the laws.

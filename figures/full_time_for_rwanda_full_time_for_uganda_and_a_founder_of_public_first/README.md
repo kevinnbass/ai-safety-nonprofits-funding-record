@@ -13,7 +13,7 @@ Anthropic announced $20 million for Public First Action on [Feb. 12, 2026](https
 - **The same forms and contracts point the other way.** All six of Stewart's forms tick "Salary: Not based solely on services rendered to the foreign principal(s)." [Rwanda's contract](https://efile.fara.gov/docs/7404-Exhibit-AB-20260625-2.pdf) says that "Consultant's Services hereunder are non-exclusive and that Consultant may work for other parties on government relations (including lobbying), consulting projects and agreements as well."
 - **It's legal, and it's public.** Such work is legal once it's registered, and this work was registered. The firm's own website names Turkey and Taiwan's office as clients.
 - **Others do it, too.** At least 12 former members of Congress, Stewart among them, filed such forms in 2026. 11 of the 12 ticked part time on the form that we opened.
-- **No paper that we read says that a foreign client paid Public First Action or steered it.**
+- **Nothing here says that a foreign client paid Public First Action or steered it.**
 - **The two hours are for 2025.** The group was announced on [Nov. 25, 2025](https://publicfirstaction.us/news/chris-stewart-brad-carson-announce-new-organization-and-bipartisan-super-pacs-to-support-ai-safeguards). The return covers the time before Anthropic's money and before the full-time forms. For the group's president it has five hours, also without pay.
 
 ## Stewart's six forms
@@ -83,7 +83,7 @@ One form for each person, stamped in 2026:
 | [November 3, 2026](https://efile.fara.gov/docs/6170-Short-Form-20261103-20.pdf) | Vin Weber | Minnesota | Mercury Public Affairs, LLC | Okinawa Prefecture | part time basis |
 | [December 15, 2026](https://efile.fara.gov/docs/5870-Short-Form-20261215-46.pdf) | Mark Pryor | Arkansas | Brownstein Hyatt Farber Schreck, LLP | Embassy of the Republic of Korea | part time basis |
 
-Together: 11 part time, 1 full time (Stewart). It's one form a person, and some of the 12 have filed more than one. We haven't counted what they ticked on their other forms. How the 12 were found stands further down, under "How the 12 were counted".
+Together: 11 part time, 1 full time (Stewart). It's one form a person, and some of the 12 have filed more than one. What they ticked on their other forms isn't counted here. How the 12 were found stands further down, under "How the 12 were counted".
 
 ## What each client gets, in the words of the papers
 
@@ -140,7 +140,7 @@ Under the article stands who the authors are: "Former Rep. Chris Stewart, R-Utah
 
 - The line names both firms, and both are in the public register with Uganda.
 - Roll Call [asks its writers](https://rollcall.com/opinion-submissions/): "Your disclosure of any financial or lobbying interests in the topics raised. Who are your clients?" So the paper may have been told. We don't know.
-- No paper that we read says that Uganda asked for the article or saw it. The op-eds are in the contract of Moran's firm. The contract of Stewart's firm says "media relations and other communications services as needed".
+- Nothing here says that Uganda asked for the article or saw it. The op-eds are in the contract of Moran's firm. The contract of Stewart's firm says "media relations and other communications services as needed".
 - Both sat in Congress and may simply hold these views. The firm's website lists the article openly.
 
 ## The two AI safety groups

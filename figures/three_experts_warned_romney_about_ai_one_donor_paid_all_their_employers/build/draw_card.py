@@ -120,7 +120,7 @@ def draw():
     y = max(ends[1]+40, ends[0]+262)
     d.line((L, y, RR, y), fill=INK, width=4)
     for k, line in enumerate(('Dots by size: what Good Ventures paid in the year to June 30, by its tax returns. The donor’s own list dates $10.5 million of RAND’s money October 2, 2023. RAND lives mostly on federal money.',
-                              'CSET had named its main funder in public in 2021. The Senate’s rules that we read don’t ask a witness for private donors. No paper found ties the money to what they said.')):
+                              'CSET had named its main funder in public in 2021. The Senate’s rules quoted here don’t ask a witness for private donors. Nothing here ties the money to what they said.')):
         t(L, y+66+k*60, line, 48, 500, SEC, width=RR-L)
     t(L, y+196, 'Sources   Senate hearing of September 19, 2023; tax returns of Good Ventures; the senators’ letter of April 16, 2024; S. 5616; Anthropic, May 28, 2021, and September 19, 2023.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+236)))

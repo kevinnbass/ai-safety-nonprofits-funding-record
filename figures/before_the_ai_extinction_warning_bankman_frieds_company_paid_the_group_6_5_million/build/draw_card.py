@@ -186,10 +186,10 @@ def draw():
     y += 96
     t(L, y, '5  What this doesn’t show', 78, 780)
     half, X3, ends = 1640, 1860, []
-    for x, lines in ((L, ('That a donor asked for the sentence. No paper found says so. The center: “'+said('independent', 'created independent of any input from the AI industry')+'”.',
+    for x, lines in ((L, ('That a donor asked for the sentence. Nothing here says so. The center: “'+said('independent', 'created independent of any input from the AI industry')+'”.',
                           'When Moskovitz’s money was paid. The $10.6~million is what the donor had decided.')),
                      (X3, ('That FTX’s money stayed. In December 2023 its lawyers listed a $5.2~million settlement with the center.',
-                           'That nobody asked about donors. VentureBeat did on June 1, 2023, but we couldn’t open its page. The 33 don’t include the BBC, CNN or the New York Times.'))):
+                           'That nobody asked about donors. VentureBeat did on June 1, 2023. The 33 don’t include its story, or the BBC, CNN or the New York Times.'))):
         b = y+86
         for s in lines:
             d.rectangle((x, b-38, x+26, b-12), fill=GREEN)

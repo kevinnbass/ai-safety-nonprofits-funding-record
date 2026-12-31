@@ -32,7 +32,7 @@ def numbers():
 def foot():
     n, named, notes, old = numbers()
     five = {5: 'five'}[old]
-    return (f"Two other editors led the {2024} list, and no paper that we read says that the editor or the reporter had a hand in the page on Tuna.",
+    return (f"Two other editors led the {2024} list, and nothing here says that the editor or the reporter had a hand in the page on Tuna.",
             f"{notes} of the {n} pages carry a disclosure note, {n - notes} don't. On the first list, {five} pages say TIME Staff. The 99 pages: read Dec. 27, 2026. Staff page: Nov. 24.",
             "Sources: Time, Sept. 7, 2023, and Sept. 5, 2024; Coefficient Giving (once Open Philanthropy), staff page.")
 

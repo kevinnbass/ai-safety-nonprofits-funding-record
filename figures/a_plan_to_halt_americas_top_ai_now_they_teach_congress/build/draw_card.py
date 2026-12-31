@@ -157,7 +157,7 @@ def draw():
     d.line((L, y, RR, y), fill=INK, width=4)
     for s, col in (('The plan is for a crisis, and the halt is temporary. Courts would review it, and the broadest powers would end after 18 to 24 months.', SEC),
                    ('The class calls itself educational and the institute nonpartisan. Plan and memos are public. The page of the class mentions neither.', SEC),
-                   ('No document we have shows that the plan is taught in the class. The institute says that a publication gives its authors’ views, not its own.', SEC),
+                   ('The class page doesn’t say that the plan is taught there. The institute says that a publication gives its authors’ views, not its own.', SEC),
                    ('Sources: the institute’s plan of Dec. 15, 2026, and its pages, read on Dec. 30, 2026; Coefficient Giving’s list of grants. Cut out of the real pages, marks ours.', MUTE)):
         y += 68
         t(L, y, s, 52, 450, col, width=RR-L)

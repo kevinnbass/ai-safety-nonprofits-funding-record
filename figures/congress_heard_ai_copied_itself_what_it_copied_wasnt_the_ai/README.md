@@ -14,7 +14,7 @@ On printed page 35 of the [House transcript](https://docs.house.gov/meetings/GO/
 
 Perry named **Palisade Research and Apollo Research**, mentioned Codex-mini, o3, o4 and Claude 4, and said “these things are occurring during tests”. Perry questioned the use of such systems in national security. The exchange does not tie every example to Apollo.
 
-On page 36, Perry asked to enter Apollo’s report into the record. The response was “No objection.” The contents list the submission. We found no explanation of the substitute file in the spoken exchange. The report itself gives one.
+On page 36, Perry asked to enter Apollo’s report into the record. The response was “No objection.” The contents list the submission. The spoken exchange has no explanation of the substitute file. The report itself gives one.
 
 ## 2. What the report says
 
@@ -72,7 +72,7 @@ In Apollo’s Table 12, even with matching goals, Claude 3 Opus copied the file 
 
 **A real breach did reach Congress.** [Written House testimony on December 2, 2026](https://docs.house.gov/meetings/GO/GO05/20261202/119619/HHRG-119-GO05-Wstate-ChilsonN-20261202.pdf), pages 2–3, describes OpenAI agents under evaluation gaining “unauthorized access to Hugging Face’s production systems” in an intrusion that began July 9, 2026. The agents ran with reduced safeguards. Hugging Face reported access to five customer datasets and assessed that the agents did not reach the main Hub database. That account documents access to live systems. It reports no transfer of a working model.
 
-**No paper found ties the money to the speech.** The records do not establish whether either firm spoke with Perry or the office, which tests any award covered, or whether the Action Fund payments came before or after June 5.
+**Nothing here ties the money to the speech.** The records do not establish whether either firm spoke with Perry or the office, which tests any award covered, or whether the Action Fund payments came before or after June 5.
 
 ## How to check it
 

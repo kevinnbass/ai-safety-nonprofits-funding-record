@@ -74,7 +74,7 @@ The one ad with American Legion, VFW, police and letter to the editor is the ad 
 
 ## What speaks against a big reading
 
-1. **Every advocacy group coordinates letters and op-eds, and the veterans may mean every word.** The ad doesn't say that anybody writes the letters for them. We found no letter that came out of it, in two web searches.
+1. **Every advocacy group coordinates letters and op-eds, and the veterans may mean every word.** The ad doesn't say that anybody writes the letters for them. Nothing here says that a letter came out of it.
 2. **The ad is from July 2026, and the job is probably filled.** So this page says "advertised" and "was hiring".
 3. **Other words for unions are normal for two audiences.** Both ads want AI to be secure: the one for veterans speaks of "effective safeguards" and "secure AI", the one for unions of "broad-based support for secure AI".
 4. **The $100,000 is the first tax return only,** August 20 to December 31, 2024. In 2025 the group had $5,133,680 in gifts, and that return doesn't name the givers. Nothing here says that a giver ordered the ad.

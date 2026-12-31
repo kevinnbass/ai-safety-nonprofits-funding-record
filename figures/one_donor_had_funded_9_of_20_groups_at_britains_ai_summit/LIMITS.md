@@ -1,6 +1,6 @@
 # What this page does not show
 
-**That the donor picked a guest, paid for the summit or ran it.** Who chose the names, and by what rule, isn't in any paper we opened. The answer lies with the Department for Science, Innovation and Technology.
+**That the donor picked a guest, paid for the summit or ran it.** Who chose the names, and by what rule, isn't on record here. The answer lies with the Department for Science, Innovation and Technology.
 
 **That the money bought a view.** Many of these groups worked on AI's risks before the summit, and some of them for many years.
 
@@ -12,7 +12,7 @@
 
 **One date doesn't fit.** RAND's $10.5 million is dated October 2, 2023 on the donor's list, and stands in the tax return of Good Ventures for the year to June 30, 2023. Both days are before the summit.
 
-**That the other 11 had none of this donor's money.** We found none before November 1, 2023, neither on its list of awards nor under their names in the returns to June 30, 2023. Money that reached a group by way of another body wouldn't show. The Centre for Long-Term Resilience (2024) and the Alan Turing Institute (2025) got awards later.
+**That the other 11 had none of this donor's money.** Before November 1, 2023 there is none on its list of awards, and none under their names in the returns to June 30, 2023. Money that reached a group by way of another body wouldn't show. The Centre for Long-Term Resilience (2024) and the Alan Turing Institute (2025) got awards later.
 
 **All other funders.** The column holds what we found. RAND, for one, does much work for the American government. Jaan Tallinn's gifts, FTX's money for the Center for AI Safety and RAND Europe's contracts come from tables that we made earlier; those papers were not opened again for this page. The count of nine doesn't rest on them. The Survival and Flourishing Fund's round of 2023 had two funders, Jaan Tallinn and the Future of Life Institute.
 
@@ -20,8 +20,8 @@
 
 **Payments to three of the nine.** Mila, the Future of Life Institute and the Centre for the Governance of AI have awards on the donor's list, but no payment under their names in the returns to June 30, 2023. The Centre for the Governance of AI writes itself of "large donations".
 
-**RAND's sums side by side.** The return to June 30, 2023 has $50,500,000 for RAND, paid or approved for later. The donor's list has $32,555,751 before the summit. We didn't settle the difference and use the lower sum.
+**RAND's sums side by side.** The return to June 30, 2023 has $50,500,000 for RAND, paid or approved for later. The donor's list has $32,555,751 before the summit. The difference is open, and this page uses the lower sum.
 
 **When the scholar joined.** The annual report of the Centre for the Governance of AI covers 2023 and the first quarter of 2024. It doesn't say whether the project manager was already its scholar on the day of the summit.
 
-**The donor's report as it stands today.** Our copy of "Our Progress in 2023" is of November 24, 2026. The page is closed to programs.
+**The donor's report as it stands today.** Our copy of "Our Progress in 2023" is of November 24, 2026. The page isn't among the papers used here.

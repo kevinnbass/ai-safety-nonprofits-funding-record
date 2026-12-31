@@ -198,7 +198,7 @@ def draw():
     need('declined to state how much' in P['Humans First', 'How much'] and 'incubated by the Center' in P['Humans First', 'What else the lender did'] and 'plans to accelerate' in P['Humans First', 'Paid back by August 13, 2026?'], 'the loan')
     y += 78
     for x, h, ls in ((L, 'Humans First: a loan from the Center for AI Safety', ('The center also incubated the group. In August Kremer planned', 'to repay it, but “declined to state how much the loan is for.”')),
-                     (x2, 'The new group: “real funding, serious backers”', ('So says the ad for its director, at $250,000 to $300,000 a year.', 'None of the five ads that we read says who the backers are.'))):
+                     (x2, 'The new group: “real funding, serious backers”', ('So says the ad for its director, at $250,000 to $300,000 a year.', 'None of the five ads says who the backers are.'))):
         t(x, y, h, 56, 740, width=cw)
         for i, s in enumerate(ls):
             t(x, y+72+i*66, s, 57, 500, serif=True, width=cw)

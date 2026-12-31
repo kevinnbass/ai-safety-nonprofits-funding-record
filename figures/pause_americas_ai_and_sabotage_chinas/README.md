@@ -102,7 +102,7 @@ The testimony names two plans of the group, and not the third:
 | Plan B | sabotage | 0 | no |
 | the word sabotage |  | 0 | no |
 
-Note 36, on the last page, says: "For a suggestion as to what that ambitious action might look like, see AI 2040: Plan A, a positive vision co-authored by me and others at AI Futures Project." And: "If you want a simpler plan, there's always "Plan S:" Shut it all down." Under AI 2040 the file has a link to the front page of the plan's site, ai-2040.com. The chapter on Plan B stands on that site today. We don't know if it stood there on September 30.
+Note 36, on the last page, says: "For a suggestion as to what that ambitious action might look like, see AI 2040: Plan A, a positive vision co-authored by me and others at AI Futures Project." And: "If you want a simpler plan, there's always "Plan S:" Shut it all down." Under AI 2040 the file has a link to the front page of the plan's site, ai-2040.com. The chapter on Plan B stands on that site today. Whether it stood there on September 30 isn't on record here.
 
 The words sabotage and steal don't stand in the testimony as something that America should do to China. They don't stand in [the five-minute talk](https://blog.aifutures.org/p/senate-testimony-sept-2026) either. That isn't a denial. The testimony says that it's about things that Congress can do immediately.
 
@@ -128,7 +128,7 @@ And the testimony of September 30, 2026: "Second, AI companies currently do not 
 
 ## The bill
 
-By the article of December 9, SB 27 came in the day before. Senator Josh Becker wrote it. The group writes: "We've provided advice to the Secure AI Project, a co-sponsor of SB 27, regarding the bill and are in ongoing conversations with them." The bill is about companies. We found nothing in the article that says that the bill itself has anything on China or sabotage.
+By the article of December 9, SB 27 came in the day before. Senator Josh Becker wrote it. The group writes: "We've provided advice to the Secure AI Project, a co-sponsor of SB 27, regarding the bill and are in ongoing conversations with them." The bill is about companies. The article doesn't say that the bill itself has anything on China or sabotage.
 
 ## Who wrote what
 

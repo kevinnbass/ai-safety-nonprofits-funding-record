@@ -12,7 +12,7 @@ Geoffrey Hinton is called the "Godfather of AI" and shared the Nobel Prize in Ph
 
 **20 news reports from August to November 2026 quote Hinton’s warnings. [None of them names the gift.](tables/twenty_news_reports.tsv)**
 
-The money goes to the university, for its Schwartz Reisman Institute for Technology and Society. No paper found says that Hinton gets any of it.
+The money goes to the university, for its Schwartz Reisman Institute for Technology and Society. Nothing here says that Hinton gets any of it.
 
 ## What the warnings are for
 

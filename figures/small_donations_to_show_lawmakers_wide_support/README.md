@@ -9,7 +9,7 @@ The guide came out on [LessWrong](https://www.lesswrong.com/posts/actouvW98B3heB
 - **What small donations are good for:** "Small donations from individuals are valuable to SAIP, as it helps them convey to lawmakers that their work is widely supported."
 - **Who can see them:** "Donations to both 501(c)(3)s and 501(c)(4)s are not publicly disclosed."
 
-**The guide isn't by the group.** The group itself hasn't said that its small donors are for that, as far as we know.
+**The guide isn't by the group.** Nothing here shows the group itself saying that its small donors are for that.
 
 ## It isn't mainly about the money
 
@@ -58,7 +58,7 @@ More on the group stands on [our page about its job board](../the_sponsor_of_cal
 ## What speaks for it
 
 - **A small donation from a real person is real support.** Campaigns talk about their small donors, too.
-- **The polls.** The head of the group said on December 21, 2026: "So if you look at polls of support for these kinds of measures, you're looking at 75%, 80%, 85% support on both sides of the aisle in every state where we've run a poll." ([80,000 Hours](https://80000hours.org/podcast/episodes/nick-beckstead-california-ai-regulation/), printed text). We haven't seen these polls.
+- **The polls.** The head of the group said on December 21, 2026: "So if you look at polls of support for these kinds of measures, you're looking at 75%, 80%, 85% support on both sides of the aisle in every state where we've run a poll." ([80,000 Hours](https://80000hours.org/podcast/episodes/nick-beckstead-california-ai-regulation/), printed text). The polls themselves aren't on record here.
 - **It says openly that the donations aren't like those to a charity:** "Please note, as we are a 501(c)(4), contributions or gifts to us are not tax deductible." ([how to donate](https://secureaiproject.org/donate/)) And on its money: "Our work is funded by individual donors and nonprofit institutions who believe in our mission. We do not accept corporate funding or funds from foreign governments." ([about the group](https://secureaiproject.org/about/))
 - **A group like this doesn't have to name its donors.**
 - **There are other reasons for the guide:** "This post is for anyone who don't want to make political donations, whether that's because you're not a U.S. citizens/permanent resident, have a sensitive job, or are concerned about privacy."

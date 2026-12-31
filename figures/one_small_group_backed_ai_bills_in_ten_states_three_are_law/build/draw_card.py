@@ -64,7 +64,7 @@ def employee_line(c):
 def funding_line(c):
     millions=int(c['gifts'])/10**6
     floor=(int(c['unmatched_if_included'])-1)//10**6
-    return f"${millions:.1f} million taken in. For more than ${floor} million we found no giver's name."
+    return f"${millions:.1f} million taken in. For more than ${floor} million no giver is named here."
 def draw():
     b,c,q=data()
     im=Image.new('RGB',(W,H),PAPER)
@@ -188,7 +188,7 @@ def draw():
     d.rectangle((M,3604,xx-1,3630),fill=OTHER)
     put(M,3662,f"{c['first_year']}–{c['last_year']} gifts, assuming the {cash(c['award'])} award is included. Donor names may legally be withheld. Shared words don’t prove authorship.",44,565,SEC,limit=R-M,minimum=40)
     uncertain=' and '.join(r['state'] for r in b if r['outcome'].endswith('*'))
-    foot=f"* {uncertain}: outcome from Frontier Ledger. We didn’t read the texts."
+    foot=f"* {uncertain}: outcome from Frontier Ledger. Neither is in the five."
     put(M,3710,foot,43,530,SEC)
     sources=table('sources.tsv')
     news=[r['what'].split(', ')[-1].replace(' News','') for r in sources if r['source_id'] in ('S22','S24')]

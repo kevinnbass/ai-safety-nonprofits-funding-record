@@ -10,10 +10,10 @@
 - **"Democratic"** can be the party or the people. It can't be heard, so the word stays small here. The sentence a few seconds earlier is on the Democrats.
 - **Slowing down and stopping are two things.** Chuck Todd asks about slowing, Brad Carson answers on slowing and then says "stop". Anthropic's own head, Dario Amodei, has asked for a slower pace as well.
 - **The $900.9 billion** is what the contracts add up to over many years, some of them up to 20.
-- **The voters voted, not Brad Carson.** 43-1 is his count and 41-0 was his forecast. Not every one of these measures was a ban. No page that we found says who paid for them, and nothing here says that he or his groups did.
+- **The voters voted, not Brad Carson.** 43-1 is his count and 41-0 was his forecast. Not every one of these measures was a ban. Who paid for them isn't on this page, and nothing here says that he or his groups did.
 - **The 66 posts are the ones that X still gave out on December 23, 2026,** out of 1,164 of this account since March 2024. We read the words, not the films and pictures in them. Americans for Responsible Innovation is another group than Public First Action, and nothing here says that Anthropic pays for it.
 - **Brad Carson is open about the pace.** Elsewhere on X he has written in favor of a pause or a slower pace for AI. This page is on what is said about data centers.
 - **October 2025.** What he calls dangerous there is a race with China to one final weapon. No page shows that Anthropic knew that talk.
 - **We looked for ads.** In the films and texts of the ads of Public First Action and its two super PACs that we could read there is none that names data centers. Not all of them could be read.
 - **The words of the podcasts** are machine transcripts, heard twice. The captions of the video have the same words for the question, the first answer and the last sentence. Filler words are left out, and one full stop between two caption lines.
-- **We have not searched everywhere** for others who put these two side by side.
+- **Others may have put these two side by side** before this page.

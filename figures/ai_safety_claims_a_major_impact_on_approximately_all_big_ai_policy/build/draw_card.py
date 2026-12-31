@@ -58,7 +58,7 @@ def draw():
             t(x0, b, line, size, 520, serif=True)
 
     def disc(x, y, kind):
-        d.ellipse((x-21, y-21, x+21, y+21), fill=RUST if kind == 'yes' else PAPER, outline=RUST if kind != 'none found' else '#a9a294', width=5)
+        d.ellipse((x-21, y-21, x+21, y+21), fill=RUST if kind == 'yes' else PAPER, outline=RUST if kind != 'none shown' else '#a9a294', width=5)
         if kind == 'its sister charity':
             d.pieslice((x-21, y-21, x+21, y+21), 90, 270, fill=RUST)
 
@@ -75,7 +75,7 @@ def draw():
     y = 586
     t(L, y, '1  Every one of 14 big acts has somebody who claims a part', 66, 780)
     t(L, y+66, 'My list, 14 acts. Trump’s order of June 2026 is on it. His other orders on AI, the end of the diffusion rule on chips and the sale', 50, 600)
-    t(L, y+126, 'of H200 chips to China aren’t: we found nobody from AI safety who claims them.', 50, 600)
+    t(L, y+126, 'of H200 chips to China aren’t: nothing here says that anybody from AI safety claims them.', 50, 600)
     y += 206
     for x, s in ((L, 'The act'), (XW, 'Who claims a part'), (XQ, 'In their own words'), (XM, 'Paid by this donor before')):
         t(x, y, s, 46, 650, SEC, width=RR-x)
@@ -104,7 +104,7 @@ def draw():
                 t(XM, b, 'works at this donor' if m == 'works at this donor' else 'paid, see CHIPS Act', 48, 480, SEC)
                 continue
             disc(XM+22, b-18, m)
-            t(XM+60, b, money(n) if n else 'none found', 51, 720 if n else 480, RUST if n else SEC)
+            t(XM+60, b, money(n) if n else 'none shown', 51, 720 if n else 480, RUST if n else SEC)
             if m == 'its sister charity':
                 need(money(n).endswith('million'), 'the charity')
         y += h+5
@@ -112,7 +112,7 @@ def draw():
     d.line((L, y, RR, y), fill=RULE, width=4)
     y += 62
     x = L
-    for kind, s in (('yes', 'this donor had paid the group before the act'), ('its sister charity', 'only its sister charity had been paid'), ('none found', 'we found no payment by this donor')):
+    for kind, s in (('yes', 'this donor had paid the group before the act'), ('its sister charity', 'only its sister charity had been paid'), ('none shown', 'the returns show no payment by this donor')):
         disc(x+22, y-16, kind)
         x += 60+t(x+60, y, s, 47, 550, SEC)+70
     y += 34

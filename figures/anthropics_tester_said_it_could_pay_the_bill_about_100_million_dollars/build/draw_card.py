@@ -82,7 +82,7 @@ def draw():
     y += 138+c.height+110
     d.line((L, y, RR, y), fill=INK, width=4)
     for k, line in enumerate(('METR published the $100M itself. A list price isn’t what it cost Anthropic. METR takes no money from AI companies.',
-                              'The rule is a proposal, and METR’s work wasn’t done under it. No paper found says that free AI changed a finding.')):
+                              'The rule is a proposal, and METR’s work wasn’t done under it. Nothing here says that free AI changed a finding.')):
         t(L, y+66+k*62, line, 50, 500, SEC, width=RR-L)
     t(L, y+204, 'Sources   METR, Aug. 14, Oct. 14 and Dec. 22, 2026; METR’s Form 990 for 2025; Long-Term Stock Exchange, filing SR-LTSE-2026-33. The marks are ours.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+250)))

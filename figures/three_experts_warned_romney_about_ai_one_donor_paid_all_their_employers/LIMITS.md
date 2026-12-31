@@ -1,12 +1,12 @@
 # What this page does not show
 
-**That money changed a word of what the three said.** No paper found ties the two.
+**That money changed a word of what the three said.** Nothing here ties the two.
 
 **That the experts frightened Romney.** Romney came in "more terrified about AI".
 
 **That the bill copies a witness.** It has a ban on release and a prison term, and no paper says whose idea they were.
 
-**That somebody hid the donor.** CSET had named its main funder in public, and the Senate rules we read don’t ask for private donors.
+**That somebody hid the donor.** CSET had named its main funder in public, and the Senate’s rules quoted here don’t ask a witness for private donors.
 
 **A payment to Alstott, Murdick or Allen in person.** The money went to their employers.
 

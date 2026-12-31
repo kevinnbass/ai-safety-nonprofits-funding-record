@@ -1,6 +1,6 @@
 # What this page does not show
 
-**That a donor asked for the sentence, wrote it or paid for it.** No paper found says so. The FTX money came eight to twelve months earlier.
+**That a donor asked for the sentence, wrote it or paid for it.** Nothing here says so. The FTX money came eight to twelve months earlier.
 
 **That the center's account is wrong.** It says that no input came from the AI industry. That is a statement on input, not on money.
 

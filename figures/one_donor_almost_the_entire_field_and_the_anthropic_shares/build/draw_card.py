@@ -9,7 +9,7 @@ YELLOW = '#ffe27a'
 W, H = 3600, 4300
 mx = 110
 SUB = 'Dustin Moskovitz, co-founder of Facebook, in posts of 2026.'
-FOOT = ("What is fair: Tegmark names no donor and no sum. No paper that we have names a group that kept quiet. Moskovitz writes that the shares bring \"no personal benefit\", and that the money "
+FOOT = ("What is fair: Tegmark names no donor and no sum. Nobody quoted here names a group that kept quiet. Moskovitz writes that the shares bring \"no personal benefit\", and that the money "
         "helps groups that want to slow AI down. The three posts on top don't name the foundation. The fund has other donors, too. Jaan Tallinn, one of the five directors of Tegmark's own "
         "institute, led Anthropic's round of 2021. The list shows commitments, not payments.")
 SOURCES = 'Sources: Bluesky; Coefficient Giving, list read Dec. 21, 2026; Fortune; Pod Save America; X; 80,000 Hours; MisAnthropic Statement.'

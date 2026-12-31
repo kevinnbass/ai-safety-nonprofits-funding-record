@@ -64,7 +64,7 @@ In March 2026 Public First Action paid $104,964.75 for a TV ad, "Budzinski Fight
 - **No law is broken.** The Supreme Court opened this door for corporations later. And gifts to a super PAC aren't what the law of 2002 is about.
 - **A nonprofit may keep its donors to itself** when it gives to a super PAC.
 - **That part of the law was cut down in 2007,** by the election commission and not by Carson. The group's report uses the rule as it stands.
-- **It was one of 240 votes.** We found no speech by Carson on it. And Carson voted for two holes in it, too.
+- **It was one of 240 votes.** What stands here is the vote, not a speech by Carson. And Carson voted for two holes in it, too.
 - **Others do it, too.** Transformer writes: "Funding a PAC with a 501(c)(4) is not uncommon in Washington".
 
 - **The tables:** [the vote and the form](tables/the_vote_and_the_form.tsv), [the vote and the law](tables/the_vote_and_the_law.tsv), [every quotation](tables/quotations.tsv).

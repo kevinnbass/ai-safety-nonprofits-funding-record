@@ -6,7 +6,7 @@
 
 Coefficient Giving [awarded $12,600,000 to the AI Village](tables/awards.tsv) on August 11, 2026. The same list shows **$5,291,930 in awards to the Tarbell Center before [Time’s November 4, 2025 story](https://time.com/7330795/ai-village-chatgpt-gemini-claude/)** about the Village and another **$16,810,000** afterward. Time’s page on the writer says “currently supported by the Tarbell Fellowship”.
 
-**No paper found says that anybody asked for the story.** Time gives the fellowship on the page where [Tarbell’s current policy](https://www.tarbellcenter.org/ethics-and-standards) asks fellows to put it. The records establish a common source of support. They do not establish who chose the subject or how the writer approached it.
+**Nothing here says that anybody asked for the story.** Time gives the fellowship on the page where [Tarbell’s current policy](https://www.tarbellcenter.org/ethics-and-standards) asks fellows to put it. The records establish a common source of support. They do not establish who chose the subject or how the writer approached it.
 
 ## 1. The same donor awarded the Tarbell Center $22,101,930
 

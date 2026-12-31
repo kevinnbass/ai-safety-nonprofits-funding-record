@@ -9,8 +9,8 @@ W, H = 3600, 5400
 mx = 110
 KICK = 'GIFTS OF PEOPLE WHO LIST ANTHROPIC AS THEIR EMPLOYER, AUGUST 31 TO SEPTEMBER 30, 2026'
 HEAD = ("The House's AI subcommittee: Anthropic staff", 'gave to 5 of 8 Republicans.')
-FOOT = ("It's legal, and it's their own money. By the members' reports $141,500 of it went to their campaigns and PACs; for the rest we found no entry there. The full name is Courts, Intellectual Property, Artificial Intelligence, and the Internet, a subcommittee of the House Judiciary Committee. On its Democratic side three of seven have two or more such givers over the two years, Ted Lieu, Zoe Lofgren and Deborah Ross, against 63 of the 209 other House Democrats. "
-        "Money given to a fund of many members counts where it landed. No paper that we found says who picked the five, or why they gave.")
+FOOT = ("It's legal, and it's their own money. By the members' reports $141,500 of it went to their campaigns and PACs; the rest has no matching entry there. The full name is Courts, Intellectual Property, Artificial Intelligence, and the Internet, a subcommittee of the House Judiciary Committee. On its Democratic side three of seven have two or more such givers over the two years, Ted Lieu, Zoe Lofgren and Deborah Ross, against 63 of the 209 other House Democrats. "
+        "Money given to a fund of many members counts where it landed. The reports don't say who picked the five, or why they gave.")
 SOURCES = "Sources: reports of the campaigns, PACs and joint funds at the Federal Election Commission, January 2025 to November 23, 2026, $500 or more from each giver; the Clerk's list of members, Dec. 3, 2026; Legis1, Dec. 18, 2026."
 
 

@@ -41,7 +41,7 @@ That's every gift with a giver's name in its [first](https://docquery.fec.gov/dc
 
 - **Amodei doesn't name Public First Action.** The post doesn't name the $40 million, either. That the two belong together is the reading of this page.
 - **A counterweight doesn't have to be about elections.** A nonprofit can answer a super PAC with ads on AI rules, with polls and with talks in Congress. The group's first release also says that it's "committed to educating Americans on key AI issues".
-- **There is a second group like that.** The Intercept names Guardrails Alliance, too. No paper that we opened shows a gift from Anthropic to it.
+- **There is a second group like that.** The Intercept names Guardrails Alliance, too. Nothing here shows a gift from Anthropic to it.
 - **Anthropic said a part of this in February 2026.** The page of the first gift says that "vast resources have flowed to political organizations that oppose these efforts" and that "Public First Action is working to fill that gap" ([February 12, 2026](https://www.anthropic.com/news/donate-public-first-action)). So the rivalry was no secret.
 - **"We" can be more than the company.** Amodei gave [$1,000,000 of personal money](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/dario_amodeis_million_and_the_bores_ads/tables/balance_public_first.tsv) to the super PAC Public First on May 4, 2026, and people who work at Anthropic gave, too.
 - **Brad Carson speaks of the group's goal, not of Anthropic's.** By the same article the first donors had promised about $30 million before Anthropic came. Carson also said there that Anthropic has no say in how the group is run.

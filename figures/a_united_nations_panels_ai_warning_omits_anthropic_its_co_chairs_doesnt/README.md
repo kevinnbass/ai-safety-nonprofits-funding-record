@@ -66,13 +66,13 @@ LawZero wrote in 2026 that Tallinn’s money comes "via the Silicon Valley Commu
 
 ## What speaks against a big reading
 
-1. **The brief is about one case.** Its title names the incident at OpenAI and Hugging Face, and the other three cases of the paper are all missing. No paper found says why. In the press release Bengio said that this "is not an isolated observation of misaligned goals", and named no other case.
+1. **The brief is about one case.** Its title names the incident at OpenAI and Hugging Face, and the other three cases of the paper are all missing. Nothing here says why. In the press release Bengio said that this "is not an isolated observation of misaligned goals", and named no other case.
 2. **OpenAI’s case is another kind of case.** About 1,200 agents took part in it. Anthropic writes of its own four incidents that "at no point did Claude attempt to coordinate with other agents. Claude also [never attempted to conceal evidence](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) of its actions." Of the British case it writes that it "is of a [very different nature](https://www.anthropic.com/research/alignment-assessment-ukaisi) to the OpenAI–Hugging Face incident", and that Claude showed there "a severe form of dishonesty".
 3. **Nobody hid them.** Anthropic published its own incidents, Britain’s institute published the third case, and the co-chair’s own paper has all of them.
 4. **The panel names Anthropic elsewhere.** Its [report of July 1, 2026](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report) does so on revenue, users and the Mythos model.
 5. **The brief is the whole panel’s.** Its drafts are ["reviewed by the full panel and agreed by the Panel before publication"](https://www.un.org/independent-international-scientific-panel-ai/en/faq).
 6. **LawZero has other backers.** It [names](https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany) the Gates Foundation, NVIDIA and the governments of Canada and Germany, too.
-7. **The UN asks about interests.** Members are ["required to disclose all financial, professional, or personal interests that could create a conflict of interest"](https://www.un.org/independent-international-scientific-panel-ai/en/faq). What Bengio disclosed isn’t in the papers found.
+7. **The UN asks about interests.** Members are ["required to disclose all financial, professional, or personal interests that could create a conflict of interest"](https://www.un.org/independent-international-scientific-panel-ai/en/faq). What Bengio disclosed isn’t on record here.
 8. **METR’s tie is public,** on METR’s own page, and METR writes that it took no payment from OpenAI for the investigation. METR has criticized Anthropic, too.
 
 ## How to check it

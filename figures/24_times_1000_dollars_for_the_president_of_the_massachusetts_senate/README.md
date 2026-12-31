@@ -40,7 +40,7 @@ We read all 2,635,913 donations by people in the six files, and 5,668 of them we
 
 - **The Senate already has the AI part in its version.** So the money went to the leader of the side that voted for it.
 - **Others do it, too,** the law firm of March 18 for one.
-- **Nobody has to write down why they gave,** or if somebody asked them to. No paper that we have ties one of these donations to the bill.
+- **Nobody has to write down why they gave,** or if somebody asked them to. The state's file has the day, the sum and what they typed in. It doesn't tie one of these donations to the bill.
 - **Anthropic on earlier donations:** "Employees' donations are personal and not company-directed", a spokesperson told [the Boston Globe](https://www.bostonglobe.com/2026/08/28/newsletters/anthropic-campaign-donations-legislature-the-scrum/) in August. Only one of the 24 lists Anthropic.
 - **Three of the 24 live in Massachusetts.** They can vote there.
 

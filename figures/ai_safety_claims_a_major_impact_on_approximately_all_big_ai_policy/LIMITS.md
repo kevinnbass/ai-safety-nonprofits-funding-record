@@ -6,13 +6,13 @@
 
 **That the 14 are the biggest acts, or a sample.** Eleven were listed before the search for claims, by people who knew some of the claims. The CHIPS Act, the AI Action Plan and Trump’s order of June 2026 came in because somebody claims them. Apart from the vetoed SB 1047, the list leaves out AI safety’s defeats.
 
-**That nobody claims the acts we left out.** We found nobody from AI safety who claims Trump’s other orders on AI, the end of the diffusion rule or the sale of H200 chips. Sites of several groups are closed to our programs.
+**That nobody claims the acts we left out.** Nothing here says that anybody from AI safety claims Trump’s other orders on AI, the end of the diffusion rule or the sale of H200 chips. The search doesn’t cover the sites of several groups.
 
 **That CSET claims the export rule of October 7, 2022.** Its words are about how to control chip machines. After the rule it "pivoted to helping understand" what else could be done.
 
-**Everybody who claims a part.** About 30 groups were looked at, most of them from AI safety. The site of Americans for Responsible Innovation, which this donor’s action fund pays, was closed to our programs, and so were pages of RAINN and Common Sense Media.
+**Everybody who claims a part.** About 30 groups were looked at, most of them from AI safety. The search doesn’t cover the site of Americans for Responsible Innovation, which this donor’s action fund pays, or pages of RAINN and Common Sense Media.
 
-**That "none found" means "never".** Money can go through others. The returns end on June 30, 2025 (foundation) and December 31, 2025 (action fund). For Anthropic, a company, investors weren’t looked up in this table; Dustin Moskovitz, whose money is behind this donor, took part in its first round.
+**That "none shown" means "never".** Money can go through others. The returns end on June 30, 2025 (foundation) and December 31, 2025 (action fund). For Anthropic, a company, investors weren’t looked up in this table; Dustin Moskovitz, whose money is behind this donor, took part in its first round.
 
 **That an award is a payment.** The chart has awards, by the day on the donor’s list. The table of acts has payments, by tax year.
 

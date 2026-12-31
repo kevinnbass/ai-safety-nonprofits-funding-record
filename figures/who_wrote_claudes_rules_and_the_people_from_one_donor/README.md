@@ -6,7 +6,7 @@ Anthropic's constitution for Claude says what Claude should value and what it ma
 
 **What speaks against a big reading:**
 
-- **The primary author of the January 2026 version isn't one of the four.** Anthropic: "Amanda Askell was the primary author of the January 2026 version of the constitution, leading its development and writing the majority of the text." The other four names on its cover are the four. We found no tie of Amanda Askell or Harvey Lederman in the donor's grants list and in three of its team pages, and we don't say more than that.
+- **The primary author of the January 2026 version isn't one of the four.** Anthropic: "Amanda Askell was the primary author of the January 2026 version of the constitution, leading its development and writing the majority of the text." The other four names on its cover are the four. The donor's grants list and three of its team pages show no tie of Amanda Askell or Harvey Lederman, and this page doesn't say more than that.
 - **Two of the four had more to do with it than the other two.** Carlsmith led the writing of the new version, and Olah "drafted a large portion of the January 2026 content on model nature, identity, and psychology". In Anthropic's words Kaplan "worked with Amanda Askell to create the Claude Character project in 2023, to set the direction for the January 2026 constitution", and Karnofsky "gave feedback on drafts of both versions that helped shape the content".
 - **Kaplan's tie is a small one.** The $55,000 went to Johns Hopkins University for the first research of Jared Kaplan and Brice Ménard, and Kaplan talked with the author of the report of 2020 as one of its outside experts.
 - **Many others gave feedback.** "More than 100 people outside Anthropic, from a variety of professional, political, and religious backgrounds, gave us feedback on some version of the document or discussed it with us." And the Claude models "wrote first-draft text, and helped with restructuring and condensing", as Anthropic says.
@@ -58,7 +58,7 @@ On September 11, 2020 Open Philanthropy published [a report by Joseph Carlsmith]
 | Luke Muehlhauser | for "comments and suggestions" | director | until May 28, 2024 |
 | Holden Karnofsky | for "comments and suggestions" | employee | since January 2025 |
 
-Seven of the people in it had a role at Anthropic later. Many others in it had none that we know of.
+Seven of the people in it had a role at Anthropic later. Many others in it have none on this page.
 
 ## 13 people with a role at both
 

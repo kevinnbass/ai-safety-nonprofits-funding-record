@@ -2,8 +2,8 @@
  "card": {
   "foot": [
    "The paper prints this answer among those to people from abroad. The bars are shares",
-   "of Claude’s refusals, and the researchers judged those by hand. We found no test like",
-   "this of a newer Claude."
+   "of Claude’s refusals, and the researchers judged those by hand. Nothing here says how",
+   "a newer Claude would answer."
   ],
   "high": 2930,
   "kind": "printsandshares",
@@ -121,19 +121,19 @@
    "box": [
     130,
     2761,
-    842,
+    1078,
     2815
    ],
-   "text": "this of a newer Claude."
+   "text": "a newer Claude would answer."
   },
   {
    "box": [
     130,
     2667,
-    2772,
+    2829,
     2735
    ],
-   "text": "of Claude’s refusals, and the researchers judged those by hand. We found no test like"
+   "text": "of Claude’s refusals, and the researchers judged those by hand. Nothing here says how"
   },
   {
    "box": [

@@ -1,13 +1,13 @@
 # First the editor joined the donor. Then the donor joined the list.
 
-![A card with two panels under the title: First the editor joined the donor. Then the donor joined the list. Panel 1 has three steps with cuts of the pages. September 2023, Time on its first list: says executive editor Naina Bajekal, who led the effort. July 2024, the staff page of the donor's group: joined Coefficient in July 2024. September 5, 2024, Time's second list: Cari Tuna, by TIME Staff. Panel 2 has 99 squares, one for each page of the second list. 98 are grey, for a writer's name. One is red, for TIME Staff: Cari Tuna. The small print says that two other editors led the 2024 list, and that no paper that we read says that the editor or the reporter had a hand in the page on Tuna](CARD.png)
+![A card with two panels under the title: First the editor joined the donor. Then the donor joined the list. Panel 1 has three steps with cuts of the pages. September 2023, Time on its first list: says executive editor Naina Bajekal, who led the effort. July 2024, the staff page of the donor's group: joined Coefficient in July 2024. September 5, 2024, Time's second list: Cari Tuna, by TIME Staff. Panel 2 has 99 squares, one for each page of the second list. 98 are grey, for a writer's name. One is red, for TIME Staff: Cari Tuna. The small print says that two other editors led the 2024 list, and that nothing here says that the editor or the reporter had a hand in the page on Tuna](CARD.png)
 
 Naina Bajekal led Time magazine's first list of the 100 most influential people in AI, in September 2023. In July 2024 Bajekal joined the group of Cari Tuna, one of the biggest donors to AI safety. On September 5, 2024, Tuna was on Time's second list, and hers is the only one of its 99 pages without a writer's name.
 
 **What speaks against a big reading:**
 
 - **Two other editors led the second list.** Time says it was "led by Emma Barker and Ayesha Javed" ([Time, Sept. 5, 2024](https://time.com/7014932/how-we-chose-time100-ai-2024/)).
-- **No paper that we read says that Bajekal or the reporter had a hand in the page on Tuna.** None says who proposed Tuna, or when Tuna was chosen.
+- **Nothing here says that Bajekal or the reporter had a hand in the page on Tuna.** Time doesn't say who proposed Tuna, or when Tuna was chosen.
 - **Time prints the money, the critics and Anthropic.** The page on Tuna has all three.
 - **Tuna was one of many new names.** Time says that 91 of the people on the second list weren't on the first.
 - **"TIME Staff" isn't unheard of.** On the first list five of the 97 pages say it.
@@ -62,7 +62,7 @@ One page has a note on both the deal with OpenAI and the owner. On five pages th
 - **What Tarbell says:** "Our donors have no editorial control over the work of Tarbell, our fellows, or our grantees."
 - **What Time says:** None of the 99 pages names Tarbell in the text that a reader sees.
 
-No paper that we read says which supporter's money paid for which fellow.
+Tarbell's list doesn't say which supporter's money paid for which fellow.
 
 ## All 99 pages of the second list
 

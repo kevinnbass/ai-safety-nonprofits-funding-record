@@ -71,7 +71,7 @@ What Good Influence did with the $250,000 isn't printed.
 
 ## The bill in Congress
 
-The Save Our Bacon Act would have undone the state laws. Congress passed [its farm bill](https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm) in December 2026 without it. An animal group that led the fight for the state laws called that [a major victory](https://www.humaneworld.org/en/blog/save-our-bacon-act-defeated-farm-bill-prop-12). No paper that we found says that the $250,000 did it.
+The Save Our Bacon Act would have undone the state laws. Congress passed [its farm bill](https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm) in December 2026 without it. An animal group that led the fight for the state laws called that [a major victory](https://www.humaneworld.org/en/blog/save-our-bacon-act-defeated-farm-bill-prop-12). That the bill failed doesn't show that the $250,000 did it.
 
 ## The same with AI
 

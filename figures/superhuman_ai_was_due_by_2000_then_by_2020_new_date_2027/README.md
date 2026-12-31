@@ -58,7 +58,7 @@ Where it stands: Open. The date moved closer: before, Kokotajlo gave it a 50% ch
 - The group behind the newest date: "If SAR is coming in 2027, it is incredibly urgent to pause or substantially ‘pace’ frontier AI development" ([Daniel Kokotajlo and five others](https://blog.aifutures.org/p/q35-timelines-update-looks-like-the))
 - Amodei in September 2026: "We must slow the pace at which we improve the capabilities of AI models." ([Dario Amodei](https://darioamodei.com/post/we-must-pace-the-frontier)). By the same essay that doesn't mean a halt.
 
-- Both took their old words back. In 1998 Good wrote about himself that "he now suspects that 'survival' should be replaced by 'extinction'" ([quoted here](https://en.wikipedia.org/wiki/I._J._Good) from James Barrat's book "Our Final Invention", which we didn't open). Yudkowsky's own website says: "You should regard anything from 2001 or earlier as having been written by a different person who also happens to be named “Eliezer Yudkowsky”. I do not share his opinions." ([Eliezer Yudkowsky](https://www.yudkowsky.net/))
+- Both took their old words back. In 1998 Good wrote about himself that "he now suspects that 'survival' should be replaced by 'extinction'" ([quoted here](https://en.wikipedia.org/wiki/I._J._Good) from James Barrat's book "Our Final Invention", read in that note and not in the book). Yudkowsky's own website says: "You should regard anything from 2001 or earlier as having been written by a different person who also happens to be named “Eliezer Yudkowsky”. I do not share his opinions." ([Eliezer Yudkowsky](https://www.yudkowsky.net/))
 
 Vinge did not call for either: the essay of 1993 asks if the event can be avoided or guided.
 

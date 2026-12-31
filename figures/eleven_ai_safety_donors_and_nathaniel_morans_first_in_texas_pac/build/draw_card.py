@@ -9,7 +9,7 @@ W, H = 3600, 5400
 mx = 110
 KICK = 'THE PAC OF REP. NATHANIEL MORAN, REPUBLICAN OF TEXAS, JANUARY 2025 TO NOVEMBER 2026'
 HEAD = ('First in Texas: 31 people gave,', '11 are AI safety donors.')
-FOOT = ("It's legal, and it's the donors' own money. AI safety donors had given to Moran's campaign and joint fund before, from June 2025 on, and these eleven gave to dozens of other politicians of both parties in the same five weeks. Other PACs gave First in Texas $57,000. The trader later gave to an AI safety PAC, too. No paper that we found says why the eleven gave, or that anybody asked them to. "
+FOOT = ("It's legal, and it's the donors' own money. AI safety donors had given to Moran's campaign and joint fund before, from June 2025 on, and these eleven gave to dozens of other politicians of both parties in the same five weeks. Other PACs gave First in Texas $57,000. The trader later gave to an AI safety PAC, too. The reports don't say why the eleven gave, or that anybody asked them to. "
         "Six of the eleven work at Anthropic and one at Redwood Research; the other four had listed METR or given to PACs of the AI safety world.")
 SOURCES = "Sources: reports of First in Texas PAC and eight other committees to the Federal Election Commission; H.R. 9917; bill status files of Congress; Transformer, Dec. 1, 2026."
 

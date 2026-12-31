@@ -166,7 +166,7 @@ def draw():
     y += 236
     d.line((L, y, RR, y), fill=INK, width=4)
     y += 10
-    for s, c, z in (('Tarbell says its donors have “no editorial control”. No document we have traces a dollar from Moskovitz to the show. He had just criticized Anthropic when Newton praised him. The hosts own the show; NPR licenses it.', INK, 80),
+    for s, c, z in (('Tarbell says its donors have “no editorial control”. The grants don’t trace a dollar from Moskovitz to the show. He had just criticized Anthropic when Newton praised him. The hosts own the show; NPR licenses it.', INK, 80),
                     ('Quoted from the show’s own transcripts, which are made by AI. The Dec. 4 transcript ends without credits. Quotations are typeset, the yellow is ours. All addresses are on the page.', SEC, 64)):
         y = para(L, y+z*1.14, s, z, RR-L, 540 if c == INK else 480, c, lh=1.2, serif=False)-z*1.2+20
     need(y+50 <= 1.2*W, f'too high: {y+50}')

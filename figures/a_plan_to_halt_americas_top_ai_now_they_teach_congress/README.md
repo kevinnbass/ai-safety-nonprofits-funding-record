@@ -4,7 +4,7 @@
 
 The Institute for AI Policy and Strategy, a think tank, published [a plan to halt the most advanced American AI](https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier) in a crisis. Part 2 of it is a "Legislative Blueprint for Congress". On January 22 and 23, 2027, the same institute gives [a class for 25 to 30 staff members](https://www.iaps.ai/congressional-ai-fellowship) of the House and the Senate, for free and off the record. The class has seven topics. Five of them are the subjects of the five memos with what the institute wants from the new Congress, in the same order.
 
-The plan is meant for a crisis, the halt is temporary, and no document we have shows that the plan is taught in the class.
+The plan is meant for a crisis, the halt is temporary, and the class page doesn't say that the plan is taught there.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
@@ -126,7 +126,7 @@ The planner is the Institute for AI Policy and Strategy in every row. [This tabl
 1. **The plan is for a crisis and temporary.** The government is to be ready for a halt, and the plan has a part on how to lift it.
 2. **The class calls itself nonpartisan and educational.** To "Is the program partisan?" the page answers no. It takes staff of both parties.
 3. **The memos and the plan are public.** Both are on the institute's front page. The page of the class doesn't mention them, but nobody has to look for them long.
-4. **No document we have shows that the plan is taught in the class.** The page of the class lists topics, no reading list. It says that a short text will be sent before.
+4. **The class page doesn't say that the plan is taught there.** It lists topics, no reading list. It says that a short text will be sent before.
 5. **The institute doesn't call it its own position.** It says that publications "reflect the authors' analyses and should not be interpreted as positions of IAPS". "A plan" means that the institute published it.
 6. **There are limits in the plan.** A court would have to confirm orders against a company, Congress would oversee it, and the broadest powers would end after 18 to 24 months.
 7. **Closed markets are the second of two options,** "depending on the severity of the national security risks". The first is a statement before the markets open.

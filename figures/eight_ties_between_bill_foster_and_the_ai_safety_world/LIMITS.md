@@ -1,6 +1,6 @@
 # What this page does not show
 
-- **That a gift was for a vote or a bill.** We found nothing that says so.
+- **That a gift was for a vote or a bill.** Nothing here says so.
 - **That Anthropic gave Foster money.** People who list it as their employer did.
 - **Who the seven are.** They are private people, so the table leaves their names out. The reports have them.
 - **What Foster and Russell spoke about in 2023.** The center's list doesn't say.

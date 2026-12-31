@@ -9,7 +9,7 @@ W, H = 3600, 5200
 mx = 110
 HEAD = ('Anthropic named five investors.', 'All five have funded media.')
 SUB = "Four of them with about $54 million in payments and awards. The fifth one's sum isn't printed."
-FOOT = ("We know of nothing illegal in it and have no sign that a story was changed for a donor. Tarbell says that its donors have no editorial control. The tax returns of Schmidt's foundation don't name AI, and it had paid Grist and National Public Radio (NPR) before 2021. "
+FOOT = ("Nothing here is illegal by the papers on this page, and nothing here says that a story was changed for a donor. Tarbell says that its donors have no editorial control. The tax returns of Schmidt's foundation don't name AI, and it had paid Grist and National Public Radio (NPR) before 2021. "
         "Moskovitz's sums are awards and Tallinn's recommendations, the two foundations' are payments. Anthropic's release says \u201cand others\u201d behind the five names. Dustin Moskovitz: \u201cOur Anthropic shares are entirely in our foundation - no personal benefit.\u201d")
 SOURCES = "Sources: Anthropic, May 28, 2021; Coefficient Giving's list of grants, December 23, 2026, and its team pages; Survival and Flourishing Fund, 2024 to 2026; tax returns of the BEMC Foundation and the Schmidt Family Foundation, 2021 to 2025; ChinaTalk, About; Vox, July 17, 2023; the Swiss commercial gazette; Moskovitz on Bluesky, March 30, 2026."
 BLUE, GREEN, SAND = '#2f5d8a', '#4b7f5c', '#b08a3e'

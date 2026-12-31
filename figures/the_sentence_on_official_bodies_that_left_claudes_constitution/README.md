@@ -106,7 +106,7 @@ And they say who helped:
 - **It put both versions online itself,** with a list of changes.
 - **The new version still wants the evidence followed,** and it names "disagreeing with experts" as something that can take courage.
 - **Much else went, too.** The document is two fifths shorter, and a cut doesn't have to be a new view.
-- **We don't know that Claude answers differently now.** We haven't tested it, and we haven't found a test by somebody else.
+- **We don't know that Claude answers differently now.** This page compares two texts. It has no test of Claude's answers, its own or somebody else's.
 - **It doesn't tell Claude to follow the government.** The word doesn't stand in it.
 - **It asks Claude to be even-handed about Anthropic itself:**
 

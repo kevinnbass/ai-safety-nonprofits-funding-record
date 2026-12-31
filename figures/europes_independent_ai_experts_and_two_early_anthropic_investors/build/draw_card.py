@@ -13,7 +13,7 @@ SUB = "Seán Ó hÉigeartaigh, a professor at Cambridge, chairs the European Uni
 MORATORIUM = ('Ideally, I mean, I would say', 'we need a moratorium at this point.')
 WANT = 'limiting and, if necessary, pausing frontier AI capability growth'
 G = ('should be paused as soon as possible', 'My p(doom)=85%', 'Collaborator, Pause AI Poland', "one of the key contributors to the panel's opinion")
-FOOT = ("The chair names the job in the paper, and the company names the chair on its website. Second jobs and grants are legal. No paper that we have says that Tallinn "
+FOOT = ("The chair names the job in the paper, and the company names the chair on its website. Second jobs and grants are legal. Nothing here says that Tallinn "
         "asked for the opinion. It's advice, it was adopted by a majority, it names Anthropic's own CEO among those who call for limits, and they would hit Anthropic, too. Growiec isn't one of the 18. The fund has other donors, too.")
 SOURCES = "Sources: Cambridge Forum on Technology and Global Affairs, Dec. 11, 2026; The Generalist, Oct. 8, 2026; Survival and Flourishing Corp and Fund; European Commission, the panel's page, opinion and file of the experts; the EU's climate board; Growiec's website; Coefficient Giving."
 

@@ -18,7 +18,7 @@ What the class and the experts are for, the nonprofit says itself: "Taken togeth
 Who pays for both, in one sentence: "AI Academy and Residency Program made possible by philanthropic contributions including Omidyar Network, Kapor Foundation, and Ralston Family Fund in collaboration with placement agencies." (the same report)
 
 - **The days:** "CCST launched the CCST Legislative Academy on AI in October 2025." ([the council](https://ccst.us/artificial-intelligence/)) "The academy began its cohort-based training sessions in September 2026" ([annual report](https://ccst.us/reports/ccst-annual-report-2025-26/)) And on the bills for the inspectors: "In September 2026, Governor Gavin Newsom signed SB 813 and AB 1405" ([Carnegie Endowment](https://carnegieendowment.org/research/2026/11/trust-but-verify-implementing-frontier-ai-policy-in-california-and-beyond)).
-- **Anthropic endorsed SB 53** on September 8, 2025, three weeks after the letter ([Anthropic](https://www.anthropic.com/news/anthropic-is-endorsing-sb-53)). We found nothing that says that the two talked about it.
+- **Anthropic endorsed SB 53** on September 8, 2025, three weeks after the letter ([Anthropic](https://www.anthropic.com/news/anthropic-is-endorsing-sb-53)). Nothing here says that the two talked about it.
 
 The experts "are formally employed by CCST and placed in their respective agencies" ([release](https://ccst.us/ccst-places-a-new-ai-science-advisor/)). Who gets their advice stands on [a page of its own](../who_employs_the_two_ai_experts_in_californias_emergency_office).
 
@@ -89,7 +89,7 @@ Anthropic's report 3145971, for January to March 2026, has "Office of Emergency 
 - **It supports rules for others, too.** It wrote letters against "price fixing in the rental housing market" ([SB 52](https://omidyar.com/wp-content/uploads/2025/08/SB-52-ON-Support_Final-8.14.pdf)) and for a bill that "would expand the disclosures that data brokers must make" ([SB 361](https://omidyar.com/wp-content/uploads/2025/08/SB-361-ON-Support_Final-8.14.pdf)).
 - **The inspectors are voluntary.** "The legislation creates a two-tiered, voluntary framework to evaluate AI systems and assess whether models meet advanced safety standards and reflect evolving best practices." ([letter for SB 813](https://omidyar.com/wp-content/uploads/2026/07/SB-813_ON-Support-Ltr_FINAL.pdf))
 - **It isn't the only donor,** and the nonprofit has had a lot of money from the state, see [the page on the experts](../who_employs_the_two_ai_experts_in_californias_emergency_office). When the class began, it had "AMD, Google, and NVIDIA site visits" on its program, so three companies that aren't Anthropic.
-- **Nobody says that it picked** the teachers or the experts, and we found nothing on that.
+- **Nothing here says that it picked** the teachers or the experts.
 - **The stock was a small piece** next to the $884,109,327 of the whole list.
 
 - **The tables:** [the four steps](tables/the_four_steps.tsv), [the lobbying](tables/lobbying.tsv), [the clients of Capitol Connection](tables/clients_of_capitol_connection.tsv), [the AI companies and the emergency office](tables/who_names_the_emergency_office.tsv), [every quotation](tables/quotations.tsv).

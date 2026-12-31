@@ -94,7 +94,7 @@ And on its money:
 
 > any communication to or appearance before any officer or employee of the department or agency in which such person served within 1 year before such termination
 
-So it's about lobbying your own old department. Whether his job fell under it depends on his pay, and we found no paper on that. The report lists only the House and the Senate. The same law has bans on single cases, too, and we found nothing on that here.
+So it's about lobbying your own old department. Whether his job fell under it depends on his pay, and his pay isn't on this page. The report lists only the House and the Senate. The same law has bans on single cases, too, and this page doesn't say that one of them covers him.
 
 ## The first director
 
@@ -102,7 +102,7 @@ Elizabeth Kelly was its director when it announced, on August 29, 2024, [two agr
 
 ## Who has written about it
 
-[Legis1](https://legis1.com/news/secure-ai-project-files-new-in-house-lobbying), a news site on Congress, reported the registration on October 13, 2026. It says that the form lists no bills, and of his old jobs it only has an internship in Congress. The copy at lda.gov, which we read on December 25, has the bills and the jobs at the testing office. We don't know why the two are different. We found no piece on his old job together with the lobbying.
+[Legis1](https://legis1.com/news/secure-ai-project-files-new-in-house-lobbying), a news site on Congress, reported the registration on October 13, 2026. It says that the form lists no bills, and of his old jobs it only has an internship in Congress. The copy at lda.gov, which we read on December 25, has the bills and the jobs at the testing office. We don't know why the two are different.
 
 ## What speaks for him
 

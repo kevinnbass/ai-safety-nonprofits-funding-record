@@ -39,7 +39,7 @@
   "foot": [
    "The goal in yellow is one of three secondary goals. The main one is about OpenAI and",
    "President Trump. The letter doesn’t speak of the goal, and nothing shows that the other",
-   "nine groups share it. We found no paper that says that Anthropic had anything to do",
+   "nine groups share it. Nothing here says that Anthropic had anything to do",
    "with the boycott. QuitGPT now calls itself Firewall. Sources: quitgpt.org, Guardrails",
    "Action, Common Dreams, U.S. Senate."
   ],
@@ -151,10 +151,10 @@
    "box": [
     130,
     3385,
-    2733,
+    2401,
     3452
    ],
-   "text": "nine groups share it. We found no paper that says that Anthropic had anything to do"
+   "text": "nine groups share it. Nothing here says that Anthropic had anything to do"
   },
   {
    "box": [

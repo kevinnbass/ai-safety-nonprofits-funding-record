@@ -1,6 +1,6 @@
 # 19 asked lawmakers about AI money. 8 have ties of their own.
 
-![Above, the demand of a letter of April 27, 2026 with the words disclose any financial ties marked. In the middle, its eight signers with a tie to AI-safety money, by group, with the sum and its day, and three cut-outs: a grant page that names Sam Hiner, the signatures of Max Tegmark and Anthony Aguirre, and Tegmark’s title at the Future of Life Institute. Below, the other eleven signers, for whom none was found.](CARD.png)
+![Above, the demand of a letter of April 27, 2026 with the words disclose any financial ties marked. In the middle, its eight signers with a tie to AI-safety money, by group, with the sum and its day, and three cut-outs: a grant page that names Sam Hiner, the signatures of Max Tegmark and Anthony Aguirre, and Tegmark’s title at the Future of Life Institute. Below, the other eleven signers, for whom no tie is shown here.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
@@ -13,7 +13,7 @@ On April 27, 2026, 19 people signed [a letter](https://humansfirst.com/policies/
 - One signs for the Institute for Family Studies, for which the same institute lists $550,000.
 - Two lead the Future of Life Institute: Max Tegmark and Anthony Aguirre.
 
-For the other 11 none was found. That is not proof. The letter was read whole, with its 14 footnotes: it names the institute once, in the signature of its CEO, and mentions none of this money.
+For the other 11 no tie is shown here. They may have none. The letter was read whole, with its 14 footnotes: it names the institute once, in the signature of its CEO, and mentions none of this money.
 
 ## The 19 signers
 
@@ -71,7 +71,7 @@ Signers who neither lead a group nor hold office stand by their role. [The table
 
 1. **Humans First said it itself, before the letter.** One of its strategists [told NBC News](https://www.nbcnews.com/tech/internet/anti-ai-humans-first-musk-sacks-funding-maga-trump-david-elon-rcna264197) of the loan on March 19, 2026, 39 days before the letter. It also stands on [its own About page](https://humansfirst.com/about).
 2. **Anthony Aguirre signed openly** as CEO of the Future of Life Institute, right after Tegmark. Only the grants go unmentioned.
-3. **For 11 of the 19 none was found, and one group denied it in public.** Two of the 11 lead the Alliance for a Better Future. In March 2026 the head of a group tied to Leading the Future raised the institute’s link to it. The Verge reported on March 25 that the Alliance’s CEO, Janet Kelly, who signed the letter, was "flatly denying that FLI was funding them", and printed: "“We are supported by people who can’t be bought by Big Tech billionaires,” she told The Verge in a statement." We read this in [a republished copy](https://gnnhd.tv/news/54450/can-you-monitor-a-situation-without-monitors-the-polymarket-sports-bar-tried), not on The Verge’s own page.
+3. **For 11 of the 19 no tie is shown here, and one group denied it in public.** Two of the 11 lead the Alliance for a Better Future. In March 2026 the head of a group tied to Leading the Future raised the institute’s link to it. The Verge reported on March 25 that the Alliance’s CEO, Janet Kelly, who signed the letter, was "flatly denying that FLI was funding them", and printed: "“We are supported by people who can’t be bought by Big Tech billionaires,” she told The Verge in a statement." We read this in [a republished copy](https://gnnhd.tv/news/54450/can-you-monitor-a-situation-without-monitors-the-polymarket-sports-bar-tried), not on The Verge’s own page.
 4. **The demand is made of lawmakers.** They write the law about an industry. The signers don’t.
 5. **The two kinds of money differ.** The institute is a nonprofit and says: "FLI does not accept donations from Big Tech, or from companies seeking to build artificial general intelligence."
 6. **The page of the youth grant is younger than the letter,** and so is the page of the family grant, July 17, 2026. A reader in April couldn’t have found either page.

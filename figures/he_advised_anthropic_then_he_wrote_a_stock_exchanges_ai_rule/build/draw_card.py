@@ -89,7 +89,7 @@ def draw():
     y += 80
     d.line((L, y, RR, y), fill=INK, width=4)
     for k, line in enumerate(('Joining is voluntary, and the SEC hasn’t decided. Ries speaks of the work for Anthropic in public and calls it “a bit part”.',
-                              'The filing also says that such trusts can be changed. No paper found says that Anthropic or Apollo had a hand in the rule, or that Ries owns Anthropic shares.')):
+                              'The filing also says that such trusts can be changed. Nothing here says that Anthropic or Apollo had a hand in the rule, or that Ries owns Anthropic shares.')):
         t(L, y+66+k*62, line, 50, 500, SEC, width=RR-L)
     t(L, y+204, 'Sources   Filing SR-LTSE-2026-33, a page counts when the name stands in its text; Eric Ries on LinkedIn; AI Disclosures Project; Juniper Ventures; Traders Magazine. The marks are ours.', 44, 450, MUTE, width=RR-L)
     return im.crop((0, 0, W, int(y+250)))

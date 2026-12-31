@@ -66,7 +66,7 @@ def check(args):
         for quoted in re.findall(r'"([^"]+)"', words):
             need(quoted in ('co-founder of Skype', 'fund', 'grant', 'invest', 'Research to ensure AI Safety') or any(flat(quoted) in w for w in said), name+' quotes what is in no table: '+quoted[:60])
     need(all(r['the words'] in page for r in S if r['key'] in ('sentence', 'ftx_paid', 'independent', 'april_2023', 'against_anthropic', 'deal', 'grant_sum', 'grant_month', 'politico_stake', 'reserve')), 'a passage is wrong on the page')
-    for words, where in (('at least $6.5 million', alt), ('$10.6 million', alt), ('$333,333', alt), ('27 name the group', alt), ('27 name the group', page), ('No paper found', alt), ('No paper found', limits), ('VentureBeat', page), ('no day', limits), ('the first eight days', page), ('two_anthropic_investors_backed', page)):
+    for words, where in (('at least $6.5 million', alt), ('$10.6 million', alt), ('$333,333', alt), ('27 name the group', alt), ('27 name the group', page), ('says that a donor asked for the sentence', alt), ('Nothing here says so. The FTX money', limits), ('VentureBeat', page), ('no day', limits), ('the first eight days', page), ('two_anthropic_investors_backed', page)):
         need(words in where, 'missing: '+words)
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:
         for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE):

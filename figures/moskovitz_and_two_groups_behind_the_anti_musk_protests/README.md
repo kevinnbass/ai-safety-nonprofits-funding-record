@@ -8,7 +8,7 @@ On February 18, 2025 the Associated Press named the three groups that coordinate
 
 **What speaks against a big reading:**
 
-- **The checks to MoveOn are from years before the protests.** The last one is of July 27, 2020. We found none after it in the PAC's reports up to December 31, 2024.
+- **The checks to MoveOn are from years before the protests.** The last one is of July 27, 2020. The PAC's reports up to December 31, 2024 show none after it.
 - **No paper joins any of this money to the protests.** The protests of that week had begun before the million came. In the spending of the party PAC's 23 reports since January 2025 no line has a word like protest, rally, Musk or Tesla; most of what it paid out in those months was for elections. And it had $3,448,341.31 in the bank when February 2025 began.
 - **The fund wrote something else.** On its tax return for the year to August 2025 its gifts to the PAC, $1,470,000 in all, have the purpose "CRIMINAL JUSTICE REFORM". For the year to August 2023 it was "POLITICAL ACTIVITY RELATED TO CRIMINAL JUSTICE REFORM".
 - **No paper shows that Moskovitz or the donor group knew of the fund's gift.** The fund has directors of its own, and others gave to it, too.

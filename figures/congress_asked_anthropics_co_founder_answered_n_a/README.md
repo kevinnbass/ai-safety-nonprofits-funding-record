@@ -10,7 +10,7 @@ On **February 6, 2024** Jack Clark, a co-founder of Anthropic, testified before 
 
 The typed answer is **"N/A."** The form doesn't say what counts as an interest.
 
-On **June 25, 2025** Clark testified again, before the House committee on China. [That form](https://docs.house.gov/meetings/ZS/ZS00/20250625/118428/HHRG-119-ZS00-TTF-ClarkJ-20250625.pdf) has the same question with two answers, YES and NO. The answer is **NO**, and Clark signed it on June 20. SeedAI's page of June 11 still had Clark on the board. No paper found shows that SeedAI had anything to do with that hearing, and SeedAI's return for 2025 doesn't have the name.
+On **June 25, 2025** Clark testified again, before the House committee on China. [That form](https://docs.house.gov/meetings/ZS/ZS00/20250625/118428/HHRG-119-ZS00-TTF-ClarkJ-20250625.pdf) has the same question with two answers, YES and NO. The answer is **NO**, and Clark signed it on June 20. SeedAI's page of June 11 still had Clark on the board. Nothing here says that SeedAI had anything to do with that hearing, and SeedAI's return for 2025 doesn't have the name.
 
 In February 2024 Clark was the **secretary of SeedAI**, a nonprofit for AI policy, by its [tax returns](tables/seedai_board_by_returns.tsv). SeedAI had signed two letters to Congress for the program that Clark asked for at the first hearing.
 
@@ -59,7 +59,7 @@ The awards come from [Coefficient Giving](https://coefficientgiving.org/wp-conte
 2. **The form gives no meaning of "interest."** A nonprofit that signs a letter for public computers may not be what it asks for. Another witness of that day wrote "None."
 3. **The seat was public.** It stood in SeedAI's returns and, in June 2025, on its own page, and Clark told the committee that Anthropic backs the bill.
 4. **SeedAI isn't Anthropic's group.** Its page of today lists 38 current and past funders from industry, foundations and government, and it says that regulation "should grow from practice, not precede it."
-5. **No paper found ties Clark to an award** or shows that Clark told SeedAI what to say about a bill.
+5. **Nothing here ties Clark to an award** or says that Clark told SeedAI what to say about a bill.
 
 ## How to check it
 

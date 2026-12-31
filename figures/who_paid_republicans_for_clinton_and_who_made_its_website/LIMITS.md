@@ -1,6 +1,6 @@
 # What this page does not show
 
-- **Why the promise went from the home page.** No paper that we found says it.
+- **Why the promise went from the home page.** The page doesn't say.
 - **On which day it went.** The Internet Archive has no copy of the home page between October 17 and November 4, 2016.
 - **That Moskovitz asked for it,** or knew about it. Nothing here says so.
 - **That the firm wrote the promise or cut it.** The firm counts the website among its work. Who wrote the words we don't know.

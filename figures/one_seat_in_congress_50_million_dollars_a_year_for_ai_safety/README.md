@@ -29,7 +29,7 @@ Two days after the post on Bores, Neyman [wrote](https://ericneyman.blog/2025/10
 
 ## What Bores proposed
 
-In 2026 Bores put out a plan for federal AI policy. By [one description of it](https://blackeconomicdevelopment.com/ai-policy-economic-policy-data-labor-ownership/) it "proposes funding the Center for AI Standards and Innovation within NIST", the government’s own AI testing center. In April Bores proposed an "AI dividend". Part of that money would go to government capacity to "govern AI safely and fund independent oversight", in the words of the plan’s memo [as Axios printed them](https://yro.slashdot.org/story/26/04/20/204204/former-palantir-employee-running-for-congress-unveils-ai-dividend-plan). It would come from a tax on AI use and from shares in AI companies. Neither page has a sum for safety research. We haven’t read the two plans themselves.
+In 2026 Bores put out a plan for federal AI policy. By [one description of it](https://blackeconomicdevelopment.com/ai-policy-economic-policy-data-labor-ownership/) it "proposes funding the Center for AI Standards and Innovation within NIST", the government’s own AI testing center. In April Bores proposed an "AI dividend". Part of that money would go to government capacity to "govern AI safely and fund independent oversight", in the words of the plan’s memo [as Axios printed them](https://yro.slashdot.org/story/26/04/20/204204/former-palantir-employee-running-for-congress-unveils-ai-dividend-plan). It would come from a tax on AI use and from shares in AI companies. Neither page has a sum for safety research. That’s what others wrote on the two plans, not the plans themselves.
 
 ## The word that isn’t there
 
