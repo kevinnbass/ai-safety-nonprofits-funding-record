@@ -1,6 +1,6 @@
 # In 2010 a reporter asked why there was a nonprofit next to a super PAC. The answer: "some donors didn't want to be disclosed, and therefore, a (c)(4) was created". In 2026 Public First Action has the same two parts, and nothing here shows that anybody asks
 
-![The title asks why a super PAC needs a nonprofit and says that a group said it in one sentence in 2010. Upper half, 2010, American Crossroads, a super PAC with a nonprofit beside it. A reporter asks, And I'm wondering what changed that precipitated formation of a (c)(4) doing many of the same types of things without disclosure. Carl Forti, its political director, answers, Well, the answer to the second question is that, you know, disclosure was very important for us, which is why the 527 was created. But some donors didn't want to be disclosed, and therefore, a (c)(4) was created. Lower half, 2026, three super PACs with Public First Action on top of them. Its spokesperson told ABC News on April 2 that the group doesn't disclose its donors. Beside it is an empty field for the question why there is a nonprofit. Thirteen talks of the two founders show no host who asks](CARD.png)
+![The title asks why a super PAC needs a nonprofit and says that a group said it in one sentence in 2010. Upper half, 2010, American Crossroads, a super PAC with a nonprofit beside it. A reporter asks, And I'm wondering what changed that precipitated formation of a (c)(4) doing many of the same types of things without disclosure. Carl Forti, its political director, answers, Well, the answer to the second question is that, you know, disclosure was very important for us, which is why the 527 was created. But some donors didn't want to be disclosed, and therefore, a (c)(4) was created. Lower half, 2026, three super PACs with Public First Action on top of them. Its spokesperson told ABC News on April 2 that the group doesn't disclose its donors. Beside it is an empty field for the question why there is a nonprofit. Twelve talks of the two founders show no host who asks](CARD.png)
 
 A super PAC has to name who gave to it. A nonprofit of the kind 501(c)(4) mostly doesn't. Some political groups have both. Why?
 
@@ -48,7 +48,7 @@ So Forti gave the donors' names as the reason twice. Asked if that was all, he s
 
 > American Crossroads is a super PAC, allowed to raise and spend unlimited amounts provided all donations and expenditures are reported publicly. Crossroads GPS, a 501(c)(4), does not have to disclose any information about who gives to it.
 
-- **The tables:** [the thirteen talks](tables/the_talks.tsv), [what we searched](tables/what_we_searched.tsv), [every quotation](tables/quotations.tsv).
+- **The tables:** [the twelve talks](tables/the_talks.tsv), [what we searched](tables/what_we_searched.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What this page does not show:** [LIMITS.md](LIMITS.md). **It does not show that Public First Action has the same reason.**
 
@@ -56,13 +56,13 @@ So Forti gave the donors' names as the reason twice. Asked if that was all, he s
 
 ## 2026
 
-Public First Action is a 501(c)(4) nonprofit that wants more rules for AI. Three super PACs belong to it: Public First PAC, Jobs and Democracy PAC and Defending Our Values PAC. When it was announced, it said ([release](https://publicfirstaction.us/news/chris-stewart-brad-carson-announce-new-organization-and-bipartisan-super-pacs-to-support-ai-safeguards)):
+Public First Action is a 501(c)(4) nonprofit that wants more rules for AI. Three super PACs stand beside it: Public First PAC, Jobs and Democracy PAC and Defending Our Values PAC. Its spokesperson [told The Intercept](https://theintercept.com/2026/05/18/super-pac-election-spending-midterms-aipac-ai-crypto/) that the three super PACs are independent of it. When it was announced, it said ([release](https://publicfirstaction.us/news/chris-stewart-brad-carson-announce-new-organization-and-bipartisan-super-pacs-to-support-ai-safeguards)):
 
 > Effort will encourage AI transparency and safeguards while countering anti-safeguard super PACs in 2026.
 
 Anthropic announced $20 million for Public First Action on [Feb. 12, 2026](https://www.anthropic.com/news/donate-public-first-action), and another $20 million on [July 21](https://www.anthropic.com/news/donation-public-first-action). No filing says whose money the group passed on to its super PACs.
 
-85 cents of every dollar that came into the three super PACs from outside came from their own nonprofit. [This page](../who_gave_to_the_two_ai_super_pac_networks_95_cents_and_15_cents/) adds it up.
+85 cents of every dollar that came into the three super PACs from outside came from Public First Action. [This page](../who_gave_to_the_two_ai_super_pac_networks_95_cents_and_15_cents/) adds it up.
 
 On April 2, 2026 [ABC News](https://www.goodmorningamerica.com/news/story/ai-industry-2026-midterms-government-regulations-looming-131610305) wrote:
 
@@ -104,9 +104,9 @@ Again that's why there are super PACs. The nonprofit isn't in this answer, and S
 | The group's tax return for 2025, every explanation in it | 1 return | what the group does, no reason for the form |
 | The reports of its three super PACs to the election commission | 19 reports | they have no room for a reason |
 | The order of the days from August 2025 to July 2026 | 10 days | no moment at which names went away |
-| The thirteen talks of the two founders since the launch | 13 talks | in six the super PACs come up, no host is shown asking |
+| The twelve talks of the two founders since the launch | 12 talks | in six the super PACs come up, no host is shown asking |
 
-**The thirteen talks.** Brad Carson and Chris Stewart founded the group. Since it was announced on November 25, 2025 we have thirteen talks with one of them. A machine wrote the texts, and we searched them by words. In six of them the super PACs come up. We read those six places whole.
+**The twelve talks.** Brad Carson and Chris Stewart founded the group. Since it was announced on November 25, 2025 we have twelve talks with one of them. A machine wrote the texts, and we searched them by words. In six of them the super PACs come up. We read those six places whole.
 
 | Day | Show | With | The super PACs come up |
 |---|---|---|---|
@@ -119,12 +119,11 @@ Again that's why there are super PACs. The nonprofit isn't in this answer, and S
 | March 21, 2026 | [Tangle](https://podcasts.apple.com/us/podcast/preview-special-edition-will-kaback-interviews-former/id1538788132?i=1000756523176&uo=4) | Brad Carson | yes |
 | May 31, 2026 | [Machine Learning Street Talk (MLST)](https://podcasts.apple.com/us/podcast/when-ai-decides-youre-a-threat-brad-carson/id1510472996?i=1000770402847&uo=4) | Brad Carson | no |
 | September 3, 2026 | [Bricks and Clicks](https://podcasts.apple.com/us/podcast/ai-guardrails-without-gridlock-with-former-congressman/id1832732561?i=1000787647104&uo=4) | Brad Carson | no |
-| September 19, 2026 | [Farmer Dale Podcast](https://podcasts.apple.com/us/podcast/farmer-dale-podcast-24-brad-carson/id1870387467?i=1000790691816&uo=4) | Brad Carson | no |
 | September 25, 2026 | [CNBC Squawk Box](https://www.cnbc.com/video/2026/09/25/ai-can-only-move-at-the-speed-of-trust-says-americans-for-responsible-innovations-brad-carson.html) | Brad Carson | no |
 | December 3, 2026 | [Lever Time](https://www.levernews.com/he-wants-to-slow-down-ai-why-did-anthropic-give-him-money/) | Brad Carson | yes |
 | December 7, 2026 | [The Chuck ToddCast](https://podcasts.apple.com/us/podcast/interview-only-w-brad-carson-regulate-ai-now-or-face/id1156592336?i=1000806145436&uo=4) | Brad Carson | yes |
 
-One of the thirteen is only a part of the talk, the free one.
+One of the twelve is only a part of the talk, the free one.
 
 ## What speaks for Public First Action
 
@@ -150,4 +149,4 @@ python3 -m pip install -r build/requirements.txt
 python3 -IB build/draw_card.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The two upper prints are Q2 (its last sentence) and Q3 in [quotations.tsv](tables/quotations.tsv), out of page 21 of the transcript. Their printed lines are set in pieces under each other so that they can be read on a phone, no word is left out between the first and the last, and the program refuses if one is. The file names the type Times New Roman without carrying it, it is shown here with Liberation Serif, a free type of the same widths. The lower print is a line of the article of ABC News on the page of Good Morning America. The number thirteen is counted out of [the_talks.tsv](tables/the_talks.tsv). The `.json` beside each print has its source, its hash and its place.
+It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The two upper prints are Q2 (its last sentence) and Q3 in [quotations.tsv](tables/quotations.tsv), out of page 21 of the transcript. Their printed lines are set in pieces under each other so that they can be read on a phone, no word is left out between the first and the last, and the program refuses if one is. The file names the type Times New Roman without carrying it, it is shown here with Liberation Serif, a free type of the same widths. The lower print is a line of the article of ABC News on the page of Good Morning America. The number twelve is counted out of [the_talks.tsv](tables/the_talks.tsv). The `.json` beside each print has its source, its hash and its place.

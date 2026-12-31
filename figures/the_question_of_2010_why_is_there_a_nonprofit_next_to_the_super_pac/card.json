@@ -23,7 +23,7 @@
   "empty": {
    "label": "And why is there a nonprofit?",
    "words": [
-    "Thirteen talks of the two founders",
+    "Twelve talks of the two founders",
     "show no host who asks."
    ]
   },
@@ -215,10 +215,10 @@
    "box": [
     1570,
     2538,
-    2388,
+    2354,
     2580
    ],
-   "text": "Thirteen talks of the two founders"
+   "text": "Twelve talks of the two founders"
   },
   {
    "box": [
@@ -290,7 +290,7 @@
     2790
    ],
    "holds": [
-    "Thirteen talks of the two founders",
+    "Twelve talks of the two founders",
     "show no host who asks."
    ],
    "name": "the empty field"

@@ -21,7 +21,7 @@
   "tables": [
    "the_talks"
   ],
-  "talks": 13,
+  "talks": 12,
   "with_them": 6,
   "high": 3640,
   "title_size": 126,
@@ -49,7 +49,7 @@
   "empty": {
    "label": "And why is there a nonprofit?",
    "words": [
-    "Thirteen talks of the two founders",
+    "Twelve talks of the two founders",
     "show no host who asks."
    ]
   }
