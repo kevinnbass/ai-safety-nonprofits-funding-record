@@ -81,6 +81,12 @@ def check(args):
     for r in ads:
         two_sides[r['for_or_against'], 'R' if r['party_as_printed'].startswith('REP') else 'D', r['same_line_again']] += float(r['usd'])
     need({r['party_as_printed'] for r in ads} == {'', 'DEMOCRATIC PARTY', 'DEMOCRATIC-FARMER-LABOR', 'REPUBLICAN PARTY'} and {r['candidate'] for r in ads if not r['party_as_printed']} == {'Harris, Kamala'}, 'parties of the ads')
+    what = Counter()
+    for r in ads:
+        if r['for_or_against'] == 'for' and not r['same_line_again']:
+            p = r['purpose_as_printed'].upper()
+            what['canvassing' if re.search('CANVAS|DOOR|FIELD', p) else 'other' if re.search('TEXT|PHONE|SMS|CALL|MAIL|PRINT|LITERAT|POST', p) else 'ads' if re.search(r'AD\b|ADS|ADVERT|MEDIA|TV|DIGITAL|RADIO|TELEV', p) else 'other'] += float(r['usd'])
+    use += [m(round(what[k])) for k in ('ads', 'canvassing')]
     need(not two_sides['for', 'R', ''] and not two_sides['for', 'R', 'yes'], 'no ad for a Republican')
     use += [m(round(x)) for x in (two_sides['for', 'D', ''], two_sides['for', 'D', '']+two_sides['for', 'D', 'yes'], two_sides['against', 'D', ''], two_sides['against', 'R', ''])]
     side = Counter()

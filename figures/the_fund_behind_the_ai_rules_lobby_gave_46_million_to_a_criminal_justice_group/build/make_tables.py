@@ -85,7 +85,7 @@ def tables(P):
     with (P/'wfp_pac_lines_of_the_fec_ad_files.tsv').open(encoding='utf-8', newline='') as f:
         for r in csv.DictReader(f, delimiter='\t'):
             k = tuple(r[c] for c in ('fec_election_yr', 'cand_name', 'sup_opp', 'exp_amo', 'exp_date', 'pay'))
-            ads.append({'election_year': r['fec_election_yr'], 'candidate': r['cand_name'], 'party_as_printed': r['cand_pty_aff'], 'office': r['can_office'], 'state': r['can_office_state'], 'for_or_against': {'S': 'for', 'O': 'against'}[r['sup_opp']], 'usd': r['exp_amo'], 'day_as_printed': r['exp_date'], 'same_line_again': 'yes' if k in seen else '', 'report': r['file_num'], 'line': r['tran_id']})
+            ads.append({'election_year': r['fec_election_yr'], 'candidate': r['cand_name'], 'party_as_printed': r['cand_pty_aff'], 'office': r['can_office'], 'state': r['can_office_state'], 'for_or_against': {'S': 'for', 'O': 'against'}[r['sup_opp']], 'usd': r['exp_amo'], 'purpose_as_printed': r['pur'], 'day_as_printed': r['exp_date'], 'same_line_again': 'yes' if k in seen else '', 'report': r['file_num'], 'line': r['tran_id']})
             seen.add(k)
     T['the_party_pacs_ads'] = ads
     return T
