@@ -56,6 +56,14 @@ Grants to organizations that work on AI safety and AI policy, taken from the gra
 
 ## Coefficient Giving, formerly Open Philanthropy
 
+### An AI lobby's main funder put $46 million into criminal justice politics
+
+![Two bars. Gifts of one fund from 2020 to 2025: $46 million to a group that helps elect prosecutors, $12.7 million to a group that lobbies for AI rules](figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_criminal_justice_group/CARD.png)
+
+One fund, the action fund of Coefficient Giving (once Open Philanthropy), gave $12,729,600 to a group that lobbies Congress for AI rules and $46,150,000 to a criminal justice group whose tax returns list gifts for prosecutor elections. What speaks against a big reading: in 2024 and 2025 the AI group got more than the other one, 26 percent of the criminal justice group's own gifts name prosecutor elections, the donor spun that program off in 2021, its largest receiver is a climate group, and it is legal and public.
+
+Folder: [figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_criminal_justice_group/](figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_criminal_justice_group/) · [LIMITS](figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_criminal_justice_group/LIMITS.md)
+
 - [$50.8 million to predict the future, $23 million for a manor house](figures/coefficient_giving_50_million_to_predict_the_future_and_23_million_for_a_manor_house/) · Coefficient Giving, a charity that pays for AI safety, lists 36 grants for forecasting, $50,777,035 together, and one of December 23, 2021 for $23,212,677 to buy, renovate and run a manor house near Oxford. The charity that got it sold the house in November 2025 for £5.95 million. With all 36 grants and the accounts. Against it: the grant was for renovating and running the house, too, and it named a sale as possible.
 - [Republicans for Clinton: 89% Moskovitz money, website by a Democratic firm.](figures/who_paid_republicans_for_clinton_and_who_made_its_website/) · A super PAC of 2016 called Republicans for Clinton took in $1,120,555, and $1,000,000 of it came from Dustin Moskovitz. $900,000 went to an ad firm for Democrats that counts the group's website among its own work. With every payment, six copies of the home page, the line on the Senate that was there on October 17 and gone on November 4, and what speaks against it.
 - [Utah gave $13,680. The AI safety world gave $68,500.](figures/who_gave_to_celeste_maloy_in_the_last_20_days_of_the_primary_campaign/) · In the last 20 days of a Republican primary campaign in Utah 14 people from Utah gave Celeste Maloy $13,680, and 20 people from the AI safety world gave $68,500, ten of them at Anthropic. Three of the 20 had put $2.1 million into the super PACs of the network that paid for ads for Maloy. Over the whole campaign Utah gave far more. Nothing here says that anybody arranged the gifts.

@@ -1,0 +1,7 @@
+year	person	title	tax_return	address
+2020	DUSTIN MOSKOVITZ	DIRECTOR	202123169349311342	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202123169349311342_public.xml
+2021	DUSTIN MOSKOVITZ	DIRECTOR	202213199349311656	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202213199349311656_public.xml
+2022	DUSTIN MOSKOVITZ	DIRECTOR	202303199349323610	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202303199349323610_public.xml
+2023	DUSTIN MOSKOVITZ	DIRECTOR	202403209349313635	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202403209349313635_public.xml
+2024	DUSTIN MOSKOVITZ	DIRECTOR	202513209349301211	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202513209349301211_public.xml
+2025	DUSTIN MOSKOVITZ	DIRECTOR	202623209349325787	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202623209349325787_public.xml
