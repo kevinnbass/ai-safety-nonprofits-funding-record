@@ -47,7 +47,7 @@ for row in timeline:
     ok((row['state'],row['original_status'],row['outside'],row['law'])==
        (r['state'],r['status'],r['checkers'],r['law']), 'bill join '+row['bill'])
     ok((row['outcome']=='Law')==(r['law']=='yes'),'enactment '+r['bill'])
-    ok((row['outcome'].endswith('*'))==(r['checkers']=='text not opened'),'unconfirmed outcomes')
+    ok((row['outcome'].endswith('*'))==(r['checkers']=='not shown here'),'unconfirmed outcomes')
     for k in ('date_source','status_source','duty_source'):
         ok(row[k] in {v['source_id'] for v in S},k)
 award=max(int(r['value']) for r in M[2:4])

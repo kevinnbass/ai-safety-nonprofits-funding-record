@@ -2,7 +2,7 @@
 
 ![Three bars with the money that Public First Action said it had raised so far: more than $80 million on June 30, $100 million on August 20 and $83 million on September 24, 2026, with an outline for the $17 million less](CARD.png)
 
-Public First Action is a nonprofit that wants rules for AI companies, and Anthropic funds it. It has said several times this year how much money it has raised. Money raised so far can stay the same or grow. This total went down by $17 million in 28 days, from August 27 to September 24, and no page found here explains it.
+Public First Action is a nonprofit that wants rules for AI companies, and Anthropic funds it. It has said several times this year how much money it has raised. Money raised so far can stay the same or grow. This total went down by $17 million in 28 days, from August 27 to September 24, and nothing here explains it.
 
 - **The tables:** [the totals](tables/totals.tsv) and [the passages quoted](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses, days and SHA-256. The passages as pictures: [June 30](pages/release_jun30.png), [August 20](pages/reuters_aug20.png), [September 24](pages/bloomberg_sep24.png), [October 9](pages/interview_oct9.png), [October 14](pages/missionlocal_oct14.png).

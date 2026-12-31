@@ -95,7 +95,7 @@ def draw():
     t(XB, y, 'Awarded by the donor', 46, 720, RUST)
     t(XB, y+50, 'before November 1, 2023', 40, 500, SEC)
     t(XO, y, 'Other funders', 46, 720, SEC)
-    t(XO, y+50, 'as far as we found', 40, 500, SEC)
+    t(XO, y+50, 'not a complete list', 40, 500, SEC)
     y += 76
     top = max(int(r[S] or 0) for r in R)
     SHORT = {'Mila – Quebec Artificial Intelligence Institute': 'Mila, Quebec AI Institute'}
@@ -137,7 +137,7 @@ def draw():
     for r in nine:
         y = row(r, y, 100)
     y += 76
-    t(L, y, 'No money of this donor found before the summit: 11', 60, 780, SEC, width=XE-L)
+    t(L, y, 'No money of this donor shown before the summit: 11', 60, 780, SEC, width=XE-L)
     y += 18
     for r in R[len(nine):]:
         y = row(r, y, 100)

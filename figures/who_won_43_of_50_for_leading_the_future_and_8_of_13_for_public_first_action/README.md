@@ -80,7 +80,7 @@ The statement names 11 winners. Eight are in the table above. The other three:
 - **The ads** are the independent expenditures in the 50 reports of the seven super PACs to the election commission, up to November 23, 2026 ([the reports](tables/reports.tsv)). Four are on Leading the Future's side: Leading the Future, Think Big, American Mission and Building the Future. Three are on Public First Action's side: Jobs and Democracy PAC, Defending Our Values PAC and Public First PAC, which ran none.
 - **Ten lines are left out,** because the reports mark them with an X: the ad had run and wasn't paid yet, and the payment stands in a later line.
 - **"Won the seat"** means a seat in the next Congress, whichever election the ads were for.
-- **Three states' sites are closed to programs:** Louisiana, Oklahoma and Tennessee. For [Julia Letlow](https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Louisiana), [Kevin Hern](https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Oklahoma) and [Bill Hagerty](https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Tennessee) we took the numbers from Wikipedia's tables.
+- **Three states' own sites aren't used here:** Louisiana, Oklahoma and Tennessee. For [Julia Letlow](https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Louisiana), [Kevin Hern](https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Oklahoma) and [Bill Hagerty](https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Tennessee) we took the numbers from Wikipedia's tables.
 - **Hern stands on both sides,** so the 63 lines are 62 people.
 
 ## The tables and the sources

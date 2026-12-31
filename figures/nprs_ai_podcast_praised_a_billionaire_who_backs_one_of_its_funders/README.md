@@ -66,7 +66,7 @@ These are all transcripts from October 21 to December 18, 2026. Where Tarbell is
 | Survival and Flourishing Fund | 3 | $2,110,000 |
 | five others | 5 | $455,043 |
 
-Together $24,666,973, 90% of it from Coefficient Giving. These are the grants to the Tarbell Center with a public amount that we found, awards, recommendations and payments, [each with its source](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/who_pays_the_group_that_pays_ai_reporters). Left out: $999,000 that Coefficient Giving lists for September 26, 2023 as *Operating Costs and Tarbell Fellowship*, because it went to another group, [Training for Good](https://coefficientgiving.org/grants/training-for-good-operating-costs-and-tarbell-fellowship/). Tarbell's About page also lists Longview Philanthropy in its top group, $1 million and more, and gives no exact amount. The four awards by Coefficient Giving:
+Together $24,666,973, 90% of it from Coefficient Giving. These are the grants to the Tarbell Center on record here that have a public amount, awards, recommendations and payments, [each with its source](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/who_pays_the_group_that_pays_ai_reporters). Left out: $999,000 that Coefficient Giving lists for September 26, 2023 as *Operating Costs and Tarbell Fellowship*, because it went to another group, [Training for Good](https://coefficientgiving.org/grants/training-for-good-operating-costs-and-tarbell-fellowship/). Tarbell's About page also lists Longview Philanthropy in its top group, $1 million and more, and gives no exact amount. The four awards by Coefficient Giving:
 
 | Day | Awarded | Title | Address |
 | --- | ---: | --- | --- |

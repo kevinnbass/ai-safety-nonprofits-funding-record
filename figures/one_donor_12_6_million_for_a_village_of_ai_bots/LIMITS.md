@@ -2,7 +2,7 @@
 
 ## The donor and its rank
 
-- **A count of every donor.** "Biggest" rests on the donor's own list of awards for AI, more than $1.1 billion, and on the fact that we know of no larger list. [Our page on this donor](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/ai_safetys_biggest_donors_gave_politics_157_million_republicans_got_0) has the numbers and the one gift that comes near.
+- **A count of every donor.** "Biggest" rests on the donor's own list of awards for AI, more than $1.1 billion, and on the fact that no list here is larger. [Our page on this donor](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/ai_safetys_biggest_donors_gave_politics_157_million_republicans_got_0) has the numbers and the one gift that comes near.
 - **Where the cash of one award came from.** Coefficient Giving lists the awards. Good Ventures is the couple's foundation. A partnership between them does not trace a particular award to a source of cash.
 
 [Anthropic’s release](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems) names Moskovitz in its Series A. [On March 30, 2026](https://bsky.app/profile/moskov.goodventures.org/post/3miawblqk7224), he wrote “Our Anthropic shares are entirely in our foundation - no personal benefit.” These papers give neither an independent ownership check nor the terms of any earlier financing. Nothing here connects that investment to an award.

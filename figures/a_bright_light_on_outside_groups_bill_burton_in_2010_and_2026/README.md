@@ -80,7 +80,7 @@ So in 2026, up to November 23, Jobs and Democracy PAC paid the firm $20,105,239.
 
 By the reports the money for ads went to: digital $9,417,734.35 (51 percent), TV $6,632,812.86 (36 percent), newspapers $1,408,910.15 (8 percent), mailers $755,683.88 (4 percent), production and other $259,640.25 (1 percent). ([The words of the reports](tables/the_ads_by_kind.tsv)) The last payment in the reports is of November 13, 2026, $40,000.00 for "Communications Services".
 
-Two more payments to the firm stand in the papers of the others. [Public First PAC](https://docquery.fec.gov/dcdev/posted/2020829.fec) paid it $9,000.00 on February 4, 2026, for "Production - Non IE Related". [Public First Action](https://docquery.fec.gov/dcdev/posted/1952561.fec) itself paid it $104,964.75 on March 5, 2026, for a TV ad. ([Both](tables/the_two_other_payments.tsv)) The one of February 4 is the first that we found, eight days before the group named the firm. Whether Public First Action paid it more isn't in these papers.
+Two more payments to the firm stand in the papers of the others. [Public First PAC](https://docquery.fec.gov/dcdev/posted/2020829.fec) paid it $9,000.00 on February 4, 2026, for "Production - Non IE Related". [Public First Action](https://docquery.fec.gov/dcdev/posted/1952561.fec) itself paid it $104,964.75 on March 5, 2026, for a TV ad. ([Both](tables/the_two_other_payments.tsv)) The one of February 4 is the first on this page, eight days before the group named the firm. Whether Public First Action paid it more isn't in these papers.
 
 ## What speaks for Burton
 
@@ -90,7 +90,7 @@ Two more payments to the firm stand in the papers of the others. [Public First P
 
 - **His super PAC named its donors,** and he said that the work was there and not in the nonprofit.
 - **In 2010 he spoke for the President.** It was his job to say that.
-- **It was fifteen and sixteen years ago,** and Public First Action isn't his group. Nothing here says that he had a hand in how it's set up. The plans for the nonprofit and two super PACs were announced on [November 25, 2025](https://publicfirstaction.us/news/chris-stewart-brad-carson-announce-new-organization-and-bipartisan-super-pacs-to-support-ai-safeguards), 79 days before the group named his firm and 71 days before the first payment to it that we found. The two super PACs registered that day, the nonprofit was incorporated a day later.
+- **It was fifteen and sixteen years ago,** and Public First Action isn't his group. Nothing here says that he had a hand in how it's set up. The plans for the nonprofit and two super PACs were announced on [November 25, 2025](https://publicfirstaction.us/news/chris-stewart-brad-carson-announce-new-organization-and-bipartisan-super-pacs-to-support-ai-safeguards), 79 days before the group named his firm and 71 days before the first payment to it on this page. The two super PACs registered that day, the nonprofit was incorporated a day later.
 - **Both parties do it,** and it's legal.
 
 ## What was told before

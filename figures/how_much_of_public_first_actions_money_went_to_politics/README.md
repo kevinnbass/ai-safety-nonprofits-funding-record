@@ -2,7 +2,7 @@
 
 ![Brad Carson's sentence, The super PAC, which is called Public First Action, is a (c)(4), with the words super PAC and (c)(4) marked in yellow. Under it are two columns. Who gave the money? A super PAC has to say, a (c)(4) nonprofit mostly doesn't have to. Money for elections may be all of it for a super PAC, and can't be the main thing for a (c)(4) nonprofit. Two bars: Public First Action gave political committees $30.9 million in 2026, and by its own word it spent $30 million from July to October on polls and educational ads](CARD.png)
 
-Public First Action is a 501(c)(4) nonprofit that wants rules for AI companies. Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. A nonprofit of this kind may take part in politics, but by the IRS politics may not be [its primary activity](../public_first_action_and_the_irs_rule_on_politics/). This page puts together every sum that we could find.
+Public First Action is a 501(c)(4) nonprofit that wants rules for AI companies. Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. A nonprofit of this kind may take part in politics, but by the IRS politics may not be [its primary activity](../public_first_action_and_the_irs_rule_on_politics/). This page puts the public sums together, and some may be missing.
 
 | What | Dollars | Who says it |
 |---|---:|---|
@@ -85,7 +85,7 @@ Donalds was running for governor of Florida. The primary was on August 18, 2026.
 
 [Donalds is the member of Congress for the 19th district of Florida](https://clerk.house.gov/xml/lists/MemberData.xml), Naples and Cape Coral. None of these orders is for a station there. We read all 993 entries that [an index of station papers](https://capitolhillaccess.com/tr/tr_CHA_RecentFCCFilings?sab=WINK-TV) has for the five stations of Fort Myers and Naples in 2026. 39 of them, of July 6 to 31, are from the committee behind Donalds' own campaign. None is from Public First Action. ([the five stations](tables/five_stations.tsv), [every entry](tables/entries_of_the_five_stations.tsv))
 
-**The other side of it:** the four markets are among the biggest in Florida, and the ad on Senator Ashley Moody in August was booked in the same four. So the group may simply have bought where most people live. An ad tracker counted [$2.5 million](https://mediaproject.wesleyan.edu/releases-081326/) for the ad on Donalds, that is $0.2 million more than these orders. We don't know where that part ran.
+**The other side of it:** the four markets are among the biggest in Florida, and the ad on Senator Ashley Moody in August was booked in the same four. So the group may simply have bought where most people live. An ad tracker counted [$2.5 million](https://mediaproject.wesleyan.edu/releases-081326/) for the ad on Donalds, that is $0.2 million more than these orders. Where that part ran isn't on record here.
 
 ## Politics or education? The IRS's own list
 
@@ -124,7 +124,7 @@ An "exempt function" is its term for politics here. One thing is different, and 
 
 ## The ads, member by member
 
-Every ad of the nonprofit itself that names a member of Congress, as far as we found it. The ads of its super PACs are not in here. The low number counts what was billed, the high one adds what was only ordered. Google and Meta give ranges.
+The ads of the nonprofit itself that name a member of Congress. There may be others. The ads of its super PACs are not in here. The low number counts what was billed, the high one adds what was only ordered. Google and Meta give ranges.
 
 | Member | Seat | On a ballot in 2026 | From | To | Low | High |
 |---|---|---|---|---|---:|---:|

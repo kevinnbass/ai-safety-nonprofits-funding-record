@@ -59,9 +59,9 @@ Defending Our Values PAC paid for these ads and mailers for Maloy, before the pr
 | June 12, 2026 | $36,643.00 | mailers | June 16, 2026 | SE.4335 |
 | together | $998,739.00 | - | - | - |
 
-The spot that we found, 30 seconds long, is [in Google's ad library](https://adstransparency.google.com/advertiser/AR02404235289716326401/creative/CR17807781110478798849?region=US). It speaks of President Trump's endorsement, the border, tax cuts, Utah's lands and the Second Amendment. AI isn't in it. What the mailers say isn't on this page.
+The spot on this page, 30 seconds long, is [in Google's ad library](https://adstransparency.google.com/advertiser/AR02404235289716326401/creative/CR17807781110478798849?region=US). It speaks of President Trump's endorsement, the border, tax cuts, Utah's lands and the Second Amendment. AI isn't in it. What the mailers say isn't on this page.
 
-Others paid, too. [By the FEC's file](https://www.fec.gov/data/independent-expenditures/?candidate_id=H4UT02296&cycle=2026) the American Conservation Coalition PAC paid $232,118.47 for ads, mailers and text messages for Maloy, and Keeping America Strong PAC paid $300,000 against her. The file that we have ends in August 2026.
+Others paid, too. [By the FEC's file](https://www.fec.gov/data/independent-expenditures/?candidate_id=H4UT02296&cycle=2026) the American Conservation Coalition PAC paid $232,118.47 for ads, mailers and text messages for Maloy, and Keeping America Strong PAC paid $300,000 against her. The file here ends in August 2026.
 
 ### Who ran the super PAC
 

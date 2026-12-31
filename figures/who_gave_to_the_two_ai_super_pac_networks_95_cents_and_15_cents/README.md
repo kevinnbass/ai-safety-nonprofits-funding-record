@@ -112,7 +112,7 @@ A few other super PACs live almost wholly on one nonprofit, too. NRDC Action Vot
 
 ## Why is it built this way?
 
-Nobody of the group has given a reason in anything that we found. What speaks for reasons other than the names:
+Nothing here shows anybody of the group giving a reason. What speaks for reasons other than the names:
 
 - **Some givers may not give to a super PAC at all.** The FEC [says](https://www.fec.gov/help-candidates-and-committees/taking-receipts-pac/contributions-to-super-pacs-and-hybrid-pacs/) of super PACs: "They may not accept contributions from foreign nationals, federal contractors, national banks or federally chartered corporations." The [law](https://www.law.cornell.edu/uscode/text/52/30119) bars a contractor's money "to any person for any political purpose or use". So a nonprofit is a place for such money only if it isn't for elections. That would explain why there is a nonprofit. It wouldn't explain why the nonprofit pays the super PACs.
 - **The nonprofit has work of its own.** Its spokesperson said that it spent [$30 million since July on polls and "educational" ads](../how_much_of_public_first_actions_money_went_to_politics/).

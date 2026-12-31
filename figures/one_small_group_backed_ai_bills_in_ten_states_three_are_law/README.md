@@ -65,9 +65,9 @@ In testimony, the group calls itself ["a small nonprofit that helps lawmakers to
 | New Jersey | A5864 | AI | Introduced Dec. 3, 2026 | [on its own list only](https://secureaiproject.org/bills-we-support) | [required](https://pub.njleg.state.nj.us/Bills/2026/A6000/5864_I1.HTM) |
 | Massachusetts | S.3228, section 164 | AI | Passed the Senate, not law | [on its own list only](https://secureaiproject.org/bills-we-support) | [required](https://malegislature.gov/Bills/194/S3228.pdf) |
 | Michigan | HB 4668 | AI | In committee | [on its own list only](https://secureaiproject.org/bills-we-support) | [required](https://www.legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2025-HIB-4668.htm) |
-| Utah | HB 286 | AI | Did not pass | [a news site says it helped shape the bill](https://www.techbuzznews.com/utah-extends-its-child-safety-tech-playbook-to-ai-with-new-transparency-rules-for-big-developers/) | text not opened |
+| Utah | HB 286 | AI | Did not pass | [a news site says it helped shape the bill](https://www.techbuzznews.com/utah-extends-its-child-safety-tech-playbook-to-ai-with-new-transparency-rules-for-big-developers/) | not shown here |
 | Nebraska | LB 1083 | AI | Postponed, not law | [told the committee that it worked with two senators to develop it](https://nebraskalegislature.gov/FloorDocs/109/PDF/Transcripts/Banking/2026-02-09.pdf) | no |
-| Tennessee | HB 1898 | AI | Did not pass | [spoke for it before the state's AI Advisory Council](https://statescoop.com/ai-safety-bill-tennessee-amended-by-white-house/) | text not opened |
+| Tennessee | HB 1898 | AI | Did not pass | [spoke for it before the state's AI Advisory Council](https://statescoop.com/ai-safety-bill-tennessee-amended-by-white-house/) | not shown here |
 | Colorado | HB25-1212 | AI | Did not pass | [registered lobbyists in support](https://data.colorado.gov/resource/sche-yqzf.csv?billnumber=HB25-1212&clientname=Secure%20AI%20Project) | no |
 | California | AB 1864 | gene synthesis | Signed Sept. 30, 2026 | [on its own list](https://secureaiproject.org/bills-we-support) | - |
 | New York | A3283, S9279 | gene synthesis | Vetoed Dec. 14, 2026 | [on its own list](https://secureaiproject.org/bills-we-support) | - |

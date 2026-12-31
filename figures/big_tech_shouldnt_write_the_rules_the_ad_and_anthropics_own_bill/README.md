@@ -53,9 +53,9 @@ Library ID 2106863979906176. This one was small: $300 to $399, and shown 9,000 t
 
 > When powerful companies are helping write the rules that govern their own industry, the public deserves to know what's happening behind closed doors. Public First Action is fighting for transparency and accountability in AI policy. Because decisions this important shouldn't be made in secret.
 
-It was up on September 29, the day when Anthropic's bill was last edited. Nobody has shown that Carson or the group knew of the bill then.
+It was up on September 29, the day when Anthropic's bill was last edited. Nothing here says that Carson or the group knew of the bill then.
 
-All 21 ads that the group had on Meta come to $54,498, by [Meta's own report](https://www.facebook.com/ads/library/report/) up to December 24, 2026. The texts that we have don't name Anthropic. Six of the 21 are cut off in our table, after 400 characters. [All 21 are here](tables/the_21_ads.tsv).
+All 21 ads that the group had on Meta come to $54,498, by [Meta's own report](https://www.facebook.com/ads/library/report/) up to December 24, 2026. The texts on this page don't name Anthropic. Six of the 21 are cut off in our table, after 400 characters. [All 21 are here](tables/the_21_ads.tsv).
 
 ## September 16: "tech companies" and "their own rules"
 
@@ -126,7 +126,7 @@ The same day Carson was on [The Chuck ToddCast](https://omny.fm/shows/the-chuck-
 - **The ad was over when the bill got out.** It ended on October 6, and Politico wrote on October 16. No ad of the group on Meta started after October 6, and none ran after October 17. So it means nothing that there's no ad on the bill among them.
 - **Carson praised the bill, too.** "The legislation includes the strongest proposal to date for evaluator access rights."
 - **The bill isn't only the companies' own rules.** Politico wrote: "The legislation would also require frontier labs to create safety frameworks, publish transparency reports for new frontier models, implement protections for whistleblowers and report critical safety incidents to Commerce." There would be fines, "the greater of [$1,000,000] or [__] percent of the person's global annual revenue", with the numbers still open. And "the court may grant such injunctive relief as is necessary to compel compliance with a requirement of this Act". On stopping a model, Politico wrote: "A federal judge for the District Court for the District of Columbia could order the suspension of a model." That the bill leaves the companies to write their own rules is Carson's judgment.
-- **We don't know whose money paid for the ad.** Anthropic says that both donations "cannot be used to influence the election of any candidate".
+- **No filing says whose money paid for the ad.** Anthropic says that both donations "cannot be used to influence the election of any candidate".
 - **Some offices in Congress had asked, says Amodei.** "We'd received requests from some congressional offices to formalize the AAIF".
 - **Anthropic said that the draft can get better.** Anthony Cimino, who leads its work with the federal government, wrote on October 18: "It is worth saying where we stand on some of these issues, and we agree there are areas where the draft could be improved."
 - **Carson spoke for Carson and for the lobbying group.** Neither text was put out by Public First Action. In [its list of news](https://publicfirstaction.us/news) there's nothing between July 17 and November 4, 2026, and it has only four releases for the whole year.

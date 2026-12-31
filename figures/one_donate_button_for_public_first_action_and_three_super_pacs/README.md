@@ -34,7 +34,7 @@ On [November 25, 2025](https://publicfirstaction.us/news/chris-stewart-brad-cars
 
 ## The button
 
-We have read the home page five times, on November 24, 25 and 26, 2026 (UTC) and on December 23 and 24, 2026 (Central time). The four names stood on the menu each time. The part of the page that holds the menu was made on February 16, 2026, by the number in its code. We do not know if the menu stood there on May 18.
+We have read the home page five times, on November 24, 25 and 26, 2026 (UTC) and on December 23 and 24, 2026 (Central time). The four names stood on the menu each time. The part of the page that holds the menu was made on February 16, 2026, by the number in its code. Whether the menu stood there on May 18 isn't on record here.
 
 ## The money
 

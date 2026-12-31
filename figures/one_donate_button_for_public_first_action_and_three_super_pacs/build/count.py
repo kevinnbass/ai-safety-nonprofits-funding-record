@@ -121,13 +121,13 @@ def main():
     need('among them Dario Amodei, the head of Anthropic, with $1,000,000.00 to Public First PAC on May 4, 2026.'); need('**Whose money Public First Action gave the three super PACs is not known.**',X)
     six=[u for u in U if u['question'].startswith('a donate button') and u['answer']=='no']; four=[u for u in U if u['question'].startswith('one person') and u['answer']=='yes'][1:]; N={4:'four',6:'six'}
     need(f'Mostly yes. In {N.get(len(four))} pairs of a nonprofit and a super PAC, two Republican and two Democratic, one person heads both'); need(f'does not stand on the home pages of {N.get(len(six))} other nonprofits.'); need(f"We read {N.get(len(six))} other nonprofits' home pages, not all there are",X); need(f'In all {N.get(len(four))} party pairs on this page',X)
-    need('We do not know if the menu stood there on May 18.'); need('Mostly yes.'); need('the three super PACs name each other as affiliated on their registrations since January 30 and 31, 2026.'.replace('the three','The three',1),X)
-    for w_ in ('"Did not establish" can be literally true.','It is usual in both parties.','We do not know whether the menu stood there in May 2026.** Our oldest copy is of November 24, 2026.','Not all three were announced on November 25, 2025.** Two were.','and it does not say that it did not.','No law or promise is said to be broken here.'): need(w_,X)
+    need("Whether the menu stood there on May 18 isn't on record here."); need('Mostly yes.'); need('the three super PACs name each other as affiliated on their registrations since January 30 and 31, 2026.'.replace('the three','The three',1),X)
+    for w_ in ('"Did not establish" can be literally true.','It is usual in both parties.',"Whether the menu stood there in May 2026 isn't on record here.** Our oldest copy is of November 24, 2026.",'Not all three were announced on November 25, 2025.** Two were.','and it does not say that it did not.','No law or promise is said to be broken here.'): need(w_,X)
     SD={s['source_id']:s['what'] for s in S}
     for z in Q:
         if not z['source_id'].startswith('FEC-') and z['source_id'] not in ('S10','S11','S12') and day(z['day']) not in SD.get(z['source_id'],''): bad('the day of '+z['id'])
     for t in (R,X):
-        if hashlib.sha256(t.replace(WANT,'PICTURE').encode()).hexdigest() not in ('aee867c2f99993c4975f48e76fdda1166a72cd35129b991352cec4f21a855c7f','40c577687bbf502bbbb954c73f9307ecac2510993909f2000c4bbaaf3a7a8fe4'): bad('README.md or LIMITS.md: a word is not as it was read')
+        if hashlib.sha256(t.replace(WANT,'PICTURE').encode()).hexdigest() not in ('9fa1a85365588a2bcdaf7b6ccfe2acaf5ba102548ed7b982c2e9dcaf7c2e2ebb','5de218dc9971f48383078c4163a3a5ba132f8286c25babe6799791e390cda9f1'): bad('README.md or LIMITS.md: a word is not as it was read')
     print('\n'.join('WRONG '+f for f in F) if F else f'{n} reports, {len(gifts)} gifts from outside with ${m(T)}, {len(G)} of them from Public First Action with ${m(P)}, {pc:.2f} percent; {len(Q)} quotations, {len(S)} sources')
 try: main()
 except Exception as e: print('WRONG a file cannot be read:',type(e).__name__,str(e)[:120]); bad('x')

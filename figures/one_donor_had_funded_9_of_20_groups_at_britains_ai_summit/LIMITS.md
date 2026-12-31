@@ -14,7 +14,7 @@
 
 **That the other 11 had none of this donor's money.** Before November 1, 2023 there is none on its list of awards, and none under their names in the returns to June 30, 2023. Money that reached a group by way of another body wouldn't show. The Centre for Long-Term Resilience (2024) and the Alan Turing Institute (2025) got awards later.
 
-**All other funders.** The column holds what we found. RAND, for one, does much work for the American government. Jaan Tallinn's gifts, FTX's money for the Center for AI Safety and RAND Europe's contracts come from tables that we made earlier; those papers were not opened again for this page. The count of nine doesn't rest on them. The Survival and Flourishing Fund's round of 2023 had two funders, Jaan Tallinn and the Future of Life Institute.
+**All other funders.** The column isn't complete. RAND, for one, does much work for the American government. Jaan Tallinn's gifts, FTX's money for the Center for AI Safety and RAND Europe's contracts come from tables that we made earlier, not straight from the papers. The count of nine doesn't rest on them. The Survival and Flourishing Fund's round of 2023 had two funders, Jaan Tallinn and the Future of Life Institute.
 
 **Who came.** It is a list of confirmed guests of October 31, 2023. It names organisations, not people.
 

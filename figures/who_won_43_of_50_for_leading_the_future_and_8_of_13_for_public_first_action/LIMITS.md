@@ -6,4 +6,4 @@
 - **Whose money paid for the ads of its super PACs.** No filing says it.
 - **All of Big Tech.** Leading the Future is the biggest group on that side for races for Congress. Meta's super PACs for races in the states aren't in here, nor are gifts of companies' own PACs.
 - **All of the help.** Public First Action's own ads and its gifts to other groups don't stand in the reports of its super PACs. We know of three other super PACs that it gave to, one of them only from its statement. There can be more.
-- **What the raters themselves wrote.** We read Wikipedia's tables of their ratings, as they stood on the day before the first ad, and didn't open the raters' own pages.
+- **What the raters themselves wrote.** We read Wikipedia's tables of their ratings, as they stood on the day before the first ad, not the raters' own pages.
