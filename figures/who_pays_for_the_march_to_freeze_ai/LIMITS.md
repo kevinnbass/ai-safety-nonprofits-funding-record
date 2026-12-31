@@ -7,5 +7,5 @@
 - **That they want a catastrophe.** One of their two scenarios has a catastrophe in it, the other one a "warning shot", and they want to stop both.
 - **That the institute's money paid for the march in London.** It went to other groups and for other projects.
 - **How much of the £550,000 has arrived.** The group writes "donations or donation commitments".
-- **Who pays for San Francisco.** That's another group, and this page doesn't look into it.
+- **Who pays for San Francisco and New York.** That's another group, and this page doesn't look into it.
 - **Who really comes.** The numbers of the marches are the group's own.

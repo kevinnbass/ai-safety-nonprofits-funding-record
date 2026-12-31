@@ -11,9 +11,9 @@
 
 ## The march
 
-"March to Freeze AI" is on March 13, 2027, in [London and San Francisco](https://marchtofreeze.ai). They want it to be the biggest demonstration for AI safety ever. By the page 1,264 people had signed up at 8:13 AM CST on December 25, 2026, 1,055 for London and 209 for San Francisco.
+"March to Freeze AI" is on March 13, 2027, in [San Francisco, New York and London](https://marchtofreeze.ai). They want it to be the biggest demonstration for AI safety ever. By the page 1,264 people had signed up at 8:13 AM CST on December 25, 2026, 1,055 for London and 209 for San Francisco. New York came later.
 
-Two groups run it. San Francisco's part belongs to a project of a group with the name Ban RSI. [London's](https://marchtofreeze.ai/privacy) is run by PauseAI UK:
+Two groups run it. The part in the United States belongs to a project of a group with the name Ban RSI. London's is run by PauseAI UK. A new [privacy policy](https://marchtofreeze.ai/privacy) of December 30, 2026 still sends the names from the United Kingdom there. The one of December 22, 2026 said:
 
 > If you sign up for the march in London, or from the United Kingdom, your details go to PauseAI UK and not to us, under its privacy policy.
 
