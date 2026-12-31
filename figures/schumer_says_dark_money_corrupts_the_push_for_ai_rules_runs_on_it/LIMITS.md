@@ -8,7 +8,7 @@
 
 **Both parties and many causes use it.** Of all the dollars in the 155 networks 26 percent are dark money. The four big party super PACs in Congress are between 29 and 54 percent. Twelve networks have a larger share than Public First.
 
-**The AI industry's nonprofit doesn't name its givers either.** Build American AI gave the $4 million to Leading the Future. The industry's other givers to the super PAC stand in its reports by name.
+**The AI industry's nonprofit doesn't name its givers either.** Build American AI gave the $4 million to Building the Future, in the Leading the Future network. The industry's other givers to the network stand in its reports by name.
 
 **"The biggest super PACs for AI rules" are Public First's three.** Smaller ones exist. "The push for AI rules runs on it" is a judgment on these three, not on every group that wants such rules.
 

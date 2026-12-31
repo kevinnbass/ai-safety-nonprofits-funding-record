@@ -2,10 +2,10 @@
  "card": {
   "column": 1500,
   "foot": [
-   "Every gift to these super PACs up to November 23, 2026, without what they gave each",
-   "other, $79.9 million and $28.8 million. The thin green line is three more givers,",
-   "$850,000. The full list of who gave to Leading the Future’s nonprofit isn’t public",
-   "either. Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "Every itemized gift to these super PACs up to November 23, 2026, without what they",
+   "gave each other, $79.9 million and $28.8 million. The thin green line is three more",
+   "givers, $850,000. The full list of who gave to Leading the Future’s nonprofit isn’t",
+   "public either. Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
    "and another $20 million on July 21. It says that its money can’t be used to influence",
    "elections. No filing says whose money the group passed on. Sources: FEC, ABC News."
   ],
@@ -138,37 +138,37 @@
    "box": [
     130,
     3115,
-    2604,
+    2810,
     3190
    ],
-   "text": "either. Anthropic announced $20 million for Public First Action on Feb. 12, 2026,"
+   "text": "public either. Anthropic announced $20 million for Public First Action on Feb. 12, 2026,"
   },
   {
    "box": [
     130,
     3014,
-    2584,
+    2599,
     3089
    ],
-   "text": "$850,000. The full list of who gave to Leading the Future’s nonprofit isn’t public"
+   "text": "givers, $850,000. The full list of who gave to Leading the Future’s nonprofit isn’t"
   },
   {
    "box": [
     130,
     2913,
-    2529,
+    2648,
     2988
    ],
-   "text": "other, $79.9 million and $28.8 million. The thin green line is three more givers,"
+   "text": "gave each other, $79.9 million and $28.8 million. The thin green line is three more"
   },
   {
    "box": [
     130,
     2819,
-    2826,
+    2768,
     2887
    ],
-   "text": "Every gift to these super PACs up to November 23, 2026, without what they gave each"
+   "text": "Every itemized gift to these super PACs up to November 23, 2026, without what they"
   },
   {
    "box": [

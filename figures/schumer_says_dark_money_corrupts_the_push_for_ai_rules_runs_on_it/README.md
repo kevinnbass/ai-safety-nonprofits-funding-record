@@ -22,7 +22,7 @@ Dark money here is money that came from a nonprofit that doesn't have to name it
 | --- | ---: | ---: | ---: |
 | Public First's three, the biggest for AI rules | $28,766,318 | $24,334,053 | 84.6% |
 | The middle one of 155 networks with $5 million or more | | | 7.3% |
-| Leading the Future, the AI industry's | $79,850,000 | $4,000,000 | 5.0% |
+| Leading the Future, the AI industry's network | $79,850,000 | $4,000,000 | 5.0% |
 
 All of the $24,334,053 came from one nonprofit, Public First Action. Its spokesperson told [ABC News](https://www.goodmorningamerica.com/news/story/ai-industry-2026-midterms-government-regulations-looming-131610305) on April 2, 2026: "Public First Action doesn't disclose its donors".
 

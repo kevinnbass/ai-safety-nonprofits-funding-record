@@ -68,18 +68,18 @@ def draw():
     S = [r for r in table('what_was_counted') if r['kind'] == 'survey']
     six, all_ = sum(int(r['number']) for r in S), sum(int(r['out of']) for r in S)
     z = t(x2, y+158, str(six), 170, 700, RUST, serif=True)
-    t(x2+z+30, y+92, f'of {all_} in the movement who answered', 58, 650, width=RR-x2-z-30)
-    t(x2+z+30, y+158, 'called themselves conservative', 58, 650, RUST, width=RR-x2-z-30)
+    t(x2+z+30, y+92, f'of {all_} answers to two surveys of the movement', 58, 650, width=RR-x2-z-30)
+    t(x2+z+30, y+158, 'were conservative', 58, 650, RUST, width=RR-x2-z-30)
     yy = y+220
     for r in S:
         n, k = int(r['out of']), int(r['number'])
-        t(x2, yy+36, f'{k} of {n} {r["what"]}', 48, 550, SEC)
+        t(x2, yy+36, f'{k} of {n} in the survey of {r["what"]}', 48, 550, SEC)
         yy += 66
         for i in range(n):
             a, b = x2+(i % 50)*32, yy+(i//50)*36
             d.ellipse((a, b, a+25, b+25), fill=RUST if i < k else DOT)
         yy += -(-n//50)*36+26
-    t(x2, yy+30, 'One dot is one answer. Survey of February and March 2024.', 44, 450, MUTE)
+    t(x2, yy+30, 'One dot is one answer. Surveys of February and March 2024.', 44, 450, MUTE)
     y = max(low, yy+30)+50
     line(y)
 

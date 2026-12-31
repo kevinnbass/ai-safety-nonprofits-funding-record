@@ -1,6 +1,6 @@
 # AI safety's biggest donor had "millions" for new groups on the right
 
-![Title: AI safety's biggest donor had "millions" for new groups on the right. Panel 1, cut out of a forum page of November 2024 and marked: "start or expand a right-of-center policy group", "you should do it and apply here!", "there are millions (maybe tens of millions) available for this kind of work". Panel 2, the reason: most people in the field are "personally left-of-center"; beside it one dot for each answer in a survey, 6 of 329 called themselves conservative. Panel 3, the corporation behind the Alliance for Secure AI at its start: a Republican campaign veteran as chief executive, president, secretary, address and all gifts, $100,000, from the charity's side, then $1,000,000 from Moskovitz's foundation. Panel 4: "right-of-center groups benefit from identifiably right-of-center funders". The foot: an open offer without a promise; that corporation is older than it.](CARD.png)
+![Title: AI safety's biggest donor had "millions" for new groups on the right. Panel 1, cut out of a forum page of November 2024 and marked: "start or expand a right-of-center policy group", "you should do it and apply here!", "there are millions (maybe tens of millions) available for this kind of work". Panel 2, the reason: most people in the field are "personally left-of-center"; beside it one dot for each answer to two surveys, 6 of 329 were conservative. Panel 3, the corporation behind the Alliance for Secure AI at its start: a Republican campaign veteran as chief executive, president, secretary, address and all gifts, $100,000, from the charity's side, then $1,000,000 from Moskovitz's foundation. Panel 4: "right-of-center groups benefit from identifiably right-of-center funders". The foot: an open offer without a promise; that corporation is older than it.](CARD.png)
 
 In November 2024 Open Philanthropy, the biggest donor of AI safety, invited people on a public forum to start or expand right-of-center groups on AI policy. There were "millions (maybe tens of millions)" available, wrote Luke Muehlhauser, who leads its grants on AI policy. The charity is now called Coefficient Giving. One of its main funders is Dustin Moskovitz, a founder of Facebook and an early investor in Anthropic.
 
@@ -20,12 +20,14 @@ GCR is short for global catastrophic risk. The same answer says "my team has bee
 
 > most of the individuals in the current field of AI governance and policy (whether we fund them or not) are personally left-of-center and have more left-of-center policy networks. Therefore, we think AI policy work that engages conservative audiences is especially urgent and neglected
 
-A survey of February and March 2024 points the same way. [AE Studio](https://www.lesswrong.com/posts/XTdByFM6cmgB3taEN/key-takeaways-from-our-ea-and-alignment-research-surveys), an AI firm, asked people on two forums. 6 of 329 called themselves conservative. That is the count of [its published files](https://github.com/agencyenterprise/alignment-survey-dashboard), [answer by answer](tables/survey_answers.tsv). The article itself says "Approximately 250 EAs and 125 alignment researchers".
+Two surveys of February and March 2024 point the same way. [AE Studio](https://www.lesswrong.com/posts/XTdByFM6cmgB3taEN/key-takeaways-from-our-ea-and-alignment-research-surveys), an AI firm, asked people on two forums. 6 of 329 answers were conservative. That is the count of [its published files](https://github.com/agencyenterprise/alignment-survey-dashboard), [answer by answer](tables/survey_answers.tsv). The article itself says "Approximately 250 EAs and 125 alignment researchers".
 
-| Group | Called themselves conservative | Answers |
+| Survey | Conservative | Answers |
 | --- | ---: | ---: |
-| effective altruists | 2 | 207 |
-| AI safety researchers | 4 | 122 |
+| of effective altruists | 2 | 207 |
+| of AI safety researchers | 4 | 122 |
+
+21 of the 207 don't count themselves among the effective altruists. Three of the 122 know the field but haven't really engaged with it, and one of the three is among the four conservatives.
 
 [What was counted, with the rule](tables/what_was_counted.tsv). The table counts words, too: "right-of-center" stands 13 times on the saved forum page, with the readers' answers and repeated quotations, and "left-of-center" 2 times, both about the people in the field.
 

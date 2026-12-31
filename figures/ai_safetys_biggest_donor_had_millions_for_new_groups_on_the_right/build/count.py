@@ -41,7 +41,7 @@ def check(args):
     need(len(M) == 8 and sum(int(r['dollars']) for r in M) == 50000000, 'the eight gifts')
     page, limits = [(ROOT/k).read_text(encoding='utf-8') for k in ('README.md', 'LIMITS.md')]
     need(page.startswith('# AI safety\'s biggest donor had "millions" for new groups on the right\n\n![') and len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1000, 'headline or ALT')
-    need('6 of 329 called themselves conservative' in page and '$50,000,000' in page, 'numbers on the page')
+    need('6 of 329 answers were conservative' in page and '$50,000,000' in page, 'numbers on the page')
     need(all(r['line'] in page and r['what it is'] in page for r in A), 'the first tax return on the page')
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:
         src = list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
