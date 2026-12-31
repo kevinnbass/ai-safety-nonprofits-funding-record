@@ -4,7 +4,7 @@
 
 Alex Bores, who sponsored New York's AI safety law, ran for Congress in 2026. A super PAC, Jobs and Democracy PAC, paid $15,034,048 for ads for Bores. This page follows that money back, from the reports to the Federal Election Commission (FEC), until there is no name any more.
 
-- **The tables:** [the road back in ten steps](tables/the_road_back.tsv), [every gift](tables/gifts.tsv), [who gave to whom](tables/who_gave_to_whom.tsv), [what the nonprofit gave](tables/from_the_nonprofit.tsv), [the people with names](tables/the_people_with_names.tsv), [the 16 candidates](tables/candidates.tsv), [every ad](tables/every_ad.tsv), [a refund](tables/refunds.tsv), [the reports](tables/reports.tsv) and [the passages quoted](tables/quotations.tsv).
+- **The tables:** [the road back in ten steps](tables/the_road_back.tsv), [every gift with a name](tables/gifts.tsv), [who gave to whom](tables/who_gave_to_whom.tsv), [what the nonprofit gave](tables/from_the_nonprofit.tsv), [the people with names](tables/the_people_with_names.tsv), [the 16 candidates](tables/candidates.tsv), [every ad](tables/every_ad.tsv), [a refund](tables/refunds.tsv), [the reports](tables/reports.tsv) and [the passages quoted](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses, days and SHA-256.
 - **What it does not show:** whose money paid for the ads. See [LIMITS.md](LIMITS.md).
 
@@ -12,7 +12,7 @@ Alex Bores, who sponsored New York's AI safety law, ran for Congress in 2026. A 
 
 **1. The ads.** Jobs and Democracy PAC paid $15,034,048 for ads for Alex Bores, from February 19 to June 23, 2026. Bores was the sponsor of [the bill](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A06453&term=2025&Summary=Y&Actions=Y) that became New York's law on AI safety in December 2025, and [lost the primary](https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary%20Election/01101600012New%20York%20Democratic%20Representative%20in%20Congress%2012th%20Congressional%20District%20Recap.pdf) of June 23.
 
-**2. The super PAC.** It has to print who gives to it. It was given $19,988,485:
+**2. The super PAC.** It has to print who gives it more than $200 in a year ([52 U.S.C. 30104(b)(3)(A)](https://www.law.cornell.edu/uscode/text/52/30104)). It was given $19,988,485:
 
 | Who gave | Dollars | Share |
 | --- | ---: | ---: |

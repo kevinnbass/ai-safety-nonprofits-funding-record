@@ -14,7 +14,7 @@ TOWNS = 6
 STATE = {'Berkeley': ', California', 'Arlington': ', Virginia', 'Alexandria': ', Virginia', 'Nashua': ', New Hampshire'}
 WHAT = {'METR': 'tests the AI of Anthropic and OpenAI', 'Redwood Research': 'advises Anthropic and Google DeepMind'}
 FOOT = ("It's one fund and not Grassley's campaign, where people from Iowa do give. In four of the twelve years before 2025 nobody from Iowa is on its lists either. "
-        "It's their own money, and it's legal. No paper says why they gave or who told them about this PAC, and five of the six gave to other members of Congress that year, too. Another PAC with the treasurer of ARI's PAC had given it $1,000 in May. PACs and campaigns gave it $210,000 in 2025, among them the campaign of Joni Ernst, Iowa's other senator in 2025, $5,000. Panel 2 is without the joint fund, which brought more in 2015, 2016, 2020 to 2023 and 2026.")
+        "It's their own money, and it's legal. No paper says why they gave or who told them about this PAC, and five of the six gave to other members of Congress that year, too. Another PAC with the treasurer of ARI's PAC had given it $1,000 in May. PACs and campaigns gave it $210,000 in 2025, among them the campaign of Joni Ernst, Iowa's other senator in 2025, $5,000. Panel 2 is without the joint fund, which added money in 2015, 2016, 2020 to 2023 and 2026.")
 SOURCES = "Sources: 60 reports of the Hawkeye PAC and two of ARI's PAC to the Federal Election Commission; Senate Judiciary Committee, May 15, 2025; Congressional Record."
 
 

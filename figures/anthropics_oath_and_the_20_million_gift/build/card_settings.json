@@ -2,7 +2,7 @@
  "card": {
   "title": [
    "Anthropic told a judge about its",
-   "$20 million gift under oath.",
+   "$20 million gift under penalty of perjury.",
    "It didn't mention a limit."
   ],
   "under": "",
@@ -11,7 +11,7 @@
    "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
    "another $20 million on July 21. It says that neither can be used to influence an",
    "election. The first word of a limit came in April, when a newsletter had asked, and",
-   "the day it was agreed isn't on record here. The statement gives AI safety as the",
+   "Anthropic's announcements don't give its day. The statement gives AI safety as the",
    "reason. It doesn't say that the gift was for a contract, and no filing says",
    "whose money paid the super PACs or the TV ad. Sources: the declaration, court",
    "emails, FEC, USAspending, Transformer."
@@ -27,7 +27,7 @@
   "high": 3600,
   "title_size": 140,
   "size": 0.31,
-  "over": "Sworn by Anthropic's Head of Policy, March 9, 2026, in its suit against the Pentagon:",
+  "over": "Signed by Anthropic's Head of Policy, March 9, 2026, in its suit against the Pentagon:",
   "cuts": [
    "CUT_head",
    "CUT_par"
@@ -69,7 +69,7 @@
      "2026-03-09"
     ],
     "color": "#141413",
-    "words": "The oath. The group's TV ad starts that day",
+    "words": "The signed statement. The group's TV ad starts that day",
     "band": true
    },
    {

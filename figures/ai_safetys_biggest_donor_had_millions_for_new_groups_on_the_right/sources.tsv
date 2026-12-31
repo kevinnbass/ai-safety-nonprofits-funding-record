@@ -1,8 +1,9 @@
 document	address	file	day	sha256
 Table, moskovitz to ff pac	tables/moskovitz_to_ff_pac.tsv	moskovitz_to_ff_pac.tsv	2026-12-30	f9b1fb36e185853ccb0b15bb44981ea6eea4ed51c9d4c291e2aafd10971b768b
-Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	19d8d327383f71b4129dc14a332318eda3fbd4ff139d2e17e71afb18ec6f554a
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-31	484f21b0e1f5e4cd6aa81b99d2e0fae17e6bcd37e4d9a710f848aeb21becbd01
 Table, the alliance at its start	tables/the_alliance_at_its_start.tsv	the_alliance_at_its_start.tsv	2026-12-30	4d05398e4f23470ded658ca361614f1e4a8e9f3c87f5e931cb96431c8c04e516
-Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	24eae9e7ed230f0b45e82eebd4300ac9c1182621eeed9a12f179dbf601f5ffe4
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-31	3ca4a56d00b9e86d0b3074ec2cd9760d15f492dd60d4a4a433cb539ab6a4991a
+Table, survey answers	tables/survey_answers.tsv	survey_answers.tsv	2026-12-31	c96bf7d3e7b93aa83f94f6da8561503370a294c14370a0efea0b3c1664caff56
 Effective Altruism Forum	https://forum.effectivealtruism.org/posts/hCQwysXaAPdQDXygu/lukeprog-s-quick-takes	quicktakes.txt	2024-11-19	da904325981e9304dc1ab737d7e457bac621fd87984e1dc70fac938f71c2e981
 AI Safety and Security Need More Funders	https://coefficientgiving.org/research/ai-safety-and-security-need-more-funders/	need_more_funders.txt	2025-10-03	d6a29adaebcab28d58f22af155ece5cd01862fefadb3ecddfc2b2c08bcf0e276
 Call for proposals on AI governance	https://coefficientgiving.org/funds/navigating-transformative-ai/request-for-proposals-ai-governance/	call_for_proposals.txt	saved 2026-11-27	4331853208fa4695868780a7be318992d249a7fb520029afbf6d81fb38e35b2e
@@ -18,3 +19,8 @@ Good Ventures Foundation, tax return	https://github.com/kevinnbass/ai-safety-non
 Our page on the first tax return of the Alliance for Secure AI	https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/blob/main/figures/who_set_up_the_alliance_for_secure_ai/README.md	alliance_page_README.md	2026-12	fdedddae484bcbe52de5da0e1435e8ee3ac9159fe3e62d0c225114850f9972e9
 Federal Election Commission, gifts of Dustin Moskovitz to FF PAC	https://www.fec.gov/data/receipts/?committee_id=C00669259&contributor_name=MOSKOVITZ%2C+DUSTIN&two_year_transaction_period=2024	moskovitz_to_ff_pac.tsv	2024	bb5918a170a74658d11775b9b09338ac88abc0c9c57fddc223e0b73a3b177e8f
 Coefficient Giving, team page of Luke Muehlhauser	https://coefficientgiving.org/team/luke-muehlhauser/	team_muehlhauser.txt	saved 2026-11-30	0d4fa2c5cf62d9b09b9fdc5c6793263e320e640c627d5130910ea67184df3641
+AE Studio, answers of the effective altruists	https://raw.githubusercontent.com/agencyenterprise/alignment-survey-dashboard/main/ea_data.csv	ea_data.csv	2024-02-22 to 2024-03-12	56fffe2976b3c4bf18b5e34ec3b495093a3e334134ad5c0da494f3e4a75676f4
+AE Studio, answers of the alignment researchers	https://raw.githubusercontent.com/agencyenterprise/alignment-survey-dashboard/main/alignment_data.csv	alignment_data.csv	2024-02-02 to 2024-03-11	798baba262a2a66a8034a45731943ecb1a70cca19b538b7dad7835995110d95d
+Federal Election Commission, FF PAC, the committee	https://www.fec.gov/data/committee/C00669259/?tab=spending&cycle=2024	fec_ffpac.html	saved 2026-12-31	992b1273629938d9a4c2e69e18eb2612d54500ded391027a22a31fb7179d3f45
+Federal Election Commission, the types of committees	https://www.fec.gov/campaign-finance-data/committee-type-code-descriptions/	fec_types.html	saved 2026-12-31	9737253c79a745d99ed19092a1a479b8daafbc6d4e2bcd8fee9e2981484eb31e
+Complaint against Anthropic and others, Nov. 12, 2026	https://www.justsecurity.org/wp-content/uploads/2026/11/Irreplaceable-et-al.-v.-Anthropic-et-al.-FINAL-AS-FILED.pdf	irreplaceable.txt	2026-11-12	ad5b963a66f5cacf300c90c1ae3d6a1d87d8ab18ec0ae49717994aebe9ba6620

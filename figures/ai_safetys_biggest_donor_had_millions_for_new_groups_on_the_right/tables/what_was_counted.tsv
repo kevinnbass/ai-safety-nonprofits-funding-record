@@ -1,6 +1,6 @@
-kind	what	number	out of about	rule
-survey	effective altruists	2	250	AE Studio asked people to fill in a form on two forums; counted is who called themselves conservative; the size of each group is about
-survey	AI safety researchers	4	125	AE Studio asked people to fill in a form on two forums; counted is who called themselves conservative; the size of each group is about
+kind	what	number	out of	rule
+survey	effective altruists	2	207	AE Studio asked people to fill in a form on two forums; counted are the answers in its published file, Feb. 2 to Mar. 12, 2024, and among them "Moderately conservative" and "Strongly conservative"
+survey	AI safety researchers	4	122	AE Studio asked people to fill in a form on two forums; counted are the answers in its published file, Feb. 2 to Mar. 12, 2024, and among them "Moderately conservative" and "Strongly conservative"
 words	"right-of-center" on the forum page of Nov. 2024	13		every place in the whole saved text, any case, readers' answers and repeated quotations included
 words	"left-of-center" on the forum page of Nov. 2024	2		every place in the whole saved text, any case, readers' answers and repeated quotations included
 words	"conservative" on the forum page of Nov. 2024	3		every place in the whole saved text, any case, readers' answers and repeated quotations included

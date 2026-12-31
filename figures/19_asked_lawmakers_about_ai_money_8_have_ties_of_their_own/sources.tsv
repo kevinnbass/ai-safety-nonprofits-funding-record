@@ -1,7 +1,7 @@
 paper	address	file	sha256
 Table, passages	tables/passages.tsv	passages.tsv	a3959e67a225474a854e938222e7798a7e7f78df6a9d6450ae31aebdbcb6e086
 Table, the 19 signers	tables/the_19_signers.tsv	the_19_signers.tsv	26b572cb633c5fb245660a319ccb788b62642809ab70ecec39b0b76f9cbb71e1
-Table, the money and its days	tables/the_money_and_its_days.tsv	the_money_and_its_days.tsv	9b92c8556820f315c9bcb7f8ccf2b4e24e375ba9b83d9792bab57f2c4ffa2172
+Table, the money and its days	tables/the_money_and_its_days.tsv	the_money_and_its_days.tsv	7e0113b9aa90a36b6f124fe9ad404a73996a7fae48cf15f711a46ffff48be0cd
 who signs	https://humansfirst.com/policies/florida-ai-bill-of-rights	letter_20260427.txt	40bb1e4cd4646bf729e45fe7dc0c4ea10e4be4e2de1f4aee49fcf3dbfe144211
 Tegmark at the institute	https://futureoflife.org/person/max-tegmark/	tegmark.txt	730ab59d58bb7199a0682e86db7c7217292ff788ecdb4480b2b710208b32ca65
 the Alliance for a Better Future on the institute’s money	https://gnnhd.tv/news/54450/can-you-monitor-a-situation-without-monitors-the-polymarket-sports-bar-tried	verge_abf_copy.txt	a0811bfdeadc7690115b4ac6942ca5c8ad1925771b3aabe174538481a03a448e
@@ -11,7 +11,7 @@ Humans First: loan	https://humansfirst.com/about	humans_first_about.txt	475f2915
 Humans First: loan, told by one of its strategists to NBC News	https://www.nbcnews.com/tech/internet/anti-ai-humans-first-musk-sacks-funding-maga-trump-david-elon-rcna264197	nbc_20260319.txt	70c4a1283034704f6f87df5771ab0d7ec05f3f4152ce0fe1919f12230060cd0f
 Humans First: loan, not repaid	https://www.transformernews.ai/p/the-jan-6-organizer-getting-conservatives-angry-about-ai	transformer_20260813.txt	81e28900f6015f430a800ebb8029bd56d202189640244f931666b3cacf458d29
 Institute for Family Studies: grant, recommended	https://futureoflife.org/grant/institute-for-family-studies/	grant_family.txt	a4d3ff6c67a2d662e7be7a17d2e69f59966ecf5f577f25038cd2eef3c7996e3a
-Institute for Family Studies: paid in 2025, the institute’s own tax return names the receiver	IRS, Form 990, object 202603109349302575	tax_returns_2025.txt	6f2105715e62ea12b7adfd7fbdf267c6ec418211033ea376cef472230fca6c1e
+Institute for Family Studies: on the return for 2025, the institute’s own tax return names the receiver	IRS, Form 990, object 202603109349302575	tax_returns_2025.txt	6f2105715e62ea12b7adfd7fbdf267c6ec418211033ea376cef472230fca6c1e
 Young People’s Alliance Education Fund: grant, recommended	https://futureoflife.org/grant/young-peoples-alliance-education-fund/	grant_youth.txt	68b27dd9f676e92d77525e91db3b71b85857457ea51b6b06ca593fbeeacba3b2
 Young People’s Alliance Education Fund: plan for the whole round of grants	https://futureoflife.org/grant-program/multistakeholder-engagement-for-safe-and-prosperous-ai/	grant_round_youth.txt	7e3d2cc3149f27a026bce5eeb448800c1baa1d4519ff10631e0e61f58fed3fbb
 All grants of the institute	https://futureoflife.org/our-work/grantmaking-work/	institute_grants.txt	b67a1a12235fc5e8fba86242010cfa70a8a630e5c7b4d2612d1e115ddf8dbbdb

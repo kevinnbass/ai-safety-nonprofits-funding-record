@@ -40,7 +40,7 @@ On its tax returns the group is Future Tech Insights Inc., employer number 99-45
 
 ## Who Dustin Moskovitz is
 
-A founder of Facebook with Mark Zuckerberg, and a director of the Open Philanthropy Action Fund on [its return for 2024](https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11D.zip). In the fall of 2024 he gave $50,000,000 to FF PAC, the super PAC that [spent $306 million](https://www.fec.gov/data/committee/C00669259/?tab=spending&cycle=2024) for Kamala Harris. [The eight gifts at the Federal Election Commission](https://www.fec.gov/data/receipts/?committee_id=C00669259&contributor_name=MOSKOVITZ%2C+DUSTIN&two_year_transaction_period=2024):
+A founder of Facebook with Mark Zuckerberg, and a director of the Open Philanthropy Action Fund on [its return for 2024](https://apps.irs.gov/pub/epostcard/990/xml/2025/2025_TEOS_XML_11D.zip). In the fall of 2024 he gave $50,000,000 to FF PAC, the PAC that [spent $306 million](https://www.fec.gov/data/committee/C00669259/?tab=spending&cycle=2024) for Kamala Harris. [The eight gifts at the Federal Election Commission](https://www.fec.gov/data/receipts/?committee_id=C00669259&contributor_name=MOSKOVITZ%2C+DUSTIN&two_year_transaction_period=2024):
 
 | Day | Dollars |
 |---|---:|

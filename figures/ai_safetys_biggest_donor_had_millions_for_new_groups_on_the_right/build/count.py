@@ -13,6 +13,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import draw_card
 ROOT = Path(__file__).resolve().parent.parent
 
+FORM = ('Strongly progressive', 'Moderately progressive', 'Centrist', 'Moderately conservative', 'Strongly conservative', 'Libertarian')
+
 
 def need(ok, what):
     if not ok:
@@ -30,11 +32,16 @@ def clean(s):
 def check(args):
     Q, W, A, M = [draw_card.table(n) for n in ('quotations', 'what_was_counted', 'the_alliance_at_its_start', 'moskovitz_to_ff_pac')]
     S = [r for r in W if r['kind'] == 'survey']
-    need([(int(r['number']), int(r['out of about'])) for r in S] == [(2, 250), (4, 125)], 'the survey')
+    V = draw_card.table('survey_answers')
+    need([(int(r['number']), int(r['out of'])) for r in S] == [(2, 207), (4, 122)], 'the survey')
+    for r in S:
+        of = [v['political orientation'] for v in V if v['group'] == r['what']]
+        need((sum(k in ('Moderately conservative', 'Strongly conservative') for k in of), len(of)) == (int(r['number']), int(r['out of'])), 'the survey, answer by answer: '+r['what'])
+    need(len(V) == 329 and (min(v['day'] for v in V), max(v['day'] for v in V)) == ('2024-02-02', '2024-03-12'), 'the days of the survey')
     need(len(M) == 8 and sum(int(r['dollars']) for r in M) == 50000000, 'the eight gifts')
     page, limits = [(ROOT/k).read_text(encoding='utf-8') for k in ('README.md', 'LIMITS.md')]
     need(page.startswith('# AI safety\'s biggest donor had "millions" for new groups on the right\n\n![') and len((ROOT/'ALT.txt').read_text(encoding='utf-8')) < 1000, 'headline or ALT')
-    need('6 of about 375 called themselves conservative' in page and '$50,000,000' in page, 'numbers on the page')
+    need('6 of 329 called themselves conservative' in page and '$50,000,000' in page, 'numbers on the page')
     need(all(r['line'] in page and r['what it is'] in page for r in A), 'the first tax return on the page')
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:
         src = list(csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE))
@@ -53,6 +60,10 @@ def check(args):
             if r['kind'] == 'words':
                 word, where = re.fullmatch('"(.+)" on (.+)', r['what']).groups()
                 need(len(re.findall(re.escape(word), text[doc[where]], re.I)) == int(r['number']), r['what'])
+        for name, group in (('ea_data.csv', 'effective altruists'), ('alignment_data.csv', 'AI safety researchers')):
+            with (args.papers/name).open(encoding='utf-8-sig', newline='') as f:
+                given = [x[4].strip() if x[4].strip() in FORM else 'another answer, in own words' for x in list(csv.reader(f))[5:]]
+            need(given == [v['political orientation'] for v in V if v['group'] == group], 'the answers in '+name)
         ns = {'e': 'http://www.irs.gov/efile'}
         first = ET.parse(args.papers/'future_tech_insights_990ez_2024.xml').getroot()
         need(first.find('.//e:TaxPeriodBeginDt', ns).text == '2024-08-20' and first.find('.//e:ContributionsGiftsGrantsEtcAmt', ns).text == '100000', 'the first tax return')

@@ -126,7 +126,7 @@ The words before the inner quotation marks are the reporter's, not Cohen's.
 
 ## The other side has a nonprofit, too
 
-Build American AI got $25,500,000 in 2025, and [its tax return](https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11A.zip) has "RESTRICTED" where the givers' names would stand. This page counts only what went to super PACs.
+Build American AI got $25,500,000 in 2025, and [its tax return](https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11A.zip) has "RESTRICTED" where the givers' names would stand. Leading the Future gave it $500,000 on October 9, 2025, by [its own report](https://docquery.fec.gov/dcdev/posted/1939734.fec). This page counts only what went to super PACs.
 
 ## How it was counted
 

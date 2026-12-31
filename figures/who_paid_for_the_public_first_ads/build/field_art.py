@@ -534,7 +534,7 @@ def alt(card):
             out.append(f"{b['head']}, {b['sum']}. {b['share']}. " + "; ".join(f"{r['name']}, {r['where']}, ${round(Decimal(r['usd'])):,} {r['side']}" + f", in the end {r['result']}" for r in b["rows"]) + ".")
     elif card["kind"] == "flow":
         m = lambda x: f"${(Decimal(x) / 10**6).quantize(Decimal('0.1'), ROUND_HALF_UP)} million"
-        out.append(f"Into {card['giver']}, a nonprofit with ${card['announced'] + card['said']} million by its own word: {card['lab']}, ${card['announced']} million, announced. {FUNDING}")
+        out.append(f"Into {card['giver']}, a nonprofit (${card['announced'] + card['said']} million with its PACs, by its own word): {card['lab']}, ${card['announced']} million, announced. {FUNDING}")
         out.append(f"1,000 people without names, ${card['said']} million, said by the group. Their bands end at its edge.")
         out.append("Out of it, in the reports: " + ", ".join(f"{' '.join(card['names'][k])} {m(v)}" for k, v in card["from_it"].items()) + f". Most of the rest is in no report to the election commission. {' '.join(card['point'])}")
         out.append(f"{card['people']} people with names gave {m(sum(Decimal(x) for x in card['named'].values()))} straight to the super PACs, {m(card['at_lab'])} of it from six people at {card['lab']}. The third PAC got {m(sum(Decimal(d[list(card['names'])[2]]) for d in (card['from_it'], card['named'])))} and passed {m(sum(Decimal(x) for x in card['passed'].values()))} to the two others.")
@@ -1337,7 +1337,7 @@ def draw(card, fonts, pictures):
         y = say((A[0], B[0]), y + 26, [("No names.", 124, "bold", "ink")])
         say((A[0], B[0]), y + 16, [(s, small_, "regular", "body") for s in fold(curl("Both numbers are the group's own word."), small_, "regular", A[1] - A[0] - 40)])
         y = say(B, y0 + 14, [("Public First", 72, "bold", "ink"), ("Action,", 72, "bold", "ink"), ("a nonprofit", 70, "regular", "body")])
-        say(B, y + 26, [(f"${card['announced'] + card['said']} million", 84, "serif", "ink"), ("by its own", 70, "regular", "body"), ("word", 70, "regular", "body")])
+        say(B, y + 26, [(f"${card['announced'] + card['said']} million", 84, "serif", "ink"), ("with its PACs,", 70, "regular", "body"), ("by its own", 70, "regular", "body"), ("word", 70, "regular", "body")])
         # what the reports show: out of the nonprofit's right edge, in another color
         third = list(card["names"])[2]
         rest = [k for k in card["names"] if k not in two and k != third]

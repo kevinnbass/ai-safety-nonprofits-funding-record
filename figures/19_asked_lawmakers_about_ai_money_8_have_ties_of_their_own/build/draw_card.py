@@ -117,7 +117,7 @@ def draw():
     y += h+22
     h = 268
     block('Institute for Family Studies', h, usd('Institute for Family Studies'), (
-        'A grant that the Future of Life Institute lists for this institute.', 'The money went out in 2025, before the letter.'))
+        'A grant that the Future of Life Institute lists for this institute.', 'It was awarded in 2025, before the letter.'))
     who(XL, y+178, fam[0], 'Institute for Family Studies')
     y += h+22
     h = 500
@@ -148,7 +148,7 @@ def draw():
     y += 80*half+44
     d.line((L, y, RR, y), fill=INK, width=4)
     for s, wt, col in (('The institute says that it takes no money from AI companies. The signers don’t write Florida’s laws.', 600, INK),
-                       ('No paper here shows that money changed anybody’s view. Gifts from persons and companies aren’t on tax returns by name.', 600, INK),
+                       ('No paper here shows that money changed anybody’s view. A charity’s public tax return doesn’t have to name who gave.', 600, INK),
                        ('Grants are sums that the institute lists as recommended. Signers who lead no group stand by role. Marks in the cut-outs are ours.', 450, SEC)):
         y += 72
         t(L, y, s, 56, wt, col, width=RR-L)

@@ -4,10 +4,10 @@
   "foot": [
    "Every gift to these super PACs up to November 23, 2026, without what they gave each",
    "other, $79.9 million and $28.8 million. The thin green line is three more givers,",
-   "$850,000. Who gave to Leading the Future’s nonprofit isn’t public either. Anthropic",
-   "announced $20 million for Public First Action on Feb. 12, 2026, and another $20",
-   "million on July 21. It says that its money can’t be used to influence elections. No",
-   "filing says whose money the group passed on. Sources: FEC, ABC News."
+   "$850,000. The full list of who gave to Leading the Future’s nonprofit isn’t public",
+   "either. Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
+   "and another $20 million on July 21. It says that its money can’t be used to influence",
+   "elections. No filing says whose money the group passed on. Sources: FEC, ABC News."
   ],
   "halves": [
    {
@@ -120,53 +120,53 @@
    "box": [
     130,
     3317,
-    2397,
+    2819,
     3385
    ],
-   "text": "filing says whose money the group passed on. Sources: FEC, ABC News."
+   "text": "elections. No filing says whose money the group passed on. Sources: FEC, ABC News."
   },
   {
    "box": [
     130,
-    3223,
-    2589,
+    3216,
+    2706,
     3291
    ],
-   "text": "million on July 21. It says that its money can’t be used to influence elections. No"
+   "text": "and another $20 million on July 21. It says that its money can’t be used to influence"
   },
   {
    "box": [
     130,
-    3127,
-    2615,
-    3197
+    3115,
+    2604,
+    3190
    ],
-   "text": "announced $20 million for Public First Action on Feb. 12, 2026, and another $20"
+   "text": "either. Anthropic announced $20 million for Public First Action on Feb. 12, 2026,"
   },
   {
    "box": [
     130,
-    3026,
-    2693,
-    3101
+    3014,
+    2584,
+    3089
    ],
-   "text": "$850,000. Who gave to Leading the Future’s nonprofit isn’t public either. Anthropic"
+   "text": "$850,000. The full list of who gave to Leading the Future’s nonprofit isn’t public"
   },
   {
    "box": [
     130,
-    2925,
+    2913,
     2529,
-    3000
+    2988
    ],
    "text": "other, $79.9 million and $28.8 million. The thin green line is three more givers,"
   },
   {
    "box": [
     130,
-    2831,
+    2819,
     2826,
-    2899
+    2887
    ],
    "text": "Every gift to these super PACs up to November 23, 2026, without what they gave each"
   },

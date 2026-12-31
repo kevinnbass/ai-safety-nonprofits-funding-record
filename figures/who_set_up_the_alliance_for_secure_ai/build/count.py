@@ -40,7 +40,7 @@ need(f'- **${int(g(gg,"Amt") or 0):,}** from [Good Ventures]({A.get("S4")}), the
 s=sum(round(float(z['dollars'])*100) for z in FE)
 if len(FE)!=8 or s!=5000000000 or [z['day'] for z in FE]!=sorted(z['day'] for z in FE) or FE[0]['day']!='2024-08-28' or FE[-1]['day']!='2024-10-22' or len({z['transaction_id'] for z in FE})!=8 or {z['name'] for z in FE}!={'MOSKOVITZ, DUSTIN A'}: bad('the eight gifts')
 for z in FE: need(f"| {day(z['day'])} | {float(z['dollars']):,.0f} |")
-need('| Together | 50,000,000 |'); need(f'he gave ${s/100:,.0f} to FF PAC, the super PAC that [spent $306 million]({A.get("S29")}) for Kamala Harris.')
+need('| Together | 50,000,000 |'); need(f'he gave ${s/100:,.0f} to FF PAC, the PAC that [spent $306 million]({A.get("S29")}) for Kamala Harris.')
 # sources and passages
 if [z['source_id'] for z in S]!=[f'S{i}' for i in range(1,31)] or [q['id'] for q in Q]!=[f'Q{i}' for i in range(1,16)]: bad('ids of the sources or passages')
 if [q['source_id'] for q in Q]!='S19 S21 S23 S23 S16 S16 S14 S15 S25 S25 S25 S27 S28 S12 S13'.split(): bad('a passage with another source')

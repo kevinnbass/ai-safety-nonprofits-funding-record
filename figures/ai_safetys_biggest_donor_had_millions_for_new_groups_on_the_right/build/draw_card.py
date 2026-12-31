@@ -66,25 +66,25 @@ def draw():
     t(L, y+92, '2  The reason: the field leans left', 66, 780)
     low = crop('reason.png', L, y+132, w1)
     S = [r for r in table('what_was_counted') if r['kind'] == 'survey']
-    six, all_ = sum(int(r['number']) for r in S), sum(int(r['out of about']) for r in S)
+    six, all_ = sum(int(r['number']) for r in S), sum(int(r['out of']) for r in S)
     z = t(x2, y+158, str(six), 170, 700, RUST, serif=True)
-    t(x2+z+30, y+92, f'of about {all_} people in the movement', 58, 650, width=RR-x2-z-30)
+    t(x2+z+30, y+92, f'of {all_} in the movement who answered', 58, 650, width=RR-x2-z-30)
     t(x2+z+30, y+158, 'called themselves conservative', 58, 650, RUST, width=RR-x2-z-30)
     yy = y+220
     for r in S:
-        n, k = int(r['out of about']), int(r['number'])
-        t(x2, yy+36, f'{k} of about {n} {r["what"]}', 48, 550, SEC)
+        n, k = int(r['out of']), int(r['number'])
+        t(x2, yy+36, f'{k} of {n} {r["what"]}', 48, 550, SEC)
         yy += 66
         for i in range(n):
             a, b = x2+(i % 50)*32, yy+(i//50)*36
             d.ellipse((a, b, a+25, b+25), fill=RUST if i < k else DOT)
         yy += -(-n//50)*36+26
-    t(x2, yy+30, 'One dot is one person. Survey of spring 2024.', 44, 450, MUTE)
+    t(x2, yy+30, 'One dot is one answer. Survey of February and March 2024.', 44, 450, MUTE)
     y = max(low, yy+30)+50
     line(y)
 
-    t(L, y+92, '3  One group led by a Republican was there already: the Alliance for Secure AI', 66, 780, width=RR-L)
-    t(L, y+166, 'Set up on August 20, 2024, three months before the offer. From its first tax return, and what came after:', 52, 450, SEC, width=RR-L)
+    t(L, y+92, '3  The corporation behind one group led by a Republican was there already: the Alliance for Secure AI', 66, 780, width=RR-L)
+    t(L, y+166, 'Its first tax return begins on August 20, 2024; the Alliance dates its founding to 2025. From that return, and what came after:', 52, 450, SEC, width=RR-L)
     y += 196
     A = table('the_alliance_at_its_start')
     for i in range(0, len(A), 2):
@@ -106,7 +106,7 @@ def draw():
     y = crop('funders.png', L, y+130, 2700)+46
     line(y)
     for s, col in (('It was an open offer on a public forum, and nobody was promised a grant. The money is that of donors whom the charity advises.', SEC),
-                   ('The Alliance didn’t come out of this offer: it is older. The charity says that it welcomes proposals “from across the political spectrum”.', SEC),
+                   ('The corporation behind the Alliance didn’t come out of this offer: it is older. The charity says that it welcomes proposals “from across the political spectrum”.', SEC),
                    ('The survey was filled in by volunteers from two forums, so it is no random sample. The marks in the cut-outs are ours.', SEC),
                    ('Sources: Effective Altruism Forum, Nov. 14 and 19, 2024; Open Philanthropy, Oct. 2025; AE Studio, May 2024; tax returns for 2024 and 2025. Addresses on the page.', MUTE)):
         y += 66

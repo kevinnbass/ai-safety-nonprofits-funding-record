@@ -52,6 +52,7 @@ want = [b, given(J), by(J, 'the nonprofit'), 8300000000, 4000000000, 4300000000,
 for z in Z: ok(su(lambda g: g['report'] == z['report']) == c(z['dollars_in_gifts_table']) and sum(c(a['dollars']) for a in A if a['report'] == z['report']) == c(z['dollars_of_ads']) and {g['committee'] for g in G if g['report'] == z['report']} <= {z['committee']}, 'report ' + z['report'])
 ok({g['report'] for g in G} | {a['report'] for a in A} <= {z['report'] for z in Z} and 'the {} reports'.format(len(Z)) in R, 'the reports'); ok('Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.' in R, 'the fixed sentence')
 for s, w in (('$84,053', L), ('$104,965', L), ('$665', L)): ok(s in w, s)
+for n in ('ALT', 'ALT_CLAIM'): ok('Public First Action, a nonprofit ($83 million with its PACs, by its own word)' in (P / (n + '.txt')).read_text(encoding='utf-8') and '"with its PACs,"' in (P / (n.replace('ALT', 'card').lower() + '.json')).read_text(encoding='utf-8'), 'the $83 million is of the group with its PACs: ' + n)
 for q in re.findall(r'"([^"]+)"', R + L): ok(q in [x['words'] for x in Q], 'a quotation that the table has not: ' + q[:60])
 for s in S: ok('](' + s['address'] + ')' in R + L or s['source_id'] == 'S1', 'the address of ' + s['source_id'])
 for x in re.findall(r'\]\((?!http)([^)#]+)\)', R + L): ok(x in ('CARD.png', 'CARD_CLAIM.png') or x.startswith('../') or (P / x).exists(), 'link ' + x)

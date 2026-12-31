@@ -2,7 +2,7 @@
 
 **Who applied, and who got money.** No document here says which groups came because of the offer, or how much of the "millions" was given.
 
-**That the Alliance for Secure AI came out of this offer.** It is three months older.
+**That the Alliance for Secure AI came out of this offer.** The corporation behind the Alliance is three months older, and the Alliance dates its founding to 2025.
 
 **That Open Philanthropy paid tens of millions to groups on the right.** The offer speaks of money of "the funders we advise". No donor is named.
 
@@ -16,6 +16,6 @@
 
 **That the forum page is unchanged.** Our copy is of November 26, 2026.
 
-**How everybody in AI policy votes.** "Personally left-of-center" is Muehlhauser's judgment. The survey asked effective altruists and AI safety researchers, who aren't all in policy.
+**How everybody in AI policy votes.** "Personally left-of-center" is Muehlhauser's judgment. The survey asked effective altruists and AI safety researchers, who aren't all in policy. The 329 are the answers in AE Studio's published files; its article says approximately 250 and 125.
 
 "Biggest donor of AI safety" is our wording. The charity says that it and Good Ventures "are currently a concentrated share of AI safety philanthropic funding".

@@ -35,14 +35,14 @@
    "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and",
    "another $20 million on July 21. It says that neither can be used to influence an",
    "election. The first word of a limit came in April, when a newsletter had asked, and",
-   "the day it was agreed isn’t on record here. The statement gives AI safety as the",
+   "Anthropic’s announcements don’t give its day. The statement gives AI safety as the",
    "reason. It doesn’t say that the gift was for a contract, and no filing says",
    "whose money paid the super PACs or the TV ad. Sources: the declaration, court",
    "emails, FEC, USAspending, Transformer."
   ],
   "high": 3600,
   "kind": "oath",
-  "over": "Sworn by Anthropic’s Head of Policy, March 9, 2026, in its suit against the Pentagon:",
+  "over": "Signed by Anthropic’s Head of Policy, March 9, 2026, in its suit against the Pentagon:",
   "rows": [
    {
     "band": false,
@@ -77,7 +77,7 @@
     "color": "#141413",
     "day": "March 9",
     "first": "2026-03-09",
-    "words": "The oath. The group’s TV ad starts that day"
+    "words": "The signed statement. The group’s TV ad starts that day"
    },
    {
     "band": false,
@@ -90,7 +90,7 @@
   "size": 0.31,
   "title": [
    "Anthropic told a judge about its",
-   "$20 million gift under oath.",
+   "$20 million gift under penalty of perjury.",
    "It didn’t mention a limit."
   ],
   "title_size": 140,
@@ -111,10 +111,10 @@
    "box": [
     130,
     292,
-    1863,
+    2705,
     439
    ],
-   "text": "$20 million gift under oath."
+   "text": "$20 million gift under penalty of perjury."
   },
   {
    "box": [
@@ -156,10 +156,10 @@
    "box": [
     130,
     3137,
-    2584,
+    2705,
     3204
    ],
-   "text": "the day it was agreed isn’t on record here. The statement gives AI safety as the"
+   "text": "Anthropic’s announcements don’t give its day. The statement gives AI safety as the"
   },
   {
    "box": [
@@ -192,10 +192,10 @@
    "box": [
     130,
     659,
-    2525,
+    2542,
     722
    ],
-   "text": "Sworn by Anthropic’s Head of Policy, March 9, 2026, in its suit against the Pentagon:"
+   "text": "Signed by Anthropic’s Head of Policy, March 9, 2026, in its suit against the Pentagon:"
   },
   {
    "box": [
@@ -291,10 +291,10 @@
    "box": [
     790,
     2450,
-    2292,
+    2749,
     2522
    ],
-   "text": "The oath. The group’s TV ad starts that day"
+   "text": "The signed statement. The group’s TV ad starts that day"
   },
   {
    "box": [
@@ -406,7 +406,7 @@
    ],
    "holds": [
     "March 9",
-    "The oath. The group’s TV ad starts that day"
+    "The signed statement. The group’s TV ad starts that day"
    ],
    "name": "the band"
   },
