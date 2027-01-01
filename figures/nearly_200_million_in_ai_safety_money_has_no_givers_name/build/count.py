@@ -11,12 +11,12 @@ import draw_card
 import evidence
 from unittest.mock import patch
 FIXED = {
-    'ALT.txt': '433079e1c96041c5c47c19c6239ed02aa8432abad231a420763ba90633ce4b4e',
-    'CARD.png': '423597737c1ad29d3486cc79236be9de55f3e437f7f5d361ce2c14a13d028ca0',
+    'ALT.txt': '177d82ae03ee5355a343e3da55d409f6045b2258aa338917170cc4893eced10d',
+    'CARD.png': '5c93cfe5a1d6818d14648ef2fd763dc0febb2e95fa5d8fd0554c7927bd2ca850',
     'LIMITS.md': '985f33b3344b6c642e3b74eff8613de088320e372f4770d84e4ed2eaef4f3db4',
-    'README.md': 'd1426bc91a9d1a584c422f828c074229dbf9085daf2a19ce43ec2995abfecaad',
+    'README.md': 'f8154336a2b8c5304b71191842e4c52735ce45ba11f6c3b0498891b19c71743f',
     'build/compute.py': 'cf79567be83ad409ba1fadf80add7c1127f257e088266b0813b73ce182a39b11',
-    'build/draw_card.py': '7e3cda9b92aa75a85a3c44a8b068c7ddf6a7368be33906450ec37524d8e40be3',
+    'build/draw_card.py': 'eec63816141fb30e4a3d6de27991bd0c4bc5086447c6081f557fbdd749247a90',
     'build/evidence.py': 'b615bfe07276a758b4b5d7d0dd9f92d3b49285ebc1ef62a53c93cd6d560b1db4',
     'build/fonts/inter-license.txt': '5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57',
     'build/fonts/inter.woff2': '98b7ea567461651c00ba2b7f69a4e5d81f1dc64256b26e87cd2d8900eded670e',
@@ -31,8 +31,8 @@ FIXED = {
     'papers/S343.txt': '372f65d51bf10288c1ef2d6cf5e965f5e102cfcc5ef38e22371e77ba5241d773',
     'papers/S344.txt': 'e6d885c0d44256053053eb28f32df5934bc403751eca0f0fbf2a5c00a2c4ba14',
     'papers/S345.txt': 'a15df754009db53087e6bad564d8645f49840732f68f10fc92be22aad4708a58',
-    'preview1000.png': '02aa780d64709d42322fbf02dbc7bd78791a93558649b908153604e4f1ae2708',
-    'preview390.png': '06183d09b5d6ac7e7ba181d2d01df477951d84d3b3b67ea5951fea7b11117567',
+    'preview1000.png': '6c71b0b7f1ff5c61d2b1e99f859a637c762aca6ac7f092da2c9abc856dac9943',
+    'preview390.png': '93eb4543e7f9075dede0441fb584068adaa5fa5bfbadd09c034b55509281f894',
     'sources.tsv': 'fd75b3b578656e5bb43b2d13f3e755772cf22d5f986b80a59259a511d5bd7a19',
     'tables/awards_on_public_lists.tsv': 'd72a1bddc82f4b8e7e3d28a50b32bf35284ca143bc8c91043776801de6ecc87f',
     'tables/beri_own_list_by_year.tsv': 'f099ab1b60af8b4b513debaa9278142e2a3ebc961cd41a17ad610b4889bbd0cf',

@@ -50,7 +50,7 @@ Rank. Group. Total / no giver’s name.
 46. Control AI US. $136,570 / $136,570.
 47. MLCommons. $100,000 / $0.
 Fathom has $99,300 with a giver named.
-2. The trust’s return omits the giver’s name. National Philanthropic Trust   ·   Form 990, Schedule I. July 2023–June 2024   ·   XML excerpt   ·   May 13, 2025. Recipient “HORIZON INSTITUTE FOR PUBLIC SERVICE”, cash grant $7,527,232, purpose “HEALTH”. One of eight headings for all 18,583 of its grants.
+2. The trust’s return omits the giver’s name. National Philanthropic Trust   ·   Form 990, Schedule I. July 2023–June 2024   ·   XML excerpt   ·   May 13, 2025. Recipient “HORIZON INSTITUTE FOR PUBLIC SERVICE”, cash grant $7,527,232, purpose “HEALTH”. One of eight headings for the 18,583 groups on Schedule I.
 3. 47 groups: no name for 29.7% of $670,565,990. $471,389,918 named and $199,176,072 without a name. The stricter count leaves $242,474,130 without a name.
 Leaving names off public returns is generally legal. The Future of Life Institute, which names its biggest giver, is excluded.
 Public First Action’s row covers 2025 only. Anthropic announced $20 million on Feb. 12, 2026, and another $20 million on July 21.

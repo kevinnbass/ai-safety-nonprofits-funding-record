@@ -77,7 +77,7 @@ def draw():
     t(L, y+66, 'My list, 14 acts. Trump’s order of June 2026 is on it. His other orders on AI, the end of the diffusion rule on chips and the sale', 50, 600)
     t(L, y+126, 'of H200 chips to China aren’t: nothing here says that anybody from AI safety claims them.', 50, 600)
     y += 206
-    for x, s in ((L, 'The act'), (XW, 'Who claims a part'), (XQ, 'In their own words'), (XM, 'Paid by this donor before')):
+    for x, s in ((L, 'The act'), (XW, 'Who claims a part'), (XQ, 'In their own words'), (XM, 'Funded by donor before')):
         t(x, y, s, 46, 650, SEC, width=RR-x)
     y += 20
     rh = 70
@@ -101,7 +101,7 @@ def draw():
                 t(XQ+z+22, b, r['note on the card'], 46, 480, SEC, width=XM-XQ-z-50)
             n = int(r['dollars paid before'])
             if m in ('works at this donor', 'not counted'):
-                t(XM, b, 'works at this donor' if m == 'works at this donor' else 'paid, see CHIPS Act', 48, 480, SEC)
+                t(XM, b, 'works at this donor' if m == 'works at this donor' else 'funded, see CHIPS Act', 48, 480, SEC)
                 continue
             disc(XM+22, b-18, m)
             t(XM+60, b, money(n) if n else 'none shown', 51, 720 if n else 480, RUST if n else SEC)
@@ -112,7 +112,7 @@ def draw():
     d.line((L, y, RR, y), fill=RULE, width=4)
     y += 62
     x = L
-    for kind, s in (('yes', 'this donor had paid the group before the act'), ('its sister charity', 'only its sister charity had been paid'), ('none shown', 'the returns show no payment by this donor')):
+    for kind, s in (('yes', 'funded by this donor before the act'), ('its sister charity', 'only its sister charity was funded'), ('none shown', 'the returns show no payment')):
         disc(x+22, y-16, kind)
         x += 60+t(x+60, y, s, 47, 550, SEC)+70
     y += 34
@@ -198,7 +198,7 @@ def draw():
                        ('Claims, not proof. We looked mostly at AI safety groups. The CHIPS Act, the Action Plan and the order of June 2026 came onto the list because of the claims.', 480, SEC),
                        ('Not all of RAND’s money was for AI. The $3.8 million is the same money three times. CSET speaks of controls on chip machines, it doesn’t claim the rule of Oct. 7, 2022.', 480, SEC),
                        ('Muehlhauser sat on Anthropic’s board until May 2024 and wrote: “I’ve never held any Anthropic equity”. The podcast’s host said that this donor funds it.', 480, SEC),
-                       ('Paid: tax returns of Good Ventures, the donor’s foundation. Awarded: the donor’s own list, Dec. 23, 2026. An award isn’t a payment. S. 6088: as of Dec. 29, 2026.', 480, SEC)):
+                       ('Funded: tax returns of Good Ventures, the donor’s main funder. Awarded: the donor’s own list, Dec. 23, 2026. An award isn’t a payment. S. 6088: as of Dec. 29, 2026.', 480, SEC)):
         y += 60
         t(L, y, s, 48, wt, col, width=RR-L)
     return im.crop((0, 0, W, int(y+48)))

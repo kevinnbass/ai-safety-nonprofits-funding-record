@@ -176,7 +176,7 @@ def draw():
     label(M+298,by+447,usd(p['cash']),63,715,INK,mark=True)
     label(M+767,by+447,'Purpose',48,510,SEC)
     label(M+980,by+447,'“'+p['purpose']+'”',63,715,INK,mark=True)
-    label(M,by+546,'One of eight headings for all 18,583 of its grants.',48,570,SEC,col)
+    label(M,by+546,'One of eight headings for the 18,583 groups on Schedule I.',48,570,SEC,col)
     label(x,by+192,usd(yes),112,665,GREEN,col//2-38,serif=True)
     label(x+col,by+192,usd(no),112,665,RUST,col//2-38,right=True,serif=True)
     label(x,by+292,'Giver named',54,655,GREEN)
@@ -195,7 +195,7 @@ def alt():
     for i,r in enumerate(G,1):
         out.append(f"{i}. {r['group']}. {usd(r['took_in'])} / {usd(r['no_giver_named'])}.")
     out.append(f"{fathom['group']} has {usd(fathom['giver_named'])} with a giver named.")
-    out.extend([f'2. {proof}. {doc}. {filing}. Recipient “{p["recipient"]}”, cash grant {usd(p["cash"])}, purpose “{p["purpose"]}”. One of eight headings for all 18,583 of its grants.',
+    out.extend([f'2. {proof}. {doc}. {filing}. Recipient “{p["recipient"]}”, cash grant {usd(p["cash"])}, purpose “{p["purpose"]}”. One of eight headings for the 18,583 groups on Schedule I.',
                 f'3. {summary} of {usd(total)}. {usd(yes)} named and {usd(no)} without a name. The stricter count leaves {usd(strict["no_giver_named"])} without a name.',*foot])
     return '\n'.join(out)+'\n'
 

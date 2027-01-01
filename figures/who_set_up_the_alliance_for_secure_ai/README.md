@@ -56,7 +56,9 @@ A founder of Facebook with Mark Zuckerberg, and a director of the Open Philanthr
 
 ## How such a group begins, by one who does it
 
-Luke Muehlhauser runs one of the AI policy teams at Coefficient Giving. On [the 80,000 Hours Podcast, October 29, 2026](https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/) he says how they start groups now: "So a grantmaker will identify an important gap in the space, and talk to a few people, sketch out roughly what kind of organisation would fill that gap, and then try to think about what founder for this new project or organisation or whatever would be the best fit." And: "Then, if it's an exciting enough fit and they're ready to go, we'll give them an initial grant. They can start hiring, they can make all the things happen". He names no group. "We're pivoting a lot of our work towards this active grantmaking mode."
+Luke Muehlhauser runs one of the AI policy teams at Coefficient Giving. On [the 80,000 Hours Podcast, October 29, 2026](https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/) he says how they start groups now: "So a grantmaker will identify an important gap in the space, and talk to a few people, sketch out roughly what kind of organisation would fill that gap, and then try to think about what founder for this new project or organisation or whatever would be the best fit." And: "Then, if it's an exciting enough fit and they're ready to go, we'll give them an initial grant. They can start hiring, they can make all the things happen". In that answer he names no group. "We're pivoting a lot of our work towards this active grantmaking mode."
+
+Earlier in the same interview he speaks of Brendan Steinhauser, as an example of people who came to the field from another job, and there he tells it the other way around: "He talked to some people, read some stuff, got some context, and then decided to create this organisation called the Alliance for Secure AI".
 
 ## What the group does
 

@@ -12,7 +12,7 @@
 
 **Everybody who claims a part.** About 30 groups were looked at, most of them from AI safety. The search doesn’t cover the site of Americans for Responsible Innovation, which this donor’s action fund pays, or pages of RAINN and Common Sense Media.
 
-**That "none shown" means "never".** Money can go through others. The returns end on June 30, 2025 (foundation) and December 31, 2025 (action fund). For Anthropic, a company, investors weren’t looked up in this table; Dustin Moskovitz, whose money is behind this donor, took part in its first round.
+**That "none shown" means "never".** Money can go through others. The returns end on June 30, 2025 (Good Ventures) and December 31, 2025 (action fund). For Anthropic, a company, investors weren’t looked up in this table; Dustin Moskovitz, whose money is behind this donor, took part in its first round.
 
 **That an award is a payment.** The chart has awards, by the day on the donor’s list. The table of acts has payments, by tax year.
 
