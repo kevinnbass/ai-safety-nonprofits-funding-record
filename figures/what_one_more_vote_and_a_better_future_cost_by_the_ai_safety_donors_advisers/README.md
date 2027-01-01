@@ -1,8 +1,8 @@
 # One more vote: $300. A 1% better future: $700 million.
 
-![Three panels under the title: One more vote: $300. A 1% better future: $700 million. Above it: the price list of two who advise AI safety donors on politicians. Below it: Eric Neyman and Zach Stein-Perlman published it themselves on LessWrong, the forum of the AI safety world. Panel 1, the price list, has three prices, each beside a photograph of the passage with the words marked in yellow. $300, one more voter for Alex Bores in Manhattan, in ads, Neyman, October 20, 2025, with the note that confidence is low and that it could be off by a factor of two. $700 million, a future that is 1% better, which is their bar for gifts to politicians, Stein-Perlman, March 27, 2026. 0.7 milliBores, a check for $7,000 on the first day of the campaign, Neyman, with the passage that explains the unit as a 0.1% better chance that Bores is elected. Panel 2, the same day, a third of the money came from the AI safety world: $488,340 from 86 people or more, against $990,132 from 307 other people. A row of 86 dots, 63 of them full, for the 63 who gave exactly $7,000, the sum in the post. The 86 work at Anthropic, Open Philanthropy and 28 other groups. Panel 3, the bill, by a writer on the same forum: $12 million more for Bores, at $300 a vote, is around 40,000 votes. All the votes that Bores got are around 35,800. The winner has 40,100 votes. At the foot stands that it's an estimate of what ads cost and nobody paid a voter, that campaigns count the cost of a vote, too, that by April 2026 Neyman guessed five votes for $3,500, so $700 each, that $7,000 is the most that one person could give a campaign in 2025 and 2026 for a primary and a general election, that no paper shows that the 86 gave because of the post, that people at OpenAI and Google DeepMind stand with everybody else, that all of the $12 million was spent by super PACs, whose money Neyman holds to be worth maybe a quarter of early gifts, and that the winner had a super PAC, too, with $10.8 million.](CARD__v2.png)
+![Three panels under the title: One more vote: $300. A 1% better future: $700 million. Above it: the price list of two who advise AI safety donors on politicians. Below it: Eric Neyman and Zach Stein-Perlman published it themselves on LessWrong, the forum of the AI safety world. Panel 1, the price list, has three prices, each beside a photograph of the passage with the words marked in yellow. $300, one more voter for Alex Bores in Manhattan, in ads, Neyman, October 20, 2025, with the note that confidence is low and that it could be off by a factor of two. $700 million, a future that is 1% better, which is their bar for gifts to politicians, Stein-Perlman, March 27, 2026. 0.7 milliBores, a check for $7,000 on the first day of the campaign, Neyman, with the passage that explains the unit as a 0.1% better chance that Bores is elected. Panel 2, the same day, a third of the money came from the AI safety world: $488,340 from 86 people or more, against $990,132 from 307 other people. $231,440 of the $488,340 was for the general election and was paid back after the loss. A row of 86 dots, 63 of them full, for the 63 who gave exactly $7,000, the sum in the post. The 86 work at Anthropic, Open Philanthropy and 28 other groups. Panel 3, the bill, a forum writer's estimate beside the certified votes: $12 million more for Bores, at $300 a vote, is around 40,000 votes. All the votes that Bores got are 37,637. The winner has 41,940 votes. At the foot stands that it's an estimate of what ads cost and nobody paid a voter, that campaigns count the cost of a vote, too, that by April 2026 Neyman guessed five votes for $3,500, so $700 each, that $7,000 is the most that one person could give a campaign in 2025 and 2026 for a primary and a general election, that no paper shows that the 86 gave because of the post, that people at OpenAI and Google DeepMind stand with everybody else, that all of the $12 million was spent by super PACs, whose money Neyman holds to be worth maybe a quarter of early gifts, and that the winner had a super PAC, too, with $10.8 million.](CARD__v3.png)
 
-The older card stands beside it ([CARD.png](CARD.png)): the words now say 2025 and 2026, and the numbers are the same.
+Two older cards stand beside it. [CARD__v2.png](CARD__v2.png) has the forum writer's early count of the votes in panel 3, and [CARD.png](CARD.png) has it, too.
 
 Eric Neyman and Zach Stein-Perlman run a [working group](https://www.lesswrong.com/posts/eBfuqL3YQfeM6cBEs/effective-giving-in-politics-spending-better-for-ai-safety) that advises AI safety donors on politicians. On LessWrong, the forum of the AI safety world, they've published what they think political money buys: how much it takes to win one more voter, to make a win more likely, and to make the future 1% better.
 
@@ -45,6 +45,8 @@ On that day Bores started running for Congress and Neyman published [the post](h
 | --- | ---: | ---: | ---: |
 | the AI safety world | 86 | $488,340 | 63 |
 | everybody else | 307 | $990,132 | 113 |
+
+$231,440 of the $488,340 was for the general election and $256,900 for the primary. Bores lost the primary, and on August 6, 2026 the campaign paid all of the $231,440 back ([its report for July to September 2026](https://docquery.fec.gov/dcdev/posted/2024825.fec)).
 
 "The AI safety world" means people who list one of [47 employers](data/employers.tsv) in the campaign's report, from Anthropic and Open Philanthropy to small groups. People at OpenAI and Google DeepMind aren't in it. 86 is the least it can be, because some spellings aren't in our list, such as "MIRI", "Longview" and "CEA". Neyman is one of the 86, with $7,000, as the post had said.
 
@@ -94,6 +96,15 @@ Bores lost the primary on June 23, 2026. In November [another writer](https://ww
 | All the votes that Bores got | around 35,800 | "Bores received around 35,800 votes in total" |
 | Votes for the winner, Micah Lasher | 40,100 | "lost to Micah Lasher, who received 40,100." |
 
+The writer's two vote counts are early ones. The New York City Board of Elections certified the count on July 14, 2026 ([page 10](https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary%20Election/01101600012New%20York%20Democratic%20Representative%20in%20Congress%2012th%20Congressional%20District%20Recap.pdf)):
+
+|  | Votes |
+| --- | ---: |
+| Alex Bores, certified | 37,637 |
+| Micah Lasher, certified | 41,940 |
+
+The card shows the certified votes.
+
 It isn't an exact test. All of that money was spent by super PACs. [Our count of their ads](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/alex_bores_ads_for_and_against) has $21.1 million for Bores and $8.2 million against. The $300 was for ads by the campaign itself, and in the same post Neyman wrote that super PAC money is "less effective (maybe by a factor of 4) than early donations". The number was also for one more voter at the margin and not for all of them. And the winner had help, too, $10.8 million from another super PAC.
 
 ## In 2019
@@ -102,7 +113,7 @@ Six years before, Neyman wrote on [a blog of his own](https://ericneyman.blog/20
 
 ## The tables and the sources
 
-- **The tables:** [the price list](tables/price_list.tsv), [the first day](tables/first_day.tsv), [by employer](tables/by_employer.tsv), [the bill](tables/the_bill.tsv), [every quotation](tables/quotations.tsv).
+- **The tables:** [the price list](tables/price_list.tsv), [the first day](tables/first_day.tsv), [by employer](tables/by_employer.tsv), [the bill](tables/the_bill.tsv), [the certified votes](tables/certified_votes.tsv), [the first day by election](tables/first_day_by_election.tsv), [every quotation](tables/quotations.tsv).
 - **The report:** [the campaign's report for October to December 2025](https://docquery.fec.gov/dcdev/posted/1958064.fec).
 - **More of what they wrote:** [the scale](https://www.lesswrong.com/posts/eLcjjXcmFE32jf5FJ/my-cost-effectiveness-unit), [an update on Bores in April 2026](https://www.lesswrong.com/posts/pjSKdcBjfvjGexr6A/update-on-the-alex-bores-campaign), where a check for $3,500 is worth "about five votes", [after the loss](https://www.lesswrong.com/posts/aCQe8FQJXBtfkESoR/vaniver-s-shortform?commentId=rx9EuXoXEof9Huymd).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
