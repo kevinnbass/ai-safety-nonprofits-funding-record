@@ -9,14 +9,14 @@
    {
     "color": "#a9b2bf",
     "label": "all of these together",
-    "n": 360378
+    "n": 363428
    }
   ],
   "bars_line": "To these governors in eight states, from people who list as employer:",
   "bars_note": "Google, Microsoft, OpenAI, Amazon, Nvidia, Meta, Apple and Musk’s companies",
   "foot": [
-   "The twelve list Anthropic as their employer. In Maryland and Tennessee we don’t have",
-   "every gift, so the bars show the other eight states. In most states it’s a small",
+   "The twelve list Anthropic as their employer. For Maryland and Tennessee no file here",
+   "has every gift, so the bars show the other eight states. In most states it’s a small",
    "part of the candidate’s money, and the executive chair of Ripple gave $1.8 million",
    "to the governor of Pennsylvania. Six of the ten take office in January 2027, one of",
    "the ten is a Republican. Nothing here says that Anthropic asked for it.",
@@ -109,19 +109,19 @@
    "box": [
     130,
     3176,
-    2471,
+    2600,
     3243
    ],
-   "text": "every gift, so the bars show the other eight states. In most states it’s a small"
+   "text": "has every gift, so the bars show the other eight states. In most states it’s a small"
   },
   {
    "box": [
     130,
     3083,
-    2789,
+    2749,
     3150
    ],
-   "text": "The twelve list Anthropic as their employer. In Maryland and Tennessee we don’t have"
+   "text": "The twelve list Anthropic as their employer. For Maryland and Tennessee no file here"
   },
   {
    "box": [
@@ -719,12 +719,12 @@
   },
   {
    "box": [
-    1411,
+    1413,
     2522,
-    1894,
+    1896,
     2622
    ],
-   "text": "$360,378"
+   "text": "$363,428"
   },
   {
    "box": [
@@ -1387,7 +1387,7 @@
    "box": [
     1110,
     2521,
-    1385,
+    1387,
     2621
    ],
    "name": "the bar all of these together"

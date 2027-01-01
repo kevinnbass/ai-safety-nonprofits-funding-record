@@ -42,7 +42,7 @@ for x in re.findall(r'"([^"\n]+)"',body):
 D={'S10':'April 24, 2025','S9':'August 15, 2025','S7':'November 4, 2025','S8':'February 25, 2026'}
 for i,d in D.items(): need(f"([{d}]({K[i]['address']}))"); d in K[i]['what'] or bad('the day of '+i)
 for x in re.findall(r'(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, 20\d\d',body):
-    if x not in set(D.values())|{'January 5, 2026','August 26, 2026'}: bad('date '+x)
+    if x not in set(D.values())|{'January 5, 2026','August 25, 2026'}: bad('date '+x)
 if '--papers' in sys.argv:
     P=Path(sys.argv[sys.argv.index('--papers')+1]); by={hashlib.sha256(p.read_bytes()).hexdigest():p for p in P.rglob('*') if p.is_file()}; norm=lambda t:re.sub(r'[\s\u200b\u2060\u00ad]+','',re.sub(r'\u2010\s*','',flat(t))); n=0; C={}
     def text(i,page='',gap=''):

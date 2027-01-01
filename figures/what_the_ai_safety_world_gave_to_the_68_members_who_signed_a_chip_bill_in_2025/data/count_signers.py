@@ -1,6 +1,6 @@
 """Counts it again out of the two tables: python3 -I data/count_signers.py
 tables/gifts_2025.tsv has every gift of the AI safety world to a member of Congress in 2025, $500 and more.
-tables/other_ai_signatures.tsv has every name that was put on one of 142 other bills about AI in 2025.
+tables/other_ai_signatures.tsv has every name that was put on one of 142 other bills and resolutions about AI in 2025.
 tables/members.tsv has all 553 members, the day of the first signature and what everybody else gave."""
 import collections, random
 from pathlib import Path
@@ -36,7 +36,7 @@ def count(deals=2000):
         out.append((f'{c[1]}s in the {c[0]}, 2025', len(y), mean(map(got, y)), len(n), mean(map(got, n))))
     # those who signed another bill about AI and none of the ten, and those who signed neither
     A, Z = [m for m in N if int(m['other_ai_bills_2025'])], [m for m in N if not int(m['other_ai_bills_2025'])]
-    three = [(name, len(g), mean(map(got, g)), sum(got(m) > 0 for m in g)) for name, g in (('signed one of the ten chip control bills', Y), ('signed another bill about AI, and none of the ten', A), ('signed neither', Z))]
+    three = [(name, len(g), mean(map(got, g)), sum(got(m) > 0 for m in g)) for name, g in (('signed one of the ten chip control bills', Y), ('signed another bill or resolution about AI, and none of the ten', A), ('signed neither', Z))]
     # every other AI bill by itself, when it has 12 names or more: its signers against all others
     on = collections.defaultdict(set)
     for s in rows('other_ai_signatures.tsv'):

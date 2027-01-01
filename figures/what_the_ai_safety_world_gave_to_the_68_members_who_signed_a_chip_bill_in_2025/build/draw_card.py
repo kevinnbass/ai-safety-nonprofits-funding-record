@@ -95,7 +95,7 @@ def draw():
     y += 180
     bar(y, mx + 1000, 1950, 'The 485 others', dollars(a['average_for_the_others']), 11122, a['average_for_the_others'], GREY, INK, 150, 84)
     y += 180
-    bar(y, mx + 1000, 1950, '  277 of them: other AI bills', 2313, 11122, '$2,313', HAIR, SEC, 84, 60)
+    bar(y, mx + 1000, 1950, '  277 of them: other AI measures', 2313, 11122, '$2,313', HAIR, SEC, 84, 60)
     y += 104
     bar(y, mx + 1000, 1950, '  208 of them: neither', 633, 11122, '$633', HAIR, SEC, 84, 60)
     y += 132
@@ -104,7 +104,7 @@ def draw():
     title(y, '2  One member in eight, almost half of the money')
     y += 144
     full = W - 2 * mx - 700
-    for name, part, left, right in (('All members', 68 / 553, '68', '485'), ('The money', 0.495, '$756,279', '$772,347')):
+    for name, part, left, right in (('The members', 68 / 553, '68', '485'), ('The money', 0.495, '$756,279', '$772,347')):
         D.text((mx, y + 26), name, font=sans(54, 600), fill=INK)
         x0, cut = mx + 700, mx + 700 + round(full * part)
         D.rectangle((x0, y, cut - 5, y + 118), fill=ACC)

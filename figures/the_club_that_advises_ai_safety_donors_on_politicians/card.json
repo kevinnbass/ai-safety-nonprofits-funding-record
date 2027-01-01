@@ -2,7 +2,7 @@
  "card": {
   "accent": "2026-03",
   "beside": [
-   "Each block is one check of $1,200,",
+   "Each block is one gift of $1,200,",
    "the most that one person may give,",
    "from the San Francisco Bay Area."
   ],
@@ -121,13 +121,13 @@
    }
   ],
   "foot": [
-   "The checks are public and within the legal limit. At least one of the 13 worked at",
+   "The gifts are public and within the legal limit. At least one of the 13 worked at",
    "Anthropic, one was a director at Coefficient Giving. PACs funded by tech executives",
    "on the other side have raised over $100 million. Form read on Dec. 24, 2026, months",
    "to October 2026. Sources: safeai.org, Delaware, FEC, San Francisco Standard."
   ],
   "form": "The form of Citizens for Safe AI, three of its seven questions:",
-  "head": "In Delaware: 13 checks from the Bay Area in 12 days",
+  "head": "In Delaware: 13 gifts from the Bay Area in 12 days",
   "high": 3750,
   "kind": "club",
   "labels": [
@@ -277,10 +277,10 @@
    "box": [
     130,
     3283,
-    2597,
+    2504,
     3351
    ],
-   "text": "The checks are public and within the legal limit. At least one of the 13 worked at"
+   "text": "The gifts are public and within the legal limit. At least one of the 13 worked at"
   },
   {
    "box": [
@@ -295,10 +295,10 @@
    "box": [
     130,
     2224,
-    2111,
-    2303
+    2004,
+    2304
    ],
-   "text": "In Delaware: 13 checks from the Bay Area in 12 days"
+   "text": "In Delaware: 13 gifts from the Bay Area in 12 days"
   },
   {
    "box": [
@@ -385,10 +385,10 @@
    "box": [
     130,
     2573,
-    1030,
-    2632
+    953,
+    2636
    ],
-   "text": "Each block is one check of $1,200,"
+   "text": "Each block is one gift of $1,200,"
   },
   {
    "box": [

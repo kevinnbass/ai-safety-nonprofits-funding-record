@@ -29,24 +29,24 @@ The ten states have 107,160,116 of 341,784,857 Americans, by the [Census Bureau'
 
 ## The same governors and the other companies
 
-Eight of the ten states give out a file with every gift. In these eight files everybody was counted who gave to the governor since January 1, 2025 and has one of these companies in the box for the employer:
+Eight of the ten states give out a file with every gift. In these eight files everybody was counted who gave to the governor since January 1, 2025 and has one of these companies in the box for the employer. Somebody who got the whole gift back isn't counted:
 
 | Employer | People | Dollars to the eight governors |
 |---|---|---|
 | Anthropic | 33 | $1,481,075.00 |
-| Google | 107 | $127,507.09 |
+| Google | 103 | $128,607.09 |
 | Microsoft | 53 | $63,051.77 |
 | OpenAI | 9 | $53,219.23 |
 | Amazon | 82 | $36,109.42 |
-| Nvidia | 24 | $29,396.83 |
-| Meta | 31 | $14,460.00 |
+| Nvidia | 24 | $30,846.83 |
+| Meta | 30 | $14,960.00 |
 | Apple | 54 | $32,612.85 |
 | Tesla, SpaceX, xAI and Neuralink | 4 | $4,021.00 |
-| **the eight others together** | 364 | $360,378.19 |
+| **the eight others together** | 359 | $363,428.19 |
 
 So people who list Anthropic gave 4.1 times as much as the people of all these others together. Anthropic [says](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) that it had "approximately 5,300 employees worldwide". Alphabet, the parent company of Google, [had 204,757](https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/GOOG-10-Q-Q3-2026.pdf).
 
-**Others gave a lot, too.** Chris Larsen, the executive chair of Ripple, gave the governor of Pennsylvania $1,800,000.00 in four gifts, by the state's files of [2025](https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/campaign-finance/campaign-finance-data/2025.zip) and [2026](https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/campaign-finance/campaign-finance-data/2026.zip): $100,000.00 on June 26, 2025, $100,000.00 on December 3, 2025, $1,000,000.00 on March 24, 2026, as Christian Larsen, and $600,000.00 on October 22, 2026. The file has both first names, and by our reading it's one person. All people together gave the eight governors $139,071,566.96. In most of these states the money from Anthropic's people is a small part, and Alaska is where it's largest:
+**Others gave a lot, too.** Chris Larsen, the executive chair of Ripple, gave the governor of Pennsylvania $1,800,000.00 in four gifts, by the state's files of [2025](https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/campaign-finance/campaign-finance-data/2025.zip) and [2026](https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/campaign-finance/campaign-finance-data/2026.zip): $100,000.00 on June 26, 2025, $100,000.00 on December 3, 2025, $1,000,000.00 on March 24, 2026, as Christian Larsen, and $600,000.00 on October 22, 2026. The file has both first names, and by our reading it's one person. All people together gave the eight governors $139,502,571.48. In most of these states the money from Anthropic's people is a small part, and Alaska is where it's largest:
 
 | State | From people who list Anthropic | From all people |
 |---|---|---|
@@ -56,7 +56,7 @@ So people who list Anthropic gave 4.1 times as much as the people of all these o
 | Michigan | $28,975.00 | $14,397,733.73 |
 | Minnesota | $38,000.00 | $9,852,552.61 |
 | Georgia | $15,900.00 | $7,885,033.57 |
-| Colorado | $23,900.00 | $8,384,204.67 |
+| Colorado | $23,900.00 | $8,815,209.19 |
 | Massachusetts | $8,000.00 | $7,872,139.26 |
 
 ## The most that one person may give

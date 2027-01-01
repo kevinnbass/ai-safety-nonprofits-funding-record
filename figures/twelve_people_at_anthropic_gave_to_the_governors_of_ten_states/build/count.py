@@ -75,7 +75,7 @@ def main():
     # the companies and the eight files
     if [c['company'] for c in C]!=lib.COMPANIES+['the eight others together'] or [e['state'] for e in E8]!=lib.EIGHT: bad('the companies')
     o=[c for c in C if c['company'] not in ('Anthropic','the eight others together')]
-    if C and ((C[-1]['people'],C[-1]['dollars'])!=(str(sum(int(c['people']) for c in o)),m(tot(o))) or m(sum(float(e['dollars_of_people_who_list_anthropic']) for e in E8))!=C[0]['dollars'] or tuple(C[0].values())!=('Anthropic','33','1481075.00') or tuple(C[-1].values())[1:]!=('364','360378.19')): bad('the sums of the companies')
+    if C and ((C[-1]['people'],C[-1]['dollars'])!=(str(sum(int(c['people']) for c in o)),m(tot(o))) or m(sum(float(e['dollars_of_people_who_list_anthropic']) for e in E8))!=C[0]['dollars'] or tuple(C[0].values())!=('Anthropic','33','1481075.00') or tuple(C[-1].values())[1:]!=('359','363428.19')): bad('the sums of the companies')
     for c in C: need(f"| {'**'+c['company']+'**' if c['company'].startswith('the') else c['company'].replace('Musk','Tesla, SpaceX, xAI and Neuralink')} | {c['people']} | {usd(c['dollars'])} |")
     for e in E8:
         if float(e['dollars_of_people_who_list_anthropic'])<sum(IN[e['state']].values())-.005: bad('less from Anthropic than from the twelve: '+e['state'])

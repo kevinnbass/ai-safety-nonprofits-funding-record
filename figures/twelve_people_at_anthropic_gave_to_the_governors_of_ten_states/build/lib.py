@@ -33,7 +33,7 @@ def rows(st,P):
     elif st=='CO':
         for p in P:
             for r in csv.DictReader(tx(p,members(p,'contributiondata')[0])):
-                if r['ContributorType']=='Individual' and r['Amended']!='Y' and W in r['CommitteeName'].lower() and r['ContributionDate']>='2025': yield r['ContributionAmount'],r['LastName'],r['FirstName'],r['Employer']
+                if r['ContributorType']=='Individual' and W in r['CommitteeName'].lower() and r['ContributionDate']>='2025': yield r['ContributionAmount'],r['LastName'],r['FirstName'],r['Employer']  # a gift marked as amended stays in, because its refund stands as a line of its own with a minus
     elif st=='GA':
         for p in P:
             f=open(p,encoding='utf-8-sig',errors='replace',newline=''); f.readline()
@@ -65,12 +65,12 @@ def rows(st,P):
                     for i in '123':
                         if (r['CONTDATE'+i] or '')>='2025': l,x=split(r['CONTRIBUTOR'] or '?'); yield r['CONTAMT'+i],l,x,r['ENAME']
 def compare(st,P):
-    """{company: [dollars, set of people]} and all dollars of people to this governor"""
-    C={k:[0.0,set()] for k in COMPANIES}; T=0.0
+    """{company: [dollars, set of people who didn't get all of it back]} and all dollars of people to this governor"""
+    C={k:[0.0,{}] for k in COMPANIES}; T=0.0
     for a,l,f,e in rows(st,P):
         a=float(str(a).replace('$','').replace(',','').replace('(','-').replace(')','') or 0); T+=a; k=company(' '.join((e or '').replace('"','').split()))
-        if k: C[k][0]+=a; C[k][1].add((re.sub('[^a-z]','',l.lower()),re.sub('[^a-z]','',f.lower())[:2]))
-    return {k:(round(v[0],2),v[1]) for k,v in C.items()},round(T,2)
+        if k: C[k][0]+=a; n=(re.sub('[^a-z]','',l.lower()),re.sub('[^a-z]','',f.lower())[:2]); C[k][1][n]=C[k][1].get(n,0)+a
+    return {k:(round(v[0],2),{n for n,d in v[1].items() if d>.004}) for k,v in C.items()},round(T,2)
 FILES=dict(AK=['S55','S1'],CA=['S2'],CO=['S3','S4'],GA=['S5','S6','S7','S8'],MA=['S9','S10'],MI=['S56','S11'],MN=['S12'],PA=['S57','S13'])
 SAVED=dict(S1='ak_2026.csv',S2='ca_dbwebexport.zip',S3='co_2025.zip',S4='co_2026.zip',S5='ga_2025-01.csv',S6='ga_2026-01.csv',S7='ga_2026-07.csv',S8='ga_2026-10.csv',S9='ma_2025.zip',S10='ma_2026.zip',S11='mi_2026.zip',S12='mn_all.csv',S13='pa_2026.zip',S55='ak_2025.csv',S56='mi_2025.zip',S57='pa_2025.zip')
 def files(folder,st): return [str(folder/SAVED[i]) for i in FILES[st]]

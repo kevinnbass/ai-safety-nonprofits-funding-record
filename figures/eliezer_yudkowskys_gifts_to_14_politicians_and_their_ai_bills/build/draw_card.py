@@ -14,12 +14,12 @@ SUB = 'His gifts to politicians since October 2025, $62,787 to eight Republicans
 MONTH = dict(zip(('01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'), ('Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.')))
 GROUPS = (('the bill', '1  The bill came first, then his money: 8'), ('the money', '2  His money came first, then the first AI bill: 3'), ('no bill', '3  No AI bill of their own: 3'))
 MORE = {'Ted Lieu': '. Later: AI Kill Switch Act, July 23, 2026', 'George Whitesides': '. Then: Self-Improving AI Monitoring Act, Aug. 27, 2026'}
-ZERO = "Whitesides had signed no House bill with AI or chips in its title in almost 16 months. The first came two days after the gift, and by Christmas it was 15. Of the 119 members who stood at zero that day, nobody else signed that many; the next one has 7."
+ZERO = "Whitesides had signed no House bill with AI or chips in its title in almost 16 months. The first came two days after the gift, and by Christmas it was 15. Of the 166 members who stood at zero that day, nobody else signed that many; the next one has 7."
 SHORT = {'Artificial General Intelligence Steering Committee': 'a bill for an Artificial General Intelligence Steering Committee', 'AI Threat Output and Monitoring Incident Containment Act': 'a bill to test AI for nuclear dangers', "RAISE Act, New York's AI law": "RAISE Act, New York's AI law"}
 QUESTION = ('A reader on the forum LessWrong, April 6, 2023', '"Suppose China and Russia accepted the Yudkowsky\'s initiative. But the USA is not. Would you support to bomb a American data center?"')
 ANSWER = ('Eliezer Yudkowsky, April 9, 2023', '"If diplomacy failed, but yes, sure.', "I've previously wished out loud for China to sabotage US AI projects in retaliation for chip export controls, in the hopes that if all the countries sabotage all the other countries' AI projects, maybe Earth as a whole can \"uncoordinate\" to not build AI even if Earth can't coordinate.\"")
 FOOT = ("It's his own money, it's legal, and nothing shows that a gift had to do with a bill. The bill in panel 1 and 2 is one that the politician brought in, by its title; Moran and Maloy had signed AI bills of other people before, and Whitesides had written to the Pentagon against its ultimatum to Anthropic in February 2026. "
-        "In the sums: $5,000 to Whitesides's PAC, $1,000 to Schiff's PAC, joint funds of Wittman and McCormick, and $3,500 that Bores's campaign sent back in August 2026, after a lost primary. The reader's question was for everybody on the forum. Yudkowsky means governments, after a treaty, and is against violence by anybody else.")
+        "In the sums: $5,000 to Whitesides's PAC, $1,000 to Schiff's PAC, $1,000 to McCormick's PAC, Wittman's joint fund, and $3,500 that Bores's campaign sent back in August 2026, after a lost primary. The reader's question was for everybody on the forum. Yudkowsky means governments, after a treaty, and is against violence by anybody else.")
 SOURCES = "Sources: 16 reports to the Federal Election Commission; Congress's records on all House bills since January 2025; New York State Assembly; LessWrong, April 2023."
 
 
@@ -41,7 +41,7 @@ def members():
     lines = [x.split('\t') for x in (O / 'data/every_member.tsv').read_text(encoding='utf-8').rstrip('\n').split('\n')][1:]
     zero = sorted((int(c) for _, b, c in lines if b == '0'), reverse=True)
     who = next(x for x in lines if 'Whitesides' in x[0])
-    if (len(zero), zero[0], zero[1], who[1], who[2]) != (119, 15, 7, '0', '15'):
+    if (len(zero), zero[0], zero[1], who[1], who[2]) != (166, 15, 7, '0', '15'):
         raise ValueError('the count of the members')
 
 
