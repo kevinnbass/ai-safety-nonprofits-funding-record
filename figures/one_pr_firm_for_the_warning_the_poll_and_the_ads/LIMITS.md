@@ -5,7 +5,10 @@
 - **The warnings are Harris's own.** Nothing here says that the fear is made up or that the danger isn't there.
 - **Most of the ads weren't in the fall.** The money was spent from February to June, above all for Alex Bores in New York's primary. Two payments are from October.
 - **Nobody hid it.** The PAC's reports are public, the firm's newsletters are on its website, and nobody here knows what the firm told the reporter of Tech.co.
-- **One payment came back.** The table of the ads by candidate is without the $57,720.00 that the firm paid back on April 27, 2026. The table of the reports is as filed.
+- **The months are months of payment.** The chart counts a payment on the day on which it was made. By the same report, the ads paid for in June came out from June 9 to 23.
+- **Only ads for or against a candidate are in the bars.** The PAC also paid the firm $40,000 in every month from April to November 2026 for communications services. In March it paid the firm for ads marked "Non IE", and $979,408.33 of that came back on March 31. March is $0 on the chart because its three payments for ads against Jesse Jackson Jr. are listed at $0.00.
+- **The poll asked about more than AI.** It has questions on trust, data centers and the election, too. "AI fear poll" on the chart is our short name. The firm's newsletter calls it "a new poll on what voters fear about AI".
+- **One payment came back.** The chart of the months and the table of the ads by candidate are without the $57,720.00 that the firm paid back on April 27, 2026. The table of the reports is as filed.
 - **Air time isn't the firm's pay.** The reports show whom the PAC paid. What the firm kept isn't in them.
 - **Clients then and now.** The tax returns end in June and December 2025. The last paper here in which the firm calls Harris a client is of May 7, 2026. Who its clients were in October 2026 isn't known here.
 - **Another test had another result.** In a test of October 2025 by other people, warnings about the end of the world were the weakest ones when people were asked what would make them act. That's another question. Worry is one thing, and acting on it another.

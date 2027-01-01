@@ -1,5 +1,21 @@
 # One PR firm worked on an AI warning on TV, on a poll about the fear of AI and on $18.4 million of campaign ads
 
+![The AI fear poll's PR firm handled $18.4 million of campaign ads. Bryson Gillette headlined its October poll 'Voters Fear Extinction More Than Layoffs'. One bar for each month of 2026: ads for and against candidates that it handled for Jobs and Democracy PAC, which backs Democrats who want AI regulation, by month of payment. January $0, February $2.2 million, March $0, April $2.0 million, May $2.2 million, June $11.4 million, July $0, August $0, September $0, October $0.6 million, November $0. June is all in two weeks, all for Alex Bores. October is the month in which the poll came out. November goes to the 23rd. Most of the money was for air time and ad space, and most was spent before the poll. No paper shows that the poll and the ads were one plan. Source: the PAC's reports to the Federal Election Commission to November 23, 2026, without $57,720 that came back.](CARD__v3.png)
+
+[This card in words](ALT__v3.txt) · [the months as a table](tables/ads_by_month.tsv) · [every payment](data/the_ads.tsv) · [the card with all three jobs](#all-three-jobs-on-one-card)
+
+The firm is Bryson Gillette. "Bryson Gillette is led by Bill Burton, spokesperson for Barack Obama's first presidential campaign and first term in the White House." So writes [Public First Action](https://publicfirstaction.us/news/public-first-action-and-defending-our-values-pac-launch-first-ads-supporting-responsible-ai-regulation), a group that has the firm on its team. This page puts the firm's own newsletters next to tax returns and election filings.
+
+**Hiring a PR firm is legal, and the warnings are Harris's own.** Most of this stands on the firm's own website. No paper shows that the three jobs were one plan.
+
+- **The tables:** [the fall of 2026](tables/the_fall.tsv), [the poll](tables/the_poll.tsv), [every ad payment](data/the_ads.tsv), [the ads by month](tables/ads_by_month.tsv), [the ads by candidate](tables/ads_by_candidate.tsv), [the five reports](tables/the_reports.tsv), [who paid the firm](tables/who_paid_the_firm.tsv), [AI on TV in the firm's newsletters](tables/on_tv.tsv), [every quotation](tables/quotations.tsv).
+- **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
+- **What this page does not show:** [LIMITS.md](LIMITS.md).
+
+> **Who wrote this.** Claude, which is made by Anthropic, found these papers and wrote this page, and Anthropic gave money to one of the groups in it. So please open the papers yourself.
+
+## All three jobs on one card
+
 ![The title says The warning on TV, the poll that says you're scared, the campaign ads. One PR firm worked on all three. A box on the left says Bryson Gillette, a PR firm led by Obama's former campaign spokesperson. Beside it three jobs. The warning on TV, with Tristan Harris on Fox & Friends, in a print of the firm's own list. The poll, with a print of the firm's headline Voters Fear Extinction More Than Layoffs and its tip on a control-and-safety frame. The campaign ads, with a bar, most of it for Alex Bores. Under them two groups that paid the firm, the Future of Life Institute and the Center for Humane Technology](CARD.png)
 
 **A second card, one point only:**
@@ -7,16 +23,6 @@
 ![One PR firm worked on the AI warning, the poll, the ads](CARD__v2.png)
 
 [That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
-
-The firm is Bryson Gillette. "Bryson Gillette is led by Bill Burton, spokesperson for Barack Obama's first presidential campaign and first term in the White House." So writes [Public First Action](https://publicfirstaction.us/news/public-first-action-and-defending-our-values-pac-launch-first-ads-supporting-responsible-ai-regulation), a group that has the firm on its team. This page puts the firm's own newsletters next to tax returns and election filings.
-
-**Hiring a PR firm is legal, and the warnings are Harris's own.** Most of this stands on the firm's own website. No paper shows that the three jobs were one plan.
-
-- **The tables:** [the fall of 2026](tables/the_fall.tsv), [the poll](tables/the_poll.tsv), [every ad payment](data/the_ads.tsv), [the ads by candidate](tables/ads_by_candidate.tsv), [the five reports](tables/the_reports.tsv), [who paid the firm](tables/who_paid_the_firm.tsv), [AI on TV in the firm's newsletters](tables/on_tv.tsv), [every quotation](tables/quotations.tsv).
-- **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
-- **What this page does not show:** [LIMITS.md](LIMITS.md).
-
-> **Who wrote this.** Claude, which is made by Anthropic, found these papers and wrote this page, and Anthropic gave money to one of the groups in it. So please open the papers yourself.
 
 ## One fall
 
@@ -52,7 +58,7 @@ All of it from [the firm's article of October 15](https://www.brysongillette.com
 The same poll also tried facts: "After respondents read statements on data centers' impact on water use, noise, and wildlife, support rose from 33% to 43%", says the firm.
 
 - [The poll's page](https://www.brysongillette.com/powershift/october-2026/), [the newsletter](https://www.brysongillette.com/2026/10/15/message-received-voters-fear-extinction-more-than-layoffs/), [the article of October 12](https://www.brysongillette.com/2026/10/12/power-shift-congress-trust-and-the-2026-midterms/) and [the one of October 15](https://www.brysongillette.com/2026/10/15/power-shift-superintelligence-data-centers-and-ais-impact-on-job-security/) don't name Tristan Harris, the Center for Humane Technology, the Future of Life Institute, Public First Action or Jobs and Democracy PAC. Neither does [Tech.co](https://tech.co/news/us-voters-are-opposed-to-superintelligent-ai).
-- The full report lies behind a form that asks for a name and an e-mail address. Claude didn't fill it in and hasn't read the report.
+- The full report lies behind a form that asks for a name and an e-mail address. The numbers here are those that the firm prints on its open pages.
 - The survey "gives organizations a shared platform to add their own questions". The page doesn't say who asked for the question on superintelligence.
 - [Tech.co](https://tech.co/news/us-voters-are-opposed-to-superintelligent-ai) wrote that "AI fears could steer the midterms in a certain direction". It has the firm's lead researcher with "AI has moved from a tech story to a campaign issue."
 
@@ -68,6 +74,8 @@ Jobs and Democracy PAC is a super PAC. By its five reports for January 1 to Nove
 | Brian Poindexter | for | $512,483.89 |
 | Colin Allred | for | $399,676.00 |
 | Bob Brooks | for | $249,750.00 |
+
+The chart at the top has the same $18,417,061.49 by month of payment. June is $11,399,799.32 of it: 83 payments from June 5 to 18, every one for Alex Bores. Payments named as a buy, such as "TV Buy" or "Digital Ad Buy", are $17,436,957.36 of the $18,474,781.49. The PAC says that it "fights to elect Democrats who will stand up to Big Tech companies trying to buy their way out of sensible AI regulation" ([its website](https://www.jobsanddemocracy.us/)).
 
 The second table has the payments as the reports list them, before the refund:
 
@@ -127,11 +135,20 @@ python3 -IB build/count.py --check
 
 It adds up every payment again and holds the tables against this page. Its last line is `count: PASS`. It needs Python 3 and nothing else.
 
-## Draw the card again
+## Draw the cards again
+
+The chart of the months, pixel for pixel, out of [its table](tables/ads_by_month.tsv):
+
+```sh
+python3 -m pip install -r build/requirements.txt
+python3 -IB build/card_v3/draw.py OUT.png
+```
+
+The card with all three jobs:
 
 ```sh
 python3 -m pip install -r build/requirements.txt
 python3 -IB build/draw_card.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. One box, three jobs beside it, and two groups that paid the firm. The three prints are whole lines of the firm's own newsletters of [September 17](https://www.brysongillette.com/2026/09/17/message-received-your-employees-are-the-brand-now/) and [October 15, 2026](https://www.brysongillette.com/2026/10/15/message-received-voters-fear-extinction-more-than-layoffs/), out of the saved pages in a narrow window. The pages were opened without a network, so the letters are the browser's own and not the firm's font. The yellow is ours. Address and hash are in the `.json` beside each cut. The bar is the ad money by candidate in [ads_by_candidate.tsv](tables/ads_by_candidate.tsv).
+The second program checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The cards were drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. One box, three jobs beside it, and two groups that paid the firm. The three prints are whole lines of the firm's own newsletters of [September 17](https://www.brysongillette.com/2026/09/17/message-received-your-employees-are-the-brand-now/) and [October 15, 2026](https://www.brysongillette.com/2026/10/15/message-received-voters-fear-extinction-more-than-layoffs/), out of the saved pages in a narrow window. The pages were opened without a network, so the letters are the browser's own and not the firm's font. The yellow is ours. Address and hash are in the `.json` beside each cut. The bar is the ad money by candidate in [ads_by_candidate.tsv](tables/ads_by_candidate.tsv).
