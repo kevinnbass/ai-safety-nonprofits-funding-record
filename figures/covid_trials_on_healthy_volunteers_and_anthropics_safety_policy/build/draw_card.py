@@ -108,7 +108,7 @@ def draw():
             D.ellipse((cx - r, cy - r, cx + r, cy + r), fill=PAPER, outline=GREY, width=8)
     y += 2 * 196 + 6
     x = mx
-    for col, line, big, word in (((ACCT, ACC), None, '18', 'infected'), (ACCT, None, '13', 'of them lost their smell for a while'), (PAPER, GREY, '18', 'not infected')):
+    for col, line, big, word in (((ACCT, ACC), None, '18', 'infected'), (ACCT, None, '13', 'of them lost their smell for a while, by Imperial\'s count'), (PAPER, GREY, '18', 'not infected')):
         if isinstance(col, tuple):
             D.ellipse((x, y + 44, x + 62, y + 106), fill=col[0])
             x += 74
