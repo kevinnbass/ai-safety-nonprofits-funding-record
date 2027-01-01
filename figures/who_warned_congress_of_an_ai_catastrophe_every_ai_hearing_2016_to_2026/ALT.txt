@@ -6,7 +6,7 @@ Congress held 158 hearings in this count from 2016 through 2026. Each square rep
 
 For witnesses from Anthropic or from organizations funded by Dustin Moskovitz’s giving, 14 of 58 squares are red, or 24%. In the group with neither connection, 20 red squares among 439 appearances, or 5%. The squares in both groups are the same size. The rates before rounding to whole percentages were 24.1% and 4.6%.
 
-Funding means an award from Open Philanthropy (now Coefficient Giving) or Good Ventures, the giving of Dustin Moskovitz and Cari Tuna, in the five years before the hearing. Eight appearances with older funding stand apart, including one clear warning. A majority of two or three AI readers judged that the witness warned of mass death, AI making weapons of mass destruction easier to build or use, or loss of human control over AI.
+Funding means an award from Open Philanthropy (now Coefficient Giving) or Good Ventures, the giving of Dustin Moskovitz and Cari Tuna, in the five years before the hearing. Eight appearances with older funding stand apart, including one clear warning. A majority of two or three AI readers judged that the witness warned of mass death, AI making weapons of mass destruction easier to build or use, loss of human control over AI, or a danger the witness called catastrophic or existential. Twelve appearances without a usable reading are left out.
 
 CARD_2.png
 

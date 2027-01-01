@@ -10,7 +10,7 @@ Across 158 congressional hearings on AI from 2016 through 2026, outside witnesse
 
 ## Year by year
 
-One appearance means one person from outside government at one hearing. A clear warning concerns mass death, AI making it easier to build or use weapons of mass destruction, or people losing control of AI. The last three columns show clear warnings out of readable appearances. A dash means the group had no readable appearances that year.
+One appearance means one person from outside government at one hearing. A clear warning concerns mass death, AI making it easier to build or use weapons of mass destruction, people losing control of AI, or a danger from AI that the witness called catastrophic or existential without naming the harm. The last three columns show clear warnings out of readable appearances. A dash means the group had no readable appearances that year.
 
 | Year | Hearings | Outside appearances | Readable | Clear warnings | Anthropic or recently funded | Neither | Older funding |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -63,7 +63,7 @@ Five people changed groups between appearances. Greg Brockman, Ben Buchanan, Fei
 
 **Hearings.** The [register](tables/hearings.tsv) covers hearings of Congress from 2016 through 2026 with AI or artificial intelligence in the title, plus [two hearings on deepfakes](LIMITS.md). Only witnesses from outside government enter the comparison. Of 517 appearances, 505 had a usable reading and 12 did not.
 
-**Warnings.** AI readers assessed the witness’s own words in prepared statements and hearing transcripts, including answers when available. They worked without the funding labels. They first flagged possible warnings, including uses of words like “catastrophic” or “existential.” They then judged whether the witness plainly warned of one of the three dangers above. A passing reference, another person’s fear, a question from a member of Congress or economic harm alone falls short. Of the possible warnings, 30 fell short and five were uncertain. All 35 stay in the comparison.
+**Warnings.** AI readers assessed the witness’s own words in prepared statements and hearing transcripts, including answers when available. They worked without the funding labels. They first flagged possible warnings, including uses of words like “catastrophic” or “existential.” They then judged whether the witness plainly warned of one of the three dangers above, or in their own voice called AI’s danger catastrophic or existential. A passing reference, another person’s fear, a question from a member of Congress or economic harm alone falls short. Of the possible warnings, 30 fell short and five were uncertain. All 35 stay in the comparison.
 
 **Agreement.** On the 505 appearances with usable readings, the first two readers to assess each witness’s testimony agreed on whether to flag a possible warning in 496 cases (98.2%) and on whether a warning was clear in 479 (about 95%). Cohen’s kappa, which adjusts agreement for chance, was 0.92 and 0.69 respectively. A third reader gave a judgment in 52 cases. Every clear warning had the support of at least two readers. [How the readers reached a decision](LIMITS.md)
 

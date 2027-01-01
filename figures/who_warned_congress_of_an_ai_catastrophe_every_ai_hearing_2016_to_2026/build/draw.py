@@ -41,9 +41,9 @@ def card(second=False):
         a,b,c,d = (all_years[k+'_'+v] for k in labels[:2] for v in ('warnings','base'))
         assert round((a/b)/(c/d)) == 5
         lines(31,titles[0],24,26.5,655,INK,True)
-        lines(104,['Every outside witness at 158 hearings of Congress on AI,',
+        lines(104,['Outside witnesses at 158 hearings of Congress on AI,',
                    '2016 to 2026. One square is one appearance.'],12.6,15)
-        for y,name,w,n in [(149,"From Anthropic, or funded by Dustin Moskovitz's giving",a,b),
+        for y,name,w,n in [(149,"From Anthropic or a place Dustin Moskovitz funded",a,b),
                             (231,'Everybody else',c,d)]:
             box(L,y-20,R-L,0.8,RULE)
             text(L,y,name,13.8,690)
@@ -56,17 +56,17 @@ def card(second=False):
         box(L,357,R-L,.8,RULE)
         lines(375,['Funded: by Open Philanthropy (now Coefficient Giving) or',
                    'Good Ventures, the giving of Dustin Moskovitz and Cari Tuna,',
-                   'in the five years before the hearing. Eight appearances with',
-                   'older funding stand apart, one with a clear warning.'],12.1,14)
-        lines(439,['A majority of two or three AI readers judged that the',
-                   'witness warned of mass death, easier access to weapons',
-                   'of mass destruction or loss of human control over AI.'],12.1,14)
+                   'in the five years before the hearing. Left out: eight from',
+                   'places funded earlier (one warned), 12 without a reading.'],12.1,14)
+        lines(439,['At least two AI readers judged that the witness warned of',
+                   'mass death, easier weapons of mass destruction, lost control',
+                   'of AI, or a danger called catastrophic or existential.'],12.1,14)
     else:
         assert sum(y['warnings'] for y in years[:7])==1 and sum(y['warnings'] for y in years[7:-2])==34
         text(L,23,'U.S. CONGRESS    /    AI HEARINGS    /    2016–2026',11.6,690,SEC)
         lines(60,titles[1],32,32,655,INK,True)
         text(L,117,'One square per clear warning of AI catastrophe',14.3,670)
-        for j,(label,color) in enumerate(zip(("From Anthropic, or funded by Moskovitz's giving",'Everybody else','Older funding'),colors)):
+        for j,(label,color) in enumerate(zip(("From Anthropic or a place Moskovitz funded",'Everybody else','Older funding'),colors)):
             x= L if j<2 else 196
             y=138 if j==0 else 157
             box(x,y-10,10,10,color)
