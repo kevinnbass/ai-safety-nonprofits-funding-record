@@ -110,6 +110,14 @@ Folder: [figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_crimina
 
 ## Donors of the AI safety movement
 
+### He warned about AI and announced a fund to bet on it the same day
+
+![The fund's reported U.S. stocks and call options at the end of each quarter: $0.3 billion in December 2024, $20.2 billion in June 2026, $1.6 billion in September 2026](figures/he_warned_about_ai_and_announced_a_fund_to_bet_on_it_the_same_day/CARD.png)
+
+Leopold Aschenbrenner published a warning about AI on June 4, 2024 and announced an investment firm to bet on it the same day: what the fund reported to the SEC each quarter, from $0.3 billion at the end of 2024 to $20.2 billion in June 2026 and $1.6 billion in September, its own letters, and what it said about the 67 percent it lost in July 2026. What speaks against a big reading: he announced it openly, he was against pausing AI indefinitely, and the fund was still up for the year by its November letter.
+
+Folder: [figures/he_warned_about_ai_and_announced_a_fund_to_bet_on_it_the_same_day/](figures/he_warned_about_ai_and_announced_a_fund_to_bet_on_it_the_same_day/) · [LIMITS](figures/he_warned_about_ai_and_announced_a_fund_to_bet_on_it_the_same_day/LIMITS.md)
+
 ### Schumer said that dark money corrupts our elections. 85 percent of the money in the biggest super PACs for AI rules is dark money
 
 ![Chuck Schumer's words on dark money with "corrupting our elections with dark money" marked, and three bars: 85 percent, 7 percent, 5 percent.](figures/schumer_says_dark_money_corrupts_the_push_for_ai_rules_runs_on_it/CARD.png)

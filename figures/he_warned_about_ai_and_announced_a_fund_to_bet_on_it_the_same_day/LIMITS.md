@@ -1,0 +1,16 @@
+# Limits
+- **He told everybody.** The firm is in the podcast of June 4, 2024 and on the essay's own About page, which says "recently founded". June 4 is the day he announced it, not the day it was founded.
+- **The essay calls itself a forecast** ("not normative, but descriptive") and is against calls to "indefinitely pause AI" (PDF page 157). The fund bets on powerful AI, not on the government stepping in.
+- **Money was part of his answer.** Independence and a public voice were the other part.
+- **The fund did not go under.** It was up 88.5 percent for 2026 through September, by its November letter as reported by the Wall Street Journal. That number comes from a second report on the Journal's article; Reuters said it could not verify it at once. The 67 percent for July is the fund's unaudited estimate.
+- **"Most of its stocks to Citadel" is Reuters's report,** citing sources. The fund's letter says "a portion of our public portfolio" and names no buyer. The stock reports name none either.
+- **The fall from $20.2 to $1.6 billion is not a loss figure.** It is mostly positions that were gone by September. Falling prices are in it, too.
+- **Growth is not a return.** Investors kept adding money. A later form, of December 2026, is reported to show more money and more investors than the one used here.
+- **The stock reports show a part only:** U.S.-listed stocks and some options, no foreign stocks, no private stakes such as the one in Anthropic, no short sales. Options are counted at the value of the stock under them, which is far more than they cost.
+- **Options that gain when a stock falls are not on the card.** They were $8.46 billion of the $13.68 billion reported for March 2026.
+- **The U.S.-China Commission's report never names Aschenbrenner.** It came five months after the essay. That is an order of days and shows no cause. It recommends; it makes no law.
+- **The firing by OpenAI is disputed.** OpenAI cited a leak. He says it was a document on safety that he had shown to three outside researchers for feedback.
+- **The charity:** Fortune wrote that there is no evidence that anyone who worked at the FTX Future Fund knew the money was stolen or did anything illegal.
+- **The relaunch is reported, not final.** "Neither the fundraising nor the proposed return to leverage has been finalised" (Hedgeweek, November 19, 2026).
+- **Copies.** The reports of 2024 to March 2026 were read in a database of the SEC's data, those of June and September 2026 in two public copies that agree to the rounding.
+- **"The warning is the sales pitch" is an opinion** about the field. It says nothing about what he believes.
