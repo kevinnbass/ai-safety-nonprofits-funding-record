@@ -76,7 +76,7 @@ def draw():
         g.rectangle((q, yy, q+70, yy+70), fill=c)
         t(q+100, yy+54, s1, font(60, 600), right=X2-60)
         t(q+100, yy+122, s2, font(56, 500), SEC, right=X2-60)
-    y = top+4*(SQ+GAP)+120
+    y = top+5*(SQ+GAP)+150
     for s, who in QUOTES:
         y = wrap(L, y, s, font(92, 480, True), 104, INK, X2-110)
         y += 78
@@ -86,7 +86,7 @@ def draw():
     g.line((L, y-64, R, y-64), fill=RULE, width=4)
     for s in ('The donor is Open Philanthropy, now Coefficient Giving, launched by an early investor in Anthropic. The money went to',
               'the employers, and nothing here shows that it changed what anyone said. Two AI readers who hadn\u2019t been told about the',
-              'money marked 141 of the 144 appearances. With every doubtful line counted, it\u2019s 11 of 16 and 10 of 102. Left out: Sam',
+              'money marked 141 of the 144 appearances. With every doubtful line counted, it\u2019s 11 of 17 and 10 of 101. Left out: Sam',
               'Altman of OpenAI and one more person, whose ties are unclear, and government officials.'):
         t(L, y, s, font(47, 500), SEC)
         y += 64

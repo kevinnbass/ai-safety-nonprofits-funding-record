@@ -1,6 +1,8 @@
-# Of 16 people from Anthropic or places one AI safety donor had funded, 9 warned Congress of an AI catastrophe in 2023. Of 102 others, 6 did.
+# Of 17 people from Anthropic or places one AI safety donor had funded, 9 warned Congress of an AI catastrophe in 2023. Of 101 others, 6 did.
 
-![AI catastrophe warnings: 9 of 16 donor-tied witnesses, 6 of 102 others. Everyone from outside government at Congress's 37 AI hearings of 2023. One square is one person. Two blocks of squares. Left: from Anthropic, or from a place that one AI safety donor had funded, 16 squares. 6 are dark red for a clear warning, 3 light red for a warning that could be read as milder, 7 gray for no such warning. Right: everyone without that tie, 102 squares. None is dark red, 6 are light red, 96 gray. Two quotations under the left block: "loss of control of superhuman AIs", Yoshua Bengio, Mila. "bioweapons for which we don't have reliable defenses", Jason Matheny, RAND. At the foot: The donor is Open Philanthropy, now Coefficient Giving, launched by an early investor in Anthropic. The money went to the employers, and nothing here shows that it changed what anyone said. Two AI readers who hadn't been told about the money marked 141 of the 144 appearances. With every doubtful line counted, it's 11 of 16 and 10 of 102. Left out: Sam Altman of OpenAI and one more person, whose ties are unclear, and government officials.](CARD.png)
+This page covers one year, and one AI reader marked each appearance. The count of all 158 AI hearings from 2016 to 2026, with at least two AI readers for each appearance and only the clear warnings counted, is here: https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/who_warned_congress_of_an_ai_catastrophe_every_ai_hearing_2016_to_2026
+
+![AI catastrophe warnings: 9 of 17 donor-tied witnesses, 6 of 101 others. Everyone from outside government at Congress's 37 AI hearings of 2023. One square is one person. Two blocks of squares. Left: from Anthropic, or from a place that one AI safety donor had funded, 17 squares. 6 are dark red for a clear warning, 3 light red for a warning that could be read as milder, 8 gray for no such warning. Right: everyone without that tie, 101 squares. None is dark red, 6 are light red, 95 gray. Two quotations under the left block: "loss of control of superhuman AIs", Yoshua Bengio, Mila. "bioweapons for which we don't have reliable defenses", Jason Matheny, RAND. At the foot: The donor is Open Philanthropy, now Coefficient Giving, launched by an early investor in Anthropic. The money went to the employers, and nothing here shows that it changed what anyone said. Two AI readers who hadn't been told about the money marked 141 of the 144 appearances. With every doubtful line counted, it's 11 of 17 and 10 of 101. Left out: Sam Altman of OpenAI and one more person, whose ties are unclear, and government officials.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [All 144 rows as a table](tables/WHOLE.tsv) · [The awards](tables/awards.tsv)
 
@@ -8,11 +10,11 @@ In 2023 Congress held 37 hearings with AI in their title. 120 people from outsid
 
 | People from outside government | People | Warned of a catastrophe | Of these, a clear warning |
 |---|---:|---:|---:|
-| **From Anthropic, or from a place that Open Philanthropy had funded** | **16** | **9** | **6** |
-| **Without that tie** | **102** | **6** | **0** |
+| **From Anthropic, or from a place that Open Philanthropy had funded** | **17** | **9** | **6** |
+| **Without that tie** | **101** | **6** | **0** |
 | The tie is unclear | 2 | 1 | 0 |
 
-By appearances it is 11 of 22 with the tie, 6 of 105 without, 1 of 2 unclear. The 15 appearances of government officials are in the table and not in the count; 5 of the 15 warned.
+By appearances it is 11 of 23 with the tie, 6 of 104 without, 1 of 2 unclear. The 15 appearances of government officials are in the table and not in the count; 5 of the 15 warned.
 
 **The donor** is Open Philanthropy, now Coefficient Giving, launched by Facebook co-founder Dustin Moskovitz and Cari Tuna. ([Semafor](https://www.semafor.com/article/09/03/2026/coefficient-givings-ceo-on-silicon-valley-40-billion-philanthropy-boom), as quoted on [our page about the field](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/one_donor_almost_the_entire_field_and_the_anthropic_shares)) Good Ventures is their foundation. Moskovitz [took part](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems) in Anthropic's first round of investors in May 2021. On September 9, 2026 Moskovitz [wrote](https://bsky.app/profile/moskov.goodventures.org/post/3mv3y55klo22s): "Generally, we support almost the entire field, so if you hear someone on a podcast who isn't from industry or govt, they are probably related to one of these nonprofits." The whole exchange is [on this page](https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/main/figures/one_donor_almost_the_entire_field_and_the_anthropic_shares).
 
@@ -65,6 +67,7 @@ Eric Schmidt is counted without a tie, because Schmidt's employer had none. Anth
 | [2023-06-22](https://www.govinfo.gov/content/pkg/CHRG-118hhrg52499/html/CHRG-118hhrg52499.htm) | Dewey Murdick | CSET, Georgetown | C or B | "your point about intentional misuse of technology to tear apart our society" | list: $55,000,000 at its start (Jan. 25, 2019), $8,000,000 (Jan. 19, 2021), $38,920,000 (Aug. 1, 2021), $3,330,000 (Aug. 11, 2021) |
 | [2023-09-14](https://www.govinfo.gov/content/pkg/CHRG-118shrg53707/html/CHRG-118shrg53707.htm) | Fei-Fei Li | Stanford Institute for Human-Centered AI | D or C | "one goal of my testimony today is to demystify some of these wild claims for you" | list: $78,000 for the AI Index (Sept. 30, 2021), an initiative at this institute |
 | [2023-09-19](https://www.govinfo.gov/content/pkg/CHRG-118shrg53570/html/CHRG-118shrg53570.htm) | Benjamin Jensen | CSIS | B or A | "What happens when irrational humans collide with rational algorithms during a crisis? Confusion could easily eclipse certainty, unleashing escalation and chaos." / "There will be windows of vulnerability and the possibility of inadvertent escalation that could make even the early Cold War look more secure than it actually was." | list: $118,307 for AI Accident Risk and Technology Competition (Sept. 3, 2020); $45,000 for a tech policy fellow, tax return of Good Ventures, year to June 30, 2023, no. 202441369349105564 |
+| [2023-09-27](https://www.govinfo.gov/content/pkg/CHRG-118shrg53678/html/CHRG-118shrg53678.htm) | Maya Wiley | Leadership Conference on Civil and Human Rights | B or C | "The proliferation of AI-generated content could accelerate the loss of trust in the integrity and security of our overall election system and dramatically interfere with the right to vote." | older list of the donor, with its closed programs: $200,000 (December 2018), $200,000 (February 2020), $75,000 (May 2020), for criminal justice work |
 | [2023-10-18](https://www.govinfo.gov/content/pkg/CHRG-118hhrg53782/html/CHRG-118hhrg53782.htm) | Caleb Watney | Institute for Progress | C or B | "It seems entirely possible that small groups of malicious actors could paralyze regional electricity grids or hospital systems at a much greater scale with the aid of advanced AI systems." | list: $1,615,000 (Oct. 19, 2021), $9,341,660 (Mar. 15, 2023) |
 | [2023-10-19](https://www.govinfo.gov/content/pkg/CHRG-118hhrg53827/html/CHRG-118hhrg53827.htm) | Benjamin Jensen | CSIS | B or C | "I think deepfakes are going to be the defining security issue of the next 10 years. As awful as the wars that we find our partners in across--globally, unfortunately, this is the one that scares me the most, because what happens if you destroy trust in a society?" | list: $118,307 for AI Accident Risk and Technology Competition (Sept. 3, 2020); $45,000 for a tech policy fellow, tax return of Good Ventures, year to June 30, 2023, no. 202441369349105564 |
 | [2023-11-14](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116588) | Nicol Turner Lee | Brookings Institution | B or C | "it actually creeps into I think some of the areas in which we are most concerned about in our democracy" / "will ultimately damage democracy" | $92,000 for fellowships for artificial intelligence experts, tax return of Good Ventures, year to June 30, 2023, no. 202441369349105564; list: $100,000 for work on China and India (June 1, 2015) |
@@ -82,11 +85,13 @@ Eric Schmidt is counted without a tie, because Schmidt's employer had none. Anth
 
 | Count by people | With the tie | Without |
 |---|---:|---:|
-| As marked | 9 of 16 | 6 of 102 |
-| Only clear warnings | 6 of 16 | 0 of 102 |
-| Also those where A is only the second mark | 11 of 16 | 10 of 102 |
-| Sam Altman and Jeffrey Ding moved to the tie | 10 of 18 | 6 of 102 |
-| Altman and Ding moved to no tie | 9 of 16 | 7 of 104 |
+| As marked | 9 of 17 | 6 of 101 |
+| Only clear warnings | 6 of 17 | 0 of 101 |
+| Also those where A is only the second mark | 11 of 17 | 10 of 101 |
+| Sam Altman and Jeffrey Ding moved to the tie | 10 of 19 | 6 of 101 |
+| Altman and Ding moved to no tie | 9 of 17 | 7 of 103 |
+
+**Corrected on December 31, 2026.** Maya Wiley stood without the tie at first. The three awards to the Leadership Conference on Civil and Human Rights, which Wiley leads, are only in the donor's older list, which still has its closed programs. It was 9 of 16 and 6 of 102 before.
 
 ## After 2023
 
@@ -180,7 +185,7 @@ Eric Schmidt is counted without a tie, because Schmidt's employer had none. Anth
 | [2023-09-20](https://www.govinfo.gov/content/pkg/CHRG-118shrg57363/html/CHRG-118shrg57363.htm) | Michael Wellman | Professor, Computer Science and Engineering, University of Michigan | no tie | C | "The danger, of course, is that when an AI can make a mistake, it can be deployed at large scale, systematically." |
 | [2023-09-27](https://www.govinfo.gov/content/pkg/CHRG-118shrg53678/html/CHRG-118shrg53678.htm) | Steve Simon | Secretary of State, State of Minnesota | government | C or B | "Artificial intelligence is not a threat to American democracy in and of itself, but it is an emerging and powerful amplifier of existing threats." |
 | [2023-09-27](https://www.govinfo.gov/content/pkg/CHRG-118shrg53678/html/CHRG-118shrg53678.htm) | Trevor Potter | Founder and President, Campaign Legal Center; Former Commissioner and Chairman of the Federal Election Commission | no tie | B or C | "Unchecked, the deceptive use of AI could make it virtually impossible to determine who is truly speaking in a political communication" / "at stake is the very fabric of our democracy" |
-| [2023-09-27](https://www.govinfo.gov/content/pkg/CHRG-118shrg53678/html/CHRG-118shrg53678.htm) | Maya Wiley | President and CEO, the Leadership Conference on Civil and Human Rights, Washington, DC | no tie | B or C | "The proliferation of AI-generated content could accelerate the loss of trust in the integrity and security of our overall election system and dramatically interfere with the right to vote." |
+| [2023-09-27](https://www.govinfo.gov/content/pkg/CHRG-118shrg53678/html/CHRG-118shrg53678.htm) | Maya Wiley | Leadership Conference on Civil and Human Rights | tie | B or C | "The proliferation of AI-generated content could accelerate the loss of trust in the integrity and security of our overall election system and dramatically interfere with the right to vote." |
 | [2023-09-27](https://www.govinfo.gov/content/pkg/CHRG-118shrg53678/html/CHRG-118shrg53678.htm) | Neil Chilson | Senior Research Fellow, Center for Growth and Opportunity, Utah State University, Logan, Utah | no tie | C or D | "AI will facilitate more political speech, but there is no reason to think that it will shift the ratio of truth to deception." / "The threat from generative AI tools to elections may be small relative to other threats" |
 | [2023-09-27](https://www.govinfo.gov/content/pkg/CHRG-118shrg53678/html/CHRG-118shrg53678.htm) | Ari Cohn | Free Speech Counsel, Techfreedom, Washington, DC | no tie | D or C | "There is simply no evidence that AI poses a unique threat to our political discussion and conversation." / "Reflexive legislation, prompted by fear of the next technological boogeyman, will not safeguard us." |
 | [2023-10-18](https://www.govinfo.gov/content/pkg/CHRG-118hhrg53782/html/CHRG-118hhrg53782.htm) | Elham Tabassi | Associate Director for Emerging Technologies, Information Technology Laboratory, National Institute of Standards and Tec | government | C | "They can also cause cascading negative consequences if proper safeguards are not in place." |
@@ -250,7 +255,8 @@ Eric Schmidt is counted without a tie, because Schmidt's employer had none. Anth
 
 ## Papers
 
-- Coefficient Giving, once Open Philanthropy, the list of its awards, copy of Dec. 23, 2026: https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv
+- Coefficient Giving, once Open Philanthropy, the current list of its awards, copy of Dec. 23, 2026: https://coefficientgiving.org/grants/
+- Open Philanthropy, its older list of awards with the programs that are closed, months only, copy of Nov. 24, 2026: https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv
 - Good Ventures, tax returns (Form 990-PF), the lines of its grants; the address is the year to June 30, 2023: https://raw.githubusercontent.com/kevinnbass/nvidia-doj-letter-network/main/sources/irs/202441369349105564_public.xml
 - Anthropic on its first round of investors, May 28, 2021: https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems
 - CSET on its funding, August 25, 2021: https://cset.georgetown.edu/article/new-grant-agreement-boosts-cset-funding-to-more-than-100-million-over-five-years/

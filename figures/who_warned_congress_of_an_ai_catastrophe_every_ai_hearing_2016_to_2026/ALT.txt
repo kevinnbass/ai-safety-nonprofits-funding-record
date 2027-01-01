@@ -1,0 +1,31 @@
+CARD.png
+
+Witnesses tied to one billionaire warned of catastrophe five times as often.
+
+Congress held 158 hearings in this count from 2016 through 2026. Each square represents one appearance by a witness from outside government. Red squares show clear warnings.
+
+For witnesses from Anthropic or from organizations funded by Dustin Moskovitz’s giving, 14 of 58 squares are red, or 24%. In the group with neither connection, 20 red squares among 439 appearances, or 5%. The squares in both groups are the same size. The rates before rounding to whole percentages were 24.1% and 4.6%.
+
+Funding means an award from Open Philanthropy (now Coefficient Giving) or Good Ventures, the giving of Dustin Moskovitz and Cari Tuna, in the five years before the hearing. Eight appearances with older funding stand apart, including one clear warning. A majority of two or three AI readers judged that the witness warned of mass death, AI making weapons of mass destruction easier to build or use, or loss of human control over AI.
+
+CARD_2.png
+
+Before 2023, one clear warning. Since then, 34.
+
+Each square represents one clear warning at a congressional hearing on AI. Red means Anthropic or an organization funded by Moskovitz’s giving through Open Philanthropy (now Coefficient Giving) or Good Ventures in the previous five years. Gray means neither. The light square means older funding.
+
+Year    Hearings    Readable outside appearances    Warnings    Red    Gray    Light
+2016           1                               3           0      0       0        0
+2017           1                               5           0      0       0        0
+2018           5                              10           0      0       0        0
+2019           8                              27           0      0       0        0
+2020           5                              14           1      0       1        0
+2021           3                              10           0      0       0        0
+2022           4                               7           0      0       0        0
+2023          37                             129          10      7       3        0
+2024          25                              75           4      1       2        1
+2025          35                             118          14      4      10        0
+2026          34                             107           6      2       4        0
+Total        158                             505          35     14      20        1
+
+Of 517 outside appearances, 505 had a usable reading. The 35 warnings came from 31 people.

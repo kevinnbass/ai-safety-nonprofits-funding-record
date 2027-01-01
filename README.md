@@ -110,6 +110,14 @@ Folder: [figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_crimina
 
 ## Donors of the AI safety movement
 
+### Witnesses tied to one billionaire warned of catastrophe five times as often
+
+![Each square represents one appearance. The shares with clear warnings were 24% and 5%.](figures/who_warned_congress_of_an_ai_catastrophe_every_ai_hearing_2016_to_2026/CARD.png)
+
+At 158 hearings of Congress on AI, 2016 to 2026, witnesses from Anthropic or from a place that Dustin Moskovitz's giving had funded in the five years before clearly warned of a catastrophe in 14 of 58 appearances, everybody else from outside government in 20 of 439 (8 appearances with older funding stand apart, 1 with a warning); year by year, by person, with every warning in its own words, and the same count without 2023 (7 of 37 against 17 of 333). What speaks against a big reading: most of the clear warnings, 20 of 35, came from people without this money, and no row shows that money changed a word.
+
+Folder: [figures/who_warned_congress_of_an_ai_catastrophe_every_ai_hearing_2016_to_2026/](figures/who_warned_congress_of_an_ai_catastrophe_every_ai_hearing_2016_to_2026/) · [LIMITS](figures/who_warned_congress_of_an_ai_catastrophe_every_ai_hearing_2016_to_2026/LIMITS.md)
+
 ### He warned about AI and announced a fund to bet on it the same day
 
 ![The fund's reported U.S. stocks and call options at the end of each quarter: $0.3 billion in December 2024, $20.2 billion in June 2026, $1.6 billion in September 2026](figures/he_warned_about_ai_and_announced_a_fund_to_bet_on_it_the_same_day/CARD.png)
@@ -142,11 +150,11 @@ The survey behind the 5 percent for "extremely bad outcomes, such as human extin
 
 Folder: [figures/the_survey_on_ai_doom_missed_a_math_contest_by_24_years/](figures/the_survey_on_ai_doom_missed_a_math_contest_by_24_years/) · [LIMITS](figures/the_survey_on_ai_doom_missed_a_math_contest_by_24_years/LIMITS.md)
 
-### Of 16 people from Anthropic or places one AI safety donor had funded, 9 warned Congress of an AI catastrophe in 2023. Of 100 others, 6 did.
+### Of 17 people from Anthropic or places one AI safety donor had funded, 9 warned Congress of an AI catastrophe in 2023. Of 101 others, 6 did.
 
-![AI catastrophe warnings: 9 of 16 donor-tied witnesses, 6 of 102 others. Everyone from outside government at Congress's 37 AI hearings of 2023. One square is one person. Two blocks of squares. Left: from Anthropic, or from a place that one AI safety donor had funded, 16 squares. 6 are dark red for a clear warning, 3 light red for a warning that could be read as milder, 7 gray for no such warning. Right: everyone without that tie, 102 squares. None is dark red, 6 are light red, 96 gray. Two quotations under the left block: "loss of control of superhuman AIs", Yoshua Bengio, Mila. "bioweapons for which we don't have reliable defenses", Jason Matheny, RAND. At the foot: The donor is Open Philanthropy, now Coefficient Giving, launched by an early investor in Anthropic. The money went to the employers, and nothing here shows that it changed what anyone said. Two AI readers who hadn't been told about the money each marked half of the words. With every doubtful line counted, it's 11 of 16 and 10 of 100. Left out: Sam Altman of OpenAI and one more person, whose ties are unclear, and government officials.](figures/who_warned_congress_of_an_ai_catastrophe_in_2023_and_who_had_funded_them/CARD.png)
+![AI catastrophe warnings: 9 of 17 donor-tied witnesses, 6 of 101 others. Everyone from outside government at Congress's 37 AI hearings of 2023. One square is one person. Two blocks of squares. Left: from Anthropic, or from a place that one AI safety donor had funded, 17 squares. 6 are dark red for a clear warning, 3 light red for a warning that could be read as milder, 8 gray for no such warning. Right: everyone without that tie, 101 squares. None is dark red, 6 are light red, 95 gray. Two quotations under the left block: "loss of control of superhuman AIs", Yoshua Bengio, Mila. "bioweapons for which we don't have reliable defenses", Jason Matheny, RAND. At the foot: The donor is Open Philanthropy, now Coefficient Giving, launched by an early investor in Anthropic. The money went to the employers, and nothing here shows that it changed what anyone said. Two AI readers who hadn't been told about the money marked 141 of the 144 appearances. With every doubtful line counted, it's 11 of 17 and 10 of 101. Left out: Sam Altman of OpenAI and one more person, whose ties are unclear, and government officials.](figures/who_warned_congress_of_an_ai_catastrophe_in_2023_and_who_had_funded_them/CARD.png)
 
-Everyone from outside government at the 37 hearings on AI that Congress held in 2023, one square a person: of 16 from Anthropic or from places that one AI safety donor had funded, nine warned of a catastrophe, of 102 without that tie, six. What speaks against a big reading: 2023 was picked after a look at the later years, in which more people without the tie warned than with it (14 against 10, one reading), the marks are judgments, and nothing shows that the money changed what anybody said.
+Everyone from outside government at the 37 hearings on AI that Congress held in 2023, one square a person: of 17 from Anthropic or from places that one AI safety donor had funded, nine warned of a catastrophe, of 101 without that tie, six. What speaks against a big reading: 2023 was picked after a look at the later years, in which more people without the tie warned than with it (14 against 10, one reading), the marks are judgments, and nothing shows that the money changed what anybody said.
 
 Folder: [figures/who_warned_congress_of_an_ai_catastrophe_in_2023_and_who_had_funded_them/](figures/who_warned_congress_of_an_ai_catastrophe_in_2023_and_who_had_funded_them/) · [LIMITS](figures/who_warned_congress_of_an_ai_catastrophe_in_2023_and_who_had_funded_them/LIMITS.md)
 

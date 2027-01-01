@@ -1,5 +1,5 @@
 source_id	what	address	file	sha256_of_the_saved_file
-S1	Coefficient Giving, once Open Philanthropy, the list of its awards, copy of Dec. 23, 2026	https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv	funder_list_2026-12-23.tsv	1c908f2d3941680657b7266060ff9af0e5b323bc1bde6b6da0bf83887ac50cbc
+S1	Coefficient Giving, once Open Philanthropy, the current list of its awards, copy of Dec. 23, 2026	https://coefficientgiving.org/grants/	funder_list_2026-12-23.tsv	1c908f2d3941680657b7266060ff9af0e5b323bc1bde6b6da0bf83887ac50cbc
 S2	Good Ventures, tax returns (Form 990-PF), the lines of its grants; the address is the year to June 30, 2023	https://raw.githubusercontent.com/kevinnbass/nvidia-doj-letter-network/main/sources/irs/202441369349105564_public.xml	good_ventures_returns_lines.tsv	e8748059e571ed709a05f9b8c55a584f46ca4873952c03169b61cac261687cc2
 S3	Anthropic on its first round of investors, May 28, 2021	https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems	anthropic_20210528.html	46194fa76cfc60e6ca24dff2f936f3da7b0a933940a42e58f32c79aca607bccd
 S4	CSET on its funding, August 25, 2021	https://cset.georgetown.edu/article/new-grant-agreement-boosts-cset-funding-to-more-than-100-million-over-five-years/	cset_20210825.html	0a6fdcccdf1e20ad464f85249980b684c3be6ff6f513a33223bb17829aaaeddd
@@ -49,3 +49,4 @@ H34	Hearing of 2023-11-29: Understanding How AI is Changing Health Care	https://
 H35	Hearing of 2023-12-06: WHITE HOUSE POLICY ON AI	https://www.govinfo.gov/content/pkg/CHRG-118hhrg54392/html/CHRG-118hhrg54392.htm	-	-
 H36	Hearing of 2023-12-12: CONSIDERING DHS'S AND CISA'S ROLE IN SECURING ARTIFICIAL INTELLIGENCE	https://www.govinfo.gov/content/pkg/CHRG-118hhrg56783/html/CHRG-118hhrg56783.htm	-	-
 H37	Hearing of 2023-12-13: Leveraging Agency Expertise to Foster American AI Leadership and Innovation	https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116683	-	-
+S38	Open Philanthropy, its older list of awards with the closed programs, months only, copy of Nov. 24, 2026	https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv	cg_grants_archive.csv	915b7988a89dc47d85fc5d66a336c479351eef9b465357466940004538d36cf2
