@@ -6,11 +6,11 @@ The U.S.-China Economic and Security Review Commission has twelve members. It ad
 
 | Member | Appointed by | What the commission's own bio says |
 | --- | --- | --- |
-| [Mike Kuiken](https://www.uscc.gov/commission-members/mike-kuiken), vice chair | Senate Democratic Leader Chuck Schumer | "a member of Anthropic's National Security and Public Sector Advisory Council" |
+| [Mike Kuiken](https://www.uscc.gov/commission-members/mike-kuiken), vice chair in 2026, elected chair for 2027 | Senate Democratic Leader Chuck Schumer | "a member of Anthropic's National Security and Public Sector Advisory Council" |
 | [Joshua Hodges](https://www.uscc.gov/commission-members/joshua-hodges) | Speaker Mike Johnson | "serves on Anthropic's National Security and Public Sector Advisory Council" |
 | [Lorand Laskai](https://www.uscc.gov/commission-members/lorand-laskai), since December 21, 2026 | Senate Democratic Leader Chuck Schumer | "is currently a Program Officer at Coefficient Giving, a philanthropic funder and advisor" |
 
-The other nine bios name neither. Anthropic announced its council on August 27, 2025, with [Kuiken and Hodges among the first members](https://www.anthropic.com/news/introducing-the-anthropic-national-security-and-public-sector-advisory-council).
+On December 16, 2026 the commission elected [Kuiken as its chair for 2027](https://www.uscc.gov/press-releases/press-release-commission-selects-leadership-2027-annual-report-cycle). The other nine bios name neither. Anthropic announced its council on August 27, 2025, with [Kuiken and Hodges among the first members](https://www.anthropic.com/news/introducing-the-anthropic-national-security-and-public-sector-advisory-council).
 
 - **The tables:** [all twelve](tables/the_twelve.tsv), [the words quoted here](tables/words.tsv).
 - **The sources:** the commission's site, its report of 2026 and Anthropic's own release, with addresses and hashes, in [sources.tsv](sources.tsv).

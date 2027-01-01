@@ -8,4 +8,4 @@
 - **Laskai did not vote on this report.** The appointment came a month after it.
 - **Other members have other jobs, too.** They work at think tanks, universities and firms. The bios of all twelve are linked in [the table](tables/the_twelve.tsv).
 - **Who appoints.** The commission says "appointment by Senate Democratic Leader Chuck Schumer". Under the law, 22 U.S.C. 7002, members from the Senate are formally appointed by the president pro tempore on the recommendation of the two leaders.
-- **A bio can be out of date.** They are quoted as they stood on December 22, 2026.
+- **A bio can be out of date.** They are quoted as they stood on December 22, 2026. On January 1, 2027 the commission's page still listed both, Hodges with a term that ran to December 31, 2026, and Kuiken still as "Vice Chair, 2026 Report Cycle".
