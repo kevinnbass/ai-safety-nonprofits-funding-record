@@ -46,6 +46,7 @@ warner	Mark R. Warner	D	Senate	VA	yes	yes	yes			3	yes
 wittman	Robert J. Wittman	R	House	VA	yes	yes	yes			3	yes	
 yakym	Rudy Yakym III	R	House	IN	yes	yes	yes			3		
 aguilar	Pete Aguilar	D	House	CA	yes	yes				2		
+alsobrooks	Angela D. Alsobrooks	D	Senate	MD	yes		yes			2		
 baldwin	Tammy Baldwin	D	Senate	WI	yes		yes			2		
 balint	Becca Balint	D	House	VT	yes		yes			2		
 barrasso	John Barrasso	R	Senate	WY	yes		yes			2	yes	
@@ -104,6 +105,7 @@ meng	Grace Meng	D	House	NY	yes		yes			2
 millermeeks	Mariannette Miller-Meeks	R	House	IA	yes		yes			2	yes	
 moore-ut	Blake D. Moore	R	House	UT		yes	yes			2	yes	
 moran-ks	Jerry Moran	R	Senate	KS	yes		yes			2	yes	
+moreno	Bernie Moreno	R	Senate	OH	yes	yes				2	yes	
 moskowitz	Jared Moskowitz	D	House	FL	yes		yes			2		
 mullin	Kevin Mullin	D	House	CA	yes	yes				2	yes	
 murray	Patty Murray	D	Senate	WA	yes	yes				2	yes	
@@ -128,7 +130,6 @@ tran	Derek Tran	D	House	CA	yes	yes				2
 vasquez	Gabe Vasquez	D	House	NM	yes		yes			2		
 warnock	Raphael G. Warnock	D	Senate	GA	yes	yes				2		
 whitesides	George Whitesides	D	House	CA	yes		yes			2	yes	
-alsobrooks	Angela D. Alsobrooks	D	Senate	MD			yes			1		
 ansari	Yassamin Ansari	D	House	AZ	yes					1	yes	
 auchincloss	Jake Auchincloss	D	House	MA	yes					1	yes	
 babin	Brian Babin	R	House	TX			yes			1	yes	
@@ -189,6 +190,7 @@ gillibrand	Kirsten E. Gillibrand	D	Senate	NY	yes					1	yes
 goodlander	Maggie Goodlander	D	House	NH	yes					1		
 graham	Darline Graham	R	Senate	SC	yes					1		
 gray	Adam Gray	D	House	CA	yes					1		
+hageman	Harriet M. Hageman	R	House	WY	yes					1	yes	
 harder	Josh Harder	D	House	CA			yes			1	yes	
 harris	Andy Harris	R	House	MD	yes					1		
 hassan	Margaret Wood Hassan	D	Senate	NH	yes					1	yes	
@@ -213,6 +215,7 @@ lacruz	Monica De La Cruz	R	House	TX			yes			1
 latimer	George Latimer	D	House	NY			yes			1		
 latta	Robert E. Latta	R	House	OH			yes			1	yes	
 lee-pa	Summer L. Lee	D	House	PA	yes					1	yes	
+lee-ut	Mike Lee	R	Senate	UT	yes					1		
 luna	Anna Paulina Luna	R	House	FL	yes					1		
 mackenzie	Ryan Mackenzie	R	House	PA	yes					1	yes	
 marshall	Roger Marshall	R	Senate	KS	yes					1		
@@ -224,7 +227,6 @@ menendez	Robert Menendez	D	House	NJ		yes				1	yes
 moore	Barry Moore	R	House	AL	yes					1		
 moore-wv	Riley M. Moore	R	House	WV			yes			1		
 morelle	Joseph D. Morelle	D	House	NY	yes					1	yes	
-moreno	Bernie Moreno	R	Senate	OH		yes				1	yes	
 mrvan	Frank J. Mrvan	D	House	IN	yes					1		
 murkowski	Lisa Murkowski	R	Senate	AK			yes			1	yes	
 nunn	Zachary Nunn	R	House	IA		yes				1	yes	
@@ -237,6 +239,7 @@ peters	Scott H. Peters	D	House	CA	yes					1
 pou	Nellie Pou	D	House	NJ	yes					1		
 pressley	Ayanna Pressley	D	House	MA	yes					1		
 ramirez	Delia C. Ramirez	D	House	IL	yes					1		
+raskin	Jamie Raskin	D	House	MD	yes					1		
 riley	Josh Riley	D	House	NY	yes					1	yes	
 rivas	Luz M. Rivas	D	House	CA			yes			1	yes	
 ross	Deborah K. Ross	D	House	NC	yes					1	yes	
@@ -373,7 +376,6 @@ green	Al Green	D	House	TX						0
 grijalva	Adelita S. Grijalva	D	House	AZ						0	yes	
 grothman	Glenn Grothman	R	House	WI						0		
 guest	Michael Guest	R	House	MS						0		
-hageman	Harriet M. Hageman	R	House	WY						0	yes	
 haridopolos	Mike Haridopolos	R	House	FL						0	yes	
 harris-nc	Mark Harris	R	House	NC						0		
 harshbarger	Diana Harshbarger	R	House	TN						0	yes	
@@ -408,7 +410,6 @@ kustoff	David Kustoff	R	House	TN						0
 langworthy	Nicholas A. Langworthy	R	House	NY						0	yes	
 larsen	Rick Larsen	D	House	WA						0	yes	
 larson	John B. Larson	D	House	CT						0		
-lee-ut	Mike Lee	R	Senate	UT						0		
 levin	Mike Levin	D	House	CA						0		
 loudermilk	Barry Loudermilk	R	House	GA						0		
 lucas	Frank D. Lucas	R	House	OK						0		
@@ -466,7 +467,6 @@ pingree	Chellie Pingree	D	House	ME						0
 pocan	Mark Pocan	D	House	WI						0		
 quigley	Mike Quigley	D	House	IL						0		
 randall	Emily Randall	D	House	WA						0		
-raskin	Jamie Raskin	D	House	MD						0		
 rogers-ky	Harold Rogers	R	House	KY						0		
 rose	John W. Rose	R	House	TN						0		
 rouzer	David Rouzer	R	House	NC						0		

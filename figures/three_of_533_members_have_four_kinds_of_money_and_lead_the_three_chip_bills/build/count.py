@@ -14,7 +14,7 @@ M,L,T3,B,AI,R,Q=(rows('tables/'+n+'.tsv') for n in('members','lines','the_three'
 def need(w,t=T,k=1):
     if t.count(w)!=k: bad(f'{t.count(w)} times and not {k}: {w[:90]}')
 MON='January February March April May June July August September October November December'.split(); day=lambda d:f'{MON[int(d[5:7])-1]} {int(d[8:])}, {d[:4]}'; usd=lambda v:f'${v:,.0f}' if v==int(v) else f'${v:,.2f}'
-COL={'people_at_anthropic':'people at Anthropic','anthropac':'AnthroPAC','ari_pac':'ARI PAC','super_pac_ads':'super PAC ads','nonprofit_ads':"the nonprofit's own ads"}; OF={'people at Anthropic':{'S7','S8'},'AnthroPAC':{'report'},'ARI PAC':{'report','S8'},'super PAC ads':{'report'},"the nonprofit's own ads":{'S9'}}
+COL={'people_at_anthropic':'people at Anthropic','anthropac':'AnthroPAC','ari_pac':'ARI PAC','super_pac_ads':'super PAC ads','nonprofit_ads':"the nonprofit's own ads"}; OF={'people at Anthropic':{'S7','S8','report'},'AnthroPAC':{'report'},'ARI PAC':{'report','S8'},'super PAC ads':{'report'},"the nonprofit's own ads":{'S9'}}
 try:
     I={m['key']:m for m in M}
     if len(M)!=533 or len(I)!=533: bad('533 members')
@@ -35,7 +35,7 @@ try:
         for c,g in COL.items():
             if m[c] not in('yes','') or (m[c]=='yes')!=(m['key'] in Z[g]): bad(f"{m['name']}, {g}: {m[c] or 'no'} in the table, the lines say something else")
         if m['kinds']!=str(sum(m['key'] in Z[g] for g in OF)): bad(f"{m['name']}: {m['kinds']} kinds")
-    if [H[i] for i in range(6)]!=[257,147,83,43,3,0]: bad('the ladder: '+str(H))
+    if [H[i] for i in range(6)]!=[254,148,85,43,3,0]: bad('the ladder: '+str(H))
     for a,b in(('| **People who work at Anthropic**, $1,000 or more to one fund of the member','people at Anthropic'),("| **AnthroPAC**, the company's PAC",'AnthroPAC'),("| **ARI PAC**, the PAC of Americans for Responsible Innovation, Brad Carson's lobbying group",'ARI PAC'),('| **Ads of Public First Action**, the nonprofit that Carson runs, too',"the nonprofit's own ads"),('| **Ads of its super PACs** for the member','super PAC ads')): need(f'{a} | {len(Z[b])} |\n')
     for i,w in((4,'**four:** Tom Cotton, Pete Ricketts, Brian Mast'),(3,'three'),(2,'two'),(1,'one'),(0,'none')): need(f'| {w} | {H[i]} |\n')
     n4=lambda Z:sorted(k for k in I if sum(k in Z[c] for c in OF)>=4)
@@ -77,7 +77,7 @@ for s in S:
     if not re.fullmatch('[0-9a-f]{64}',s['sha256_of_the_saved_file']): bad('hash of '+s['source_id'])
 for r in R:
     if r['address']!=f"https://docquery.fec.gov/dcdev/posted/{r['report']}.fec" or not re.fullmatch('[0-9a-f]{64}',r['sha256']): bad('report '+r['report'])
-if {r['report'] for r in L if r['source']=='report'}!={r['report'] for r in R} or len(R)!=19: bad('the reports of the PACs')
+if {r['report'] for r in L if r['source']=='report'}!={r['report'] for r in R} or len(R)!=24: bad('the reports of the PACs')
 for u in re.findall(r'\]\(([^)\s]+)\)',Y):
     if u.startswith('http'):
         if u not in {s['address'] for s in S}|{'https://github.com/kevinnbass/chip-rules-record/tree/main/figures/two_votes_on_ai_and_what_amodei_asked_for'}: bad('address '+u)
@@ -117,10 +117,12 @@ if '--papers' in sys.argv:
         for r in L:
             if r['source']=='S8': eq('bulk line '+r['committee_id']+' '+r['line_in_the_report'],True,(r['day'],N(r['dollars']),r['report'],True) in bk[r['committee_id'],r['line_in_the_report']])
             if r['source'] in('S8','report') and r['kind']!='super PAC ads': eq('whose committee, '+r['committee_id'],True,(r['key'],r['kind_of_committee']) in own[r['committee_id']])
-        fl={i:[[x.strip().strip('"') for x in l.split('\x1c')] for l in A[i].read_text(encoding='latin-1').split('\n')] for i in {r['report'] for r in R}}; ln={(i,p[2]):p for i,X_ in fl.items() for p in X_[2:] if len(p)>20 and p[0] in('SB23','SE')}; who={'AnthroPAC':{'C00946111'},'ARI PAC':{'C00893883'},'super PAC ads':{'C00928390','C00928374'}}
+        fl={i:[[x.strip().strip('"') for x in l.split('\x1c')] for l in A[i].read_text(encoding='latin-1').split('\n')] for i in {r['report'] for r in R}}; ln={(i,p[2]):p for i,X_ in fl.items() for p in X_[2:] if len(p)>20 and p[0] in('SB23','SE','SA12','SA11AI')}; who={'AnthroPAC':{'C00946111'},'ARI PAC':{'C00893883'},'super PAC ads':{'C00928390','C00928374'}}
         for r in R: h_=fl[r['report']][1]; eq('head of report '+r['report'],(r['committee_id'],r['committee'],r['form'],r['from'].replace('-',''),r['until'].replace('-','')),(h_[1],h_[2],h_[0],h_[13],h_[14]))
         for r in L:
-            if r['source']=='report':
+            if r['source']=='report' and r['kind']=='people at Anthropic':
+                p=ln.get((r['report'],r['line_in_the_report'])); eq(f"report {r['report']} line {r['line_in_the_report']}",(True,r['day'].replace('-',''),N(r['dollars'])),(bool(p) and p[0] in('SA12','SA11AI') and p[1]==r['committee_id'] and 'ANTHROPIC' in ' '.join(p[21:]).upper(),p[19] if p else '',N(p[20]) if p else ''))
+            elif r['source']=='report':
                 p=ln.get((r['report'],r['line_in_the_report'])); ok=p and (p[0]=='SE')==(r['kind']=='super PAC ads') and p[1] in who[r['kind']] and (p[0]!='SE' or 'S' in p[20:30]); eq(f"report {r['report']} line {r['line_in_the_report']}",(True,r['day'].replace('-',''),N(r['dollars'])),(bool(ok),p[19] if p else '',N(p[20]) if p else ''))
                 if p and p[0]=='SB23' and p[24]: eq('payee '+r['line_in_the_report'],r['committee_id'],p[24])
         # and no gift of the two PACs to a member's fund is missing

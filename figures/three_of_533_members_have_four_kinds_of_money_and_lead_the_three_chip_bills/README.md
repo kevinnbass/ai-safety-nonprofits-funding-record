@@ -1,12 +1,12 @@
 # Of the 533 members of Congress only Tom Cotton, Pete Ricketts and Brian Mast have four of the five kinds of money that we checked, from Anthropic's workers to Brad Carson's ads. Each of them led one of the three chip bills that the head of Anthropic asked Congress for
 
-![The title says, 533 members of Congress, five kinds of money, only three have four, each led a chip bill. Every member is a small square, sorted by how many of the five kinds there are: three members have four kinds, 43 have three, 83 have two, 147 have one and 257 have none. Under it are the three with a dot for each kind. Tom Cotton led the Chip Security Act in the Senate and brought the package into the Senate, Pete Ricketts led the MATCH Act in the Senate and is the package's first cosponsor, Brian Mast led the AI OVERWATCH Act in the House and moved the package in the House. A print has the sentence in which the head of Anthropic urges Congress to pass the three acts](CARD.png)
+![The title says, 533 members of Congress, five kinds of money, only three have four, each led a chip bill. Every member is a small square, sorted by how many of the five kinds there are: three members have four kinds, 43 have three, 85 have two, 148 have one and 254 have none. Under it are the three with a dot for each kind. Tom Cotton led the Chip Security Act in the Senate and brought the package into the Senate, Pete Ricketts led the MATCH Act in the Senate and is the package's first cosponsor, Brian Mast led the AI OVERWATCH Act in the House and moved the package in the House. A print has the sentence in which the head of Anthropic urges Congress to pass the three acts](CARD.png)
 
 We looked for five kinds of money at every member, since January 1, 2025:
 
 | | Members |
 |---|---:|
-| **People who work at Anthropic**, $1,000 or more to one fund of the member | 203 |
+| **People who work at Anthropic**, $1,000 or more to one fund of the member | 208 |
 | **AnthroPAC**, the company's PAC | 88 |
 | **ARI PAC**, the PAC of Americans for Responsible Innovation, Brad Carson's lobbying group | 139 |
 | **Ads of Public First Action**, the nonprofit that Carson runs, too | 20 |
@@ -18,11 +18,15 @@ So many kinds do the members have:
 |---|---:|
 | **four:** Tom Cotton, Pete Ricketts, Brian Mast | 3 |
 | three | 43 |
-| two | 83 |
-| one | 147 |
-| none | 257 |
+| two | 85 |
+| one | 148 |
+| none | 254 |
 
 Every member stands in the [table by name](tables/members.tsv), every gift and every ad behind a yes in the [table of the lines](tables/lines.tsv), with its day, committee and report.
+
+**Corrected on December 31, 2026:** the first version of this page missed gifts from people at Anthropic to five members, all of them in the PACs' last reports, which go up to November 23, 2026. Mike Lee's leadership PAC got $13,000 and Jamie Raskin's $10,000, as shares of joint funds. The joint funds of Angela Alsobrooks, Harriet Hageman and Bernie Moreno got $36,000, $39,000 and $16,000. So 208 members have this kind of money and not 203, and the three with four kinds stay the same three.
+
+The [earlier card](CARD_before_20261231.png) shows the count before this correction.
 
 ## The three
 
@@ -106,6 +110,9 @@ Five of the six have three kinds or more. Of all 533 members it's 46.
 - **Public First Action's own ads** don't stand in the reports of the election commission. They come from [another page of ours](../how_much_of_public_first_actions_money_went_to_politics), out of the papers of TV stations and the ad archives of Google and Meta. The sums are floors.
 - **The reports go up to November 23, 2026.** The next ones are due in January 2027. The [table of the reports](tables/reports.tsv) has the addresses of the PACs' own.
 - **Marsha Blackburn's yes** for an ad of the nonprofit comes from [its own release](https://publicfirstaction.us/news/public-first-action-and-defending-our-values-pac-launch-first-ads-supporting-responsible-ai-regulation), without a sum. Eight lines of the study's table have no report number. We leave them out, because the same gifts stand in the reports.
+- **Thirteen gifts come straight from five reports** of November and December 2026: those for Lee, Raskin, Alsobrooks, Hageman and Moreno. The reports stand with their addresses and hashes in the [table of the reports](tables/reports.tsv).
+- **Two members stay without a yes, although their names stand beside such money.** In November 2026 somebody who works at Anthropic gave $581,000 through the leadership PAC of Sara Jacobs, and every gift was marked for one of 83 campaigns. We don't count that as money for Jacobs. One of the 83 is the campaign of Adelita Grijalva: the PAC reports that it sent the campaign these $7,000 on November 16, 2026 (report 2053516 to the election commission). The campaign's own report goes up to November 23 and doesn't list them. With Grijalva it would be 209 members, and 253 with none.
+- **A gift that was given back later still counts here as received.** Chrissy Houlahan's yes rests on one alone: $5,000 to HOULAPAC on July 23, 2026, and the PAC gave it back on July 30.
 - **The givers' names** aren't in our table. They stand in the reports, under the number of the line.
 - **The bills on AI, chips or data centers** are 548 of the 119th Congress, by words in their official titles and summaries. Six more have a sponsor who isn't among the 533 any more.
 
