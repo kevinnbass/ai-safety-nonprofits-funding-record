@@ -33,7 +33,7 @@ By June 30, 2023 Good Ventures, the foundation of Dustin Moskovitz and Cari Tuna
 
 1. **The order.** The June paper came 16 days before the trust took effect. Nothing here says on which day a trustee took office, or when in the year-long search Christiano was asked.
 2. **It was no secret.** Vox had the five names in an article dated July 17, 2023. The version that opens today was changed on September 25, 2023, but [a review of July 25](https://thezvi.substack.com/p/anthropic-observations) quotes the same list. On August 8 Amodei [explained the trust on a podcast](https://www.dwarkesh.com/p/dario-amodei).
-3. **Matheny spoke in March 2023,** for himself, before there was a trust.
+3. **Matheny spoke in March 2023,** for himself, before there was a trust. The statement names Matheny in its part on the misuse of biology, not in the part on tests.
 4. **The center is one example,** for one kind of test: whether an AI can escape control. The statement asks for no contract for it.
 5. **Trustees get no shares** and "modest" pay. The point of the trust is that they don’t profit from the company.
 6. **Christiano didn’t run the tests alone.** The center had hired Beth Barnes for them. Christiano "remained focused on theory, but spent a significant minority of his time overseeing and advising on evaluations work". The testers became a group of their own, later called METR. One of its officials told the New York Post in September 2026 that the money of 2022 was "firewalled and not used for METR’s operations".

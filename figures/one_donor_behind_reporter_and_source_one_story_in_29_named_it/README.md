@@ -10,7 +10,7 @@ Of **235 stories by fellows that we could read in full**, 29 used AI research an
 
 ## 1. The 29 stories
 
-The [story table](tables/stories.tsv) runs from September 18, 2025 to November 19, 2026. Each story quotes someone from a group, attributes a point to someone there, uses the group’s work or covers the group itself. A group qualifies if a tax return records a payment for a year that ended **before the day of the story**, or if the donor’s list dates an award before that day. A record can become public later. We use the grant year in the return to date a payment. The return may give no transfer date.
+The [story table](tables/stories.tsv) runs from September 18, 2025 to November 19, 2026. Each story quotes someone from a group, attributes a point to someone there, uses the group’s work or covers the group itself. A group qualifies if a tax return records a payment for a year that ended **before the day of the story**, or, for the Machine Intelligence Research Institute alone, if the donor’s list dates an award before that day. Stories whose only such group had an award but no payment in our tax records aren’t in the 29. There are at least four of them. A record can become public later. We use the grant year in the return to date a payment. The return may give no transfer date.
 
 The donor comparison links Coefficient Giving’s award list with grants reported by Good Ventures Foundation and Coefficient Giving Action Fund. [The records](LIMITS.md) identify separate organizations. An award alone cannot establish that money changed hands.
 

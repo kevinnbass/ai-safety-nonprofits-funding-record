@@ -87,8 +87,9 @@ def draw():
     t(W//2, y+54, 'for tests by law, and names the center and Matheny', 66, 760, a='m', width=RR-L-2*cw+60)
     ya = crop(L, y+130, 'statement_page_5_tests.png', half, RUST)
     yb = crop(L+half+60, y+130, 'statement_page_3_biology.png', half, BLUE)
-    t(L+half+60, yb+68, 'Matheny had spoken in March, before the trust.', 50, 550, SEC, width=half)
-    y = max(ya, yb+90)+60
+    t(L+half+60, yb+68, 'This is about the misuse of biology.', 50, 700, BLUE, width=half)
+    t(L+half+60, yb+134, 'Matheny had spoken in March, before the trust.', 50, 550, SEC, width=half)
+    y = max(ya, yb+156)+60
     # the count
     d.line((L, y, RR, y), fill=INK, width=4)
     t(L, y+96, 'What the six pages to the Senate say', 66, 760)
