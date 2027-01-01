@@ -23,6 +23,9 @@
 - **How much of it the charity paid is not known.** One grant by the charity to Aspen has the purpose "GENERAL SUPPORT". The other names an AI policy conference, and not this one by name.
 - **Nine members paid for days that they added.** The sum above does not have those days in it, by the forms.
 - **Business class** stands on the sponsor's form for the approval, not on the forms after the trip, which print no class. 13 copies of that form are signed April 10, 2025 and two are signed May 13. In four filings (Diana DeGette, Ted Lieu, Darrell Issa and Jim McGovern) the copy is signed June 12, 2025, after the trip.
+- **The third card shows an offer.** It doesn't show who flew in business class. The ethics committee's letter to Darrell Issa, [page 7 of that filing](https://disclosures-clerk.house.gov/gtimages/MT/2025/500031267.pdf), says: "We note that you will not be accepting outbound transportation from the sponsor".
+- **Transportation is one sum for each person.** The forms after the trip don't split it into flights and other travel. So the second card says transportation, and not airfare.
+- **The $0 for the relatives' lodging** is what the forms have. They enter the lodging under the member alone.
 - **What the trips of the three senators cost, and how they flew,** would stand in filings of the Senate and isn't on this page. Aspen's list gives their names and the word spouse.
 - **Aspen's form after the trip names only Aspen as a payer,** in all 19 filings. The charity stands on the form for the approval, on the letters of the committee and on 9 of the members' own forms.
 - **John Joyce:** a relative was named before the trip. The form after the trip says that nobody came along, and it has no sum for a companion.

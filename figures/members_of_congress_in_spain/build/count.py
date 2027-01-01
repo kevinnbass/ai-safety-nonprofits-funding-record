@@ -283,6 +283,9 @@ LIMITS='''# What speaks against the post, and what this page does not show
 - **How much of it the charity paid is not known.** One grant by the charity to Aspen has the purpose "{p1}". The other names an AI policy conference, and not this one by name.
 - **{OWN} members paid for days that they added.** The sum above does not have those days in it, by the forms.
 - **Business class** stands on the sponsor's form for the approval, not on the forms after the trip, which print no class. {apr} copies of that form are signed April 10, 2025 and {may} are signed May 13. In {june} filings ({late}) the copy is signed June 12, 2025, after the trip.
+- **The third card shows an offer.** It doesn't show who flew in business class. The ethics committee's letter to Darrell Issa, [page 7 of that filing](https://disclosures-clerk.house.gov/gtimages/MT/2025/500031267.pdf), says: "We note that you will not be accepting outbound transportation from the sponsor".
+- **Transportation is one sum for each person.** The forms after the trip don't split it into flights and other travel. So the second card says transportation, and not airfare.
+- **The $0 for the relatives' lodging** is what the forms have. They enter the lodging under the member alone.
 - **What the trips of the {sen} senators cost, and how they flew,** would stand in filings of the Senate and isn't on this page. Aspen's list gives their names and the word spouse.
 - **Aspen's form after the trip names only Aspen as a payer,** in all {house} filings. The charity stands on the form for the approval, on the letters of the committee and on {names} of the members' own forms.
 - **John Joyce:** a relative was named before the trip. The form after the trip says that nobody came along, and it has no sum for a companion.
@@ -307,6 +310,20 @@ def papers(folder):
         if sq(z['words']) in sq(t): ok+=1
         else: bad(f'{k} is not in {p.name}')
     print(f'{ok} quotations found again, {eye} to look at, {no} without a copy of the paper')
+def more():
+    """the second and the third card: their sums, added up from the travelers again, and the lines of README.md about them"""
+    t=(O/'README.md').read_text(); H=[r for r in T if r['chamber']=='House']; K=('transport','lodging','meals','other'); m=lambda x:f'${x:,}'
+    V={(w,k):sum(int(r[f'{w}_{k}'] or 0) for r in H) for w in ('member','companion') for k in K}; n={'member':len(H),'companion':sum(r['companion']!='none' for r in H)}; W={'member':'members','companion':'relatives'}
+    if [(r['who'],r['people'],r['kind'],r['dollars']) for r in rows('tables/by_kind.tsv')]!=[(W[w],str(n[w]),k,str(x)) for (w,k),x in V.items()]: bad('tables/by_kind.tsv and the travelers')
+    I=rows('tables/invitations.tsv'); yes=[r for r in I if r['invitation_with_the_line_on_expenses']=='yes']
+    if [(r['filing'],r['address']) for r in I]!=[(r['filing'],r['address']) for r in H] or any(r['page']=='' for r in yes): bad('tables/invitations.tsv and the travelers')
+    f=V['companion','transport']; r=sum(V['companion',k] for k in K); a=sum(V.values()); each=[int(x['companion_transport']) for x in H if x['companion_transport']]
+    for l in [f'**The second card: what the {m(a)} paid for**',f"Of the {m(r)} for the relatives, {m(f)} was transportation. That is {f/r*100:.0f} percent, and {m(round(f/n['companion']))} each on average, from {m(min(each))} to {m(max(each))}.",f'| **Together** | **{m(a-r)}** | **{m(r)}** |',
+              *(f"| {x} | {m(V['member',k])} | {m(V['companion',k])} |" for x,k in zip(('Transportation','Lodging','Meals','Meeting space, AV, conference services'),K))]:
+        if l not in t.split('\n'): bad('README.md lacks: '+l)
+    if f'{len(yes)} of the {len(H)} House filings have an invitation with this sentence' not in t: bad('README.md: the number of invitations')
+    for l in re.findall(r'\]\(((?!https:)[^)]+)\)',t):
+        if not (O/l).exists(): bad('a link to nothing: '+l)
 def main():
     a=sys.argv[1:]; R=(O/'README.md').read_text() if (O/'README.md').exists() else '\n\n'+WANT
     R=re.sub(r'(?s)## The card with the post, .*?\nThe earlier card of this page stays below as `CARD\.png`\.\n\n','',R,count=1)   # the block of the later card has its own table and program in card_dec30
@@ -333,6 +350,7 @@ def main():
             if sha(O/f)!=SUM[f]: bad('SHA256SUMS: '+f)
     for f in ['README.md','LIMITS.md','sources.tsv',*(p.relative_to(O).as_posix() for d in ('tables','data') for p in (O/d).iterdir())]:
         if re.search('/(home|mnt|tmp)/',(O/f).read_text()): bad('a path of a computer in '+f)
+    more()
     if '--papers' in a: papers(a[a.index('--papers')+1])
     print('\n'.join('WRONG '+f for f in F) if F else f"{len(T)} members, {len(G)} filings, {sum(int(t['together'] or 0) for t in T):,} dollars, {len(P)} rows of the program, {len(Q)} quotations, {len(S)} sources"); print('FAIL' if F else 'PASS'); sys.exit(bool(F))
 main()

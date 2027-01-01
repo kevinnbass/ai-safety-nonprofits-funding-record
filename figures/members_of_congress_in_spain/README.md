@@ -9,6 +9,28 @@ In May 2025 the Aspen Institute, a nonprofit, took 19 members of the House to Sp
 - [card_dec30/EVIDENCE.tsv](card_dec30/EVIDENCE.tsv): every word and number on this card, the exact words of its source, the address and the place.
 - [card_dec30/tables/travelers.tsv](card_dec30/tables/travelers.tsv): the 19 members with every part of the sum and the address of each filing, and the three senators without a sum; the same table as in tables/ of this page
 
+**The second card: what the $306,818 paid for**
+
+![Transportation for 17 relatives alone cost $119,513, or $7,030 each on average. Eight bars show what the $306,818 for 19 House members and their 17 relatives paid for. Transportation: members $132,434, relatives $119,513. Lodging: members $26,880, relatives $0. Meals: members $9,261, relatives $8,398. Other expenses: members $5,453, relatives $4,879. The forms enter lodging under the member alone. The House ethics committee approved the trip.](CARD__v2.png)
+
+Of the $132,790 for the relatives, $119,513 was transportation. That is 90 percent, and $7,030 each on average, from $5,297 to $10,500.
+
+| | 19 members | 17 relatives |
+| --- | --- | --- |
+| Transportation | $132,434 | $119,513 |
+| Lodging | $26,880 | $0 |
+| Meals | $9,261 | $8,398 |
+| Meeting space, AV, conference services | $5,453 | $4,879 |
+| **Together** | **$174,028** | **$132,790** |
+
+These are the sums of question 5 on page 2 of the 19 filings. [The eight sums as a table](tables/by_kind.tsv) · [every member's part, with the address of each filing](tables/travelers.tsv) · [the card in words](ALT__v2.txt). Draw it again: `python3 -IB build/card_v2/draw.py OUT.png`.
+
+**The third card: what the invitation offered**
+
+![Two lines of the Aspen Institute's invitation to its AI conference in Spain in May 2025, with the first words marked in yellow: 'Travel expenses, including business class airfare, meals, and lodging will be paid for by the Aspen Institute; no expenses for entertainment or recreation are paid for in compliance with ethics rules.' Below it: The flights were offered in business class. 17 House members' filings have this line. The House ethics committee approved the trip. A charity, the Center for Responsible Innovation, helped to fund it.](CARD__v3.png)
+
+The sentence stands in the invitation in [the filing of Rick Larsen, page 20](https://disclosures-clerk.house.gov/gtimages/MT/2025/500031286.pdf), read on December 24, 2026. 17 of the 19 House filings have an invitation with this sentence, and [the table names the page in each](tables/invitations.tsv). It is an offer. The forms after the trip print no class of travel. [The card in words](ALT__v3.txt). Draw it again: `python3 -IB build/card_v3/draw.py OUT.png`.
+
 **What stands against it**
 
 - It is legal, and it was approved in advance. The House ethics committee wrote on May 21, 2025 that it "hereby approves" the trip; 18 of the 19 filings carry such a letter. The House's own form has a row for an "Accompanying Family Member", and every sum here comes from filings that the members made themselves.
