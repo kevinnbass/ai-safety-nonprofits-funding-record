@@ -12,9 +12,9 @@ Alex Bores sponsored the RAISE Act, New York's law on AI safety, and ran in the 
 
 ## The two sides
 
-| Super PAC | | Dollars for ads | Who paid it |
+| Super PAC | | Dollars | Who paid it |
 | --- | --- | ---: | --- |
-| Jobs and Democracy PAC | for Bores | 15,034,048 | 98 percent of what it was given came from the political group that Anthropic funds ([every gift](../where_jobs_and_democracy_pac_got_its_money/)) |
+| Jobs and Democracy PAC | for Bores | 15,034,048 | 98 percent of what it was given came from Public First Action, which Anthropic funds, and a super PAC of the same group ([every gift](../where_jobs_and_democracy_pac_got_its_money/)) |
 | Think Big | against Bores | 8,155,898 | the arm of Leading the Future for Democrats |
 | You Can Push Back | for Bores | 3,338,530 | Chris Larsen of Ripple, $4,514,412, all but $1,500 of what it was given |
 | Dream NYC | for Bores | 2,482,688 | the largest gift is $1,150,000 from a group named Elevate America, the person who gave the most is Daniel Ziegler, a researcher at Anthropic, $740,000 |

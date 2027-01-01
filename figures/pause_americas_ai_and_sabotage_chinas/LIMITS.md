@@ -2,8 +2,8 @@
 
 - **That sabotage is what the group wants first.** It wants a pause and then a deal, and it prefers its Plan A, the deal, to Plan B.
 - **What kind of sabotage is meant in the footnote.** It doesn't say. The chapter in AI 2040 is a story about how a Plan B could go. It isn't a list of what the group asks for.
-- **When the chapter on Plan B first stood on the website.** It isn't known. AI 2040 is from July 2026, and the chapter has no date of its own. Our oldest copy is of December 5, 2026, and on December 27, 2026 the file was the same, byte for byte. Another part of the same print still calls it "our unpublished Plan B scenario".
-- **Why the Senate testimony has no word on Plan B.** That isn't on record here, and neither is whether the chapter stood on the site on that day. This page has the nine pages and the talk, and not the questions and answers of the hearing.
+- **When the chapter on Plan B first stood on the website.** The chapter has no date of its own. The site's own [list of changes](https://ai-2040.com/about) names it on July 13, 2026. Our oldest copy is of December 5, 2026, and on December 27, 2026 the file was the same, byte for byte. Another part of the same print still calls it "our unpublished Plan B scenario".
+- **Why the Senate testimony has no word on Plan B.** That isn't on record here. This page has the nine pages and the talk, and not the questions and answers of the hearing.
 - **That Kokotajlo shares the footnote.** The two articles are by others at the group. The article of December 9 uses some of Kokotajlo's forecasts, and the footnote says "we".
 - **What the group told the sponsor of the bill.** It says that it gave advice, and nothing about what the advice was.
 - **Who the big giver is.** The group doesn't name the "major individual donor", and we don't guess.

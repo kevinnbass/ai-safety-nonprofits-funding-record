@@ -7,11 +7,12 @@
   "under": "Alex Bores, running for Congress, in The Nation, June 16, 2026",
   "foot_size": 66,
   "foot": [
-   "Four super PACs bought the ads for Bores. The largest, $15.0 million, got 98 percent of",
-   "its gifts from the political group that Anthropic funds. Candidates don't run super PACs.",
-   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026,",
-   "and another $20 million on July 21. It says its gifts can't be used for elections.",
-   "Each ad counts on the day it was first seen."
+   "Four super PACs spent for Bores. The largest, $15.0 million, got 98 percent of its gifts",
+   "from Public First Action, which Anthropic funds, and a super PAC of the same group.",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another",
+   "$20 million on July 21. It says its gifts can't be used for elections. No filing says",
+   "whose money paid for the ads. Candidates don't run super PACs. Each payment counts",
+   "on the day its ad or canvassing began."
   ]
  },
  "picture": {
@@ -26,7 +27,7 @@
   "said": "Q01",
   "ahead": "for_bores_so_far",
   "end": "Bores loses",
-  "head": "Super PAC ads for and against Bores, added up day by day",
+  "head": "Super PAC money for and against Bores, added up day by day",
   "lines": {
    "for_bores_so_far": {
     "tone": "for",

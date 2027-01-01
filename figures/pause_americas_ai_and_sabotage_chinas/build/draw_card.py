@@ -225,7 +225,7 @@ def draw():
         else:
             D.text((x + 36, y + 162), what, font=sans(52, 500), fill=SEC)
             D.text((x + 36, y + 226), 'not in it', font=sans(64, 800), fill=ACCT)
-    y3 = para(mx, y + bh + 28, 'Footnote 36 points to the site of AI 2040. The chapter on Plan B stands on that site today. We don\'t know if it did in September.', sans(48, 400), cut - mx, SEC, 60)
+    y3 = para(mx, y + bh + 28, 'Footnote 36 points to the site of AI 2040. The chapter on Plan B stands on that site, and the site\'s own list of changes names it in July 2026.', sans(48, 400), cut - mx, SEC, 60)
     # ---- panel 4, the money
     x0 = cut + 120
     title(top, '4  Who pays the group', x=x0)

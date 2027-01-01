@@ -126,7 +126,7 @@ def draw():
     y = para(mx, y + 2 * th + tg + 22, "By the fund's tax returns, and for California by the donor's own list. Gifts that name no state aren't in these sums, and the $380,000 for the Texas PAC is one of them.", sans(46, 400), W - 2 * mx, SEC, 60)
     # 3 who paid
     top = y + 30
-    title(top, "3  The donor's share of the money")
+    title(top, "3  The donor's share of the gifts")
     y = top + 134
     full = W - 2 * mx
     for lab, v, t in (("The fund in its first year, to August 2018", shares[0], '37 cents of every dollar'), ("The fund after that, to August 2025", shares[1], 'about 86 cents of every dollar'), ("Brad Carson's AI lobby, Americans for Responsible Innovation, gifts of 2025", shares[2], 'at least 96 cents of every dollar')):
