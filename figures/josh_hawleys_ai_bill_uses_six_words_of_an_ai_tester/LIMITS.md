@@ -8,6 +8,8 @@
 
 **That Hawley's bill was about to pass.** It had a hearing and no vote.
 
+**That the bill forbids every release.** Section 4(b) is about a release "for use in interstate or foreign commerce", by a developer that isn't in compliance with section 4(a). Across state lines or abroad is the card's plain form of that. Section 4(a) asks a developer to take part in the program and to hand over what the Energy Department requests. Release covers selling the model or giving access to it outside the developer's custody, too, open-source models included.
+
 **That the six words are the bill's whole definition.** They are its first example. The definition covers any behavior of an AI to deceive the people who design or run it.
 
 **That Apollo Research was in touch with Hawley's office before the bill.** Its website speaks of policymakers in Congress in 2024 and names nobody. It registered as a federal lobbyist in February 2025. Its one report of lobbying names the Commerce and State Departments, not the Senate. The hearing came a year after the bill.

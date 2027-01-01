@@ -44,6 +44,12 @@ def assemble(folder, write=False):
     # lists the New York companions under the act name.
     for key,r in byid.items():
         grab('S1',re.escape(r['state'])+r' (?:Section 164 of )?'+re.escape(key))
+    # Michigan: the last stage, and both chambers away until the next session opens
+    grab('S34',r're-referred to Committee on Communications and Technology')
+    grab('S43',r'Senate adjourned until Wednesday, January 13, 2027')
+    grab('S43',r'House adjourned until Wednesday, January 13, 2027')
+    grab('S44',r'House NON-concurred in the Senate amendment')
+    grab('S45',r'general court shall be dissolved on the next day preceding the first Wednesday of January')
     grab('S35',r'RAISE Act .S6953B/A6453B.')
     grab('S20',r'SECTION 164\.')
     grab('S10',r'Parentheses indicate a Speculation Grant awarded')
@@ -55,7 +61,7 @@ def assemble(folder, write=False):
     # descriptions sit next to their supporting passages in chronology.tsv.
     specs=[
     ('HB25-1212','CO','S33','02/11/2025','Filed','Protect whistleblowers','Lost','S33','retaliating against a worker for, disclosing','S33','Status Lost'),
-    ('HB 4668','MI','S34','6/24/2025','Filed','Hire an auditor yearly','In committee','S21','not less than once per year, a large developer shall retain a reputable third-party auditor','S34','re-referred to Committee on Communications and Technology'),
+    ('HB 4668','MI','S34','6/24/2025','Filed','Hire an auditor yearly','Died in committee','S21','not less than once per year, a large developer shall retain a reputable third-party auditor','S43','Any business, bill or joint resolution pending at the final adjournment of a regular session held in an odd numbered year shall carry over with the same status to the next regular session'),
     ('SB 53','CA','S11','September 29, 2025','Signed','Publish plans, report incidents','Law','S11','publicly disclose their safety and security protocols, report the most critical safety incidents','S11','signed Senator Scott Wiener.*?into law'),
     ('RAISE Act','NY','S35','December 19, 2025','Signed','Publish plans, report incidents','Law','S35','create and publish information about their safety protocols, and report incidents to the State','S35','today signed legislation to require AI frameworks'),
     ('LB 1083','NE','S36','January 15, 2026','Filed','Publish a child safety plan','Postponed','S37','publish on its website a public safety and child protection plan','S36','Apr 17, 2026 Indefinitely postponed'),

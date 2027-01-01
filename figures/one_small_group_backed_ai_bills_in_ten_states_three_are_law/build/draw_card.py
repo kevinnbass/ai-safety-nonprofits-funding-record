@@ -47,7 +47,7 @@ def map_layer(im,b):
     return masks
 # Outcomes are the last recorded stages in the papers. Asterisks retain the
 # inherited dispositions where the papers do not give the final vote.
-ORDER = ('Law','Passed Senate','In committee','Introduced','Lost','Postponed',"Didn't pass*")
+ORDER = ('Law','Passed Senate','Introduced','Died in committee','Lost','Postponed',"Didn't pass*")
 def register(rows):
     return sorted(rows,key=lambda r:(ORDER.index(r['outcome']),r['state'],r['bill']))
 def make_register(bills):
@@ -128,8 +128,8 @@ def draw():
     leader('CA',644,1244,(504,1050),(448,1050))
     leader('CO',1143,1298,(870,1695),(454,1695))
     leader('NE',1338,1182,(1120,880),(1120,837))
-    leader('IL',1679,1239,(1530,894),(1530,837))
-    leader('MI',1839,1090,(1960,885),(1960,837))
+    leader('IL',1679,1239,(1460,894),(1460,837))
+    leader('MI',1839,1090,(1920,885),(1920,837))
     leader('NY',2117,1056,(2306,735),(2375,735))
     leader('MA',2237,1062,(2375,1062))
     leader('NJ',2156,1162,(2325,1365),(2375,1365))
@@ -137,7 +137,7 @@ def draw():
     label('UT',M,662)
     label('CA',M,978)
     label('CO',M,1622)
-    for code,x in zip(('NE','IL','MI'),(1120,1530,1960)):
+    for code,x in zip(('NE','IL','MI'),(1120,1460,1920)):
         label(code,x,637,'mm')
     for code,y in zip(('NY','MA','NJ','TN'),(662,977,1292,1607)):
         label(code,2405,y)

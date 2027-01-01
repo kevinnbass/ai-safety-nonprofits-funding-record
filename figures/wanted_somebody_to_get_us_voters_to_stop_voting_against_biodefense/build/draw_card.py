@@ -76,7 +76,7 @@ def draw():
     y = crop('voters', L, 716, 2360, .912)
     x = 2540
     t(x, 844, f'${total/1e6:.0f} million', 172, 700, RUST, serif=True, width=RR-x)
-    yy = para(x, 930, 'awarded to BlueDot since 2022 by Coefficient Giving, the charity that Dustin Moskovitz launched with Cari Tuna. Moskovitz is an early investor in Anthropic.', 58, RR-x)
+    yy = para(x, 930, 'in five awards to BlueDot from 2022 to 2025, on the list of Coefficient Giving as of Sept. 11, 2026. Dustin Moskovitz, an early investor in Anthropic, launched the charity with Cari Tuna.', 58, RR-x)
     d.line((x, yy-14, RR, yy-14), fill=RULE, width=3)
     t(x, yy+118, f'${low:,} to ${high:,}', 120, 700, serif=True, width=RR-x)
     yy = para(x, yy+196, f'is what a founder can apply for to start a project like this. The average decision takes {days} days.', 58, RR-x)
@@ -92,7 +92,7 @@ def draw():
     a = crop('questions', L, a+102, w1, k)
     t(x2, top+50, 'What it should look like within a year', 52, 700, RUST)
     b = crop('goal', x2, top+76, w1, k)
-    t(x2, b+76, 'The foot of the page, and the five awards to the school', 52, 700, RUST)
+    t(x2, b+76, 'The foot of the page, and the five listed awards to the school', 52, 700, RUST)
     b = crop('funded', x2, b+102, w1, k)
     b += 22
     step = max(62, (a-b)/5)

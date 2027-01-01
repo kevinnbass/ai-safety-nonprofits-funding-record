@@ -16,9 +16,9 @@ OTHERS = [('Nov. 2024', 'Report by Apollo Research and others', 'scheming_first'
           ('Sept. 2026', 'Head of Apollo Research, to the Senate', 'apollo_again', 'concealing their true capabilities or intentions', 'true capabilities or intentions'),
           ('Sept. 2026', 'Hawley, introducing Apollo Research', 'hawley_intro', 'specializing in AI scheming behaviors', 'scheming behaviors')]
 DOES = [('Test', 'The Energy Department tests the biggest AI models. Scheming is on its list.', 'incident', 'scheming behavior'),
-        ('No release', 'Stay out of the tests, and the model can’t come out.', 'no_release', 'No person may deploy'),
+        ('No release', 'A developer that stays out of the tests can’t release the model for use across state lines or abroad.', 'no_release', 'No person may deploy an advanced artificial intelligence system for use in interstate or foreign commerce unless'),
         ('$1 million a day', 'That is the lowest fine.', 'fine', 'not less than $1,000,000 per day')]
-LINE = [('Hawley’s bill', 'Above it, tests are a duty. Not passed.', 'size'),
+LINE = [('Hawley’s bill', 'Above it, test duties begin. Not passed.', 'size'),
         ('California’s law', 'Above it, the rules for the most powerful AI begin.', 'compute_ca'),
         ('New York’s law', 'The same, from January 1, 2027.', 'compute_ny')]
 

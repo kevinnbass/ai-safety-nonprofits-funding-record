@@ -61,7 +61,7 @@ ok(draw_card.funding_line(context)=="$5.5 million taken in. For more than $5 mil
 ok('The same 41 words in two states' in T and '41 words' in AL,'shared text heading')
 register=draw_card.table('tables/register.tsv')
 ok(register==draw_card.make_register(timeline) and len(register[0])==4,'four columns from dated records')
-ok([r['outcome'] for r in register]==['Law']*3+['Passed Senate','In committee']+['Introduced']*3+['Lost','Postponed',"Didn't pass*","Didn't pass*"],'laws, pending, unsuccessful')
+ok([r['outcome'] for r in register]==['Law']*3+['Passed Senate']+['Introduced']*3+['Died in committee','Lost','Postponed',"Didn't pass*","Didn't pass*"],'laws, pending, unsuccessful')
 ok(sum(r['hire_or_pay']=='Yes' for r in register)==5 and sum(r['hire_or_pay']=='Unknown' for r in register)==2,'outside checks')
 index={r['source_id']:r['address'] for r in S}
 for r,v in zip(draw_card.register(timeline),register):

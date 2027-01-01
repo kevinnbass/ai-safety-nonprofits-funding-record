@@ -1,6 +1,6 @@
 # Wanted: somebody to get US voters to "stop voting against" biodefense
 
-![A passage cut out of a project page of BlueDot Impact, with the words "get US voters to either prioritize biodefense or at least stop voting against it" marked. Beside it: $32 million awarded to BlueDot since 2022, and $20,000 to $200,000 that a founder can apply for. Below, who should run the project, what has to be worked out, the goal of 50 members of the public, five awards by month, and the ten projects that are looking for a founder.](CARD.png)
+![A passage cut out of a project page of BlueDot Impact, with the words "get US voters to either prioritize biodefense or at least stop voting against it" marked. Beside it: $32 million in five awards to BlueDot from 2022 to 2025, and $20,000 to $200,000 that a founder can apply for. Below, who should run the project, what has to be worked out, the goal of 50 members of the public, five awards by month, and the ten projects that are looking for a founder.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
@@ -8,7 +8,7 @@ BlueDot Impact, a school on AI and pandemics, is looking for a founder who will 
 
 > Unfortunately, investment in biodefense, especially medical countermeasures like vaccines, has become strongly politicized and linked to unrelated issues. Getting the right information to voters and raising or lowering the salience of the issue may help shift this outlook and get US voters to either prioritize biodefense or at least stop voting against it.
 
-Coefficient Giving, the charity that Dustin Moskovitz launched with Cari Tuna, has awarded BlueDot $32,058,653 since 2022. Moskovitz is [an early investor in Anthropic](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems). A founder can apply for [$20,000 to $200,000](https://bluedot.org/research).
+Coefficient Giving, the charity that Dustin Moskovitz launched with Cari Tuna, awarded BlueDot $32,058,653 from 2022 to 2025, by its list as of September 11, 2026. Moskovitz is [an early investor in Anthropic](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems). A founder can apply for [$20,000 to $200,000](https://bluedot.org/research).
 
 ## Who should run it, and what has to be worked out
 
@@ -121,7 +121,7 @@ On the money, from [Good Ventures](https://goodventures.org/our-story/) and [Ant
 5. **The awards aren't for this project.** They are general support for the school. An award isn't yet a payment.
 6. **Ties to the groups are a wish.** The page says "Ideally".
 7. **The strategy wants honest work and both parties.** It speaks of "persuasive, credible public communication" and "durable bipartisan coalitions", and it adds that some of the work "may be ideas our team has not considered".
-8. **Others give, too.** BlueDot has more donors than this charity, and Coefficient Giving also works for other major donors.
+8. **Others give, too.** BlueDot's page speaks of donors, and Coefficient Giving also works for other major donors.
 
 ## Check it
 
