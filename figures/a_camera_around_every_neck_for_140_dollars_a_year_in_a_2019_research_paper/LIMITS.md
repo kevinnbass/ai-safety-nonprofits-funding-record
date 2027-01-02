@@ -1,0 +1,15 @@
+# What this page can't carry
+- **No demand.** The research paper describes the tag in a "vignette" and "offers no judgment about the overall balance of these arguments" (page 468). It doesn't ask anybody to build it.
+- **The price is an "if".** "If the cost of applying this to one individual for 1 year falls to around US$140". The research paper doesn't show how it came to that number, and it doesn't say what such a system cost in 2019.
+- **The saving is "plausibly" a saving,** and the research paper gives no calculation for it. Its reason is the use for ordinary law enforcement.
+- **The sum for everybody is ours.** $140 times the World Bank's number of people. It takes the $140 as it stands, without inflation since 2019, and counts babies like adults.
+- **World GDP.** "Less than 1 per cent of world GDP" fits at purchasing power (0.77 percent in 2019). At market prices $140 a person was 1.23 percent in 2019 and 0.97 percent in 2025.
+- **An ordinary day.** The post tells the tag through getting up, a visit to the doctor and a fight at home. Those three moments are ours. What the tag, the AI and the officer do in them is in the research paper. A fight at home is not an example of it; whether the AI would find one suspicious, it doesn't say.
+- **Indoors.** In most indoor places the tag may come off, because other sensors watch there.
+- **"Orwell".** The research paper's words are "The Orwellian-sounding name is of course intentional, to remind us of the full range of ways in which such a system could be applied."
+- **The money.** €2,066,976 is the whole grant for five and a half years and ten listed articles, not the cost of this one. The acknowledgment names this grant and no other. The institute where Bostrom worked had other funders, and the acknowledgment doesn't name them.
+- **The report.** It is the project's own report on the EU's website, for its fourth period, April 2020 to March 2021. "A new framework" is the project speaking about its own work. The same sentence names "global coordination and governance".
+- **Two texts, two subjects.** The research paper of 2019 is about dangerous inventions of every kind. The sentence of 2026 is about enforcing a worldwide ban on new top AI systems. Neither speaks of the other's price or plan.
+- **2026 is a working paper,** version 1.0, not a journal article.
+- **The newspaper.** Cherwell's article of April 27, 2019 came before the journal version of September 2019. His words are quoted as Cherwell prints them.
+- **Quotations** keep the words of their source. Curly quotation marks are printed straight, and words that a line break had split are joined.

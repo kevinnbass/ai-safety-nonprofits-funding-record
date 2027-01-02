@@ -1,0 +1,35 @@
+order	about	source_key	page_or_place	exact_words
+1	around the neck	vwh	466	The freedom tag is a slightly more advanced appliance, worn around the neck and bedecked with multidirectional cameras and microphones.
+2	live upload	vwh	466	Encrypted video and audio is continuously uploaded from the device to the cloud and machine-interpreted in real time.
+3	what the AI reads	vwh	466	AI algorithms classify the activities of the wearer, his hand movements, nearby objects, and other situational cues.
+4	who looks	vwh	466	There, a freedom officer reviews the video feed on several screens and listens to the audio in headphones.
+5	speaking through the tag	vwh	466	contacting the tag-wearer via an audiolink to ask for explanations or to request a better view
+6	whom the officer can send	vwh	466	The freedom officer can also dispatch an inspector, a police rapid response unit, or a drone to investigate further.
+7	arrest	vwh	466	In the small fraction of cases where the wearer refuses to desist from the proscribed activity after repeated warnings, an arrest may be made or other suitable penalties imposed.
+8	taking it off	vwh	466	Citizens are not permitted to remove the freedom tag, except while they are in environments that have been outfitted with adequate external sensors (which however includes most indoor environments and motor vehicles).
+9	blurring	vwh	466	The system offers fairly sophisticated privacy protections, such as automated blurring of intimate body parts
+10	watching the watchers	vwh	466	Both AI-enabled mechanisms and human oversight closely monitor all the actions of the freedom officers to prevent abuse.
+11	a picture	vwh	465	For a picture of what a really intensive level of surveillance could look like, consider the following vignette:
+12	the name	vwh	474, note 42	The Orwellian-sounding name is of course intentional, to remind us of the full range of ways in which such a system could be applied.
+13	details	vwh	474, note 43	Implementation details are for illustration only.
+14	the price	vwh	466	For example, if the cost of applying this to one individual for 1 year falls to around US$140, then the entire world population could be continuously monitored at a cost of less than 1 per cent of world GDP.
+15	the saving	vwh	466	At that price, the system would plausibly represent a net saving
+16	less crime	vwh	466	If the system works as advertised, many forms of crime could be nearly eliminated
+17	an easy way to destroy	vwh	465	Somebody discovers a really easy way to cause mass destruction.
+18	the summary	vwh	455	it would need a system of ubiquitous real-time worldwide surveillance
+19	before the invention	vwh	455	In some scenarios, such a system would need to be in place before the technology is invented.
+20	many years	vwh	469	it would take many years to implement such a system
+21	hours or days	vwh	469	In an unfavorable scenario, the lead time could be as short as hours or days.
+22	the key	vwh	470	Developing a system for turnkey totalitarianism means incurring a risk, even if one does not intend for the key to be turned.
+23	accepting the risk	vwh	470	But even if there were some net totalitarianism-risk-increasing effect, it might be worth accepting that risk in order to gain the general ability to stabilize civilization
+24	no judgment	vwh	468	This paper offers no judgment about the overall balance of these arguments.
+25	not settled	vwh	470	However, we have not settled whether these things would be desirable all-things-considered
+26	a reason in favor	vwh	470	Clearly, these reflections provide a pro tanto reason to support strengthening surveillance capabilities and preventive policing systems
+27	a nightmare	vwh	469	the risk of inadvertently facilitating a totalitarian nightmare
+28	EU money	vwh	471	This work has received funding from the European Research Council (ERC) under the European Union's Horizon 2020 research and innovation program (grant agreement No. 669751).
+29	his post	vwh	476	Nick Bostrom is a Professor at Oxford University, where he directs the Future of Humanity Institute
+30	his answer	cherwell	eighth paragraph	this paper doesn't exactly argue for mass surveillance
+31	his answer on the downsides	cherwell	eleventh paragraph	Obviously there are huge downsides and indeed massive risks to mass surveillance and global governance
+32	the project report	report	work package 3	provided a new framework for approaching a wide range of plausible but uncertain risks highlighting the importance of global coordination and governance
+33	a worldwide ban, enforced	optimal	27	The enforcement regime itself might also present some risk of eventually leading towards some sort of global totalitarian system.
+34	a worldwide ban, not enforced	optimal	27	Yet without tight global enforcement, we would instead face the risks of selection effects, where AI development continues but only in the least cooperative states who refuse to join or in covert programs operated by defecting signatories.

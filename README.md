@@ -110,6 +110,14 @@ Folder: [figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_crimina
 
 ## Donors of the AI safety movement
 
+### EU money helped put a price on watching you: $140 a year
+
+![The passage with the price, page 466, marked: US$140, the entire world population could be continuously monitored, a net saving](figures/a_camera_around_every_neck_for_140_dollars_a_year_in_a_2019_research_paper/CARD.png)
+
+In 2019 Nick Bostrom, then a professor at Oxford, described in a research paper a "freedom tag" with cameras and microphones around everybody's neck, and wrote that at around $140 a person a year the system "would plausibly represent a net saving"; for the 8.2 billion people of 2025 that is $1.15 trillion a year (our sum), and a European Research Council grant of €2,066,976 to a whole project at Oxford helped fund the work. What speaks against a big reading: the scene is a "vignette", the price is an "if", the research paper "offers no judgment about the overall balance of these arguments", and no document shows that the EU asked for the scene or agreed with it.
+
+Folder: [figures/a_camera_around_every_neck_for_140_dollars_a_year_in_a_2019_research_paper/](figures/a_camera_around_every_neck_for_140_dollars_a_year_in_a_2019_research_paper/) · [LIMITS](figures/a_camera_around_every_neck_for_140_dollars_a_year_in_a_2019_research_paper/LIMITS.md)
+
 - [In the Democratic Party, big money votes first](figures/the_house_democrats_pac_took_bankman_frieds_6_million_the_marshals_got_it/) · On April 4, 2022 Sam Bankman-Fried gave House Majority PAC, the main super PAC of the House Democrats, $6,000,000. On April 11 its support for Carrick Flynn in the Democratic primary of Oregon's 6th District became public; it spent $939,476.69 on him, and Bankman-Fried's own super PAC, Protect Our Future PAC, $10,452,690.28. Andrea Salinas won with 26,101 votes to 13,052. On November 22, 2024 House Majority PAC paid $6,000,000 to the U.S. Marshals Service, purpose DISGORGEMENT; by then a jury had convicted Bankman-Fried of fraud. Against it: the reports don't say that the gift was for Flynn; the PAC said in December 2022 that it would return about $6 million; on July 26, 2024 a judge gave it and other groups until September 13 to claim the money as theirs in court, because prosecutors wanted more time; it paid all at once, while Senate Majority PAC ($2 million of $3 million, to the Marshals) and Senate Leadership Fund ($2.1 million of $3.5 million, to the FTX Recovery Trust) paid later and in parts; it spent in other primaries of 2022, too, and backed Salinas in the fall; Salinas had PAC money behind her in the primary, too, $1,249,633.01 from four PACs against $12,238,748.11 from three PACs for Flynn.
 ### Witnesses tied to one billionaire warned of catastrophe five times as often
 
