@@ -1,5 +1,19 @@
 # 22 members of Congress went to Spain in May 2025 for a program on AI. Brad Carson's charity helped to pay, a co-founder of Anthropic had the hour before dinner, and Brad Carson summed up the week.
 
+## The card with the post, Jan. 1, 2027: the relatives alone cost $132,790
+
+![17 House members' relatives cost $132,790 on an AI trip to Spain in May 2025. Nine bars, one for each home state, show what the relatives cost: California (Obernolte, Aguilar, Lieu, Bera, Issa) $37,784; Washington (Smith, Larsen, Schrier) $20,319; Texas (Crenshaw, Sessions) $17,359; Illinois (LaHood, Foster) $14,497; Maryland (Harris) $10,735; Indiana (Baird) $8,306; Florida (Dunn) $8,232; Colorado (DeGette) $7,973; Massachusetts (McGovern) $7,585. Each member named brought a spouse or a grown child. A nonprofit, the Aspen Institute, paid. The House ethics committee approved the trip. A charity, the Center for Responsible Innovation, helped to fund it.](CARD__v4.png)
+
+In May 2025 the Aspen Institute, a nonprofit, took 19 members of the House to Spain for a program on AI. 17 of them brought a spouse or a grown child: 15 spouses and two children of 18 or older. The relatives alone cost $132,790.
+
+- **The numbers:** [the nine bars as a table](tables/relatives_by_state.tsv) and [every member's part, with the address of each filing](tables/travelers.tsv). The sums are in question 5 on page 2 of each filing, in the row "Accompanying Family Member". The filings were read on December 24, 2026, and these 17 rows again on January 1, 2027.
+- **What speaks against it:** The trip was legal. The House ethics committee wrote before it that it "hereby approves" the trip, for instance to [Ted Lieu, page 8](https://disclosures-clerk.house.gov/gtimages/ST/2025/500031250.pdf). The members reported the relatives themselves.
+- **What the money was for:** $119,513 of the $132,790 is transportation. For the relatives' lodging the forms have "-0-".
+- **How to read the bars:** California's is the longest because five of the 17 members are from there. It doesn't mean that their relatives cost more each.
+- **Who paid:** Aspen. A charity, the Center for Responsible Innovation, "provided grant funding for the program", says Aspen in [the filing of Rick Larsen, page 7](https://disclosures-clerk.house.gov/gtimages/MT/2025/500031286.pdf). The forms don't say how much of this trip it paid.
+
+[The card in words](ALT__v4.txt) · [What this page does not show](LIMITS.md) · [How to check it](#check-it). Draw it again: `python3 -IB build/card_v4/draw.py OUT.png`.
+
 ## The card with the post, Dec. 30, 2026
 
 ![19 House members went to Spain to learn about AI. Their relatives cost $132,790.](card_dec30/CARD.png)

@@ -286,6 +286,8 @@ LIMITS='''# What speaks against the post, and what this page does not show
 - **The third card shows an offer.** It doesn't show who flew in business class. The ethics committee's letter to Darrell Issa, [page 7 of that filing](https://disclosures-clerk.house.gov/gtimages/MT/2025/500031267.pdf), says: "We note that you will not be accepting outbound transportation from the sponsor".
 - **Transportation is one sum for each person.** The forms after the trip don't split it into flights and other travel. So the second card says transportation, and not airfare.
 - **The $0 for the relatives' lodging** is what the forms have. They enter the lodging under the member alone.
+- **The card by home state doesn't say that one state's relatives cost more each.** A bar grows with the number of members. The five relatives with members from California cost $7,557 each on average, and all 17 cost $7,811 each.
+- **Sara Jacobs, John Joyce and the three senators aren't on the card by home state.** Jacobs and Joyce came alone by their forms after the trip. For the senators' spouses this page has no sum.
 - **What the trips of the {sen} senators cost, and how they flew,** would stand in filings of the Senate and isn't on this page. Aspen's list gives their names and the word spouse.
 - **Aspen's form after the trip names only Aspen as a payer,** in all {house} filings. The charity stands on the form for the approval, on the letters of the committee and on {names} of the members' own forms.
 - **John Joyce:** a relative was named before the trip. The form after the trip says that nobody came along, and it has no sum for a companion.
@@ -311,7 +313,7 @@ def papers(folder):
         else: bad(f'{k} is not in {p.name}')
     print(f'{ok} quotations found again, {eye} to look at, {no} without a copy of the paper')
 def more():
-    """the second and the third card: their sums, added up from the travelers again, and the lines of README.md about them"""
+    """the second, the third and the fourth card: their sums, added up from the travelers again, and the lines of README.md about them"""
     t=(O/'README.md').read_text(); H=[r for r in T if r['chamber']=='House']; K=('transport','lodging','meals','other'); m=lambda x:f'${x:,}'
     V={(w,k):sum(int(r[f'{w}_{k}'] or 0) for r in H) for w in ('member','companion') for k in K}; n={'member':len(H),'companion':sum(r['companion']!='none' for r in H)}; W={'member':'members','companion':'relatives'}
     if [(r['who'],r['people'],r['kind'],r['dollars']) for r in rows('tables/by_kind.tsv')]!=[(W[w],str(n[w]),k,str(x)) for (w,k),x in V.items()]: bad('tables/by_kind.tsv and the travelers')
@@ -322,8 +324,19 @@ def more():
               *(f"| {x} | {m(V['member',k])} | {m(V['companion',k])} |" for x,k in zip(('Transportation','Lodging','Meals','Meeting space, AV, conference services'),K))]:
         if l not in t.split('\n'): bad('README.md lacks: '+l)
     if f'{len(yes)} of the {len(H)} House filings have an invitation with this sentence' not in t: bad('README.md: the number of invitations')
+    Y={}
+    for x in H:
+        if x['companion']!='none': Y.setdefault(x['state'],[]).append(x)
+    c=lambda v,k:sum(int(x['companion_'+k]) for x in v); Y=sorted(Y.items(),key=lambda x:-c(x[1],'dollars')); who=[x for _,v in Y for x in v]; ca=dict(Y)['California']
+    if [list(x.values()) for x in rows('tables/relatives_by_state.tsv')]!=[[s,', '.join(x['name'] for x in v),str(len(v)),*(str(c(v,k)) for k in (*K,'dollars'))] for s,v in Y]: bad('tables/relatives_by_state.tsv and the travelers')
+    top=t.split('## The card with the post, Dec. 30, 2026')[0]; alt=(O/'ALT__v4.txt').read_text().rstrip('\n'); kin=[x['companion'] for x in who]
+    for l in [f'the relatives alone cost {m(r)}',f'took {len(H)} members of the House',f"{len(who)} of them brought a spouse or a grown child: {kin.count('spouse')} spouses and {globals()['w'](kin.count('child'))} children of 18 or older",f'The relatives alone cost {m(r)}.',f"{m(f)} of the {m(r)} is transportation",f"{globals()['w'](len(ca))} of the {len(who)} members are from there",f"the {globals()['w'](len(Y))} bars as a table",f'![{alt}](CARD__v4.png)']:
+        if l not in top: bad('README.md, the card by home state, lacks: '+l)
+    for l in [f"{len(who)} House members' relatives cost {m(r)}",*(f"{s} ({', '.join(x['name'].split()[-1] for x in v)}) {m(c(v,'dollars'))}" for s,v in Y)]:
+        if l not in alt: bad('ALT__v4.txt lacks: '+l)
+    if f"cost {m(round(c(ca,'dollars')/len(ca)))} each on average, and all {len(who)} cost {m(round(r/len(who)))} each" not in (O/'LIMITS.md').read_text(): bad('LIMITS.md: the averages of the card by home state')
     for l in re.findall(r'\]\(((?!https:)[^)]+)\)',t):
-        if not (O/l).exists(): bad('a link to nothing: '+l)
+        if l[0]!='#' and not (O/l).exists(): bad('a link to nothing: '+l)
 def main():
     a=sys.argv[1:]; R=(O/'README.md').read_text() if (O/'README.md').exists() else '\n\n'+WANT
     R=re.sub(r'(?s)## The card with the post, .*?\nThe earlier card of this page stays below as `CARD\.png`\.\n\n','',R,count=1)   # the block of the later card has its own table and program in card_dec30
