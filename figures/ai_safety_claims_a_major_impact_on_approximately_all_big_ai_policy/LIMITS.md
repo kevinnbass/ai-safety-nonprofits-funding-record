@@ -20,7 +20,7 @@
 
 **The original of two papers.** Politico’s article was read in a reprint, Dario Amodei’s post of December 7, 2026 in a saved copy and not on X.
 
-**That S. 6088 is a law.** It had passed Congress and wasn’t law on December 29, 2026. The words of the Institute for AI Policy and Strategy are about the Chip Security Act as it stood in 2025, one of the bills that went into it, and are a year older. The claim is on location checks. In the bill as passed, page 14, "ping-based location verification" is one of several mechanisms that may be used, and nobody has to use that one.
+**That the institute wrote S. 6088.** The bill became law on January 2, 2027, without the president’s signature. The words of the Institute for AI Policy and Strategy are about the Chip Security Act as it stood in 2025, one of the bills that went into it, and are a year older. The claim is on location checks. In the bill as passed, page 14, "ping-based location verification" is one of several mechanisms that may be used, and nobody has to use that one.
 
 **That Secure AI Project claims the three state laws alone.** Its sentence goes on: "and the work of many others".
 

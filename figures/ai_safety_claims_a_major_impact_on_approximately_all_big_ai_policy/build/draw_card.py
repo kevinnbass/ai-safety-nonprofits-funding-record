@@ -198,7 +198,7 @@ def draw():
                        ('Claims, not proof. We looked mostly at AI safety groups. The CHIPS Act, the Action Plan and the order of June 2026 came onto the list because of the claims.', 480, SEC),
                        ('Not all of RAND’s money was for AI. The $3.8 million is the same money three times. CSET speaks of controls on chip machines, it doesn’t claim the rule of Oct. 7, 2022.', 480, SEC),
                        ('Muehlhauser sat on Anthropic’s board until May 2024 and wrote: “I’ve never held any Anthropic equity”. The podcast’s host said that this donor funds it.', 480, SEC),
-                       ('Funded: tax returns of Good Ventures, the donor’s main funder. Awarded: the donor’s own list, Dec. 23, 2026. An award isn’t a payment. S. 6088: as of Dec. 29, 2026.', 480, SEC)):
+                       ('Funded: tax returns of Good Ventures, the donor’s main funder. Awarded: the donor’s own list, Dec. 23, 2026. An award isn’t a payment.', 480, SEC)):
         y += 60
         t(L, y, s, 48, wt, col, width=RR-L)
     return im.crop((0, 0, W, int(y+48)))
