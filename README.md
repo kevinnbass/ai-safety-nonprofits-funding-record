@@ -110,6 +110,14 @@ Folder: [figures/the_fund_behind_the_ai_rules_lobby_gave_46_million_to_a_crimina
 
 ## Donors of the AI safety movement
 
+### One early Anthropic investor is behind the people who warn about AI: $40 million for 51 groups on one fund's list.
+
+![Seven bars, Jaan Tallinn's part on the fund's list from 2024 to 2026 by what the groups do: forecast 4.4, pause, laws and lawsuits 5.8, tests 4.2, advice to governments 5.3, chips and hardware 2.2, reporting 1.9, research and training 16.0 million dollars](figures/one_early_anthropic_investor_behind_the_people_who_warn_about_ai/CARD.png)
+
+Jaan Tallinn led Anthropic's first big round of money, $124 million, in May 2021, and the list of the Survival and Flourishing Fund names Tallinn as a source of $39,859,000 from 2024 to 2026 for 51 groups that forecast AI's future, push for a pause or AI laws, test the models, advise governments, work on chips, fund reporting or do research, among them the AI Futures Project ("AI 2027"), PauseAI, METR and the Tarbell Center. What speaks against a big reading: the list says recommended and not paid, Tallinn warned of AI in 2012, long before Anthropic, groups on the list criticize Anthropic in public, research is the largest kind, and nothing shows that money changed a forecast, a test or an article.
+
+Folder: [figures/one_early_anthropic_investor_behind_the_people_who_warn_about_ai/](figures/one_early_anthropic_investor_behind_the_people_who_warn_about_ai/) · [LIMITS](figures/one_early_anthropic_investor_behind_the_people_who_warn_about_ai/LIMITS.md)
+
 ### EU money helped put a price on watching you: $140 a year
 
 ![The passage with the price, page 466, marked: US$140, the entire world population could be continuously monitored, a net saving](figures/a_camera_around_every_neck_for_140_dollars_a_year_in_a_2019_research_paper/CARD.png)

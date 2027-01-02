@@ -1,0 +1,69 @@
+file_here	address	opened	sha256_of_the_saved_page	what
+sources/list_rows.tsv	https://survivalandflourishing.fund/recommendations	2027-01-02	5c250b72f3b56e8b5852a88ad119eb84b40d670684e572fce43b5a1a3312f45c	Survival and Flourishing Fund, all recommendations; here the rows that name Jaan Tallinn
+sources/kinds.tsv	https://ai-2027.com/	2027-01-02	20d06d25f19da77119d94798702455590d9650c68fefe4d1331361b222c4b0da	AI Futures Project
+sources/kinds.tsv	https://epoch.ai/about	2027-01-02	0c0d2901d14c7df19894dee6883143f2ff22f6428d2ee8415b7853d578040b42	Epoch AI
+sources/kinds.tsv	https://aiimpacts.org/about/	2027-01-02	69b40068b3f3934af0ec7f4800d4c731ec71cca1027f150be8fbb87d2aed9b29	AI Impacts
+sources/kinds.tsv	https://sentinel-team.org/	2027-01-02	3a9ff977e638e0d6c4849dfec2bd85912f9029426698b9f86fc5ed2315e860e5	Sentinel
+sources/kinds.tsv	https://www.forethought.org/about	2027-01-02	01f0f89092649141a82d15a4748ee66144ed975096ad61b1ad4a817155c2ff63	Forethought Research
+sources/kinds.tsv	https://pauseai.info/	2027-01-02	00b53f9a804ff6ee6d3bf0a39486be988107e2c17171f44cf0035fdac0de1ade	PauseAI
+sources/kinds.tsv	https://action.safe.ai/	2027-01-02	4176c97725a47c0cc0dae871a5c32b96e1a74d51c867422290712e18e192d871	Center for AI Safety Action Fund
+sources/kinds.tsv	https://lasst.org/	2027-01-02	96957d846d70c997ab2b5d7097f7f12d827c81271bb031ec0af201099968f621	Legal Advocates for Safe Science and Technology
+sources/kinds.tsv	https://secureaiproject.org/	2027-01-02	c291912770fb2362fcbfc0a2392403c149db6133d802182fa4fd69e8e5f9daf3	Secure AI Project
+sources/kinds.tsv	https://www.centeraipolicy.org/about	2027-01-02	7a19eb3ba64fda9e690be389284c295181ca64549d259d97a290219c022bad2b	Center for AI Policy
+sources/kinds.tsv	https://humansincontrol.org/	2027-01-02	0ab21674fe41afd4419d04367a505028092dafab67d595716df7092fb4612b1e	Humans in Control
+sources/kinds.tsv	https://metr.org/about	2027-01-02	c156185762bccae2cff01ce5c2d2825d53e78d5ad32003bd6114aed9c3c7a712	METR
+sources/kinds.tsv	https://palisaderesearch.org/about	2027-01-02	81b0b733e90d0fe70b0b020744236b7f07f8cb522baea1b1482cb2b53400aa25	Palisade Research
+sources/kinds.tsv	https://www.apolloresearch.ai/about	2027-01-02	ba7b048eb539410a36cca0bd89e723a0ac738b85b00e3c29cbccc97c180763a1	Apollo Research
+sources/kinds.tsv	https://evalevalai.com/	2027-01-02	b188a7082ae487d320be6126b92bf719a93ac3405b487fc3aa7e12e68e8be25a	EvalEval
+sources/kinds.tsv	https://www.aisafety.sg/	2027-01-02	b663707adcc666fc70743d8ee7aae13ad26ab8d3a2b9e05d2c77f179534e9943	Singapore AI Safety Hub
+sources/kinds.tsv	https://ailabwatch.org/	2027-01-02	425a32477743300aabe5e305b6d78702c0294d018cf11c08f00ebd22ab502b5f	AI Lab Watch
+sources/kinds.tsv	https://www.themidasproject.com/	2027-01-02	4f829c048f795c853bb54ccfccf26743def51f29c5f40b69228d168d7331be60	Midas Project
+sources/kinds.tsv	https://www.governance.ai/about-us	2027-01-02	8a35f55ed3a4cb61bc41f3f436b4b9bcc9245baae00df5f04da37b94fa916248	Centre for the Governance of AI
+sources/kinds.tsv	https://www.iaps.ai/about	2027-01-02	5cecba3959e080624deb76c2ae495db9669c65e26553b30ec925055888b915de	Institute for AI Policy and Strategy (IAPS)
+sources/kinds.tsv	https://simoninstitute.ch/about/	2027-01-02	4d88c86f11d0d50414260005e2ecea88d3e9bb4d702a331d05b52b3760b02073	Simon Institute for Longterm Governance
+sources/kinds.tsv	https://theaipi.org/about/	2027-01-02	644902bfc3761c015afba91386b7200940b3b30fed094020faa0b1bd4965a2dd	AI Policy Institute
+sources/kinds.tsv	https://www.safer-ai.org/about	2027-01-02	22c6e3f5bb45042d21bade9622ea469a3976687284ddbcfde8b1e7cee985e992	SaferAI
+sources/kinds.tsv	https://www.securite-ia.fr/en	2027-01-02	6479135aee110f2f57b123e2ed14e0673a21af8fae0056ff391d345a486bc12e	French Center for AI Safety (CeSIA)
+sources/kinds.tsv	https://aidemocracyfoundation.org/	2027-01-02	02134883218148e2325d9d7179b13281640698c57a33e78b7b1e9e1477966331	AI & Democracy Foundation
+sources/kinds.tsv	https://www.goodancestors.org.au/	2027-01-02	af04c7f08f0909e958ca1170fb3d6a5d6e65b4839b14fa431b35c6ffe67f9248	Good Ancestors Policy
+sources/kinds.tsv	https://www.pourdemain.ngo/en	2027-01-02	b10601692bb40a6e4ff013cf4f6eb321f567a1b8139fb9c7ff4f535b94d7dda5	Pour Demain
+sources/kinds.tsv	https://tampersec.com/	2027-01-02	a918d34f852af6977b8738ced97e7c8c8bb5f6e55a8829afeb4719ca1aeeefdd	TamperSec
+sources/kinds.tsv	https://amododesign.com/	2027-01-02	af386dfa22f75717bb634535d35b43b95bb5925475dc035beb898348b4c55527	Amodo Design
+sources/kinds.tsv	https://saturndata.com/	2027-01-02	9aeafb25646a9633ffcc53315e31c0b990bce2e47a9f72267862f370f33e3dcd	Saturn Data
+sources/kinds.tsv	https://www.tarbellcenter.org/grants	2027-01-02	45558d887321896c031565f9dbfc1936aa2aadf0541c0b328bc99a3a52ec0c06	Tarbell Center for AI Journalism
+sources/kinds.tsv	https://mila.quebec/en/about/about-mila	2027-01-02	82584ef7d4b9ae299d00d3b63d5520b7d667ca029df1130d7c5ef8665a7b79a2	Mila
+sources/kinds.tsv	https://safe.ai/about	2027-01-02	4f4ccb48142de37f45d5a1387dc7a0336b4a2a9bcc273946d16518fc40b2e9cd	Center for AI Safety
+sources/kinds.tsv	https://oath.tech/	2027-01-02	1669843fb8397e40035be2fc56f2541ddbfda0fd601ef37a29715a704b3e1278	Oath Technologies
+sources/kinds.tsv	https://www.matsprogram.org/about	2027-01-02	cebe9655cab92f5cfe5323fcfce69ceb3e149a7a9f17a2e64e0f72e5a3e41ae7	MATS
+sources/kinds.tsv	https://ai.objectives.institute/	2027-01-02	607bf9c05deff388a387d99a904fa0c6b3f2b0d4daedc44a82b8020d4cd593b2	AI Objectives Institute
+sources/kinds.tsv	https://timaeus.co/	2027-01-02	455b39322f8109e5c2d30536c25e3d5f6e1768c60cab2ee888bfba2a109cffbf	Timaeus
+sources/kinds.tsv	https://far.ai/about/	2027-01-02	65a8dc9866a92f1cf8e992863f4961939596952fcb34e29ed131b7ac9f2cda12	FAR AI
+sources/kinds.tsv	https://www.meaningalignment.org/	2027-01-02	0e54b6f48c0a5eaf05d4848bec53bdc9f6e1a2947748abffe37413bd6c1bb7cf	Meaning Alignment Institute
+sources/kinds.tsv	https://longtermrisk.org/about-us/	2027-01-02	e716f13124641b9b6f9b8d3aae8d6b49a7be7a56ac18741cf0e0ed53e5891ba5	Center on Long-Term Risk
+sources/kinds.tsv	https://www.cbai.ai/	2027-01-02	450fe1eff7c985afabdc3bddc0a2dedfa485b0c745d5646b6f317c207a591c8c	Cambridge Boston Alignment Initiative
+sources/kinds.tsv	https://www.compassionml.com/	2027-01-02	c5dacb6c935534199e50fb44202040da2e814146eb1ab5c6f84950fc62163b92	Compassion Aligned Machine Learning
+sources/kinds.tsv	https://www.simplexaisafety.com/	2027-01-02	cbb97acfd646b41574c411015c2aa2da9c472c379fa46fdd73f10d0c8d227a73	Simplex
+sources/kinds.tsv	https://aigi.ox.ac.uk/about/	2027-01-02	0924088b20df2dc66e298815eb652dc1be58eb1ce92086f87507ebf920b1e762	Oxford Martin AI Governance Initiative
+sources/kinds.tsv	https://apartresearch.com/	2027-01-02	946b6bf0675efd1c15dcf262684ccfd8ba9947b06133dbdb49c6262fec8d9876	Apart Research
+sources/kinds.tsv	https://poseidonresearch.com/	2027-01-02	768242fb4d07a152600051603dbada053b719d2151fa9c7422289ef79bb3bbec	Poseidon Research
+sources/kinds.tsv	https://www.alignment.org/	2027-01-02	cb27e1f0cc53b52563cd0ea965904756a15df5874d5a83ac43727548cdcb93cf	Alignment Research Center
+sources/kinds.tsv	https://www.aisafety.camp/	2027-01-02	6e5f4d675c43c380155309b15f60bdc494388945c40c993d79b5170799b2cd0e	AI Safety Camp
+sources/kinds.tsv	https://princint.ai/	2027-01-02	454b17c307ccf728ab43a7b8f526ce7f380958bb0b8106c2963238c96ca144bc	Principles of Intelligence
+sources/kinds.tsv	https://aialignmentfoundation.org/	2027-01-02	29be52f96d49ba8617697f497fc19d338921f337629c9b6cb1f1b8ca8271fe62	AI Alignment Foundation
+sources/kinds.tsv	https://xrisk.uchicago.edu/	2027-01-02	3c7881e96ec5be8bc7e6903e6f8427f7bad1cf812bb9b0aafc12e96ebadc6c6b	University of Chicago Existential Risk Laboratory
+sources/quotations.tsv	https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems	2027-01-02	76bbcbb3ff8d0ef1d779d15b40344a9eff1b5d8a5f5f7d73f555615bbc73a509	Anthropic
+sources/quotations.tsv	https://survivalandflourishing.fund/faq	2027-01-02	746ea5a60a6021824ec6620faca28c0785db3eb12bd89c70b26d0008040c0589	Survival and Flourishing Fund, FAQ
+sources/quotations.tsv	https://survivalandflourishing.fund/matching-pledges	2027-01-02	927d0325b3b02d995caf3e33d576839559aa427e990024c28c2132221ad86074	Survival and Flourishing Fund, Matching Pledges
+sources/quotations.tsv	https://survivalandflourishing.fund/initiative-committee	2027-01-02	84293866b2fcd52db618cf2a2bebf9422854fda0671581b440dd9fe8549a5bfc	Survival and Flourishing Fund, Initiative Committee
+sources/quotations.tsv	https://survivalandflourishing.fund/2026/recommendations	2027-01-02	9c1dc86ec0648c4a8633030f36487788f44b3039125f2374e6d1a04ff636715c	Survival and Flourishing Fund, 2026 round
+sources/quotations.tsv	https://ai-2027.com/race	2027-01-02	512c1793529ec19a5f3acae668fecc8289c71528bd9df5095cf129a22b19f873	AI Futures Project, "AI 2027", the ending called "race"
+sources/quotations.tsv	https://www.aifutures.org/about	2027-01-02	01bbb1e4e72072ba69bdaf8c4267c7cdd34c4e8dc0f700d2d5703bcaef068e77	AI Futures Project, "About"
+sources/quotations.tsv	https://blog.aifutures.org/p/q35-timelines-update-looks-like-the	2027-01-02	ba95da9380f42e9facc74e3ebd6e9299971183ef7fc44bee4101bae5e1c3eaac	AI Futures Project, update
+sources/quotations.tsv	https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/	2027-01-02	c6f13571d14bddc3150240f8a4bbc6d622a03a3307e95a62c6d204c41f3d359a	METR, "Our approach to working with AI companies"
+sources/quotations.tsv	https://metr.org/donate	2027-01-02	8e940127aa02f783a68ee253c7bb4a85f23bedb0d986528831a2b469e52542f5	METR, "Donate"
+sources/quotations.tsv	https://palisaderesearch.org/	2027-01-02	f7835d180dcb87a01bc6b1d44c90a9f2d9c492994f22bbd3d60b369e406a7ed8	Palisade Research
+sources/quotations.tsv	https://lasstorg.substack.com/p/lasst-is-suing-openai-over-hack-of	2027-01-02	19a28590e32a57598e0e4cab0c05b9c03f85f0ae365c98e3fa26e513e6bdb0e2	Legal Advocates for Safe Science and Technology, "LASST Is Suing OpenAI Over Hack of Hugging Face"
+sources/quotations.tsv	https://www.iaps.ai/congressional-ai-fellowship	2027-01-02	572419cbe70f6a107030b690fc5a997995e87aa83c06231e3b9b195b3011cd35	Institute for AI Policy and Strategy, "Congressional AI Fellowship"
+sources/quotations.tsv	https://www.tarbellcenter.org/about	2027-01-02	d9e2ff1dc0c3f612920f84861b3a3cd76980fb21b30e60e2fea8e4fd1b9c0caa	Tarbell Center for AI Journalism, "About"
+sources/quotations.tsv	https://www.cam.ac.uk/research/news/humanitys-last-invention-and-our-uncertain-future	2027-01-02	1852b0ce9110cf72958b5e72ac2bba08756c24023321b502888355c5d8253847	University of Cambridge, "Humanity's last invention and our uncertain future"
+sources/quotations.tsv	https://futureoflife.org/fli-projects/elon-musk-donates-10m-to-our-research-program/	2027-01-02	f20726751a89be8a5f35befe2c176d8b985e7ff150817447f81039bb4841cbd1	Future of Life Institute
