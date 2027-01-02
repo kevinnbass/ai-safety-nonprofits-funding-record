@@ -31,4 +31,5 @@ for t in re.findall(r'"([^"]+)"', X): ok(t.rstrip('.').lower() in K or t.rstrip(
 for x in Q: ok(x['words'].replace('"', "'").rstrip('.').lower() in X.lower() and x['source_id'] in W, 'a quotation that is not used: ' + x['id'])
 for s in S: ok(('](' + s['address'] + ')' in X or s['source_id'] == 'S7') and re.fullmatch('[0-9a-f]{64}', s['sha256_of_the_saved_file']), 'the address of ' + s['source_id'])
 for x in re.findall(r'\]\((?!http)([^)#]+)\)', X): ok(x == 'CARD.png' or x.startswith('../') or (P / x).exists(), 'link ' + x)
+V = {x['candidate']: int(x['votes']) for x in rd('tables/votes.tsv')}; b = V['Alex Bores']; ok('| Votes for Bores | {:,} |'.format(b) in R and '| **Dollars for each of these votes** | **{}** |'.format(u(F / b)) in R and '## ${} a vote'.format(u(F / b)) in R and '{:,} for Bores, {:,} for Micah Lasher, {:,} in all'.format(b, V['Micah Lasher'], V['All votes in the race']) in R, 'the dollars for each vote')
 print('{} ads, {} for, {} against, {} and {} on June 16, crossed on {}'.format(len(A), u(F), u(N), u(J[1]), u(J[2]), cross[0])); print('count: PASS')

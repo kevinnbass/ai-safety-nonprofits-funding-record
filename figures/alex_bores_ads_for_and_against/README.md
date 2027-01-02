@@ -6,7 +6,7 @@ Alex Bores sponsored the RAISE Act, New York's law on AI safety, and ran in the 
 
 **This is a count of ads and dates. Bores did not run these groups, and nothing here says that Bores hid them.** A day later Bores spoke of that side to the Associated Press.
 
-- **The tables:** [every ad, 226 lines](tables/every_ad.tsv), [day by day](tables/day_by_day.tsv), [the same count by two rules](tables/counted_twice.tsv), [who gave to three of the groups](tables/gifts_to_three_groups.tsv), [the money for and against the other candidates](tables/the_other_candidates.tsv), [the 16 reports, with addresses](tables/reports.tsv), [every passage quoted](tables/quotations.tsv).
+- **The tables:** [every ad, 226 lines](tables/every_ad.tsv), [day by day](tables/day_by_day.tsv), [the same count by two rules](tables/counted_twice.tsv), [who gave to three of the groups](tables/gifts_to_three_groups.tsv), [the money for and against the other candidates](tables/the_other_candidates.tsv), [the 16 reports, with addresses](tables/reports.tsv), [the certified votes](tables/votes.tsv), [every passage quoted](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What it does not show:** see [LIMITS.md](LIMITS.md).
 
@@ -23,6 +23,16 @@ Alex Bores sponsored the RAISE Act, New York's law on AI safety, and ran in the 
 | **All against Bores** | | **8,155,898** | |
 
 That is 2.6 dollars for Bores for each dollar against.
+
+## $562 a vote
+
+| | |
+| --- | ---: |
+| Super PAC money for Bores, in dollars | 21,140,241 |
+| Votes for Bores | 37,637 |
+| **Dollars for each of these votes** | **562** |
+
+The votes are those of the [certified return](https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary%20Election/01101600012New%20York%20Democratic%20Representative%20in%20Congress%2012th%20Congressional%20District%20Recap.pdf) of July 14, 2026: 37,637 for Bores, 41,940 for Micah Lasher, 107,890 in all ([votes.tsv](tables/votes.tsv)). The sum divides the money by the votes. It does not say what won a vote, and it leaves out what Bores's own campaign spent.
 
 ## Four days
 
